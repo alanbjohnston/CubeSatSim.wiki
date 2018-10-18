@@ -51,4 +51,8 @@ Plug in the MoPower V2 UPS board into the GPIO connector. Carefully connect the 
 
 # This was tested on RASPBIAN STRETCH version up to 2018-06-27, others may be similar
 
-Po
+Next, follow the instructions in https://brandenburgtech.files.wordpress.com/2018/05/getting-started-with-the-digital-transceiver-for-the-raspberry-pi.pdf  You don't have to clone the examples archive, but you can if you want to play around with the Digital Transceiver board and write your own code.
+
+The main steps are listed here:
+
+
