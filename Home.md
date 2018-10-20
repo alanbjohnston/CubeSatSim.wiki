@@ -15,7 +15,7 @@ These instructions assume we are starting with a new Raspberry Pi, out of the bo
 
 Start by going through the initial Pi install steps covered here.
 
-    [https://www.raspberrypi.org/help/](https://www.raspberrypi.org/help/)
+    https://www.raspberrypi.org/help/
 
 If you are using a Raspberry Pi Zero W, then you will most likely need a mini HDMI to HDMI adapter, and a micro USB to USB adapter so you can connect a monitor and a keyboard/mouse (to plug both in, you will need a USB hub.  Alternatively, it is possible to switch them, unplugging and plugging as necessary).  Also, the Pi Zero W usually comes without the GPIO pins installed.  In order to stack all the boards, don't install these pins.  Instead, install a stackable header.
 
@@ -29,8 +29,8 @@ Next shutdown the Pi and disconnect your USB power source.  From now on, you wil
 
 Plug in the MoPower V2 UPS board into the GPIO connector. Carefully connect the NiMH battery (could be a 9V or six AA or AAA batteries in series).  Follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
 
-`cd /home/pi/ directory
-wget http://www.allspectrum.com/mopower-hw2/mopower-ups-v0.94-build-07-07-2018.tar
+``cd /home/pi/ directory``
+``wget http://www.allspectrum.com/mopower-hw2/mopower-ups-v0.94-build-07-07-2018.tar``
 tar -xf mopower-ups-v0.94-build-07-07-2018.tar`
 `cd mopower`
 `sudo ./INSTALL-Raspbian.sh`
