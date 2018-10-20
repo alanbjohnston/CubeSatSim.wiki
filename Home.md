@@ -29,7 +29,7 @@ Next shutdown the Pi and disconnect your USB power source.  From now on, you wil
 
 Plug in the MoPower V2 UPS board into the GPIO connector. Carefully connect the NiMH battery (could be a 9V or six AA or AAA batteries in series).  Follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
 
-``cd /home/pi/ directory``
+``cd /home/pi/``
 
 ``wget http://www.allspectrum.com/mopower-hw2/mopower-ups-v0.94-build-07-07-2018.tar``
 
@@ -52,4 +52,14 @@ Next, follow the instructions in https://brandenburgtech.files.wordpress.com/201
 
 The main steps are listed here:
 
+ • Change User Password – always a good idea, especially if SSH is enabled
+ • Boot Options → Desktop / CLI – set to your preferences
+ • Boot Options → Wait for Network at Boot – turning this on will slow the boot process but ensures the network is available for any applications that start
+ • Localisation Options → Change Locale – set to en_US.UTF-8 UTF-8
+ • Localisation Options → Change Timezone – set to desired timezone
+ • Localisation Options → Change Keyboard Layout – set to Generic 104-key PC → Other → English (US) → English (US) then accept the default keyboard 
+ • Localisation Options → Change Wi-fi Country – set to desired location 
+ • Interfacing Options  → SSH – enable
+ • Interfacing Options → SPI – enable
+ • Interfacing Options → I2C – enable 
 
