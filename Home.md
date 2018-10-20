@@ -47,9 +47,22 @@ Plug in the MoPower V2 UPS board into the GPIO connector. Carefully connect the 
 
 under Interface Options enable I2C
 
+
+See if the logging is working:
+
+`sudo cat /run/shm/mopower/mopower-upslog.detail`
+
+You should see a series of lines like this:
+`09/24/2018 18:49:11 09/24/2018 18:49:18 VIN=15.09 VBATT=7.77 5V=5.02/576/2786 UPTIME=1027,0.01 PWR_CMD=0 TMD_SHTDWN=0 CPU_TMP=50.46 CRCPASS=1 SHOW_DATA_OUTPUT=0.934 9 24 2018 18 49 18 2 1027 1 1 0 0 1 15.09 7.77 7.32 0 0 0 0 300 20 0 52 43 60 239 1 1 76 0 0 0 0.000 CRCVALUE=17674 COMPUTEDCRC=17674`
+
+If your DC charger is plugged in, you will see VIN of about 15 V.  Otherwise, the VIN voltage will be near the VBATT voltage.  If your INA219 current and voltage sensor built into the MoPower board is working, you will see the 5V= line indicating the Raspberry Pi 5V power rail voltage/current (in mA)/power (in mW).
+
+
 Next, follow the instructions in https://brandenburgtech.files.wordpress.com/2018/05/getting-started-with-the-digital-transceiver-for-the-raspberry-pi.pdf  You don't have to clone the examples archive, but you can if you want to play around with the Digital Transceiver board and write your own code.
 
-The main steps are listed here:
+Plug the Digital Transceiver board into the MoPower UPS V2 board. Make sure you bend GPIO pins 3 and 5 on the MoPower board so that they do not plug into the Digital Pi GPIO connector.  If you don't, the INA219 current and voltage sensor will stop working, and there will be no 5V= field in the detail logs.
+
+The main steps for installing the Digital Transceiver board are listed here:
 
 `sudo raspi-config`
 
@@ -86,5 +99,30 @@ Search for overlays to find this line:
 Add the following line under it:
 
 `dtoverlay=i2c-gpio `
+
+save and exit editor
+
+`sudo reboot `
+
+after reboot
+
+`cd /dev ls i2c* `
+
+you should see both I2C buses:
+
+`i2c-1  i2c-3 `
+
+Install I2Ctools:
+
+`sudo apt-get install -y i2c-tools `
+
+
+
+
+
+
+
+
+
 
 
