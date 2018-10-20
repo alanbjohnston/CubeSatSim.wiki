@@ -143,6 +143,21 @@ The instructions for installing the wiringPi library are at  http://wiringpi.com
 
 `./build`
 
+Now get the CubeSatSim code from the repository:
+
+`cd`
+
+`git clone http://github.com/alanbjohnston/CubeSatSim.git`
+
+`cd CubeSatSim`
+
+`make rebuild`
+
+`./radiocw`
+
+Tune your radio or SDR to 435MHz CW or 440MHz FM, and you should receive telemetry from the CubeSat Sim! :-)
+
+
 
 
 
