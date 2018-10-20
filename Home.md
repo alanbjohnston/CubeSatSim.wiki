@@ -33,11 +33,16 @@ Plug in the MoPower V2 UPS board into the GPIO connector. Carefully connect the 
 
 ``wget http://www.allspectrum.com/mopower-hw2/mopower-ups-v0.94-build-07-07-2018.tar``
 
-tar -xf mopower-ups-v0.94-build-07-07-2018.tar`
+`tar -xf mopower-ups-v0.94-build-07-07-2018.tar`
+
 `cd mopower`
+
 `sudo ./INSTALL-Raspbian.sh`
+
 `sudo apt-get -y install python-pip`
+
 `sudo pip install pi-ina219==1.1.0`
+
 `sudo raspi-config`
 
 under Interface Options enable I2C
