@@ -53,13 +53,22 @@ Next, follow the instructions in https://brandenburgtech.files.wordpress.com/201
 The main steps are listed here:
 
  • Change User Password – always a good idea, especially if SSH is enabled
+
  • Boot Options → Desktop / CLI – set to your preferences
+
  • Boot Options → Wait for Network at Boot – turning this on will slow the boot process but ensures the network is available for any applications that start
+
  • Localisation Options → Change Locale – set to en_US.UTF-8 UTF-8
+
  • Localisation Options → Change Timezone – set to desired timezone
+
  • Localisation Options → Change Keyboard Layout – set to Generic 104-key PC → Other → English (US) → English (US) then accept the default keyboard 
+
  • Localisation Options → Change Wi-fi Country – set to desired location 
+
  • Interfacing Options  → SSH – enable
+
  • Interfacing Options → SPI – enable
+
  • Interfacing Options → I2C – enable 
 
