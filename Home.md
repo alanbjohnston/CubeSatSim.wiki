@@ -29,9 +29,9 @@ Next shutdown the Pi and disconnect your USB power source.  From now on, you wil
 
 Plug in the MoPower V2 UPS board into the GPIO connector. Carefully connect the NiMH battery (could be a 9V or six AA or AAA batteries in series).  Follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
 
-`cd /home/pi/ directory`
-`wget http://www.allspectrum.com/mopower-hw2/mopower-ups-v0.94-build-07-07-2018.tar`
-`tar -xf mopower-ups-v0.94-build-07-07-2018.tar`
+`cd /home/pi/ directory
+wget http://www.allspectrum.com/mopower-hw2/mopower-ups-v0.94-build-07-07-2018.tar
+tar -xf mopower-ups-v0.94-build-07-07-2018.tar`
 `cd mopower`
 `sudo ./INSTALL-Raspbian.sh`
 `sudo apt-get -y install python-pip`
