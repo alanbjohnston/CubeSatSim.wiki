@@ -52,6 +52,8 @@ Next, follow the instructions in https://brandenburgtech.files.wordpress.com/201
 
 The main steps are listed here:
 
+`sudo raspi-config`
+
  • Change User Password – always a good idea, especially if SSH is enabled
 
  • Boot Options → Desktop / CLI – set to your preferences
@@ -72,3 +74,10 @@ The main steps are listed here:
 
  • Interfacing Options → I2C – enable 
 
+`cd /boot `
+
+`sudo cp config.txt config.txt.0 # create a backup before changing the file `
+
+`sudo vi config.txt # you may use nano or another text editor `
+
+add
