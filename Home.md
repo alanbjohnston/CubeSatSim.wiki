@@ -80,4 +80,12 @@ The main steps are listed here:
 
 `sudo vi config.txt # you may use nano or another text editor `
 
-add
+Search for overlays to find this line:
+
+`# Additional overlays and parameters are documented /boot/overlays/README `
+
+Add the following line under it:
+
+`dtoverlay=i2c-gpio `
+
+
