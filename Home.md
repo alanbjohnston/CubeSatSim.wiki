@@ -125,33 +125,23 @@ Install I2Ctools:
 
 `sudo apt-get install -y i2c-tools `
 
-Verify that the temperature sensor is accessible on the I2C bus 3 by typing this command (you will also need to type a 'Y' to confirm - you can ignore the warning).
+The instructions for installing the wiringPi library are at  http://wiringpi.com/download-and-install/ 
 
-`i2cdetect 3 `
+`sudo apt-get purge wiringpi`
 
-You should see this:
+`hash -r`
 
-`WARNING! This program can confuse your I2C bus, cause data loss and worse! I will probe file /dev/i2c-3. `
+`cd`
 
-`I will probe address range 0x03-0x77. Continue? [Y/n]`
+`git clone git://git.drogon.net/wiringPi`
 
-      `0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f`
- `00:          -- -- -- -- -- -- -- -- -- -- -- -- --`
- `10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
- `20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
- `30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+`cd ~/wiringPi`
 
- `40: -- -- -- -- -- -- -- -- 48 -- -- -- -- -- -- --`
+`git pull origin`
 
- `50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+`cd ~/wiringPi`
 
- `60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-
- `70: -- -- -- -- -- -- -- `--
-
-
-
-
+`./build`
 
 
 
