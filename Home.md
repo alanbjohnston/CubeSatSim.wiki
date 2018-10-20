@@ -11,6 +11,8 @@ RTL-SDR with antenna (or other SDR dongle such as FUNcube, AirSpy, LimeSDR Mini,
 
 ## Software Install Instructions
 
+Raspberry Pi Zero W installation
+
 These instructions assume we are starting with a new Raspberry Pi, out of the box.  If you are using an existing Pi with software installed, you need to be careful of resource conflicts.  This software uses both IC2 buses, the SIP bus, and the UART.  Any software that uses them could potentially conflict. Also, the boards used assume a particular GPIO pin mapping, so any software that remaps them could cause failures.
 
 Start by going through the initial Pi install steps covered here.
@@ -25,7 +27,15 @@ Once your Pi is setup and configured for your locality, we suggest connecting it
 
 And under User Interface Options select SSH then Enable.
 
-Next shutdown the Pi and disconnect your USB power source.  From now on, you will use the MoPower UPS board which supplies 5V power through pin 2 of the GPIO board.  DO NOT plug in the USB power source as well!
+Next shutdown the Pi and disconnect your USB power source.  
+
+MoPower UPS board installation
+
+From now on, you will use the MoPower UPS board which supplies 5V power through pin 2 of the GPIO board.  **DO NOT plug in the USB power source as well!**
+
+In order to get current telemetry on the CubeSat Sim, you will need to bend two of the GPIO connector pins on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact.  If you do not want to bend pins, you just won't get any current telemetry.  See this picture:
+
+>> Picture of board before pins bent, after pins bent.
 
 Plug in the MoPower V2 UPS board into the GPIO connector. Carefully connect the NiMH battery (could be a 9V or six AA or AAA batteries in series).  Follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
 
@@ -47,20 +57,19 @@ Plug in the MoPower V2 UPS board into the GPIO connector. Carefully connect the 
 
 under Interface Options enable I2C
 
-
-See if the logging is working:
+See if the battery logging is working by typing:
 
 `sudo cat /run/shm/mopower/mopower-upslog.detail`
 
 You should see a series of lines like this:
+
 `09/24/2018 18:49:11 09/24/2018 18:49:18 VIN=15.09 VBATT=7.77 5V=5.02/576/2786 UPTIME=1027,0.01 PWR_CMD=0 TMD_SHTDWN=0 CPU_TMP=50.46 CRCPASS=1 SHOW_DATA_OUTPUT=0.934 9 24 2018 18 49 18 2 1027 1 1 0 0 1 15.09 7.77 7.32 0 0 0 0 300 20 0 52 43 60 239 1 1 76 0 0 0 0.000 CRCVALUE=17674 COMPUTEDCRC=17674`
 
 If your DC charger is plugged in, you will see VIN of about 15 V.  Otherwise, the VIN voltage will be near the VBATT voltage.  If your INA219 current and voltage sensor built into the MoPower board is working, you will see the 5V= line indicating the Raspberry Pi 5V power rail voltage/current (in mA)/power (in mW).
 
-
 Next, follow the instructions in https://brandenburgtech.files.wordpress.com/2018/05/getting-started-with-the-digital-transceiver-for-the-raspberry-pi.pdf  You don't have to clone the examples archive, but you can if you want to play around with the Digital Transceiver board and write your own code.
 
-Plug the Digital Transceiver board into the MoPower UPS V2 board. Make sure you bend GPIO pins 3 and 5 on the MoPower board so that they do not plug into the Digital Pi GPIO connector.  If you don't, the INA219 current and voltage sensor will stop working, and there will be no 5V= field in the detail logs.
+Plug the Digital Transceiver board into the MoPower UPS V2 board. **Make sure you bend GPIO pins 3 and 5 on the MoPower board so that they do not plug into the Digital Pi GPIO connector.**  If you don't, the INA219 current and voltage sensor will stop working, and there will be no 5V= field in the detail logs.
 
 The main steps for installing the Digital Transceiver board are listed here:
 
@@ -116,7 +125,33 @@ Install I2Ctools:
 
 `sudo apt-get install -y i2c-tools `
 
+Verify that the temperature sensor is accessible on the I2C bus 3 by typing this command (you will also need to type a 'Y' to confirm - you can ignore the warning).
 
+`i2cdetect 3 `
+
+You should see this:
+
+`WARNING! This program can confuse your I2C bus, cause data loss and worse! I will probe file /dev/i2c-3. `
+
+`I will probe address range 0x03-0x77. Continue? [Y/n]`
+
+      `0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f`
+
+ `00:          -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+ `10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+ `20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+ `30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+ `40: -- -- -- -- -- -- -- -- 48 -- -- -- -- -- -- --`
+
+ `50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+ `60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+ `70: -- -- -- -- -- -- -- `--
 
 
 
