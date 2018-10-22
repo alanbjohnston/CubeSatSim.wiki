@@ -43,7 +43,7 @@ In order to get current telemetry on the CubeSat Sim, you will need to bend two 
 
 Plug in the MoPower V2 UPS board into the GPIO connector. Carefully connect the NiMH battery (could be a 9V or six AA or AAA batteries in series).  Follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
 
-``cd /home/pi/``
+`cd `
 
 ``wget http://www.allspectrum.com/mopower-hw2/mopower-ups-v0.94-build-07-07-2018.tar``
 
@@ -52,6 +52,8 @@ Plug in the MoPower V2 UPS board into the GPIO connector. Carefully connect the 
 `cd mopower`
 
 `sudo ./INSTALL-Raspbian.sh`
+
+When it asks if you want to reboot, type y.
 
 `sudo apt-get -y install python-pip`
 
