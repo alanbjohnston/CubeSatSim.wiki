@@ -122,6 +122,8 @@ Add the following line under it:
 
 `dtoverlay=i2c-gpio `
 
+`dtoverlay=pi3-disable-bt`
+
 save and exit editor
 
 `sudo reboot `
