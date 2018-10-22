@@ -4,16 +4,20 @@ Here you will find documentation about this project and detailed install instruc
 
 ## Hardware:
 
-Raspberry Pi Zero W (Any Pi 3 will also work although it will draw much more current from your solar panels)
-MoPower UPS V2 
-Brandenburg Tech Raspberry Pi Digital Transceiver Board
-RTL-SDR with antenna (or other SDR dongle such as FUNcube, AirSpy, LimeSDR Mini, etc)
+Raspberry Pi Zero W (Any Pi 3 will also work although it will draw much more current from your solar panels) https://www.raspberrypi.org/products/raspberry-pi-zero-w/
+
+MoPower UPS V2 board for the Pi http://www.allspectrum.com/mopower/
+
+Brandenburg Tech Raspberry Pi Digital Transceiver Board https://brandenburgtech.wordpress.com/
+
+RTL-SDR with antenna (or other SDR dongle such as FUNcube, AirSpy, LimeSDR Mini, etc) https://www.rtl-sdr.com/
+
 
 ## Software Install Instructions
 
 Raspberry Pi Zero W installation
 
-These instructions assume we are starting with a new Raspberry Pi, out of the box.  If you are using an existing Pi with software installed, you need to be careful of resource conflicts.  This software uses both IC2 buses, the SIP bus, and the UART.  Any software that uses them could potentially conflict. Also, the boards used assume a particular GPIO pin mapping, so any software that remaps them could cause failures.
+These instructions assume we are starting with a new Raspberry Pi, out of the box.  If you are using an existing Pi with software installed, you need to be careful of resource conflicts.  This application uses both IC2 buses, the SPI bus, and the UART.  Any software that uses them could potentially conflict. Also, the boards used assume a particular GPIO pin mapping, so any software that remaps them could cause failures. Bluetooth must also be disabled (see below).
 
 Start by going through the initial Pi install steps covered here.
 
@@ -67,17 +71,18 @@ You should see a series of lines like this:
 
 If your DC charger is plugged in, you will see VIN of about 15 V.  Otherwise, the VIN voltage will be near the VBATT voltage.  If your INA219 current and voltage sensor built into the MoPower board is working, you will see the 5V= line indicating the Raspberry Pi 5V power rail voltage/current (in mA)/power (in mW).
 
-greater then 7 volts for more then 3 seconds
+For an automatic startup of the CubeSat Sim, set this input control which turns on the Pi when greater then 7 volts for more then 3 seconds is applied to Vin.
 
-mpcmd INPUT_CONTROL[0]=2,1,1,7.0,3,1,0,1,1
+`mpcmd INPUT_CONTROL[0]=2,1,1,7.0,3,1,0,1,1`
 
-mpcmd EEPROM_SAVE
+`mpcmd EEPROM_SAVE`
 
 
+Digital Transceiver for the Pi
 
 Next, follow the instructions in https://brandenburgtech.files.wordpress.com/2018/05/getting-started-with-the-digital-transceiver-for-the-raspberry-pi.pdf  You don't have to clone the examples archive, but you can if you want to play around with the Digital Transceiver board and write your own code.
 
-Plug the Digital Transceiver board into the MoPower UPS V2 board. **Make sure you bend GPIO pins 3 and 5 on the MoPower board so that they do not plug into the Digital Pi GPIO connector.**  If you don't, the INA219 current and voltage sensor will stop working, and there will be no 5V= field in the detail logs.
+Plug the Digital Transceiver board into the MoPower UPS V2 board. **Make sure you have bent GPIO pins 3 and 5 on the MoPower board so that they do not plug into the Digital Pi GPIO connector.**  If you don't, the INA219 current and voltage sensor will stop working, and there will be no 5V= field in the detail logs.
 
 The main steps for installing the Digital Transceiver board are listed here:
 
@@ -87,13 +92,11 @@ The main steps for installing the Digital Transceiver board are listed here:
 
  • Boot Options → Desktop / CLI – set to your preferences
 
- • Boot Options → Wait for Network at Boot – turning this on will slow the boot process but ensures the network is available for any applications that start
-
- • Localisation Options → Change Locale – set to en_US.UTF-8 UTF-8
+ • Localisation Options → Change Locale – set to en_US.UTF-8 UTF-8 or you locality
 
  • Localisation Options → Change Timezone – set to desired timezone
 
- • Localisation Options → Change Keyboard Layout – set to Generic 104-key PC → Other → English (US) → English (US) then accept the default keyboard 
+ • Localisation Options → Change Keyboard Layout – set to Generic 104-key PC → Other → English (US) → English (US) then accept the default keyboard or your keyboard type
 
  • Localisation Options → Change Wi-fi Country – set to desired location 
 
