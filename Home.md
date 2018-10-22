@@ -109,6 +109,8 @@ Add the following line under it:
 
 `dtoverlay=i2c-gpio `
 
+`pi3-disable-bt` 
+
 save and exit editor
 
 `sudo reboot `
@@ -157,6 +159,24 @@ Now get the CubeSatSim code from the repository:
 
 Tune your radio or SDR to 435MHz CW or 440MHz FM, and you should receive telemetry from the CubeSat Sim! :-)
 
+sudo vi /lib/systemd/system/cubesatsim.service
+
+ [Unit]
+ Description=CubeSatSim Service
+ After=multi-user.target
+
+ [Service]
+ Type=idle
+ ExecStart=/home/pi/CubeSatSim/radiocw > /home/pi/CubeSatSim/log.txt 2>&1
+
+ [Install]
+ WantedBy=multi-user.target
+
+
+sudo chmod 644 /lib/systemd/system/cubesatsim.service
+
+sudo systemctl daemon-reload
+sudo systemctl enable cubesatsim.service
 
 
 
