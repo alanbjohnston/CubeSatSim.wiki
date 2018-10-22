@@ -67,6 +67,14 @@ You should see a series of lines like this:
 
 If your DC charger is plugged in, you will see VIN of about 15 V.  Otherwise, the VIN voltage will be near the VBATT voltage.  If your INA219 current and voltage sensor built into the MoPower board is working, you will see the 5V= line indicating the Raspberry Pi 5V power rail voltage/current (in mA)/power (in mW).
 
+greater then 7 volts for more then 3 seconds
+
+mpcmd INPUT_CONTROL[0]=2,1,1,7.0,3,1,0,1,1
+
+mpcmd EEPROM_SAVE
+
+
+
 Next, follow the instructions in https://brandenburgtech.files.wordpress.com/2018/05/getting-started-with-the-digital-transceiver-for-the-raspberry-pi.pdf  You don't have to clone the examples archive, but you can if you want to play around with the Digital Transceiver board and write your own code.
 
 Plug the Digital Transceiver board into the MoPower UPS V2 board. **Make sure you bend GPIO pins 3 and 5 on the MoPower board so that they do not plug into the Digital Pi GPIO connector.**  If you don't, the INA219 current and voltage sensor will stop working, and there will be no 5V= field in the detail logs.
@@ -108,8 +116,6 @@ Search for overlays to find this line:
 Add the following line under it:
 
 `dtoverlay=i2c-gpio `
-
-`pi3-disable-bt` 
 
 save and exit editor
 
@@ -158,25 +164,6 @@ Now get the CubeSatSim code from the repository:
 `./radiocw`
 
 Tune your radio or SDR to 435MHz CW or 440MHz FM, and you should receive telemetry from the CubeSat Sim! :-)
-
-sudo vi /lib/systemd/system/cubesatsim.service
-
- [Unit]
- Description=CubeSatSim Service
- After=multi-user.target
-
- [Service]
- Type=idle
- ExecStart=/home/pi/CubeSatSim/radiocw > /home/pi/CubeSatSim/log.txt 2>&1
-
- [Install]
- WantedBy=multi-user.target
-
-
-sudo chmod 644 /lib/systemd/system/cubesatsim.service
-
-sudo systemctl daemon-reload
-sudo systemctl enable cubesatsim.service
 
 
 
