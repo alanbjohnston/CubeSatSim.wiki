@@ -172,7 +172,8 @@ Now get the CubeSatSim code from the repository:
 
 Tune your radio or SDR to 435MHz CW or 440MHz FM, and you should receive telemetry from the CubeSat Sim! :-)
 
-Ground Station Setup
+
+## Ground Station Setup
 
 The easiest ground station is a PC running SDR software with a RTL-SDR USB dongle.  For example, on Windows, SDR# (SDR-Sharp) can be used.  It can be downloaded for free at:
 
