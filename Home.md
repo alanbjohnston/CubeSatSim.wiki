@@ -188,13 +188,15 @@ Run SDR# and select the Source as RTL-SDR (USB) and click the Play icon (triangl
 
 Once your RTL-SDR is configured, you can share it over your network by running rtl_tcp.  To install it:
 
-httpget http://osmocom.org/attachments/download/2242/RelWithDebInfo.zip
-unzip -o RelWithDebInfo.zip -d rtl-sdr
-cd rtl-sdr
+`httpget http://osmocom.org/attachments/download/2242/RelWithDebInfo.zip`
+
+`unzip -o RelWithDebInfo.zip -d rtl-sdr`
+
+`cd rtl-sdr`
 
 You need to know the IP address of your PC.  If it is 192.168.1.10, then run (as administrator?) the rtl_tcp server by:
 
-rtl_tcp.exe -a 192.168.1.10
+`rtl_tcp.exe -a 192.168.1.10`
 
 On another PC connected to the same network (i.e. same WiFi or Ethernet), run SDR# and select Source of RTL-SDR (TCP).
  In the Settings (Gear icon), put in the IP address in the Host setting (e.g. 192.168.1.10).  You can then connect and tune in.
