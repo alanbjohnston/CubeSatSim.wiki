@@ -172,6 +172,32 @@ Now get the CubeSatSim code from the repository:
 
 Tune your radio or SDR to 435MHz CW or 440MHz FM, and you should receive telemetry from the CubeSat Sim! :-)
 
+Ground Station Setup
+
+The easiest ground station is a PC running SDR software with a RTL-SDR USB dongle.  For example, on Windows, SDR# (SDR-Sharp) can be used.  It can be downloaded for free at:
+
+https://airspy.com/?ddownload=3130
+
+The drivers need to be installed for the RTL-SDR USB dongle.  The instructions are:
+
+https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/
+
+Run SDR# and select the Source as RTL-SDR (USB) and click the Play icon (triangle) at the top.  On the Radio section, select CW and 435 MHz to hear the Morse, or select NFM and 440 MHz to hear the AFSK 1200 X.25 telemetry.
+
+
+Once your RTL-SDR is configured, you can share it over your network by running rtl_tcp.  To install it:
+
+httpget http://osmocom.org/attachments/download/2242/RelWithDebInfo.zip
+unzip -o RelWithDebInfo.zip -d rtl-sdr
+cd rtl-sdr
+
+You need to know the IP address of your PC.  If it is 192.168.1.10, then run (as administrator?) the rtl_tcp server by:
+
+rtl_tcp.exe -a 192.168.1.10
+
+On another PC connected to the same network (i.e. same WiFi or Ethernet), run SDR# and select Source of RTL-SDR (TCP).
+ In the Settings (Gear icon), put in the IP address in the Host setting (e.g. 192.168.1.10).  You can then connect and tune in.
+
 
 
 
