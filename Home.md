@@ -37,11 +37,11 @@ MoPower UPS board installation
 
 From now on, you will use the MoPower UPS board which supplies 5V power through pin 2 of the GPIO board.  **DO NOT plug in the USB power source as well!**
 
-In order to get current telemetry on the CubeSat Sim, you will need to bend two of the GPIO connector pins on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact.  If you do not want to bend pins, you just won't get any current telemetry.  See this picture:
+Since you will need to stack the Digital Transceiver for the Raspberry Pi on top of the MoPower UPS board, you will need to unsolder the 2x5 pin GPIO header and solder in a 2x20 stackable header.  In order to get current telemetry on the CubeSat Sim, you will need to bend two of the GPIO connector pins (pins 3 and 5) on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact.  If you do not want to bend pins, you just won't get any current telemetry.  See this picture:
 
 ![](http://countingfromzero.net/amsat/bent_pins.jpg)
 
-Plug in the MoPower V2 UPS board into the GPIO connector. Carefully connect the NiMH battery (could be a 9V or six AA or AAA batteries in series).  Follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
+Plug in the modified MoPower V2 UPS board into the GPIO connector. Carefully connect the NiMH battery (could be a 9V or six AA or AAA batteries in series).  Follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
 
 `cd `
 
