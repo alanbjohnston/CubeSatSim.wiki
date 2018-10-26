@@ -73,12 +73,6 @@ You should see a series of lines like this:
 
 If your DC charger is plugged in, you will see VIN of about 15 V.  Otherwise, the VIN voltage will be near the VBATT voltage.  If your INA219 current and voltage sensor built into the MoPower board is working, you will see the 5V= line indicating the Raspberry Pi 5V power rail voltage/current (in mA)/power (in mW).
 
-For an automatic startup of the CubeSat Sim, set this input control which turns on the Pi when greater then 7 volts for more then 3 seconds is applied to Vin.
-
-`mpcmd INPUT_CONTROL[0]=2,1,1,7.0,3,1,0,1,1`
-
-`mpcmd EEPROM_SAVE`
-
 
 Digital Transceiver for the Pi
 
