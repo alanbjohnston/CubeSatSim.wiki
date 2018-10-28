@@ -102,6 +102,8 @@ The main steps for installing the Digital Transceiver board are listed here:
 
  • Interfacing Options → I2C – enable 
 
+When asked if you want to reboot, select Yes.  After rebooting:
+
 `cd /boot `
 
 `sudo cp config.txt config.txt.0 # create a backup before changing the file `
@@ -112,19 +114,19 @@ Search for overlays to find this line:
 
 `# Additional overlays and parameters are documented /boot/overlays/README `
 
-Add the following line under it:
+Add the following lines under it:
 
 `dtoverlay=i2c-gpio `
 
 `dtoverlay=pi3-disable-bt`
 
-save and exit editor
+Save the file and exit the editor.  Reboot using:
 
 `sudo reboot `
 
 after reboot
 
-`cd /dev ls i2c* `
+`ls -a /dev/i2c*`
 
 you should see both I2C buses:
 
@@ -134,7 +136,7 @@ Install I2Ctools:
 
 `sudo apt-get install -y i2c-tools `
 
-The instructions for installing the wiringPi library are at  http://wiringpi.com/download-and-install/ 
+Next install wiringPi. The instructions for installing the wiringPi library are at  http://wiringpi.com/download-and-install/ but are reproduced here:
 
 `sudo apt-get purge wiringpi`
 
@@ -147,8 +149,6 @@ The instructions for installing the wiringPi library are at  http://wiringpi.com
 `cd ~/wiringPi`
 
 `git pull origin`
-
-`cd ~/wiringPi`
 
 `./build`
 
@@ -166,6 +166,31 @@ Now get the CubeSatSim code from the repository:
 
 Tune your radio or SDR to 435MHz CW or 440MHz FM, and you should receive telemetry from the CubeSat Sim! :-)
 
+If you want the Sim to start automatically on boot, you will need to setup the systemd by following these steps:
+
+`sudo cp systemd/cubesatsim.service /lib/systemd/system/cubesatsim.service`
+
+`sudo chmod 644 /lib/systemd/system/cubesatsim.service`
+
+`sudo systemctl daemon-reload
+
+`sudo systemctl enable cubesatsim.service`
+
+In order to stop, use:
+
+`sudo systemctl stop cubesatsim`
+
+To restart, use:
+
+`sudo systemctl start cubesatsim`
+
+To disable the service so it does not restart on next boot:
+
+`sudo systemctl disable cubesatsim`
+
+And to re-enable again:
+
+`sudo systemctl enable cubesatsim`
 
 ## Ground Station Setup
 
