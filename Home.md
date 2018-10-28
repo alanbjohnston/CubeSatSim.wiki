@@ -173,11 +173,11 @@ The easiest ground station is a PC running SDR software with a RTL-SDR USB dongl
 
 https://airspy.com/?ddownload=3130
 
-The drivers need to be installed for the RTL-SDR USB dongle.  The instructions are:
+The drivers need to be installed manually for the RTL-SDR USB dongle before you plug it in.  The instructions are:
 
 https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/
 
-Run SDR# and select the Source as RTL-SDR (USB) and click the Play icon (triangle) at the top.  On the Radio section, select CW and 435 MHz to hear the Morse, or select NFM and 440 MHz to hear the AFSK 1200 X.25 telemetry.
+After you have installed the drivers and plugged in the RTL-SDR, run SDR# and select the Source as RTL-SDR (USB) and click the Play icon (triangle) at the top.  On the Radio section, select CW and 435 MHz to hear the Morse, or select NFM and 440 MHz to hear the AFSK 1200 X.25 telemetry.
 
 
 Once your RTL-SDR is configured, you can share it over your network by running rtl_tcp.  To install it:
