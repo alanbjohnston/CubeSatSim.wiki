@@ -6,7 +6,7 @@ Here you will find documentation about this project and detailed install instruc
 
 Raspberry Pi Zero W (Any Pi 3 will also work although it will draw much more current from your solar panels) https://www.raspberrypi.org/products/raspberry-pi-zero-w/
 
-MoPower UPS V2 board for the Pi http://www.allspectrum.com/mopower/
+MoPower UPS V2 board for the Pi http://www.allspectrum.com/mopower/ Order the Add-On INA219 Current Sensor so that you can monitor the 5 V power rail current supply.  You will also need a 2x20 stackable header - see below.
 
 Brandenburg Tech Raspberry Pi Digital Transceiver Board https://brandenburgtech.wordpress.com/
 
@@ -29,19 +29,24 @@ Once your Pi is setup and configured for your locality, we suggest connecting it
 
 ``sudo raspi-config``
 
-And under User Interface Options select SSH then Enable.
+And under `Interface Options` select `SSH` then `Enable`.
 
-Next shutdown the Pi and disconnect your USB power source.  
+Next shutdown the Pi:
 
-MoPower UPS board installation
+``sudo shutdown now``
+
+And disconnect your micro USB power source.  
+
+
+#MoPower UPS board installation
 
 From now on, you will use the MoPower UPS board which supplies 5V power through pin 2 of the GPIO board.  **DO NOT plug in the USB power source as well!**
 
-Since you will need to stack the Digital Transceiver for the Raspberry Pi on top of the MoPower UPS board, you will need to unsolder the 2x5 pin GPIO header and solder in a 2x20 stackable header.  In order to get current telemetry on the CubeSat Sim, you will need to bend two of the GPIO connector pins (pins 3 and 5) on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact.  If you do not want to bend pins, you just won't get any current telemetry.  See this picture:
+Since you will need to stack the Digital Transceiver for the Raspberry Pi on top of the MoPower UPS board, you will need to unsolder the 2x5 pin GPIO header on the MoPower UPS board and solder in a 2x20 stackable header (make sure you solder it in with the pins facing the same way!).  In order to get current telemetry on the CubeSat Sim, you will need to bend two of the GPIO connector pins (pins 3 and 5) on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact.  If you do not want to bend pins, you just won't get any current telemetry.  See this picture:
 
 ![](http://countingfromzero.net/amsat/bent_pins.jpg)
 
-Plug in the modified MoPower V2 UPS board into the GPIO connector. Carefully connect the NiMH battery (could be a 9V or six AA or AAA batteries in series).  Follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
+Plug in the modified MoPower V2 UPS board into the GPIO connector of the Pi Zero W. Carefully connect the NiMH battery (could be a 9V or six AA or AAA batteries in series).  Follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
 
 `cd `
 
@@ -53,7 +58,7 @@ Plug in the modified MoPower V2 UPS board into the GPIO connector. Carefully con
 
 `sudo ./INSTALL-Raspbian.sh`
 
-When it asks if you want to reboot, type y.
+When it asks if you want to reboot, type `y`.
 
 `sudo apt-get -y install python-pip`
 
@@ -71,10 +76,10 @@ You should see a series of lines like this:
 
 `09/24/2018 18:49:11 09/24/2018 18:49:18 VIN=15.09 VBATT=7.77 5V=5.02/576/2786 UPTIME=1027,0.01 PWR_CMD=0 TMD_SHTDWN=0 CPU_TMP=50.46 CRCPASS=1 SHOW_DATA_OUTPUT=0.934 9 24 2018 18 49 18 2 1027 1 1 0 0 1 15.09 7.77 7.32 0 0 0 0 300 20 0 52 43 60 239 1 1 76 0 0 0 0.000 CRCVALUE=17674 COMPUTEDCRC=17674`
 
-If your DC charger is plugged in, you will see VIN of about 15 V.  Otherwise, the VIN voltage will be near the VBATT voltage.  If your INA219 current and voltage sensor built into the MoPower board is working, you will see the 5V= line indicating the Raspberry Pi 5V power rail voltage/current (in mA)/power (in mW).
+If your DC charger is plugged in, you will see VIN of about 15 V.  Otherwise, the VIN voltage will be near the `VBATT` voltage.  If your INA219 current and voltage sensor built into the MoPower board is working, you will see the 5V= line indicating the Raspberry Pi 5V power rail voltage/current (in mA)/power (in mW).
 
 
-Digital Transceiver for the Pi
+#Digital Transceiver for the Pi
 
 Next, follow the instructions in https://brandenburgtech.files.wordpress.com/2018/05/getting-started-with-the-digital-transceiver-for-the-raspberry-pi.pdf  You don't have to clone the examples archive, but you can if you want to play around with the Digital Transceiver board and write your own code.
 
@@ -130,13 +135,13 @@ after reboot
 
 you should see both I2C buses:
 
-`i2c-1  i2c-3 `
+`i2c-1  i2c-3`
 
 Install I2Ctools:
 
 `sudo apt-get install -y i2c-tools `
 
-Next install wiringPi. The instructions for installing the wiringPi library are at  http://wiringpi.com/download-and-install/ but are reproduced here:
+Next install the wiringPi library. The instructions for installing the wiringPi library are at  http://wiringpi.com/download-and-install/ but are reproduced here:
 
 `sudo apt-get purge wiringpi`
 
@@ -152,7 +157,7 @@ Next install wiringPi. The instructions for installing the wiringPi library are 
 
 `./build`
 
-Now get the CubeSatSim code from the repository:
+After it compiles, the library is ready to use.  Now get the CubeSatSim code from the repository:
 
 `cd`
 
@@ -164,7 +169,7 @@ Now get the CubeSatSim code from the repository:
 
 `./radiocw`
 
-Tune your radio or SDR to 435MHz CW or 440MHz FM, and you should receive telemetry from the CubeSat Sim! :-)
+Tune your radio or SDR to 435.297 MHz CW or 440.389 MHz FM, and you should receive telemetry from the CubeSat Sim! :-)
 
 If you want the Sim to start automatically on boot, you will need to setup the systemd by following these steps:
 
@@ -192,6 +197,7 @@ And to re-enable again:
 
 `sudo systemctl enable cubesatsim`
 
+
 ## Ground Station Setup
 
 The easiest ground station is a PC running SDR software with a RTL-SDR USB dongle.  For example, on Windows, SDR# (SDR-Sharp) can be used.  It can be downloaded for free at:
@@ -203,7 +209,6 @@ The drivers need to be installed manually for the RTL-SDR USB dongle before you 
 https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/
 
 After you have installed the drivers and plugged in the RTL-SDR, run SDR# and select the Source as RTL-SDR (USB) and click the Play icon (triangle) at the top.  On the Radio section, select CW and 435 MHz to hear the Morse, or select NFM and 440 MHz to hear the AFSK 1200 X.25 telemetry.
-
 
 Once your RTL-SDR is configured, you can share it over your network by running rtl_tcp.  To install it:
 
