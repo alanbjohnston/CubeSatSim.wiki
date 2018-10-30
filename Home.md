@@ -1,4 +1,4 @@
-# Welcome to the CubeSatSim wiki!
+####  Welcome to the CubeSatSim wiki!
 
 Here you will find documentation about this project and detailed install instructions.
 
