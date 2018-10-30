@@ -38,7 +38,7 @@ Next shutdown the Pi:
 And disconnect your micro USB power source.  
 
 
-#MoPower UPS board installation
+# MoPower UPS board installation
 
 From now on, you will use the MoPower UPS board which supplies 5V power through pin 2 of the GPIO board.  **DO NOT plug in the USB power source as well!**
 
@@ -79,7 +79,7 @@ You should see a series of lines like this:
 If your DC charger is plugged in, you will see VIN of about 15 V.  Otherwise, the VIN voltage will be near the `VBATT` voltage.  If your INA219 current and voltage sensor built into the MoPower board is working, you will see the 5V= line indicating the Raspberry Pi 5V power rail voltage/current (in mA)/power (in mW).
 
 
-#Digital Transceiver for the Pi
+# Digital Transceiver for the Pi
 
 Next, follow the instructions in https://brandenburgtech.files.wordpress.com/2018/05/getting-started-with-the-digital-transceiver-for-the-raspberry-pi.pdf  You don't have to clone the examples archive, but you can if you want to play around with the Digital Transceiver board and write your own code.
 
