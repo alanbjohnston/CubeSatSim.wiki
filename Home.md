@@ -167,9 +167,11 @@ After it compiles, the library is ready to use.  Now get the CubeSatSim code fro
 
 `make rebuild`
 
+To hear CW telemetry (Morse code), tune your radio or SDR to 435.297 MHz and enter:
+
 `./radiocw`
 
-Tune your radio or SDR to 435.297 MHz CW or 440.389 MHz FM, and you should receive telemetry from the CubeSat Sim! :-)
+To stop, Ctrl-C.  To hear AFSK telemetry (X.25 data), your radio or SDR to 440.389 MHz FM, and you should receive telemetry from the CubeSat Sim! :-) See below for SDR# decode screenshots.
 
 If you want the Sim to start automatically on boot, you will need to setup the systemd by following these steps:
 
@@ -208,7 +210,12 @@ The drivers need to be installed manually for the RTL-SDR USB dongle before you 
 
 https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/
 
-After you have installed the drivers and plugged in the RTL-SDR, run SDR# and select the Source as RTL-SDR (USB) and click the Play icon (triangle) at the top.  On the Radio section, select CW and 435 MHz to hear the Morse, or select NFM and 440 MHz to hear the AFSK 1200 X.25 telemetry.
+After you have installed the drivers and plugged in the RTL-SDR, run SDR# and select the Source as RTL-SDR (USB) and click the Play icon (triangle) at the top.  On the Radio section, select CW and 435 MHz to hear the Morse, or select NFM and 440 MHz to hear the AFSK 1200 X.25 telemetry.  See the screenshots below:
+
+![SDR# Decoding CW Telemetry](http://countingfromzero.net/amsat/sdrsharp.JPG)
+
+![SDR# Decoding AFSK Telemetry](http://countingfromzero.net/amsat/SDR_AFSK.JPG)
+
 
 Once your RTL-SDR is configured, you can share it over your network by running rtl_tcp.  To install it:
 
