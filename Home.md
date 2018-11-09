@@ -2,6 +2,8 @@
 
 Here you will find documentation about this project and detailed install instructions.
 
+If you don't have the time or money to build a CubeSat Simulator that transmits real telemetry, you can build a [CubeSat Simulator Lite](CubeSat Simulator Lite)!
+
 ## Hardware:
 
 Raspberry Pi Zero W (Any Pi 3 will also work although it will draw much more current from your solar panels) https://www.raspberrypi.org/products/raspberry-pi-zero-w/
