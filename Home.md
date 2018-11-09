@@ -2,7 +2,7 @@
 
 Here you will find documentation about this project and detailed install instructions.
 
-If you don't have the time or money to build a CubeSat Simulator that transmits real telemetry, you can build a [CubeSat Simulator Lite](CubeSat Simulator Lite) https://github.com/alanbjohnston/CubeSatSim/wiki/CubeSat-Simulator-Lite !
+If you don't have the time or money to build a CubeSat Simulator that transmits real telemetry, you can build a CubeSat Simulator Lite! https://github.com/alanbjohnston/CubeSatSim/wiki/CubeSat-Simulator-Lite 
 
 ## Hardware:
 
@@ -173,7 +173,11 @@ To hear CW telemetry (Morse code), tune your radio or SDR to 435.297 MHz and ent
 
 `./radiocw`
 
-To stop, Ctrl-C.  To hear AFSK telemetry (X.25 data), your radio or SDR to 440.389 MHz FM, and you should receive telemetry from the CubeSat Sim! :-) See below for SDR# decode screenshots.
+To stop, Ctrl-C.  To hear AFSK telemetry (X.25 data), your radio or SDR to 440.389 MHz FM, and you should receive telemetry from the CubeSat Sim:
+
+`./radioafsk`
+
+See below for SDR# decode screenshots.
 
 If you want the Sim to start automatically on boot, you will need to setup the systemd by following these steps:
 
