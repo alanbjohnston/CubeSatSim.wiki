@@ -54,3 +54,22 @@ And if you get a message that says "Found 1 device(s)..." then it is working.  H
 
 `}`
 
+Save the file, then set permissions to execution:
+
+`chmod +x /etc/init.d/rtl`
+
+Enable the service:
+
+`/etc/init.d/rtl enable`
+
+Test that the rtl_tcp server runs by starting it:
+
+`/etc/init.d/rtl start`
+
+On the PC, run SDR# software, and under the Source menu, select "RTP-SDR (TCP)".  Next, click on the gear icon to configure the server. Enter the IP address as 192.168.8.1 and leave the port at the default of 1234. Close the configuration box by clicking the X.  Next, click the Start button (triangle at the top) and if you are on the WiFi of the Router, you will connect to the RTL-SDR.  The Gain defaults to 0, so you will need to click on the gear icon again to set the Gain to around 30dB.  The default Sample Rate is likely to need too much processing for the Router, but it can't be changed while you are playing the rtl_tcp stream.  Click on the Stop button (square icon at the top) then click on the gear icon to configure it again.  Set the Sample Rate to 0.25MSPS.   Close the configuration box and click the Start button and you should again be connected to the radio.
+
+Power off and on the Router and after it reboots, connect to the WiFi with the PC and verify that you can connect to the rtl_tcp server using SDR#.  An error message might indicate a WiFi connectivity issue.  If you connect but don't receive any signals (silence and nothing on the waterfall), this might mean that the RTL-SDR has been unplugged or disconnected.   Note that if the RTL-SDR dongle gets unplugged, you might need to reboot the Router so that it finds it again.
+
+ 
+
+
