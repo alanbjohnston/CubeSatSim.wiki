@@ -68,7 +68,29 @@ Test that the rtl_tcp server runs by starting it:
 
 On the PC, run SDR# software, and under the Source menu, select "RTP-SDR (TCP)".  Next, click on the gear icon to configure the server. Enter the IP address as 192.168.8.1 and leave the port at the default of 1234. Close the configuration box by clicking the X.  Next, click the Start button (triangle at the top) and if you are on the WiFi of the Router, you will connect to the RTL-SDR.  The Gain defaults to 0, so you will need to click on the gear icon again to set the Gain to around 30dB.  The default Sample Rate is likely to need too much processing for the Router, but it can't be changed while you are playing the rtl_tcp stream.  Click on the Stop button (square icon at the top) then click on the gear icon to configure it again.  Set the Sample Rate to 0.25MSPS.   Close the configuration box and click the Start button and you should again be connected to the radio.
 
-Power off and on the Router and after it reboots, connect to the WiFi with the PC and verify that you can connect to the rtl_tcp server using SDR#.  An error message might indicate a WiFi connectivity issue.  If you connect but don't receive any signals (silence and nothing on the waterfall), this might mean that the RTL-SDR has been unplugged or disconnected.   Note that if the RTL-SDR dongle gets unplugged, you might need to reboot the Router so that it finds it again.
+Power off and on the Router and after it reboots, connect to the WiFi with the PC and verify that you can connect to the rtl_tcp server using SDR#.  An error message might indicate a WiFi connectivity issue.  If you connect but don't receive any signals (silence and nothing on the waterfall), this might mean that the RTL-SDR has been unplugged or disconnected.   Note that if the RTL-SDR dongle gets unplugged, you might need to power off and on the Router so that it finds it again (Note: using the Reset button on the Router doesn't usually work).
+
+# PC as a Ground Station
+
+A PC running SDR software with a RTL-SDR USB dongle makes an ideal ground station. For example, on Windows, SDR# (SDR-Sharp) can be used. It can be downloaded for free at:
+
+https://airspy.com/?ddownload=3130
+
+The drivers need to be installed manually for the RTL-SDR USB dongle before you plug it in. The instructions are:
+
+https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/
+
+After you have installed the drivers and plugged in the RTL-SDR, run SDR# and select the Source as RTL-SDR (USB) and click the Play icon (triangle) at the top.
+
+# Ground Station PC Demodulation
+
+On the Radio section, select CW and 435 MHz to hear the Morse, or select NFM and 440 MHz to hear the AFSK 1200 X.25 telemetry.  See the screenshots below:
+
+![SDR# Decoding CW Telemetry](http://countingfromzero.net/amsat/sdrsharp.JPG)
+
+![SDR# Decoding AFSK Telemetry](http://countingfromzero.net/amsat/SDR_AFSK.JPG)
+
+
 
  
 
