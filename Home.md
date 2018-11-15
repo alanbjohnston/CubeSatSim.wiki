@@ -68,9 +68,11 @@ When it asks if you want to reboot, type `y`.
 
 `sudo raspi-config`
 
-under Interface Options enable I2C
+under Interface Options enable I2C. Reboot:
 
-See if the battery logging is working by typing:
+`sudo reboot now`
+
+After logging back in, see if the battery logging is working by typing:
 
 `sudo cat /run/shm/mopower/mopower-upslog.detail`
 
