@@ -187,7 +187,7 @@ If you want the Sim to start automatically on boot, you will need to setup the s
 
 `sudo chmod 644 /lib/systemd/system/cubesatsim.service`
 
-`sudo systemctl daemon-reload
+`sudo systemctl daemon-reload`
 
 `sudo systemctl enable cubesatsim.service`
 
