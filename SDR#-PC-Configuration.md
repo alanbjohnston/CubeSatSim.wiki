@@ -26,4 +26,12 @@ Save and close the FrontEnds.xml file
 
 Run SDR# (SDRSharp.exe).  Under "Source:" select "File Player".  You will get an error about empty path name - click OK.  Click on the Gear icon and select the WAV file you downloaded earlier.  Click on the triangle Play button to listen to the recording.
 
+Install VBCable software.  Download:
 
+https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack43.zip
+
+Extract all and run installer VBCABLE_Setup_x64.exe as adminstrator (Right click then choose "Run as administrator" - you may need to enter a password).
+
+Configure by running Sound Control Panel.  Under Playback, right click Cable Input VBCable and select "Set as Default Device".  Also right click the normal speaker/headphone output and also right click and select "Set as Default Device".  Both VBCable and your normal speaker/headphone output should be green.  Under Recording, right click Cable Output VBCable and select "Set as Default Device".  Right click again and select Properties.  Under Listen tab, check the box "Listen to this Device"   
+
+Now when 
