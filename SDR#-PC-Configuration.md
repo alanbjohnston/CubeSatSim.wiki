@@ -20,7 +20,7 @@ Open the FrontEnds.xml file in the sdrsharp-x86 folder with NotePad (or another 
 
 Insert the following line before the last tag </frontendPlugins>:
 
- <add key="File Player" value="SDRSharp.WAVPlayer.WAVFileIO,SDRSharp.WAVPlayer" />
+` <add key="File Player" value="SDRSharp.WAVPlayer.WAVFileIO,SDRSharp.WAVPlayer" />`
 
 Save and close the FrontEnds.xml file
 
