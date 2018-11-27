@@ -34,4 +34,4 @@ Extract all and run installer VBCABLE_Setup_x64.exe as adminstrator (Right click
 
 Configure by running Sound Control Panel.  Under Playback, right click Cable Input VBCable and select "Set as Default Device".  Also right click the normal speaker/headphone output and also right click and select "Set as Default Device".  Both VBCable and your normal speaker/headphone output should be green.  Under Recording, right click Cable Output VBCable and select "Set as Default Device".  Right click again and select Properties.  Under Listen tab, check the box "Listen to this Device"   
 
-Now when 
+Audio playing will cause green bars to show in the Playback tab in both VBCable and your Speaker/Headset devices.  The same audio should also show green bars in the Recording tab in the VBCable device.
