@@ -6,9 +6,9 @@ If you don't have the time or money to build a CubeSat Simulator that transmits 
 
 ## Hardware:
 
-Raspberry Pi Zero W (Any Pi 3 will also work although it will draw much more current from your solar panels) https://www.raspberrypi.org/products/raspberry-pi-zero-w/
+Raspberry Pi Zero W (Any Pi 3 will also work although it will draw much more current from your solar panels) https://www.raspberrypi.org/products/raspberry-pi-zero-w/ Order a Pi Zero W without the GPIO header installed to save having to unsolder it.
 
-MoPower UPS V2 board for the Pi http://www.allspectrum.com/mopower/ Order the Add-On INA219 Current Sensor so that you can monitor the 5 V power rail current supply.  You will also need a 2x20 stackable header - see below.
+MoPower UPS V2 board for the Pi http://www.allspectrum.com/mopower/ Order the Add-On INA219 Current Sensor so that you can monitor the 5 V power rail current supply. In your order notes, ask for a board without the GPIO header installed - this will save you having to unsolder it.  You will also need a 2x20 stackable header - see below.
 
 Brandenburg Tech Raspberry Pi Digital Transceiver Board https://brandenburgtech.wordpress.com/
 
@@ -129,6 +129,8 @@ Add the following lines under it:
 
 `dtoverlay=pi3-disable-bt`
 
+`dtparam=i2c_vc=on`
+
 Save the file and exit the editor.  Reboot using:
 
 `sudo reboot `
@@ -137,9 +139,11 @@ after reboot
 
 `ls -a /dev/i2c*`
 
-you should see both I2C buses:
+you should see three I2C buses:
 
-`i2c-1  i2c-3`
+`i2c-0 i2c-1  i2c-3`
+
+Note: i2c-0 is used by Raspberry Pi HATs to access the EEPROM at address 0x50.  We use the i2c-0 bus for additional I2C sensors, avoiding the address 0x50.
 
 Install I2Ctools:
 
