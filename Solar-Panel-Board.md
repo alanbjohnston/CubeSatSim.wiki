@@ -4,3 +4,4 @@ Schematic:
 
 Building Information:
 
+KiCad files [https://github.com/alanbjohnston/CubeSatSim/tree/master/kicad](https://github.com/alanbjohnston/CubeSatSim/tree/master/kicad)
