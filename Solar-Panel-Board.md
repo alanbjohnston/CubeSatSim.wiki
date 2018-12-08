@@ -1,6 +1,6 @@
 Schematic:
 
-![CubeSat Simulator Solar Panel Board Schematic](https://countingfromzero.net/amsat/cubesatsim_solar_board2.PNG)
+![CubeSat Simulator Solar Panel Board Schematic](https://countingfromzero.net/amsat/cubesatsim_solar_board.pdf)
 
 Building Information:
 
