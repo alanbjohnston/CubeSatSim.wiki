@@ -15,3 +15,8 @@ Here are some mockups of the PCB layout showing how I plan to mount the INA219 b
 ![PCB Mockup](https://countingfromzero.net/amsat/board_mockup.jpg)
 ![](https://countingfromzero.net/amsat/board_mockup2.jpg)
 
+Here is a preliminary (untested) PCB board design:
+
+![PCB Layout](https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/master/kicad/PCB.png)
+
+
