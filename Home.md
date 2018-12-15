@@ -46,7 +46,11 @@ From now on, you will use the MoPower UPS board which supplies 5V power through 
 
 Since you will need to stack the Digital Transceiver for the Raspberry Pi on top of the MoPower UPS board, you will need to unsolder the 2x5 pin GPIO header on the MoPower UPS board and solder in a 2x20 stackable header (make sure you solder it in with the pins facing the same way!).  In order to get current telemetry on the CubeSat Sim, you will need to bend two of the GPIO connector pins (pins 3 and 5) on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact.  If you do not want to bend pins, you just won't get any current telemetry.  See this picture:
 
-![](http://countingfromzero.net/amsat/bent_pins.jpg)
+![](https://countingfromzero.net/amsat/bent_pins.jpg)
+
+This picture also shows wires soldered to SW3 (Switch 3) on the MoPower Board.  This allows a momentary SPST push button switch to be mounted on the CubeSat frame for shutdown and reboot.  If the Solar Power Board is going to be used, the DC Input will not use the barrel connector on the MoPower board, but instead will plug into a barrel connector that connects to the Solar Power Board.  90 degree female header pins should be installed on the Vin2 input on the MoPower Board to provide DC power input to the MoPower Board.  See this image:
+
+![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/MoPower_Vin2_Wiring.jpg)
 
 Plug in the modified MoPower V2 UPS board into the GPIO connector of the Pi Zero W. Carefully connect the NiMH battery (could be a 9V or six AA or AAA batteries in series).  Follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
 
