@@ -48,7 +48,7 @@ Since you will need to stack the Digital Transceiver for the Raspberry Pi on top
 
 ![](https://countingfromzero.net/amsat/bent_pins.jpg)
 
-This picture also shows wires soldered to SW3 (Switch 3) on the MoPower Board.  This allows a momentary SPST push button switch to be mounted on the CubeSat frame for shutdown and reboot.  If the Solar Power Board is going to be used, the DC Input will not use the barrel connector on the MoPower board, but instead will plug into a barrel connector that connects to the Solar Power Board.  90 degree female header pins should be installed on the Vin2 input on the MoPower Board to provide DC power input to the MoPower Board.  See this image:
+This picture also shows wires soldered to SW3 (Switch 3) on the MoPower Board.  This allows a momentary SPST push button switch to be mounted on the CubeSat frame for shutdown and reboot.  If the Solar Power Board is going to be used, the DC Input will not use the barrel connector on the MoPower board, but instead will plug into a barrel connector that connects to the Solar Power Board, connector J4.  90 degree female header pins should be installed on the Vin2 input on the MoPower Board to provide DC power input to the MoPower Board.  See this image:
 
 ![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/MoPower_Vin2_Wiring.jpg)
 
