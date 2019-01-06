@@ -23,15 +23,15 @@ Assembly Instructions:
 
 Materials:
 
-1x AMSAT CubeSat Simulator Solar Power Board PCB
-1x 40 pin extra long (19mm) male breakaway headers, straight 
-1x 40 pin regular length male breakaway headers, straight
-2x 40 pin regular length female headers
-1x Boost module 
-5x diodes, 1N5817
-2x resistors 4.7k Ohm, 1/4 watt
-6x INA219 Sensor boards
-1x 40 pin right angle male breakaway headers
+* 1x AMSAT CubeSat Simulator Solar Power Board PCB
+* 1x 40 pin extra long (19mm) male breakaway headers, straight 
+* 1x 40 pin regular length male breakaway headers, straight
+* 2x 40 pin regular length female headers
+* 1x Boost module 
+* 5x diodes, 1N5817
+* 2x resistors 4.7k Ohm, 1/4 watt
+* 6x INA219 Sensor boards
+* 1x 40 pin right angle male breakaway headers
 
 Steps:
 
