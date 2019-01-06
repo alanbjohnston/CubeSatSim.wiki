@@ -78,6 +78,8 @@ Steps:
 5. Cut jumper wire short enough to stay inside the cover to connect pins 3 and 1 (center and outer conductors).
 6. Solder jumper wire and put cover back on
 7. Attach RBF tag, taking care not to hit the jumper or connector.
+8. Test switch while unplugged from PCB with DMM set to Ohms or continuity.  With plug in, ... With plug out, ...
+9. Plug into J5 of PCB and mount switch on CubeSat frame on top.
 
 
 Assembly Steps:
