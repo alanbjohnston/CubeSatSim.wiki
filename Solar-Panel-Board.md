@@ -65,9 +65,9 @@ Assembling Remove Before Flight (RBF) Switch
 
 Materials:
 
-1x 3.5mm TRS female audio jack with 2 switches
-1x 3.5mm TRS male plug
-6x female jumper wires (keep attached if possible)
+* 1x 3.5mm TRS female audio jack with 2 switches
+* 1x 3.5mm TRS male plug
+* 6x female jumper wires (keep attached if possible)
 
 Steps:
 
