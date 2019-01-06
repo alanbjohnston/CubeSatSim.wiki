@@ -24,12 +24,14 @@ Assembly Instructions:
 Materials:
 
 1x AMSAT CubeSat Simulator Solar Power Board PCB
-1x 40 pin extra long (19mm) male breakaway headers, straight (2x 20 pin)
-1x 40 pin regular length male breakaway headers, straight (2x 2 pin, 1x 5 pin, 4x 1 pin)
-2x 40 pin regular length female header (6x 6 pin, 1x 5 pin, 1x 12 pin)
-Boost module 
+1x 40 pin extra long (19mm) male breakaway headers, straight 
+1x 40 pin regular length male breakaway headers, straight
+2x 40 pin regular length female headers
+1x Boost module 
 5x diodes, 1N5817
 2x resistors 4.7k Ohm, 1/4 watt
+6x INA219 Sensor boards
+1x 40 pin right angle male breakaway headers
 
 Steps:
 
@@ -45,9 +47,23 @@ Steps:
 
 6. Cut two 40 pin female headers into 1x 5 pin (J6), 6x 6 pin (J7, J8, J9, J10, J11, J12),  1x 12 pin (A combined J1 and J2 connector).  See https://www.instructables.com/id/How-to-cut-pin-headers/ for good tips on how to sacrifice one pin to ensure the header has full stregth.
 
+7. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
+
+8. Set the correct I2C bus address on the INA219 boards by adding solder to jumpers.  See instructions at https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout/assembly (Note: do not use the pins and connectors that came with the INA219 board).  Set the jumpers using this table:
+J7 Board 0: Address = 0x40 Offset = binary 00000 (no jumpers required)
+J8 Board 1: Address = 0x41 Offset = binary 00001 (bridge A0)
+J9 Board 2: Address = 0x44 Offset = binary 00100 (bridge A1)
+J10 Board 3: Address = 0x45 Offset = binary 00101 (bridge A0 & A1)
+J11 Board 0: Address = 0x40 Offset = binary 00000 (no jumpers required)
+J12 Board 0: Address = 0x41 Offset = binary 00000 (bridge A0)
+
+9. Solder the 6 pin 90 degree headers into the boards so the pins face downward.
+
+10. Install the INA219 boards vertically into connectors J7 through J12.
+
 Assembling Remove Before Flight (RBF) Switch
 
-Components:
+Materials:
 
 1x 3.5mm TRS female audio jack with 2 switches
 1x 3.5mm TRS male plug
@@ -63,3 +79,7 @@ Steps:
 6. Solder jumper wire and put cover back on
 7. Attach RBF tag, taking care not to hit the jumper or connector.
 
+
+Assembly Steps:
+
+1. 
