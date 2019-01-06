@@ -43,19 +43,19 @@ Steps:
 
 4. Break off 4 single pins from the regular length male breakaway header and solder into the four terminals of the Boost Converter Module for IN+, IN-, OUT+, and OUT-.  When cool, test fit the module into the PCB - reheat pins if necessary to fit.  Solder in Boost Converter Module into U1.
 
-5. Solder diodes D1, D2, D3, D4, and D5 vertically.  Cathode (marked by a band on diode package) goes into the round hole (on right), while the Anode goes into the square hole (on left). 
+5. Solder diodes D1, D2, D3, D4, and D5 vertically.  Cathode (marked by a band on diode package) goes into the round hole (on right), while the Anode goes into the square hole (on left). CHECK: Seems to be reversed!
 
 6. Cut two 40 pin female headers into 1x 5 pin (J6), 6x 6 pin (J7, J8, J9, J10, J11, J12),  1x 12 pin (A combined J1 and J2 connector).  See https://www.instructables.com/id/How-to-cut-pin-headers/ for good tips on how to sacrifice one pin to ensure the cut header has full stregth.
 
 7. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
 
 8. Set the correct I2C bus address on the INA219 boards by adding solder to jumpers for A0 and A1.  See instructions at https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout/assembly (Note: do not use the pins and connectors that came with the INA219 board).  Set the jumpers using this table:
-* J7 X+ Board: Address = 0x40 Offset = binary 00000 (no jumpers required)
-* J8 Y+ Board: Address = 0x41 Offset = binary 00001 (bridge A0)
-* J9 Z+ Board: Address = 0x44 Offset = binary 00100 (bridge A1)
-* J10 Vbatt Board: Address = 0x45 Offset = binary 00101 (bridge A0 & A1)
-* J11 X- Board: Address = 0x40 Offset = binary 00000 (no jumpers required)
-* J12 Y- Board: Address = 0x41 Offset = binary 00000 (bridge A0)
+* J7 X+ Board: Bus /dev/i2c-1 Address = 0x40 Offset = binary 00000 (no jumpers required)
+* J8 Y+ Board: Bus /dev/i2c-1 Address = 0x41 Offset = binary 00001 (bridge A0)
+* J9 Z+ Board: Bus /dev/i2c-1 Address = 0x44 Offset = binary 00100 (bridge A1)
+* J10 Vbatt Board: Bus /dev/i2c-1 Address = 0x45 Offset = binary 00101 (bridge A0 & A1)
+* J11 X- Board: Bus /dev/i2c-0 Address = 0x40 Offset = binary 00000 (no jumpers required)
+* J12 Y- Board: Bus /dev/i2c-0 Address = 0x41 Offset = binary 00001 (bridge A0)
 
 9. Solder the 6 pin 90 degree headers into the boards so the pins face downward.
 
