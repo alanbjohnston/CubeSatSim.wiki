@@ -84,4 +84,8 @@ Steps:
 
 Assembly Steps:
 
-1. 
+1. Plug Pi Zero W board into this board. Power up Pi and make sure Pi works fine.  Check J4 for 3.3V and 5V signals. Check pin of for 3.3V. Shutdown Pi.
+
+2. Plug in INA219 boards and power up Pi. Run i2ctools command for 1 and 0. You should see each INA219 Board you have plugged in. If not, check A0 and A1 jumpers and soldering of the missing board.
+
+3. Run the Sensor only software on the Pi. You should see results for all the boards. Plug in a 
