@@ -19,4 +19,47 @@ Here is a preliminary (untested) PCB board design:
 
 ![PCB Layout](https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/master/kicad/PCB.png)
 
+Assembly Instructions:
+
+Materials:
+
+1x AMSAT CubeSat Simulator Solar Power Board PCB
+1x 40 pin extra long (19mm) male breakaway headers, straight (2x 20 pin)
+1x 40 pin regular length male breakaway headers, straight (2x 2 pin, 1x 5 pin, 4x 1 pin)
+2x 40 pin regular length female header (6x 6 pin, 1x 5 pin, 1x 12 pin)
+Boost module 
+5x diodes, 1N5817
+2x resistors 4.7k Ohm, 1/4 watt
+
+Steps:
+
+1. Break 40 pin extra long male breakaway header into two 20 pin headers, use for GPIO connector.  Solder into place, being careful that the two rows are parallel and at right angle to the board (A 2x20 pin stackable header could be inserted into them a short way to ensure this).  After it cools, test plugging into Pi Zero W board stackable header. Note: not every pin needs to be soldered: required pins:1,2,3,4,5,6,9,14,20,25,27,28,30,34,39.
+
+2. Break 40 pin regular length male breakaway header into 2x 2 pin (J3, J4), 1x 5 pin (J5), 4x 1 pin (4 pins of U1 Boost converter module). Solder J3, J4, and J5.
+
+3. Solder resistors R1 and R2 vertically.
+
+4. Break off 4 single pins from the regular length breakaway header and solder into the four terminals of the Boost Converter Module for IN+, IN-, OUT+, and OUT-.  When cool, test fit the module into the PCB - reheat pins if necessary to fit.  Solder in Boost Converter Module into U1.
+
+5. Solder diodes D1, D2, D3, D4, and D5 vertically.  Cathode (marked by a band on diode package) goes into the round hole (on right), while the Anode goes into the square hole (on left).
+
+6. Cut two 40 pin female headers into 1x 5 pin (J6), 6x 6 pin (J7, J8, J9, J10, J11, J12),  1x 12 pin (A combined J1 and J2 connector).  See https://www.instructables.com/id/How-to-cut-pin-headers/ for good tips on how to sacrifice one pin to ensure the header has full stregth.
+
+Assembling Remove Before Flight (RBF) Switch
+
+Components:
+
+1x 3.5mm TRS female audio jack with 2 switches
+1x 3.5mm TRS male plug
+6x female jumper wires (keep attached if possible)
+
+Steps:
+
+1. Plug female ends of jumper wires into J5 connector and measure length for position of RBF switch. 
+2. Cut and trim wires
+3. Solder onto 3.5mm audio jack
+4. Remove screw cover on male TRS plug and drill hole through for mounting RBF tag or other handle
+5. Cut jumper wire short enough to stay inside the cover to connect pins 3 and 1 (center and outer conductors).
+6. Solder jumper wire and put cover back on
+7. Attach RBF tag, taking care not to hit the jumper or connector.
 
