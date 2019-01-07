@@ -78,7 +78,10 @@ Steps:
 3. Remove screw cover on male TRS plug and drill hole through for mounting RBF tag or other handle
 4. Cut jumper wire short enough to stay inside the cover to connect pins 3 and 1 (center and outer conductors). Solder jumper wire and put cover back on
 5. Attach RBF tag, taking care not to hit the jumper or connector.
-6. Test switch while unplugged from PCB with DMM set to Ohms or continuity.  With plug in, ... With plug out, ...
+6. Test switch while unplugged from PCB with DMM set to Ohms or continuity:
+* With the plug in, there is a short circuit between pins 4 and 5.  There is an open circuit between pins 1 and 2, and pins 3 and 4.
+* With the plug out, there is a short circuit between pins 1 and 2, and between pins 1 and 2, and pins 3 and 4. There is an open circuit between pins 3 and 4.
+
 7. Plug into J5 of PCB and mount switch on CubeSat frame on top.
 
 
@@ -86,8 +89,8 @@ DC Charging Cable
 
 Materials
 
-1x Barrel power connector 5.5mm x 2.1mm female
-2x Female jumper wires
+* 1x Barrel power connector 5.5mm x 2.1mm female
+* 2x Female jumper wires
 
 Steps:
 
@@ -99,14 +102,16 @@ Battery Monitoring Cable
 
 Components:
 
-2x 9V snap connector wires
-1x Male breakaway header strip
+* 2x 9V snap connector wires
+* 1x Male breakaway header strip
 
 Steps:
 
 1. Break off a 1x2 male header.
-2. Solder the + of one connector to one pin of the 1x2 male header, and solder the - of the other connector to the other pin of the 1x2 male header.
+2. Solder the positive lead (red wire) of one connector to one pin of the 1x2 male header, and solder the negative lead (black wire) of the other connector to the other pin of the 1x2 male header.
 3. Solder the other ends of the two connectors together.
+4. Plug into J2 with the positive lead of the connector plugged into pin 1, and the negative lead of the connector plugged into pin 2.
+5. Plug the NiMH battery into the connector that the positive lead is wired to the header connector.  Plug the connector from the MoPower UPS V2 board into the other connector.
 
 
 Putting it all together and Testing
