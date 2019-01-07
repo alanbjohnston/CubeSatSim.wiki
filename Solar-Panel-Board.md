@@ -98,9 +98,10 @@ Steps:
 2. Solder wires to connector.
 3. Connect center of barrel connector to J2 pin 1.  Connect center of barrel connector to J2 pin 2.
 
+
 Battery Monitoring Cable
 
-Components:
+Materials:
 
 * 2x 9V snap connector wires
 * 1x Male breakaway header strip
@@ -111,7 +112,7 @@ Steps:
 2. Solder the positive lead (red wire) of one connector to one pin of the 1x2 male header, and solder the negative lead (black wire) of the other connector to the other pin of the 1x2 male header.
 3. Solder the other ends of the two connectors together.
 4. Plug into J2 with the positive lead of the connector plugged into pin 1, and the negative lead of the connector plugged into pin 2.
-5. Plug the NiMH battery into the connector that the positive lead is wired to the header connector.  Plug the connector from the MoPower UPS V2 board into the other connector.
+5. Plug the NiMH battery into the connector that the positive lead is wired to the header connector.  Plug the connector from the MoPower UPS V2 board into the other connector. CHECK!
 
 
 Putting it all together and Testing
