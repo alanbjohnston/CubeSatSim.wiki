@@ -19,7 +19,8 @@ Here is a preliminary (untested) PCB board design:
 
 ![PCB Layout](https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/master/kicad/PCB.png)
 
-Assembly Instructions:
+
+Assembly of PCB Instructions:
 
 Materials:
 
@@ -61,7 +62,8 @@ Steps:
 
 10. Install the INA219 boards vertically into connectors J7 through J12.
 
-Assembling Remove Before Flight (RBF) Switch
+
+Remove Before Flight (RBF) Switch
 
 Materials:
 
@@ -82,7 +84,34 @@ Steps:
 9. Plug into J5 of PCB and mount switch on CubeSat frame on top.
 
 
-Assembly Steps:
+DC Charging Cable
+
+Materials
+
+1x Barrel power connector 5.5mm x 2.1mm female
+2x Female jumper wires
+
+Steps:
+
+1. Plug female jumper wires into connector J2.  Measure and cut length based on barrel connector mount position on frame
+2. Solder wires to connector.
+3. Connect center of barrel connector to J2 pin 1.  Connect center of barrel connector to J2 pin 2.
+
+Battery Monitoring Cable
+
+Components:
+
+2x 9V snap connector wires
+1x Male breakaway header strip
+
+Steps:
+
+1. Break off a 1x2 male header.
+2. Solder the + of one connector to one pin of the 1x2 male header, and solder the - of the other connector to the other pin of the 1x2 male header.
+3. Solder the other ends of the two connectors together.
+
+
+Putting it all together and Testing
 
 1. Plug Pi Zero W board into this board. Power up Pi and make sure Pi works fine.  Check J6 for 3.3V (pin 2 to pin 3) and 5V supply (pin 2 to pin 3). Check for 3.3V for pin 6 to 5 of J7 - J11. Shutdown the Pi.
 
@@ -92,7 +121,7 @@ Assembly Steps:
 
 4. Shutdown the Pi.  If you have a the MoPower UPS V2 board and a battery pack, unplug the battery from the MoPower board and plug the battery into the battery monitoring cable. Plug the 2 pin male connector on the battery monitoring cable into J2.  Run the Sensor only software and you should read the battery voltage and the current and power (if the Pi is powered up).  
 
-5. With one or more illumnated solar panels plugged into J1, you should read a voltage on J5, pin 1, of around your open circuit solar panel voltage - 0.5V.  With the RBF pin out, plug in the RBF switch connector to J5.  You should measure a voltage on J4 pins 1 to 2 - this is the output of the boost converter module.  Shutdown the Pi and unplug it from the GPIO connector.
+5. With one or more illuminated solar panels plugged into J1, you should read a voltage on J5, pin 1, of around your open circuit solar panel voltage - 0.5V.  With the RBF pin out, plug in the RBF switch connector to J5.  You should measure a voltage on J4 pins 1 to 2 - this is the output of the boost converter module.  Shutdown the Pi and unplug it from the GPIO connector.
 
 6. With the Pi not plugged in, you can adjust the trimpot on the boost converter U1 so that the voltage on J4 pins 1 to 2 reads around 15V.  It may take a few turns. Put the RBF pin back in, and the voltage on J4 pins 1 to 2 should drop to zero.
 
