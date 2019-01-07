@@ -82,7 +82,7 @@ Steps:
 * With the plug in, there is a short circuit between pins 4 and 5.  There is an open circuit between pins 1 and 2, and pins 3 and 4.
 * With the plug out, there is a short circuit between pins 1 and 2, and between pins 1 and 2, and pins 3 and 4. There is an open circuit between pins 3 and 4.
 
-7. Plug into J5 of PCB and mount switch on CubeSat frame on top.
+7. Mount switch on CubeSat frame on top but do not plug into J5 yet.
 
 
 DC Charging Cable
@@ -113,6 +113,7 @@ Steps:
 3. Solder the other ends of the two connectors together.
 4. Plug into J2 with the positive lead of the connector plugged into pin 1, and the negative lead of the connector plugged into pin 2.
 5. Plug the NiMH battery into the connector that the positive lead is wired to the header connector.  Plug the connector from the MoPower UPS V2 board into the other connector. CHECK!
+6. Verify Pi boots and runs from the battery.
 
 
 Putting it all together and Testing
@@ -121,22 +122,20 @@ Putting it all together and Testing
 
 2. Plug in INA219 boards to J7 - J11 and power up the Pi. Run i2cdetect 1 command on Pi. You should see each INA219 Board you have plugged in (40, 41, and 44, and 45 for J7, J8, J9, and J10) (If you have the Digital Transceiver Board plugged into the Pi, you will see 4a as well). If not, check A0 and A1 jumpers and soldering of the missing board. Run i2cdetect 0 command on Pi. You should see each INA219 Board you have plugged in (40 and 41 for J11 and J12).  If not, check A0 and A1 jumpers and soldering of the missing board.
 
-3. Run the Sensor only software on the Pi. You should see results for all the boards. Plug in an illuminated solar panel into J1 for X+ (pin 1 to + and pin 2 to -) and rerun the Sensor only software - you should see the X+ voltage, and zero current and zero power. Repeat for Y+, Z+, X-, and Y- (if you have them) (pins 3 and 4, pins 5 and 6, pins 7 and 8, and pins 9 and 10).
+3. Run the Sensor only software on the Pi. You should see results for all the boards. Plug in an illuminated solar panel into J1 for X+ (pin 1 to + and pin 2 to -) and rerun the Sensor only software - you should see the X+ voltage, and zero current and zero power. Repeat for Y+, Z+, X-, and Y- (if you have them) (pins 3 and 4, pins 5 and 6, pins 7 and 8, and pins 9 and 10). You should read the battery voltage and the current and power as well. 
 
-4. Shutdown the Pi.  Plug the 2 pin male connector on the battery monitoring cable into J2.  Run the Sensor only software and you should read the battery voltage and the current and power (if the Pi is powered up).  
+4. With one or more illuminated solar panels plugged into J1, you should read a voltage on J5, pin 1, of around your open circuit solar panel voltage - 0.5V.  With the RBF pin out, plug in the RBF switch connector to J5.  You should measure a voltage on J4 pins 1 to 2 - this is the output of the boost converter module.  Shutdown the Pi and unplug it from the GPIO connector.
 
-5. With one or more illuminated solar panels plugged into J1, you should read a voltage on J5, pin 1, of around your open circuit solar panel voltage - 0.5V.  With the RBF pin out, plug in the RBF switch connector to J5.  You should measure a voltage on J4 pins 1 to 2 - this is the output of the boost converter module.  Shutdown the Pi and unplug it from the GPIO connector.
+5. With the Pi not plugged in, you can adjust the trimpot on the boost converter U1 so that the voltage on J4 pins 1 to 2 reads around 15V.  It may take a few turns. Put the RBF pin back in, and the voltage on J4 pins 1 to 2 should drop to zero.
 
-6. With the Pi not plugged in, you can adjust the trimpot on the boost converter U1 so that the voltage on J4 pins 1 to 2 reads around 15V.  It may take a few turns. Put the RBF pin back in, and the voltage on J4 pins 1 to 2 should drop to zero.
+6. With the RBF pin plugged in, plug in the DC in barrel power cable into J3.  With a power pack plugged into AC, you should read around 15V on J4 pin 1 to 2.  
 
-7. With the RBF pin plugged in, plug in the DC in barrel power cable into J3.  With a power pack plugged into AC, you should read around 15V on J4 pin 1 to 2.  
+7. On the MoPower UPS V2 board, solder two 90 degree male headers into the Vin2 + and - holes.  Mount the headers on the top of the PCB (same side as the chips and components) and angle them towards the GPIO connector.  If a DC power pack is plugged into the MoPower board, unplug it.  Use a red and black pair of female to female jumper wires to connect the Vin2+ to J4 pin 1, and Vin2 - to J4 pin 2.  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify using the Sensor only software that the battery pack is charging.
 
-8. On the MoPower UPS V2 board, solder two 90 degree male headers into the Vin2 + and - holes.  Mount the headers on the top of the PCB (same side as the chips and components) and angle them towards the GPIO connector.  If a DC power pack is plugged into the MoPower board, unplug it.  Use a red and black pair of female to female jumper wires to connect the Vin2+ to J4 pin 1, and Vin2 - to J4 pin 2.  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify using the Sensor only software that the battery pack is charging.
+8. With the RBF pin removed and the solar panels covered or unplugged, note the current and power supplied by the battery.  Illuminate one or more solar panels and verify using the Sensor only software that the battery current and power is lower.  
 
-9. With the RBF pin removed and the solar panels covered or unplugged, note the current and power supplied by the battery.  Illuminate one or more solar panels and verify using the Sensor only software that the battery current and power is lower.  
+9. On the Pi, run the ./radioafsk application and note the telemetry.  Vary the illumination level and position, and you should see that reflected in the telemetry.
 
-10. On the Pi, run the ./radioafsk application and note the telemetry.  Vary the illumination level and position, and you should see that reflected in the telemetry.
-
-11. Place the Sim on the turntable in front of the halogen lamp and switch on to lowest rotation rate.  Capture the telemetry and analyze using the spreadsheet.  You should be able to calculate the rotation rate of the Sim based on the period of the solar panel current waveforms.
+10. Place the Sim on the turntable in front of the halogen lamp and switch on to lowest rotation rate.  Capture the telemetry and analyze using the spreadsheet.  You should be able to calculate the rotation rate of the Sim based on the period of the solar panel current waveforms.
 
 
