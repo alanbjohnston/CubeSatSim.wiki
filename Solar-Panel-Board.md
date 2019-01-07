@@ -98,6 +98,12 @@ Assembly Steps:
 
 7. With the RBF pin plugged in, plug in the DC in barrel power cable into J3.  With a power pack plugged into AC, you should read around 15V on J4 pin 1 to 2.  
 
-8. On the MoPower UPS V2 board, solder two 90 degree male headers into the Vin2 + and - holes.  Mount the headers on the top of the PCB (same side as the chips and components) and angle them towards the GPIO connector.  If a DC power pack is plugged into the MoPower board, unplug it.  Use a red and black pair of female to female jumper wires to connect the Vin2+ to J4 pin 1, and Vin2 - to J4 pin 2.  
+8. On the MoPower UPS V2 board, solder two 90 degree male headers into the Vin2 + and - holes.  Mount the headers on the top of the PCB (same side as the chips and components) and angle them towards the GPIO connector.  If a DC power pack is plugged into the MoPower board, unplug it.  Use a red and black pair of female to female jumper wires to connect the Vin2+ to J4 pin 1, and Vin2 - to J4 pin 2.  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify using the Sensor only software that the battery pack is charging.
+
+9. With the RBF pin removed and the solar panels covered or unplugged, note the current and power supplied by the battery.  Illuminate one or more solar panels and verify using the Sensor only software that the battery current and power is lower.  
+
+10. On the Pi, run the ./radioafsk application and note the telemetry.  Vary the illumination level and position, and you should see that reflected in the telemetry.
+
+11. Place the Sim on the turntable in front of the halogen lamp and switch on to lowest rotation rate.  Capture the telemetry and analyze using the spreadsheet.  You should be able to calculate the rotation rate of the Sim based on the period of the solar panel current waveforms.
 
 
