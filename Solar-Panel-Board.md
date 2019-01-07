@@ -36,9 +36,9 @@ Materials:
 
 Steps:
 
-1. Break 40 pin extra long male breakaway header into two 20 pin headers, use for GPIO connector.  Solder into place, being careful that the two rows are parallel and at right angle to the board (A 2x20 pin stackable header could be inserted into them a short way to ensure this).  After it cools, test plugging into Pi Zero W board stackable header. Note: not every pin needs to be soldered: required pins:1,2,3,4,5,6,9,14,20,25,27,28,30,34,39.
+1. Break 40 pin extra long male breakaway header into two 20 pin headers, and use for GPIO connector.  Solder into place, being careful that the two rows are parallel and at right angle to the board (A 2x20 pin stackable header could be inserted into them a short way to ensure this).  After it cools, test plugging into Pi Zero W board stackable header. Note: not every pin needs to be soldered: required pins:1,2,3,4,5,6,9,14,20,25,27,28,30,34,39.
 
-2. Break 40 pin regular length male breakaway header into 2x 2 pin (J3, J4), 1x 5 pin (J5). Solder J3, J4, and J5 into board.
+2. Break 40 pin regular length male breakaway header into 2x 2 pin (J3, J4) and 1x 5 pin (J5). Solder J3, J4, and J5 into board.
 
 3. Solder resistors R1 and R2 vertically.
 
@@ -50,11 +50,11 @@ Steps:
 
 7. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
 
-8. Set the correct I2C bus address on the INA219 boards by adding solder to jumpers for A0 and A1.  See instructions at https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout/assembly (Note: do not use the pins and connectors that came with the INA219 board).  Set the jumpers using this table:
+8. Set the correct I2C bus address on the 6x INA219 boards by adding solder to jumpers to bridge A0 and A1 as needed.  See instructions at https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout/assembly (Note: do not use the pins and connectors that came with the INA219 board).  Set the jumpers using this list:
 * J7 X+ Board: Bus /dev/i2c-1 Address = 0x40 Offset = binary 00000 (no jumpers required)
 * J8 Y+ Board: Bus /dev/i2c-1 Address = 0x41 Offset = binary 00001 (bridge A0)
 * J9 Z+ Board: Bus /dev/i2c-1 Address = 0x44 Offset = binary 00100 (bridge A1)
-* J10 Vbatt Board: Bus /dev/i2c-1 Address = 0x45 Offset = binary 00101 (bridge A0 & A1)
+* J10 Vbatt Board: Bus /dev/i2c-1 Address = 0x45 Offset = binary 00101 (bridge A0 and A1)
 * J11 X- Board: Bus /dev/i2c-0 Address = 0x40 Offset = binary 00000 (no jumpers required)
 * J12 Y- Board: Bus /dev/i2c-0 Address = 0x41 Offset = binary 00001 (bridge A0)
 
@@ -69,19 +69,17 @@ Materials:
 
 * 1x 3.5mm TRS female audio jack with 2 switches
 * 1x 3.5mm TRS male plug
-* 6x female jumper wires (keep attached if possible)
+* 6x female jumper wires (keep attached together if possible)
 
 Steps:
 
-1. Plug female ends of jumper wires into J5 connector and measure length for position of RBF switch. 
-2. Cut and trim wires
-3. Solder onto 3.5mm audio jack
-4. Remove screw cover on male TRS plug and drill hole through for mounting RBF tag or other handle
-5. Cut jumper wire short enough to stay inside the cover to connect pins 3 and 1 (center and outer conductors).
-6. Solder jumper wire and put cover back on
-7. Attach RBF tag, taking care not to hit the jumper or connector.
-8. Test switch while unplugged from PCB with DMM set to Ohms or continuity.  With plug in, ... With plug out, ...
-9. Plug into J5 of PCB and mount switch on CubeSat frame on top.
+1. Plug female ends of jumper wires into J5 connector and measure length for position of RBF switch. Cut to length and trim wires
+2. Solder onto 3.5mm audio jack per schematic
+3. Remove screw cover on male TRS plug and drill hole through for mounting RBF tag or other handle
+4. Cut jumper wire short enough to stay inside the cover to connect pins 3 and 1 (center and outer conductors). Solder jumper wire and put cover back on
+5. Attach RBF tag, taking care not to hit the jumper or connector.
+6. Test switch while unplugged from PCB with DMM set to Ohms or continuity.  With plug in, ... With plug out, ...
+7. Plug into J5 of PCB and mount switch on CubeSat frame on top.
 
 
 DC Charging Cable
