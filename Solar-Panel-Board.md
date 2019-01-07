@@ -60,7 +60,7 @@ Steps:
 
 9. Solder the 6 pin 90 degree headers into the boards so the pins face downward.
 
-10. Install the INA219 boards vertically into connectors J7 through J12.
+10. Test fit the INA219 boards vertically into connectors J7 through J12, but do not leave them plugged in.
 
 
 Remove Before Flight (RBF) Switch
