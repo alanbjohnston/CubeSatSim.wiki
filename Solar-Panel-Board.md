@@ -96,5 +96,8 @@ Assembly Steps:
 
 6. With the Pi not plugged in, you can adjust the trimpot on the boost converter U1 so that the voltage on J4 pins 1 to 2 reads around 15V.  It may take a few turns. Put the RBF pin back in, and the voltage on J4 pins 1 to 2 should drop to zero.
 
+7. With the RBF pin plugged in, plug in the DC in barrel power cable into J3.  With a power pack plugged into AC, you should read around 15V on J4 pin 1 to 2.  
+
+8. On the MoPower UPS V2 board, solder two 90 degree male headers into the Vin2 + and - holes.  Mount the headers on the top of the PCB (same side as the chips and components) and angle them towards the GPIO connector.  If a DC power pack is plugged into the MoPower board, unplug it.  Use a red and black pair of female to female jumper wires to connect the Vin2+ to J4 pin 1, and Vin2 - to J4 pin 2.  
 
 
