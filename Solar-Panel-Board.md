@@ -123,7 +123,7 @@ Putting it all together and Testing
 
 3. Run the Sensor only software on the Pi. You should see results for all the boards. Plug in an illuminated solar panel into J1 for X+ (pin 1 to + and pin 2 to -) and rerun the Sensor only software - you should see the X+ voltage, and zero current and zero power. Repeat for Y+, Z+, X-, and Y- (if you have them) (pins 3 and 4, pins 5 and 6, pins 7 and 8, and pins 9 and 10).
 
-4. Shutdown the Pi.  If you have a the MoPower UPS V2 board and a battery pack, unplug the battery from the MoPower board and plug the battery into the battery monitoring cable. Plug the 2 pin male connector on the battery monitoring cable into J2.  Run the Sensor only software and you should read the battery voltage and the current and power (if the Pi is powered up).  
+4. Shutdown the Pi.  Plug the 2 pin male connector on the battery monitoring cable into J2.  Run the Sensor only software and you should read the battery voltage and the current and power (if the Pi is powered up).  
 
 5. With one or more illuminated solar panels plugged into J1, you should read a voltage on J5, pin 1, of around your open circuit solar panel voltage - 0.5V.  With the RBF pin out, plug in the RBF switch connector to J5.  You should measure a voltage on J4 pins 1 to 2 - this is the output of the boost converter module.  Shutdown the Pi and unplug it from the GPIO connector.
 
