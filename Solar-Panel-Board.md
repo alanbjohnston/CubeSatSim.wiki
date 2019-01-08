@@ -104,16 +104,13 @@ Battery Monitoring Cable
 Materials:
 
 * 2x 9V snap connector wires
-* 1x Male breakaway header strip
+* 1x male to male jumper 
 
-Steps:
-
-1. Break off a 1x2 male header.
-2. Solder the positive lead (red wire) of one connector to one pin of the 1x2 male header, and solder the negative lead (black wire) of the other connector to the other pin of the 1x2 male header.
-3. Solder the other ends of the two connectors together.
-4. Plug into J2 with the positive lead of the connector plugged into pin 1, and the negative lead of the connector plugged into pin 2.
-5. Plug the NiMH battery into the connector that the positive lead is wired to the header connector.  Plug the connector from the MoPower UPS V2 board into the other connector. CHECK!
-6. Verify Pi boots and runs from the battery.
+1. Cut jumper wire in half. Solder one half of the jumper wire to a positive lead of one 9V connector (red lead) and solder the other half to the negative  lead of the other 9V connector (black lead)
+2. Solder the other ends of the two 9V connectors together (black to red leads).
+3. Plug jumper wire into J2 with the positive lead of the connector into pin 1, and the negative lead of the connector plugged into pin 2 of J2.
+4. Plug the NiMH battery into the connector that the positive lead is wired to the header connector.  Plug the connector from the MoPower UPS V2 board into the other connector. CHECK!
+5. Verify Pi boots and runs from the battery.
 
 
 Putting it all together and Testing
