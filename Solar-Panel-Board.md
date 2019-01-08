@@ -112,6 +112,20 @@ Materials:
 4. Plug the NiMH battery into the connector that the positive lead is wired to the header connector.  Plug the connector from the MoPower UPS V2 board into the other connector. CHECK!
 5. Verify Pi boots and runs from the battery.
 
+Solar Panels
+
+Materials:
+
+6x solar panels
+6x female to female jumper wires
+6x male to male jumper wires
+1x mounting square, foam
+
+Steps:
+
+1. Cut in half the female to female jumper wires.  Solder two to each solar panel, using a different color for the positive (+) and negative (-) connections.
+2. Plug in the male to male jumper wires into each of the female connectors, ready to plug into J2.
+3. Cut mounting square into small squares, and use one each corner to mount solar panels on the frame of the CubeSat Simulator.  You may need to drill holes for the wires to go through.
 
 Putting it all together and Testing
 
