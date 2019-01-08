@@ -1,4 +1,4 @@
-Schematic:
+# Schematic:
 
 ![CubeSat Simulator Solar Panel Board Schematic](https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/master/kicad/cubesatsim_solar_board.png)
 
@@ -6,7 +6,7 @@ Note The Raspberry Pi has 3 I2C buses, and I am using two of them, /dev/i2c-1 an
 
 
 
-Building Information:
+## Building Information:
 
 KiCad files [https://github.com/alanbjohnston/CubeSatSim/tree/master/kicad](https://github.com/alanbjohnston/CubeSatSim/tree/master/kicad)
 
