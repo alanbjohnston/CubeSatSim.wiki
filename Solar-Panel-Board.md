@@ -118,10 +118,10 @@ Steps:
 
 Materials:
 
-6x solar panels
-6x female to female jumper wires
-6x male to male jumper wires
-1x mounting square, foam
+* 6x solar panels
+* 6x female to female jumper wires
+* 6x male to male jumper wires
+* 1x mounting square, foam
 
 Steps:
 
