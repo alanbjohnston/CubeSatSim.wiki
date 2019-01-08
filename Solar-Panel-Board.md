@@ -1,4 +1,4 @@
-# Schematic:
+### Schematic:
 
 ![CubeSat Simulator Solar Panel Board Schematic](https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/master/kicad/cubesatsim_solar_board.png)
 
@@ -20,7 +20,7 @@ Here is a preliminary (untested) PCB board design:
 ![PCB Layout](https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/master/kicad/PCB.png)
 
 
-Assembly of PCB Instructions:
+### Assembly of PCB Instructions:
 
 Materials:
 
@@ -63,7 +63,7 @@ Steps:
 10. Test fit the INA219 boards vertically into connectors J7 through J12, but do not leave them plugged in.
 
 
-Remove Before Flight (RBF) Switch
+### Remove Before Flight (RBF) Switch
 
 Materials:
 
@@ -85,9 +85,9 @@ Steps:
 7. Mount switch on CubeSat frame on top but do not plug into J5 yet.
 
 
-DC Charging Cable
+### DC Charging Cable
 
-Materials
+Materials:
 
 * 1x Barrel power connector 5.5mm x 2.1mm female
 * 2x Female jumper wires
@@ -99,12 +99,14 @@ Steps:
 3. Connect center of barrel connector to J2 pin 1.  Connect center of barrel connector to J2 pin 2.
 
 
-Battery Monitoring Cable
+### Battery Monitoring Cable
 
 Materials:
 
 * 2x 9V snap connector wires
 * 1x male to male jumper 
+
+Steps:
 
 1. Cut jumper wire in half. Solder one half of the jumper wire to a positive lead of one 9V connector (red lead) and solder the other half to the negative  lead of the other 9V connector (black lead)
 2. Solder the other ends of the two 9V connectors together (black to red leads).
@@ -112,7 +114,7 @@ Materials:
 4. Plug the NiMH battery into the connector that the positive lead is wired to the header connector.  Plug the connector from the MoPower UPS V2 board into the other connector. CHECK!
 5. Verify Pi boots and runs from the battery.
 
-Solar Panels
+### Solar Panels
 
 Materials:
 
@@ -127,7 +129,7 @@ Steps:
 2. Plug in the male to male jumper wires into each of the female connectors, ready to plug into J2.
 3. Cut mounting square into small squares, and use one each corner to mount solar panels on the frame of the CubeSat Simulator.  You may need to drill holes for the wires to go through.
 
-Putting it all together and Testing
+## Putting it all together and Testing
 
 1. Plug Pi Zero W board into this board. Power up Pi and make sure Pi works fine.  Check J6 for 3.3V (pin 2 to pin 3) and 5V supply (pin 2 to pin 3). Check for 3.3V for pin 6 to 5 of J7 - J11. Shutdown the Pi.
 
