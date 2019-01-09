@@ -38,19 +38,17 @@ Steps:
 
 1. Break 40 pin extra long male breakaway header into two 20 pin headers, and use for GPIO connector.  Solder into place, being careful that the two rows are parallel and at right angle to the board (A 2x20 pin stackable header could be inserted into them a short way to ensure this).  After it cools, test plugging into Pi Zero W board stackable header. Note: not every pin needs to be soldered: required pins:1,2,3,4,5,6,9,14,20,25,27,28,30,34,39.
 
-2. Break 40 pin regular length male breakaway header into 2x 2 pin (J3, J4) and 1x 5 pin (J5). Solder J3, J4, and J5 into board.
+2. Break 40 pin regular length male breakaway header into 1x 12 pin (A combined J1 and J2 connector), 2x 2 pin (J3, J4), and 1x 5 pin (J5). Solder J1/J2, and J3, J4, and J5 into board.
 
 3. Solder resistors R1 and R2 vertically.
 
 4. Break off 4 single pins from the regular length male breakaway header and solder into the four terminals of the Boost Converter Module for IN+, IN-, OUT+, and OUT-.  When cool, test fit the module into the PCB - reheat pins if necessary to fit.  Solder in Boost Converter Module into U1.
 
-5. Solder diodes D1, D2, D3, D4, and D5 vertically.  Cathode (marked by a band on diode package) goes into the round hole (on right), while the Anode goes into the square hole (on left). CHECK: Seems to be reversed!
+5. Solder diodes D1, D2, D3, D4, and D5 vertically.  Cathode (marked by a band on diode package) goes into the round hole (on right), while the Anode goes into the square hole (on left). CHECK: Seems to be reversed! Note: some solar panels have a built in diode, in which case the diode can be replaced with a jumper wire.
 
-6. Cut two 40 pin female headers into 1x 5 pin (J6), 6x 6 pin (J7, J8, J9, J10, J11, J12),  1x 12 pin (A combined J1 and J2 connector).  See https://www.instructables.com/id/How-to-cut-pin-headers/ for good tips on how to sacrifice one pin to ensure the cut header has full stregth. Solder J1/J2 and J7-J12 onto the board.
+6. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
 
-7. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
-
-8. Set the correct I2C bus address on the 6x INA219 boards by adding solder to jumpers to bridge A0 and A1 as needed.  See instructions at https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout/assembly (Note: do not use the pins and connectors that came with the INA219 board).  Set the jumpers using this list:
+7. Set the correct I2C bus address on the 6x INA219 boards by adding solder to jumpers to bridge A0 and A1 as needed.  See instructions at https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout/assembly (Note: do not use the pins and connectors that came with the INA219 board).  Set the jumpers using this list:
 * J7 X+ Board: Bus /dev/i2c-1 Address = 0x40 Offset = binary 00000 (no jumpers required)
 * J8 Y+ Board: Bus /dev/i2c-1 Address = 0x41 Offset = binary 00001 (bridge A0)
 * J9 Z+ Board: Bus /dev/i2c-1 Address = 0x44 Offset = binary 00100 (bridge A1)
@@ -58,7 +56,9 @@ Steps:
 * J11 X- Board: Bus /dev/i2c-0 Address = 0x40 Offset = binary 00000 (no jumpers required)
 * J12 Y- Board: Bus /dev/i2c-0 Address = 0x41 Offset = binary 00001 (bridge A0)
 
-9. Solder the 6 pin 90 degree headers into the boards so the pins face downward.
+8. Solder the 6 pin 90 degree headers into the boards so the pins face downward.
+
+9. Cut two 40 pin female headers into 1x 5 pin (J6), 6x 6 pin (J7, J8, J9, J10, J11, J12).  See https://www.instructables.com/id/How-to-cut-pin-headers/ for good tips on how to sacrifice one pin to ensure the cut header has full stregth. Solder J7-J12 onto the board.
 
 10. Test fit the INA219 boards vertically into connectors J7 through J12, but do not leave them plugged in.
 
@@ -79,7 +79,7 @@ Steps:
 3. Remove screw cover on male TRS plug and drill hole through for mounting RBF tag or other handle
 4. From jumper wire remains, cut a jumper wire short enough to stay inside the cover to connect pins 3 and 1 (center and outer conductors). Solder jumper wire and put cover back on
 5. Attach Remove Before Flight keyring through the hole in the cover, taking care not to hit the jumper or connector.
-6. Test switch while unplugged from PCB with DMM set to Ohms or continuity:
+6. Test switch while unplugged from PCB using DMM set to Ohms or continuity:
 * With the plug in, there is a short circuit between pins 4 and 5.  There is an open circuit between pins 1 and 2, and pins 3 and 4.
 * With the plug out, there is a short circuit between pins 1 and 2, and between pins 3 and 4. There is an open circuit between pins 4 and 5.
 
@@ -95,9 +95,9 @@ Materials:
 
 Steps:
 
-1. Plug female jumper wires into connector J2.  Measure and cut length based on barrel connector mount position on frame
+1. Plug female jumper wires into connector J3.  Measure and cut length based on barrel connector mount position on frame
 2. Solder wires to connector.
-3. Connect center of barrel connector to J2 pin 1.  Connect outer conductor of barrel connector to J2 pin 2.
+3. Connect center of barrel connector to J3 pin 1.  Connect outer conductor of barrel connector to J3 pin 2.
 
 
 ### Battery Monitoring Cable
@@ -105,7 +105,7 @@ Steps:
 Materials:
 
 * 2x 9V snap connector wires
-* 1x male to male jumper 
+* 1x female to female jumper 
 
 Steps:
 
@@ -120,15 +120,13 @@ Steps:
 Materials:
 
 * 6x solar panels
-* 6x female to female jumper wires
-* 6x male to male jumper wires
+* 12x female to female jumper wires
 * 1x mounting square, foam
 
 Steps:
 
-1. Cut in half the female to female jumper wires.  Solder two to each solar panel, using a different color for the positive (+) and negative (-) connections.
-2. Plug in the male to male jumper wires into each of the female connectors, ready to plug into J2.
-3. Cut mounting square into small squares, and use one each corner to mount solar panels on the frame of the CubeSat Simulator.  You may need to drill holes for the wires to go through.
+1. Cut off one end of each of the female to female jumper wires.  Solder two to each solar panel, using a different color for the positive (+) and negative (-) connections.
+2. Cut mounting square into small squares, and use one each corner to mount solar panels on the frame of the CubeSat Simulator.  You may need to drill holes for the wires to go through.
 
 ## Putting it all together and Testing
 
