@@ -46,7 +46,7 @@ Steps:
 
 5. Solder diodes D1, D2, D3, D4, and D5 vertically.  Cathode (marked by a band on diode package) goes into the round hole (on right), while the Anode goes into the square hole (on left). CHECK: Seems to be reversed!
 
-6. Cut two 40 pin female headers into 1x 5 pin (J6), 6x 6 pin (J7, J8, J9, J10, J11, J12),  1x 12 pin (A combined J1 and J2 connector).  See https://www.instructables.com/id/How-to-cut-pin-headers/ for good tips on how to sacrifice one pin to ensure the cut header has full stregth.
+6. Cut two 40 pin female headers into 1x 5 pin (J6), 6x 6 pin (J7, J8, J9, J10, J11, J12),  1x 12 pin (A combined J1 and J2 connector).  See https://www.instructables.com/id/How-to-cut-pin-headers/ for good tips on how to sacrifice one pin to ensure the cut header has full stregth. Solder J1/J2 and J7-J12 onto the board.
 
 7. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
 
@@ -70,17 +70,18 @@ Materials:
 * 1x 3.5mm TRS female audio jack with 2 switches
 * 1x 3.5mm TRS male plug
 * 6x female jumper wires (keep attached together if possible)
+* 1x Remove Before Flight keyring
 
 Steps:
 
 1. Plug female ends of jumper wires into J5 connector and measure length for position of RBF switch. Cut to length and trim wires
 2. Solder onto 3.5mm audio jack per schematic
 3. Remove screw cover on male TRS plug and drill hole through for mounting RBF tag or other handle
-4. Cut jumper wire short enough to stay inside the cover to connect pins 3 and 1 (center and outer conductors). Solder jumper wire and put cover back on
-5. Attach RBF tag, taking care not to hit the jumper or connector.
+4. From jumper wire remains, cut a jumper wire short enough to stay inside the cover to connect pins 3 and 1 (center and outer conductors). Solder jumper wire and put cover back on
+5. Attach Remove Before Flight keyring through the hole in the cover, taking care not to hit the jumper or connector.
 6. Test switch while unplugged from PCB with DMM set to Ohms or continuity:
 * With the plug in, there is a short circuit between pins 4 and 5.  There is an open circuit between pins 1 and 2, and pins 3 and 4.
-* With the plug out, there is a short circuit between pins 1 and 2, and between pins 1 and 2, and pins 3 and 4. There is an open circuit between pins 3 and 4.
+* With the plug out, there is a short circuit between pins 1 and 2, and between pins 3 and 4. There is an open circuit between pins 4 and 5.
 
 7. Mount switch on CubeSat frame on top but do not plug into J5 yet.
 
@@ -96,7 +97,7 @@ Steps:
 
 1. Plug female jumper wires into connector J2.  Measure and cut length based on barrel connector mount position on frame
 2. Solder wires to connector.
-3. Connect center of barrel connector to J2 pin 1.  Connect center of barrel connector to J2 pin 2.
+3. Connect center of barrel connector to J2 pin 1.  Connect outer conductor of barrel connector to J2 pin 2.
 
 
 ### Battery Monitoring Cable
@@ -131,7 +132,7 @@ Steps:
 
 ## Putting it all together and Testing
 
-1. Plug Pi Zero W board into this board. Power up Pi and make sure Pi works fine.  Check J6 for 3.3V (pin 2 to pin 3) and 5V supply (pin 2 to pin 3). Check for 3.3V for pin 6 to 5 of J7 - J11. Shutdown the Pi.
+1. Plug Pi Zero W board into this board. Power up Pi and make sure Pi works fine.  Check J6 for 3.3V (pin 2 to pin 3) and 5V supply (pin 1 to pin 3). Check J7-J12 pins 6 to 5 for 3.3V. Shutdown the Pi.
 
 2. Plug in INA219 boards to J7 - J11 and power up the Pi. Run i2cdetect 1 command on Pi. You should see each INA219 Board you have plugged in (40, 41, and 44, and 45 for J7, J8, J9, and J10) (If you have the Digital Transceiver Board plugged into the Pi, you will see 4a as well). If not, check A0 and A1 jumpers and soldering of the missing board. Run i2cdetect 0 command on Pi. You should see each INA219 Board you have plugged in (40 and 41 for J11 and J12).  If not, check A0 and A1 jumpers and soldering of the missing board.
 
@@ -139,7 +140,7 @@ Steps:
 
 4. With one or more illuminated solar panels plugged into J1, you should read a voltage on J5, pin 1, of around your open circuit solar panel voltage - 0.5V.  With the RBF pin out, plug in the RBF switch connector to J5.  You should measure a voltage on J4 pins 1 to 2 - this is the output of the boost converter module.  Shutdown the Pi and unplug it from the GPIO connector.
 
-5. With the Pi not plugged in, you can adjust the trimpot on the boost converter U1 so that the voltage on J4 pins 1 to 2 reads around 15V.  It may take a few turns. Put the RBF pin back in, and the voltage on J4 pins 1 to 2 should drop to zero.
+5. With the Pi not plugged in, you can adjust the trimpot on the boost converter U1 so that the voltage on J4 pins 1 to 2 reads around 15V when at least one solar panel is in full illumination.  It may take a few turns. Put the RBF pin back in, and the voltage on J4 pins 1 to 2 should drop to zero.
 
 6. With the RBF pin plugged in, plug in the DC in barrel power cable into J3.  With a power pack plugged into AC, you should read around 15V on J4 pin 1 to 2.  
 
