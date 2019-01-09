@@ -2,10 +2,6 @@
 
 ![CubeSat Simulator Solar Panel Board Schematic](https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/master/kicad/cubesatsim_solar_board.png)
 
-Note The Raspberry Pi has 3 I2C buses, and I am using two of them, /dev/i2c-1 and /dev/i2c-0.  On /dev/i2c-1, J7, J8, J9, and J10 are addresses 0x40, 0x41, 0x44, and 0x45. These are a minimal set of sensors on the X+, Y+, and Z+ solar panels and the NiMH battery. The Digital Transceiver board uses address 0x48 on this bus as a temperature sensor which is used in the telemetry.  If a X- and Y- solar panel is present, then J11 and J12 are used on the /dev/ic2-0 bus with addresses 0x40 and 0x41.  The addresses are set on the INA219 boards by solder jumpers - see the Addressing the Boards section of  [https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout/assembly](https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout/assembly).  I don't know why the addressing skips 0x42 and 0x43.
-
-
-
 ## Building Information:
 
 KiCad files [https://github.com/alanbjohnston/CubeSatSim/tree/master/kicad](https://github.com/alanbjohnston/CubeSatSim/tree/master/kicad)
@@ -127,6 +123,18 @@ Steps:
 
 1. Cut off one end of each of the female to female jumper wires.  Solder two to each solar panel, using a different color for the positive (+) and negative (-) connections.
 2. Cut mounting square into small squares, and use one each corner to mount solar panels on the frame of the CubeSat Simulator.  You may need to drill holes for the wires to go through.
+
+### Vin to MoPower Cable
+
+Materials:
+
+* 1x red female to female jumper wire
+* 1x black female to female jumper wire
+
+Steps:
+
+1. Plug red female to female jumper wire into J4 pin 1
+2. Plug black female to female jumper wire into J4 pin 2
 
 ## Putting it all together and Testing
 
