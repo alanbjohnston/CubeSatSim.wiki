@@ -15,6 +15,8 @@ Here is a preliminary (untested) PCB board design:
 
 ![PCB Layout](https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/master/kicad/PCB.png)
 
+![PCB Front](https://countingfromzero.net/amsat/PCB_front.jpg)
+![PCB Front](https://countingfromzero.net/amsat/PCB_back.jpg)
 
 ### Assembly of PCB Instructions:
 
@@ -29,6 +31,8 @@ Materials:
 * 2x resistors 4.7k Ohm, 1/4 watt
 * 6x INA219 Sensor boards
 * 1x 40 pin right angle male breakaway headers
+
+![PCB Front](https://countingfromzero.net/amsat/PCB_parts.jpg)
 
 Steps:
 
