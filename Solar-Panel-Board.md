@@ -26,25 +26,26 @@ Materials:
 * 1x 40 pin extra long (19mm) male breakaway headers, straight 
 * 1x 40 pin regular length male breakaway headers, straight
 * 2x 40 pin regular length female headers
+* 1x 40 pin right angle male breakaway headers
 * 1x Boost module 
 * 5x diodes, 1N5817
 * 2x resistors 4.7k Ohm, 1/4 watt
 * 6x INA219 Sensor boards
-* 1x 40 pin right angle male breakaway headers
+
 
 ![PCB Front](https://countingfromzero.net/amsat/PCB_parts.jpg)
 
 Steps:
 
-1. Break 40 pin extra long male breakaway header into two 20 pin headers, and use for GPIO connector.  Solder into place, being careful that the two rows are parallel and at right angle to the board (A 2x20 pin stackable header could be inserted into them a short way to ensure this).  After it cools, test plugging into Pi Zero W board stackable header. Note: not every pin needs to be soldered: required pins:1,2,3,4,5,6,9,14,20,25,27,28,30,34,39.
+1. Break 40 pin extra long male breakaway header into two 20 pin headers, and use for GPIO connector.  Solder into place, being careful that the two rows are parallel and at right angle to the board (A 2x20 pin stackable header could be inserted into them a short way to ensure this).  After it cools, test plugging Pi Zero W board with stackable header into the PCB. Note: not every pin needs to be soldered: required pins: 1,2,3,4,5,6,9,14,20,25,27,28,30,34,39.
 
 2. Break 40 pin regular length male breakaway header into 1x 12 pin (A combined J1 and J2 connector), 2x 2 pin (J3, J4), and 1x 5 pin (J5). Solder J1/J2, and J3, J4, and J5 into board.
 
 3. Solder resistors R1 and R2 vertically.
 
-4. Break off 4 single pins from the regular length male breakaway header and solder into the four terminals of the Boost Converter Module for IN+, IN-, OUT+, and OUT-.  When cool, test fit the module into the PCB - reheat pins if necessary to fit.  Solder in Boost Converter Module into U1.
+4. Break off 4 single pins from the regular length male breakaway header and solder into the four terminals of the PCB U1 for the Boost Converter Module for IN+, IN-, OUT+, and OUT-.  Mount Boost Converter Module U1 onto the pins and solder in place.
 
-5. Solder diodes D1, D2, D3, D4, and D5 vertically.  Cathode (marked by a band on diode package) goes into the round hole (on right), while the Anode goes into the square hole (on left). CHECK: Seems to be reversed! Note: some solar panels have a built in diode, in which case the diode can be replaced with a jumper wire.
+5. Solder diodes D1, D2, D3, D4, and D5 vertically.  Cathode (marked by a band on diode package) goes into the square hole (on left), while the Anode goes into the round hole (on right). Note: some solar panels have a built in diode, in which case the diode can be replaced with a jumper wire.
 
 6. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
 
@@ -69,7 +70,7 @@ Materials:
 
 * 1x 3.5mm TRS female audio jack with 2 switches
 * 1x 3.5mm TRS male plug
-* 6x female jumper wires (keep attached together if possible)
+* 5x female jumper wires (keep attached together if possible)
 * 1x Remove Before Flight keyring
 
 Steps:
@@ -77,7 +78,7 @@ Steps:
 1. Plug female ends of jumper wires into J5 connector and measure length for position of RBF switch. Cut to length and trim wires
 2. Solder onto 3.5mm audio jack per schematic
 3. Remove screw cover on male TRS plug and drill hole through for mounting RBF tag or other handle
-4. From jumper wire remains, cut a jumper wire short enough to stay inside the cover to connect pins 3 and 1 (center and outer conductors). Solder jumper wire and put cover back on
+4. From jumper wire remains, cut a jumper wire short enough to stay inside the cover of the male jack to connect pins 3 and 1 (center to outer conductors). Solder jumper wire and put cover back on
 5. Attach Remove Before Flight keyring through the hole in the cover, taking care not to hit the jumper or connector.
 6. Test switch while unplugged from PCB using DMM set to Ohms or continuity:
 * With the plug in, there is a short circuit between pins 4 and 5.  There is an open circuit between pins 1 and 2, and pins 3 and 4.
@@ -97,7 +98,7 @@ Steps:
 
 1. Plug female jumper wires into connector J3.  Measure and cut length based on barrel connector mount position on frame
 2. Solder wires to connector.
-3. Connect center of barrel connector to J3 pin 1.  Connect outer conductor of barrel connector to J3 pin 2.
+3. Connect center of barrel connector to J3 pin 1.  Connect outer conductor of barrel connector to J3 pin 2.  Leave unplugged.
 
 
 ### Battery Monitoring Cable
@@ -144,7 +145,27 @@ Steps:
 
 1. Plug Pi Zero W board into this board. Power up Pi and make sure Pi works fine.  Check J6 for 3.3V (pin 2 to pin 3) and 5V supply (pin 1 to pin 3). On J7-J12, check pins 6 to 5 for 3.3V. Shutdown the Pi.
 
-2. Plug in INA219 boards to J7 - J12 and power up the Pi. Run `i2cdetect 1` command on Pi. You should see each INA219 Board you have plugged in (40, 41, and 44, and 45 for J7, J8, J9, and J10) (If you have the Digital Transceiver Board plugged into the Pi, you will see 4a as well). If not, check A0 and A1 jumpers and soldering of the missing board. Run `i2cdetect 0` command on Pi. You should see each INA219 Board you have plugged in (40 and 41 for J11 and J12).  If not, check A0 and A1 jumpers and soldering of the missing board.
+2. Plug in INA219 boards to J7 - J12 and power up the Pi. Run `i2cdetect -y 1` command on Pi. You should see each INA219 Board you have plugged in (40, 41, and 44, and 45 for J7, J8, J9, and J10):
+
+ `. . 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f`
+
+`00:          -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`40: 40 41 -- -- 44 45 -- -- -- -- 4a -- -- -- -- -- `
+
+`50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`70: -- -- -- -- -- -- -- -- ` 
+
+ (If you have the Current Sensor module included in the MoPower UPS V2 board, you will also see it at 4a as well). If not, check A0 and A1 jumpers and soldering of the missing board. Run `i2cdetect 0` command on Pi. You should see each INA219 Board you have plugged in (40 and 41 for J11 and J12).  If not, check A0 and A1 jumpers and soldering of the missing board.
 
 3. Run the Sensor only software on the Pi. You should see results for all the boards. Plug in an illuminated solar panel into J1 for X+ (pin 1 to + and pin 2 to -) and rerun the Sensor only software - you should see the X+ voltage, and zero current and zero power. Repeat for Y+, Z+, X-, and Y- (if you have them) (pins 3 and 4, pins 5 and 6, pins 7 and 8, and pins 9 and 10). You should read the battery voltage (open circuit voltage) and the current (approximately zero) and power (approximately zero) as well. 
 
