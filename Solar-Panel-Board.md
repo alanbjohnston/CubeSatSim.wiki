@@ -39,15 +39,32 @@ Steps:
 
 1. Break 40 pin extra long male breakaway header into two 20 pin headers, and use for GPIO connector.  Solder into place, being careful that the two rows are parallel and at right angle to the board (A 2x20 pin stackable header could be inserted into them a short way to ensure this).  After it cools, test plugging Pi Zero W board with stackable header into the PCB. Note: not every pin needs to be soldered: required pins: 1,2,3,4,5,6,9,14,20,25,27,28,30,34,39.
 
+![PCB with GPIO header installed](https://countingfromzero.net/amsat/steps/0.jpg)
+
 2. Break 40 pin regular length male breakaway header into 1x 12 pin (A combined J1 and J2 connector), 2x 2 pin (J3, J4), and 1x 5 pin (J5). Solder J1/J2, and J3, J4, and J5 into board.
+
+![PCB with J1 - J5 installed](https://countingfromzero.net/amsat/steps/3.jpg)
 
 3. Solder resistors R1 and R2 vertically.
 
-4. Break off 4 single pins from the regular length male breakaway header and solder into the four terminals of the PCB U1 for the Boost Converter Module for IN+, IN-, OUT+, and OUT-.  Mount Boost Converter Module U1 onto the pins and solder in place.
+![PCB with R1 and R2 installed](https://countingfromzero.net/amsat/steps/4.jpg)
+
+4. Break off 4 single pins from the regular length male breakaway header and solder into the four terminals of the PCB U1 for the Boost Converter Module for IN+, IN-, OUT+, and OUT-.  
+
+![PCB with U1 headers installed](https://countingfromzero.net/amsat/steps/5.jpg)
+
+Mount Boost Converter Module U1 onto the pins and solder in place.
+
+![PCB with Boost Converter installed](https://countingfromzero.net/amsat/steps/6.jpg)
 
 5. Solder diodes D1, D2, D3, D4, and D5 vertically.  Cathode (marked by a band on diode package) goes into the square hole (on left), while the Anode goes into the round hole (on right). Note: some solar panels have a built in diode, in which case the diode can be replaced with a jumper wire.
 
+![PCB with Diodes installed](https://countingfromzero.net/amsat/steps/1.jpg)
+![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/7.jpg)
+
 6. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
+
+![PCB with 90 Degree Headers](https://countingfromzero.net/amsat/steps/8.jpg)
 
 7. Set the correct I2C bus address on the 6x INA219 boards by adding solder to jumpers to bridge A0 and A1 as needed.  See instructions at https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout/assembly (Note: do not use the pins and connectors that came with the INA219 board).  Set the jumpers using this list:
 * J7 X+ Board: Bus /dev/i2c-1 Address = 0x40 Offset = binary 00000 (no jumpers required)
@@ -59,10 +76,20 @@ Steps:
 
 8. Solder the 6 pin 90 degree headers into the boards so the pins face downward.
 
-9. Cut two 40 pin female headers into 1x 5 pin (J6), 6x 6 pin (J7, J8, J9, J10, J11, J12).  See https://www.instructables.com/id/How-to-cut-pin-headers/ for good tips on how to sacrifice one pin to ensure the cut header has full stregth. Solder J7-J12 onto the board.
+![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/9.jpg)
+
+9. Cut two 40 pin female headers into 1x 5 pin (J6), 6x 6 pin (J7, J8, J9, J10, J11, J12).  See https://www.instructables.com/id/How-to-cut-pin-headers/ for good tips on how to sacrifice one pin to ensure the cut header has full stregth. 
+
+![PCB with Female Headers](https://countingfromzero.net/amsat/steps/10.jpg)
+
+Solder J7-J12 onto the board.
+
+![PCB with J7-J12](https://countingfromzero.net/amsat/steps/11.jpg)
 
 10. Test fit the INA219 boards vertically into connectors J7 through J12, but do not leave them plugged in.
 
+![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/12.jpg)
+![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/13.jpg)
 
 ### Remove Before Flight (RBF) Switch
 
@@ -73,6 +100,8 @@ Materials:
 * 5x female jumper wires (keep attached together if possible)
 * 1x Remove Before Flight keyring
 
+![RBF Materials](https://countingfromzero.net/amsat/steps/18.jpg)
+
 Steps:
 
 1. Plug female ends of jumper wires into J5 connector and measure length for position of RBF switch. Cut to length and trim wires
@@ -80,6 +109,9 @@ Steps:
 3. Remove screw cover on male TRS plug and drill hole through for mounting RBF tag or other handle
 4. From jumper wire remains, cut a jumper wire short enough to stay inside the cover of the male jack to connect pins 3 and 1 (center to outer conductors). Solder jumper wire and put cover back on
 5. Attach Remove Before Flight keyring through the hole in the cover, taking care not to hit the jumper or connector.
+
+![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/19.jpg)
+
 6. Test switch while unplugged from PCB using DMM set to Ohms or continuity:
 * With the plug in, there is a short circuit between pins 4 and 5.  There is an open circuit between pins 1 and 2, and pins 3 and 4.
 * With the plug out, there is a short circuit between pins 1 and 2, and between pins 3 and 4. There is an open circuit between pins 4 and 5.
@@ -100,6 +132,8 @@ Steps:
 2. Solder wires to connector.
 3. Connect center of barrel connector to J3 pin 1.  Connect outer conductor of barrel connector to J3 pin 2.  Leave unplugged.
 
+![PCB with Charging Cable](https://countingfromzero.net/amsat/steps/23.jpg)
+
 
 ### Battery Monitoring Cable
 
@@ -108,10 +142,15 @@ Materials:
 * 2x 9V snap connector wires
 * 1x female to female jumper 
 
+![Battery Cable Parts](https://countingfromzero.net/amsat/steps/16.jpg)
+
 Steps:
 
 1. Cut jumper wire in half. Solder one half of the jumper wire to a positive lead of one 9V connector (red lead) and solder the other half to the negative  lead of the other 9V connector (black lead)
 2. Solder the other ends of the two 9V connectors together (black to red leads).
+
+![PCB with Battery Cable](https://countingfromzero.net/amsat/steps/17.jpg)
+
 3. Plug jumper wire into J2 with the positive lead of the connector into pin 1, and the negative lead of the connector plugged into pin 2 of J2.
 4. Plug the NiMH battery into the connector that the positive lead is wired to the header connector.  Plug the connector from the MoPower UPS V2 board into the other connector. CHECK!
 5. Verify Pi boots and runs from the battery.
@@ -195,7 +234,14 @@ You should see the other INA219 Board you have plugged in (40 and 41 for J11 and
 
 6. With the RBF pin plugged in, plug in the DC in barrel power cable into J3.  With a DC power pack plugged in, you should read around 15V on J4 pin 1 to 2.  
 
-7. On the MoPower UPS V2 board, solder two 90 degree male headers into the Vin2 + and - holes.  Mount the headers on the top side of the PCB (same side as the chips and components) and angle them towards the GPIO connector.  If a DC power pack is plugged into the MoPower board, unplug it.  Use the red and black pair of female to female jumper wires to connect the Vin2+ to J4 pin 1 (red), and Vin2 - to J4 pin 2 (black).  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify using the Sensor only software that the battery pack is charging ().
+7. On the MoPower UPS V2 board, solder two 90 degree male headers into the Vin2 + and - holes.  Mount the headers on the top side of the PCB (same side as the chips and components) and angle them towards the GPIO connector. 
+
+
+![MoPower Cable](https://countingfromzero.net/amsat/steps/20.jpg)
+![MoPower Cable](https://countingfromzero.net/amsat/steps/21.jpg)
+![MoPower Cablep](https://countingfromzero.net/amsat/steps/22.jpg)
+
+ If a DC power pack is plugged into the MoPower board, unplug it.  Use the red and black pair of female to female jumper wires to connect the Vin2+ to J4 pin 1 (red), and Vin2 - to J4 pin 2 (black).  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify using the Sensor only software that the battery pack is charging ().
 
 8. With the RBF pin removed and the solar panels covered or unplugged, note the current and power supplied by the battery.  Illuminate one or more solar panels and verify using the Sensor only software that the battery current and power is lower.  
 
