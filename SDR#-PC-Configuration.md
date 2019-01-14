@@ -32,6 +32,22 @@ https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack43.zip
 
 Extract all and run installer VBCABLE_Setup_x64.exe as adminstrator (Right click then choose "Run as administrator" - you may need to enter a password).
 
-Configure by running Sound Control Panel.  Under Playback, right click Cable Input VBCable and select "Set as Default Device".  Also right click the normal speaker/headphone output and also right click and select "Set as Default Device".  Both VBCable and your normal speaker/headphone output should be green.  Under Recording, right click Cable Output VBCable and select "Set as Default Device".  Right click again and select Properties.  Under Listen tab, check the box "Listen to this Device"   
+Configure by running Sound Control Panel.
+
+![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable1.PNG)  
+
+Under Playback, right click Cable Input VBCable and select "Set as Default Device".
+
+![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable2.PNG)  
+
+Also right click the normal speaker/headphone output and also right click and select "Set as Default Device".
+
+![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable3.PNG)  
+
+  Both VBCable and your normal speaker/headphone output should be green.
+
+![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable4.PNG)  
+
+  Under Recording, right click Cable Output VBCable and select "Set as Default Device".  Right click again and select Properties.  Under Listen tab, check the box "Listen to this Device"   
 
 Audio playing will cause green bars to show in the Playback tab in both VBCable and your Speaker/Headset devices.  The same audio should also show green bars in the Recording tab in the VBCable device.
