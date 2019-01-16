@@ -46,8 +46,16 @@ Also right click the normal speaker/headphone output and also right click and se
 
   Both VBCable and your normal speaker/headphone output should be green.
 
-![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable4.PNG)  
+Under Recording, right click Cable Output VBCable and select "Set as Default Device". 
 
-  Under Recording, right click Cable Output VBCable and select "Set as Default Device".  Right click again and select Properties.  Under Listen tab, check the box "Listen to this Device"   
+![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable5.PNG)  
+
+ Right click again and select Properties.
+
+![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable6.PNG)   
+
+ Under Listen tab, check the box "Listen to this Device"   
+
+![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable7.PNG)  
 
 Audio playing will cause green bars to show in the Playback tab in both VBCable and your Speaker/Headset devices.  The same audio should also show green bars in the Recording tab in the VBCable device.
