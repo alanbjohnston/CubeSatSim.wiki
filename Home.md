@@ -66,7 +66,7 @@ Plug in the modified MoPower V2 UPS board into the GPIO connector of the Pi Zero
 
 `sudo ./INSTALL-Raspbian.sh`
 
-When it prompts `You must reboot for the changes to take effect, reboot now? (y/n)`, type `y`.
+When it prompts `You must reboot for the changes to take effect, reboot now? (y/n)`, type `y`. You will need to log back into the Pi, then type:
 
 `sudo apt-get -y install python-pip`
 
