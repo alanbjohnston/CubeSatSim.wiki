@@ -100,8 +100,6 @@ This will save these charging settings.  If you want a yellow LED on the MoPower
 
 `mpcmd MORSE=AMSAT`
 
-`mpcmd MORSE_PWROFF=1`
-
 `mpcmd EEPROM SAVE`
 
 ### Digital Transceiver for the Pi
