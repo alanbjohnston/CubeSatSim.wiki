@@ -88,6 +88,15 @@ You should see a series of lines like this:
 
 If your DC charger is plugged in, you will see VIN of about 15 V.  Otherwise, the VIN voltage will be near the `VBATT` voltage.  If your INA219 current and voltage sensor built into the MoPower board is working, you will see the 5V= line indicating the Raspberry Pi 5V power rail voltage/current (in mA)/power (in mW).
 
+To set the charging settings, type:
+
+`mpcmd CHARGE_STOP_BVOLTS=9.6`
+
+`mpcmd CHARGE_START_BVOLTS=9.4`
+
+`mpcmd EEPROM SAVE`
+
+This will save these charging settings.
 
 ### Digital Transceiver for the Pi
 
