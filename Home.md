@@ -44,7 +44,9 @@ And disconnect your micro USB power source.
 
 From now on, you will use the MoPower UPS board which supplies 5V power through pin 2 of the GPIO board.  **DO NOT plug in the USB power source as well!**
 
-Since you will need to stack the Digital Transceiver for the Raspberry Pi on top of the MoPower UPS board, you will need to unsolder the 2x5 pin GPIO header on the MoPower UPS board and solder in a 2x20 stackable header (make sure you solder it in with the pins facing the same way!).  In order to get current telemetry on the CubeSat Sim, you will need to bend two of the GPIO connector pins (pins 3 and 5) on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact.  If you do not want to bend pins, you just won't get any current telemetry.  See this picture:
+Since you will need to stack the Digital Transceiver for the Raspberry Pi on top of the MoPower UPS board, the MoPower UPS board needs to have a stackable header installed. If your MoPower UPS board has a 2x5 pin GPIO header installed, you will need to unsolder and remove it.  If you ordered a MoPower UPS board without a GPIO connector, then you can skip this step.
+
+Carefully solder in a 2x20 stackable header (make sure you solder it in with the pins facing the same way!).  In order to get current telemetry on the CubeSat Sim, you will need to bend two of the GPIO connector pins (pins 3 and 5) on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact.  If you do not want to bend pins, you just won't get any current telemetry.  See this picture:
 
 ![](https://countingfromzero.net/amsat/bent_pins.jpg)
 
@@ -64,7 +66,7 @@ Plug in the modified MoPower V2 UPS board into the GPIO connector of the Pi Zero
 
 `sudo ./INSTALL-Raspbian.sh`
 
-When it asks if you want to reboot, type `y`.
+When it prompts `You must reboot for the changes to take effect, reboot now? (y/n)`, type `y`.
 
 `sudo apt-get -y install python-pip`
 
