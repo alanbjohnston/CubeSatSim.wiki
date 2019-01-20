@@ -94,6 +94,8 @@ To set the charging settings, type:
 
 `mpcmd CHARGE_START_BVOLTS=9.4`
 
+`mpcmd SETTINGS_UPS_V_OR=1`
+
 `mpcmd EEPROM SAVE`
 
 This will save these charging settings.  If you want a yellow LED on the MoPower board to send a message via Morse code, for example, AMSAT or your call sign, type:
