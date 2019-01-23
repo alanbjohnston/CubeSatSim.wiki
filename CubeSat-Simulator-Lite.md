@@ -6,13 +6,15 @@ Here's the instructions. On your Raspberry Pi, run:
 
 `sudo apt-get install git`
 
-Answer 'y' if prompted to install git.
+Answer 'y' if prompted `Do you want to continue? [Y/n]` to install git.
 
 `git clone https://github.com/alanbjohnston/CubeSatSim.git`
 
 `cd CubeSatSim`
 
 `sudo apt-get install libsndfile1-dev`
+
+Answer 'y' if prompted `Do you want to continue? [Y/n]` to install the library.
 
 `git clone https://github.com/ChristopheJacquet/PiFmRds.git`
 
