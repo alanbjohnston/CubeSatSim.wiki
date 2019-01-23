@@ -4,6 +4,8 @@ Actually, if you have a Raspberry Pi (any model), there's nothing to build - you
 
 Here's the instructions. On your Raspberry Pi, run:
 
+`sudo apt-get install git`
+
 `git clone https://github.com/alanbjohnston/CubeSatSim.git`
 
 `cd CubeSatSim`
