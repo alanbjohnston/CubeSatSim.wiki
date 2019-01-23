@@ -6,6 +6,8 @@ Here's the instructions. On your Raspberry Pi, run:
 
 `sudo apt-get install git`
 
+Answer 'y' if prompted to install git.
+
 `git clone https://github.com/alanbjohnston/CubeSatSim.git`
 
 `cd CubeSatSim`
