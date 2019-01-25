@@ -54,7 +54,9 @@ This picture also shows wires soldered to SW3 (Switch 3) on the MoPower Board.  
 
 ![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/MoPower_Vin2_Wiring.jpg)
 
-Plug in the modified MoPower V2 UPS board into the GPIO connector of the Pi Zero W. Carefully connect the NiMH battery (could be a 9V or six AA or AAA batteries in series).  Follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
+Plug in the modified MoPower V2 UPS board into the GPIO connector of the Pi Zero W. Carefully connect the NiMH battery (could be a 9V or six AA or AAA batteries in series). A yellow LED will blink for a few seconds then go out.  Plug in the DC power adapter to the MoPower Board.  The Pi will boot up.  SSH into the Pi and login.
+
+Follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
 
 `cd `
 
@@ -86,7 +88,9 @@ You should see a series of lines like this:
 
 `09/24/2018 18:49:11 09/24/2018 18:49:18 VIN=15.09 VBATT=7.77 5V=5.02/576/2786 UPTIME=1027,0.01 PWR_CMD=0 TMD_SHTDWN=0 CPU_TMP=50.46 CRCPASS=1 SHOW_DATA_OUTPUT=0.934 9 24 2018 18 49 18 2 1027 1 1 0 0 1 15.09 7.77 7.32 0 0 0 0 300 20 0 52 43 60 239 1 1 76 0 0 0 0.000 CRCVALUE=17674 COMPUTEDCRC=17674`
 
-If your DC charger is plugged in, you will see VIN of about 15 V.  Otherwise, the VIN voltage will be near the `VBATT` voltage.  If your INA219 current and voltage sensor built into the MoPower board is working, you will see the 5V= line indicating the Raspberry Pi 5V power rail voltage/current (in mA)/power (in mW).
+With the DC power adapter is plugged in, you will see VIN of about 15 V. If your INA219 current and voltage sensor built into the MoPower board is working, you will see the 5V= line indicating the Raspberry Pi 5V power rail voltage/current (in mA)/power (in mW).
+
+If you unplug the DC power adapter, you will now be running on the battery alone.  The log will show VIN drop to about the same voltage as VBATT, which will gradually get lower as the battery discharges.  Plug the DC power adapter back in to save the battery. 
 
 To set the charging settings, type:
 
@@ -98,7 +102,7 @@ To set the charging settings, type:
 
 `mpcmd EEPROM SAVE`
 
-This will save these charging settings.  If you want a yellow LED on the MoPower board to send a message via Morse code, for example, AMSAT or your call sign, type:
+This will save these charging settings.  If you want a yellow LED on the MoPower board to blink a message via Morse code, for example, AMSAT or your call sign, type:
 
 `mpcmd MORSE=AMSAT`
 
