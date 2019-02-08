@@ -230,7 +230,7 @@ On the Pi, if you are not already in this directory:
 
 `sudo systemctl isolate custom.target`
 
-`sudo ln -sf /etc/systemd/system/custom.target /etc/systemd/system/default.target
+`sudo ln -sf /etc/systemd/system/custom.target /etc/systemd/system/default.target`
 
 Now after a reboot (`sudo reboot now`), the demo.sh script will run automatically, and the console will log to ~/CubeSatSim/log.txt To see it:
 
