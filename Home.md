@@ -214,6 +214,7 @@ To hear AFSK telemetry (X.25 data), your radio or SDR to 440.389 MHz FM, and you
 
 See below for SDR# decode screenshots.
 
+### Autoboot Configuration
 
 To make the CubeSat Simulator transmit automatically on boot, follow these steps to setup systemd, which were derived from https://www.mauras.ch/systemd-run-it-last.html
 
