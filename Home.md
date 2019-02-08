@@ -204,39 +204,44 @@ To hear CW telemetry (Morse code), tune your radio or SDR to 435.297 MHz and ent
 
 `./radiocw`
 
-To stop, Ctrl-C.  To hear AFSK telemetry (X.25 data), your radio or SDR to 440.389 MHz FM, and you should receive telemetry from the CubeSat Sim:
+Note: the CW telemetry should not be used, as it uses an older library and can cause the code to lock up.  If this happens, you will need to reboot the Pi.
+
+To stop, Ctrl-C.  
+
+To hear AFSK telemetry (X.25 data), your radio or SDR to 440.389 MHz FM, and you should receive telemetry from the CubeSat Sim:
 
 `./radioafsk`
 
 See below for SDR# decode screenshots.
 
-If you want the Sim to start automatically on boot, you will need to setup the systemd by following these steps:
 
-`sudo cp systemd/cubesatsim.service /lib/systemd/system/cubesatsim.service`
+To make the CubeSat Simulator transmit automatically on boot, follow these steps to setup systemd, which were derived from https://www.mauras.ch/systemd-run-it-last.html
 
-`sudo chmod 644 /lib/systemd/system/cubesatsim.service`
+On the Pi, if you are not already in this directory:
 
-`sudo systemctl daemon-reload`
+`cd ~/CubeSatSim/systemd`
 
-`sudo systemctl enable cubesatsim.service`
+`sudo cp custom.target /etc/systemd/system/custom.target`
 
-In order to stop, use:
+`sudo mkdir /etc/systemd/system/custom.target.wants`
+
+`sudo cp cubesatsim.service /etc/systemd/system/custom.target.wants/cubesatsim.service`
+
+`sudo systemctl isolate custom.target`
+
+`sudo ln -sf /etc/systemd/system/custom.target /etc/systemd/system/default.target
+
+Now after a reboot (`sudo reboot now`), the demo.sh script will run automatically, and the console will log to ~/CubeSatSim/log.txt To see it:
+
+`tail ~/CubeSatSim/log.txt`
+
+In order to stop the transmission, use:
 
 `sudo systemctl stop cubesatsim`
 
 To restart, use:
 
 `sudo systemctl start cubesatsim`
-
-To disable the service so it does not restart on next boot:
-
-`sudo systemctl disable cubesatsim`
-
-And to re-enable again:
-
-`sudo systemctl enable cubesatsim`
-
-
 
 
 
