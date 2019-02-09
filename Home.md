@@ -236,13 +236,14 @@ Now after a reboot (`sudo reboot now`), the demo.sh script will run automaticall
 
 `tail ~/CubeSatSim/log.txt`
 
-In order to stop the transmission, use:
+You can see the service running by typing:
 
-`sudo systemctl stop cubesatsim`
+`sudo systemctl status cubesatsim.service`
 
-To restart, use:
+You should see `Active: active (running)`.  Also the PID will be displayed, which you can use to kill the process if you want to stop it.  You will need to Control-C out of this screen to get back to the prompt.
 
-`sudo systemctl start cubesatsim`
+If you want to make changes to the auto boot script, edit the demo.sh script.
+
 
 
 
