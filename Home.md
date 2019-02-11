@@ -8,7 +8,7 @@ If you don't have the time or money to build a CubeSat Simulator that transmits 
 
 Raspberry Pi Zero W CPU (can be purchased as a kit, but don't get one with the GPIO header installed. Any Pi 3 will also work although it will draw much more current from your solar panels) https://www.raspberrypi.org/products/raspberry-pi-zero-w/ You will also need a 2x20 stackable header - see below.)
 
-16GB SD Card with Raspian Stretch
+16GB micro SD Card with Raspian Stretch
 
 Mini HDMI to HDMI adapter cable (so you can connect your Pi to a monitor, a right angle one is handy but not necessary)
 
