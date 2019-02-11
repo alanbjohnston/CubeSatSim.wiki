@@ -8,17 +8,29 @@ If you don't have the time or money to build a CubeSat Simulator that transmits 
 
 Raspberry Pi Zero W CPU (can be purchased as a kit, but don't get one with the GPIO header installed)
 16GB SD Card with Raspian Stretch
+
 Mini HDMI to HDMI adapter cable (so you can connect your Pi to a monitor, a right angle one is handy but not necessary)
+
 Micro USB Male to USB Female adapter cable, also known as an OTG cable (so you can connect a keyboard or mouse, a right angle one is handy but not necessary)
+
 2x20 pin stackable header GPIO, Quantity: 2 (needed for the Pi Zero W and the MoPower V2 UPS board) 
+
 Digital Pi Transceiver board 
+
 MoPower V2 UPS board for Pi with current sensor option (order without a header installed)
+
 AC/DC power adapter 15V (order with the MoPower to ensure compatibility)
+
 9V NiMH battery
+
 2.5mm PCB standoff set (sizes: 2x20mm, 12x11mm,  6x5mm, 14 nuts)
+
 OpenWrt WiFi Hub (GL-iNET GL-AR150 or similar)
+
 RTL-SDR USB dongle for PC
+
 Ethernet cable
+
 SMA Antenna 433MHz, Quantity: 2
 
 
