@@ -6,7 +6,8 @@ If you don't have the time or money to build a CubeSat Simulator that transmits 
 
 ## Parts List
 
-Raspberry Pi Zero W CPU (can be purchased as a kit, but don't get one with the GPIO header installed)
+Raspberry Pi Zero W CPU (can be purchased as a kit, but don't get one with the GPIO header installed. Any Pi 3 will also work although it will draw much more current from your solar panels) https://www.raspberrypi.org/products/raspberry-pi-zero-w/ You will also need a 2x20 stackable header - see below.)
+
 16GB SD Card with Raspian Stretch
 
 Mini HDMI to HDMI adapter cable (so you can connect your Pi to a monitor, a right angle one is handy but not necessary)
@@ -17,7 +18,7 @@ Micro USB Male to USB Female adapter cable, also known as an OTG cable (so you c
 
 Digital Pi Transceiver board 
 
-MoPower V2 UPS board for Pi with current sensor option (order without a header installed)
+MoPower V2 UPS board for Pi (http://www.allspectrum.com/mopower/ Order the Add-On INA219 Current Sensor so that you can monitor the 5 V power rail current supply. In your order notes, ask for a board without the GPIO header installed - this will save you having to unsolder it.  You will also need a 2x20 stackable header - see below.)
 
 AC/DC power adapter 15V (order with the MoPower to ensure compatibility)
 
@@ -27,22 +28,11 @@ AC/DC power adapter 15V (order with the MoPower to ensure compatibility)
 
 OpenWrt WiFi Hub (GL-iNET GL-AR150 or similar)
 
-RTL-SDR USB dongle for PC
+RTL-SDR USB dongle for PC ( https://www.rtl-sdr.com/ or other SDR dongle such as FUNcube, AirSpy, LimeSDR Mini, etc) 
 
 Ethernet cable
 
 SMA Antenna 433MHz, Quantity: 2
-
-
-## Hardware:
-
-Raspberry Pi Zero W (Any Pi 3 will also work although it will draw much more current from your solar panels) https://www.raspberrypi.org/products/raspberry-pi-zero-w/ Order a Pi Zero W without the GPIO header installed to save having to unsolder it.
-
-MoPower UPS V2 board for the Pi http://www.allspectrum.com/mopower/ Order the Add-On INA219 Current Sensor so that you can monitor the 5 V power rail current supply. In your order notes, ask for a board without the GPIO header installed - this will save you having to unsolder it.  You will also need a 2x20 stackable header - see below.
-
-Brandenburg Tech Raspberry Pi Digital Transceiver Board https://brandenburgtech.wordpress.com/
-
-RTL-SDR with antenna (or other SDR dongle such as FUNcube, AirSpy, LimeSDR Mini, etc) https://www.rtl-sdr.com/
 
 
 ## Software Install Instructions
