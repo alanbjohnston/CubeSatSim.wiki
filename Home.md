@@ -59,7 +59,13 @@ Your Pi will have a default username of ``pi`` and a password of ``raspberry``
 
 If you are using a Raspberry Pi Zero W, then you will most likely need a mini HDMI to HDMI adapter, and a micro USB to USB adapter (USB OTG micro B to A cable) so you can connect a monitor and a keyboard/mouse (to plug both in, you will need a USB hub. There is only one micro USB port on the Pi Zero, and it is next to the mini HDMI connector.  The other connector is only for micro USB power input, which we won't use since we will supply the Pi Zero through the GPIO connector.  Alternatively, it is possible to switch them, unplugging and plugging as necessary).  Also, the Pi Zero W usually comes without the GPIO pins installed.  In order to stack all the boards, don't install these pins.  Instead, install a stackable header.
 
-Once your Pi is setup and configured for your locality, we suggest connecting it to a WiFi network so you can SSH into it.  Note that you will need to know the IP address of the Pi in order to connect. Sometimes this means logging into your router config page and looking at a list of connected devices for the Pi. To enable SSH, run:
+Once your Pi is setup and configured for your locality, we suggest connecting it to a WiFi network so you can SSH into it.  Note that you will need to know the IP address of the Pi in order to connect. Sometimes this means logging into your router config page and looking at a list of connected devices for the Pi. Or, if you are logged into your Pi using the keyboard and monitor, you can type:
+
+``ifconfig``
+
+And look for the IP address (it will probably be ``192.168.x.y`` where x and y are numbers 0-255 although it could be ``10.x.y.z`` or have other forms)
+
+To enable SSH, run:
 
 ``sudo raspi-config``
 
