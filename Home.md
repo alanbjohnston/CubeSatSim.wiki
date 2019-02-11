@@ -4,6 +4,24 @@ Here you will find documentation about this project and detailed install instruc
 
 If you don't have the time or money to build a CubeSat Simulator that transmits real telemetry, you can build a [CubeSat Simulator Lite](CubeSat-Simulator-Lite)!
 
+## Parts List
+
+Raspberry Pi Zero W CPU (can be purchased as a kit, but don't get one with the GPIO header installed)
+16GB SD Card with Raspian Stretch
+Mini HDMI to HDMI adapter cable (so you can connect your Pi to a monitor, a right angle one is handy but not necessary)
+Micro USB Male to USB Female adapter cable, also known as an OTG cable (so you can connect a keyboard or mouse, a right angle one is handy but not necessary)
+2x20 pin stackable header GPIO, Quantity: 2 (needed for the Pi Zero W and the MoPower V2 UPS board) 
+Digital Pi Transceiver board 
+MoPower V2 UPS board for Pi with current sensor option (order without a header installed)
+AC/DC power adapter 15V (order with the MoPower to ensure compatibility)
+9V NiMH battery
+2.5mm PCB standoff set (sizes: 2x20mm, 12x11mm,  6x5mm, 14 nuts)
+OpenWrt WiFi Hub (GL-iNET GL-AR150 or similar)
+RTL-SDR USB dongle for PC
+Ethernet cable
+SMA Antenna 433MHz, Quantity: 2
+
+
 ## Hardware:
 
 Raspberry Pi Zero W (Any Pi 3 will also work although it will draw much more current from your solar panels) https://www.raspberrypi.org/products/raspberry-pi-zero-w/ Order a Pi Zero W without the GPIO header installed to save having to unsolder it.
@@ -24,6 +42,8 @@ These instructions assume we are starting with a new Raspberry Pi, out of the bo
 Start by going through the initial Pi install steps covered here.
 
 https://www.raspberrypi.org/help/
+
+Your Pi will have a default username of ``pi`` and a password of ``raspberry``
 
 If you are using a Raspberry Pi Zero W, then you will most likely need a mini HDMI to HDMI adapter, and a micro USB to USB adapter (USB OTG micro B to A cable) so you can connect a monitor and a keyboard/mouse (to plug both in, you will need a USB hub. There is only one micro USB port on the Pi Zero, and it is next to the mini HDMI connector.  The other connector is only for micro USB power input, which we won't use since we will supply the Pi Zero through the GPIO connector.  Alternatively, it is possible to switch them, unplugging and plugging as necessary).  Also, the Pi Zero W usually comes without the GPIO pins installed.  In order to stack all the boards, don't install these pins.  Instead, install a stackable header.
 
