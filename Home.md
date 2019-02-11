@@ -90,6 +90,12 @@ Follow the software install instructions from http://www.allspectrum.com/mopower
 
 ``wget http://www.allspectrum.com/mopower-hw2/mopower-ups-v0.94-build-07-07-2018.tar``
 
+If you get an error saying ``wget: command not found``  then you will need to install wget by typing:
+
+`sudo apt-get install wget`
+
+and typing `y` when prompted.
+
 `tar -xf mopower-ups-v0.94-build-07-07-2018.tar`
 
 `cd mopower`
@@ -130,11 +136,11 @@ To set the charging settings, type:
 
 `mpcmd EEPROM SAVE`
 
-This will save these charging settings.  If you want a yellow LED on the MoPower board to blink a message via Morse code, for example, AMSAT or your call sign, type:
+This will save these charging settings so they will still be in effect after a reboot.  If you want a yellow LED on the MoPower board to blink a message via Morse code, for example, AMSAT or your call sign, type:
 
 `mpcmd MORSE=AMSAT`
 
-`mpcmd EEPROM SAVE`
+Note that this setting is reset after a reboot.
 
 ### Digital Transceiver for the Pi
 
@@ -164,31 +170,29 @@ The main steps for installing the Digital Transceiver board are listed here:
 
  • Interfacing Options → I2C – enable 
 
-When asked if you want to reboot, select Yes.  After rebooting:
+When asked if you want to reboot, select Yes.  After rebooting, log back in and type:
 
-`cd /boot `
+`sudo cp /boot/config.txt /bootconfig.txt.0`
 
-`sudo cp config.txt config.txt.0 # create a backup before changing the file `
+`sudo nano config.txt`
 
-`sudo vi config.txt # you may use nano or another text editor `
-
-Search for overlays to find this line:
+Use the down arror key to go down in the file until you find this line:
 
 `# Additional overlays and parameters are documented /boot/overlays/README `
 
-Add the following lines under it:
+Add the following three lines under it:
 
-`dtoverlay=i2c-gpio `
+`dtoverlay=i2c-gpio`
 
 `dtoverlay=pi3-disable-bt`
 
 `dtparam=i2c_vc=on`
 
-Save the file and exit the editor.  Reboot using:
+Type Control-X then `y` then hit Enter to save the file and exit the editor.  Reboot by typing:
 
-`sudo reboot `
+`sudo reboot`
 
-after reboot
+after logging back in, type:
 
 `ls -a /dev/i2c*`
 
@@ -198,13 +202,18 @@ you should see three I2C buses:
 
 Note: i2c-0 is used by Raspberry Pi HATs to access the EEPROM at address 0x50.  We use the i2c-0 bus for additional I2C sensors, avoiding the address 0x50.
 
-Install I2Ctools:
+Next, install I2Ctools by typing:
 
-`sudo apt-get install -y i2c-tools `
+`sudo apt-get install -y i2c-tools`
 
+If it is already installed, you might get a message saying `i2c-tools is already the newest version` which is fine.
+ 
 Next install the wiringPi library. The instructions for installing the wiringPi library are at  http://wiringpi.com/download-and-install/ but are reproduced here:
 
 `sudo apt-get purge wiringpi`
+
+Again, if it is not installed, you might get a message saying `Package 'wiringpi' is not installed, so not removed
+` which is fine.
 
 `hash -r`
 
@@ -226,6 +235,8 @@ After it compiles, the library is ready to use.  Now get the CubeSatSim code fro
 
 `cd CubeSatSim`
 
+`git pull origin`
+
 `make rebuild`
 
 To hear CW telemetry (Morse code), tune your radio or SDR to 435.297 MHz and enter:
@@ -233,6 +244,10 @@ To hear CW telemetry (Morse code), tune your radio or SDR to 435.297 MHz and ent
 `./radiocw`
 
 Note: the CW telemetry should not be used, as it uses an older library and can cause the code to lock up.  If this happens, you will need to reboot the Pi.
+
+If you don't have a Digital Transceiver board plugged into your Pi, you will get the error:
+
+`ERROR: No AX5043 RF chip found`
 
 To stop, Ctrl-C.  
 
