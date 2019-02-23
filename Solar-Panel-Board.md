@@ -199,7 +199,7 @@ Steps:
 
 `70: -- -- -- -- -- -- -- -- ` 
 
- (If you have the Current Sensor module included in the MoPower UPS V2 board, you will also see it at 4a as well). If not, check A0 and A1 jumpers and soldering of the missing board. Run `i2cdetect -y 0` command on Pi. 
+ (If you have the Current Sensor module included in the MoPower UPS V2 board, you will also see it at 4a as well). If not, check A0 and A1 jumpers and soldering of the missing board.  If `i2cdetect -y 1` returns all dashes, did you bend two of the GPIO connector pins (pins 3 and 5) on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact? Run `i2cdetect -y 0` command on Pi. 
 
  `. . 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f`
 
