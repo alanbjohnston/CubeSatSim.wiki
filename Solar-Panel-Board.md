@@ -1,3 +1,5 @@
+Note: this page is for the CubeSat Simulator Solar Power Board version vB
+
 ### Schematic:
 
 ![CubeSat Simulator Solar Panel Board Schematic](https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/master/kicad/cubesatsim_solar_board.png)
