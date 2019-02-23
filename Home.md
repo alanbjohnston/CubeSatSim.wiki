@@ -4,7 +4,7 @@ Here you will find documentation about this project and detailed install instruc
 
 If you don't have the time or money to build a CubeSat Simulator that transmits real telemetry, you can build a [CubeSat Simulator Lite](CubeSat-Simulator-Lite)!
 
-
+[Parts List](Parts List) to build the basic CubeSat Simulator board stack. 
 
 ## Software Install Instructions
 
