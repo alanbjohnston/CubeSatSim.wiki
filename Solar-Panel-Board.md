@@ -267,8 +267,36 @@ You should see a value between 9 and 7.5 Volts.  If it is close to 7.5 Volts, yo
 
 8. Remove RBF pin removed and with the solar panels not illuminated, read the input voltage again by typing `mpcmd ADC_VIN_VOLTS`.  You should see a voltage close to zero.  Note the battery voltage by typing `mpcmd ADC_VBATT_VOLTS`.  Illuminate at least one solar panel, and check the charging voltage by typing `mpcmd ADC_VIN_VOLTS`.  You should read a voltage that is slightly lower than the battery voltage - this indicates that the solar panel is supplying power to the Simulator.
 
-9. On the Pi, run the ./radioafsk application and note the telemetry.  Vary the illumination level and position, and you should see that reflected in the telemetry.
+9. Unplug the battery from the MoPower board and plug it into one connector of the Battery Monitoring cable.  Measure the voltage at the other connector of the Battery Monitoring cable.  You should read around 9 V, positive is the smaller connector, negative, the larger connector.  If the voltage and polarity are correct, plug this end of the Battery Monitoring cable into the MoPower battery connector.  Check the voltage `mpcmd ADC_VBATT_VOLTS` to verify that it is connected.  Run the Sensor only software `python ~/CubeSatSim/python/telem.py` and you should see a row for the battery:
 
-10. Place the Sim on the turntable in front of the halogen lamp and switch on to lowest rotation rate.  Capture the telemetry and analyze using the spreadsheet.  You should be able to calculate the rotation rate of the Sim based on the period of the solar panel current waveforms.
+`Battery (0x45) v= 9.472 V i= -6.29268292683 mA p= 59.2682926829 mW`
+
+You might see `v=0` in which case you need to unplug the battery and the MoPower board and switch the connectors - then you should see both a voltage and current.  The negative current indicates that the battery is being charged. Unplug the DC power in or remove the RBF pin with the solar panels not illuminated.  Check the battery voltage again `python ~/CubeSatSim/python/telem.py` and you should see something like:
+
+`Battery (0x45) v= 9.092 V i= 129.091463415 mA p= 1022.56097561 mW `
+
+`5V Supply(0x4a) v= 5.088 V i= 200.990853659 mA p= 852.134146341 mW `  
+
+The battery voltage will be slightly lower than previously since it was under charge then and now is under load.  The current will be positive and large since the battery is supplying all the power to the Simulator.  With the power from the batter (1023 mW in my example) and the 5V power to the Simulator (852 mW in my example), we can calculate the efficiency of the MoPower UPS board (83% in this example).
+
+11. Remove the RBF pin and illuminate at lease one solar panel.  Now look at the telemetry `python ~/CubeSatSim/python/telem.py`
+
+`X+ (0x40) v= 3.212 V i= 121.298780488 mA p= 389.634146341 mW `
+
+`Y+ (0x41) v= 1.256 V i= -0.201219512195 mA p= 0.0 mW `
+
+`Z+ (0x44) v= 1.248 V i= -0.0914634146341 mA p= 0.0 mW `
+
+`Battery (0x45) v= 9.048 V i= 95.8902439024 mA p= 758.414634146 mW `
+
+`5V Supply(0x4a) v= 5.08 V i= 197.027439024 mA p= 939.024390244 mW` 
+
+The battery current and power have dropped (from 129 mA to 95 mA, and 1022 mW to 758 mW) since the solar panel is supplying 390 mW.  Your Simulator is fully functional!  
+
+12. Mount everything inside the frame and verify functionality.
+
+13. On the Pi, run the ./radioafsk application and note the telemetry.  Vary the illumination level and position, and you should see that reflected in the telemetry.
+
+14. Place the Sim on the turntable in front of the halogen lamp and switch on to lowest rotation rate.  Capture the telemetry and analyze using the spreadsheet.  You should be able to calculate the rotation rate of the Sim based on the period of the solar panel current waveforms.
 
 
