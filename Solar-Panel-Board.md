@@ -253,21 +253,19 @@ You should see results for all the boards. Plug in an illuminated solar panel in
 
  If a DC power pack is plugged into the MoPower board, unplug it.  Put the stack back together (Solar power board, MoPower board, Pi Zero W, and Digital Transceiver board). Connect the Vin2 connector to J4.  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify that the battery pack is charging by typing:
 
-`mpcmd ADC_VIN_VOLTS=`
+`mpcmd ADC_VIN_VOLTS`
 
 You should see a voltage such as this:
 
 `*ADC_VIN_VOLTS=15.120`
 
-which indicates that the battery is charging through the Solar Power Board.
-
-8. Remove RBF pin removed and the solar panels covered or unplugged, read this voltage again by typing `mpcmd ADC_VIN_VOLTS=`.  You should see a voltage close to zero.  Check the battery voltage by typing:
+which indicates that the battery is charging by the DC power pack through the Solar Power Board.  Check the battery voltage by typing:
 
 `mpcmd ADC_VBATT_VOLTS`
 
-You should see a value close to 9 V.
+You should see a value between 9 and 7.5 Volts.  If it is close to 7.5 Volts, you should charge for a while until the battery voltage is above 8 V.
 
-note the current and power supplied by the battery.  Illuminate one or more solar panels and verify using the Sensor only software that the battery current and power is lower.  
+8. Remove RBF pin removed and with the solar panels not illuminated, read the input voltage again by typing `mpcmd ADC_VIN_VOLTS`.  You should see a voltage close to zero.  Note the battery voltage by typing `mpcmd ADC_VBATT_VOLTS`.  Illuminate at least one solar panel, and check the charging voltage by typing `mpcmd ADC_VIN_VOLTS`.  You should read a voltage that is slightly lower than the battery voltage - this indicates that the solar panel is supplying power to the Simulator.
 
 9. On the Pi, run the ./radioafsk application and note the telemetry.  Vary the illumination level and position, and you should see that reflected in the telemetry.
 
