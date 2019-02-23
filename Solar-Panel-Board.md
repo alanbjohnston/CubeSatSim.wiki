@@ -221,9 +221,13 @@ Steps:
 
 You should see the other INA219 Board you have plugged in (40 and 41 for J11 and J12).  If not, check A0 and A1 jumpers and soldering of the missing board.
 
-3. Run the Sensor only software on the Pi. You should see results for all the boards. Plug in an illuminated solar panel into J1 for X+ (pin 1 to + and pin 2 to -) and rerun the Sensor only software - you should see the X+ voltage (open circuit voltage of the solar panel), and current (approximately zero) and power (approximately zero). Repeat for Y+, Z+, X-, and Y- (if you have them) (pins 3 and 4, pins 5 and 6, pins 7 and 8, and pins 9 and 10). 
+3. Run the Sensor only software on the Pi:
 
-4. With one or more illuminated solar panels plugged into J1, you should read a voltage on J5, pin 1, of slightly less than your open circuit solar panel voltage.  With the RBF pin out, plug in the RBF switch connector to J5.  You should measure a voltage on J4 pins 1 to 2 - this is the output of the boost converter module.  Shutdown the Pi and unplug it from the GPIO connector.
+`python ~/CubeSatSim/python/telem.py`
+
+You should see results for all the boards. Plug in an illuminated solar panel into J1 for X+ (pin 1 to + and pin 2 to -) and rerun the Sensor only software - you should see the X+ voltage (open circuit voltage of the solar panel), and current (approximately zero) and power (approximately zero). Repeat for Y+, Z+, X-, and Y- (if you have them) (pins 3 and 4, pins 5 and 6, pins 7 and 8, and pins 9 and 10). 
+
+4. With one or more illuminated solar panels plugged into J1, you should read a voltage on J5, pin 1, of slightly less than your open circuit solar panel voltage, depending on the light level.  With the RBF pin out, plug in the RBF switch connector to J5.  You should measure a voltage on J4 pins 1 to 2 - this is the output of the boost converter module.  Shutdown the Pi and unplug it from the GPIO connector.
 
 5. With the Pi not plugged in, you can adjust the trimpot on the boost converter U1 so that the voltage on J4 pins 1 to 2 reads around 15V when at least one solar panel is in full illumination.  It may take a few turns. Put the RBF pin back in, and the voltage on J4 pins 1 to 2 should drop to zero.
 
