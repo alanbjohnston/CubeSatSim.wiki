@@ -237,22 +237,37 @@ You should see results for all the boards. Plug in an illuminated solar panel in
  
 `5V Supply(0x4a) v= 5.088 V i= 200.0 mA p= 849.085365854 mW` 
 
-4. With one or more illuminated solar panels plugged into J1, you should read a voltage on J5, pin 1, of slightly less than your open circuit solar panel voltage, depending on the light level.  With the RBF pin out, plug in the RBF switch connector to J5.  You should measure a voltage on J4 pins 1 to 2 - this is the output of the boost converter module.  Shutdown the Pi and unplug it from the GPIO connector.
+4. Illuminate at least one solar panel (if you are using a halogen light, be careful not to get it too hot - keep a safe distance between the lamp and the Simulator). Plug a connector wire into J4 and measure the voltage, red to black (pins 
+1 to 2). With the RBF pin in, you should measure 0V. Remove the RBF pin and this should jump to around 30V.  Shutdown the Pi (by pressing and holding the button on the MoPower board for 3 seconds, or by typing `sudo shutdown now`. Unplug the solar board from the rest of the board stack by unplugging the GPIO connector.
 
-5. With the Pi not plugged in, you can adjust the trimpot on the boost converter U1 so that the voltage on J4 pins 1 to 2 reads around 15V when at least one solar panel is in full illumination.  It may take a few turns. Put the RBF pin back in, and the voltage on J4 pins 1 to 2 should drop to zero.
+5. With the Pi not plugged in, you can adjust the trimpot using a jewelers screwdriver or trimpot adjuster on the boost converter U1 so that the voltage on J4 pins 1 to 2 reads around 15V when at least one solar panel is in full illumination. Turning clockwise will reduce the output voltage. It may take approximately 3 turns. Put the RBF pin back in, and the voltage on J4 pins 1 to 2 should drop to zero.
 
 6. With the RBF pin plugged in, plug in the DC in barrel power cable into J3.  With a DC power pack plugged in, you should read around 15V on J4 pin 1 to 2.  
 
-7. On the MoPower UPS V2 board, solder two 90 degree male headers into the Vin2 + and - holes.  Mount the headers on the top side of the PCB (same side as the chips and components) and angle them towards the GPIO connector. 
+7. On the MoPower UPS V2 board, solder a male connector cable into the Vin2 + (red) and - (black) holes.   
 
 
 ![MoPower Cable](https://countingfromzero.net/amsat/steps/20.jpg)
 ![MoPower Cable](https://countingfromzero.net/amsat/steps/21.jpg)
 ![MoPower Cablep](https://countingfromzero.net/amsat/steps/22.jpg)
 
- If a DC power pack is plugged into the MoPower board, unplug it.  Use the red and black pair of female to female jumper wires to connect the Vin2+ to J4 pin 1 (red), and Vin2 - to J4 pin 2 (black).  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify using the Sensor only software that the battery pack is charging ().
+ If a DC power pack is plugged into the MoPower board, unplug it.  Put the stack back together (Solar power board, MoPower board, Pi Zero W, and Digital Transceiver board). Connect the Vin2 connector to J4.  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify that the battery pack is charging by typing:
 
-8. With the RBF pin removed and the solar panels covered or unplugged, note the current and power supplied by the battery.  Illuminate one or more solar panels and verify using the Sensor only software that the battery current and power is lower.  
+`mpcmd ADC_VIN_VOLTS=`
+
+You should see a voltage such as this:
+
+`*ADC_VIN_VOLTS=15.120`
+
+which indicates that the battery is charging through the Solar Power Board.
+
+8. Remove RBF pin removed and the solar panels covered or unplugged, read this voltage again by typing `mpcmd ADC_VIN_VOLTS=`.  You should see a voltage close to zero.  Check the battery voltage by typing:
+
+`mpcmd ADC_VBATT_VOLTS`
+
+You should see a value close to 9 V.
+
+note the current and power supplied by the battery.  Illuminate one or more solar panels and verify using the Sensor only software that the battery current and power is lower.  
 
 9. On the Pi, run the ./radioafsk application and note the telemetry.  Vary the illumination level and position, and you should see that reflected in the telemetry.
 
