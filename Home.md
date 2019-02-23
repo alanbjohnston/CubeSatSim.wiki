@@ -39,6 +39,8 @@ SMA Antenna 433MHz, Quantity: 2
 
 ### Raspberry Pi Zero W installation
 
+[Raspberry Pi Configuration](Raspberry-Pi-Configuration)
+
 These instructions assume we are starting with a new Raspberry Pi, out of the box.  If you are using an existing Pi with software installed, you need to be careful of resource conflicts.  This application uses both IC2 buses, the SPI bus, and the UART.  Any software that uses them could potentially conflict. Also, the boards used assume a particular GPIO pin mapping, so any software that remaps them could cause failures. Bluetooth must also be disabled (see below).
 
 Start by going through the initial Pi install steps covered here.
