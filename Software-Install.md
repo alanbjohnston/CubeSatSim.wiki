@@ -215,6 +215,8 @@ You can ignore any warnings during compilation.  After it compiles, the library 
 
 `git pull origin`
 
+It should say `Already up-to-date`.  Compile the code by:
+
 `make rebuild`
 
 To hear CW telemetry (Morse code), tune your radio or SDR to 435.297 MHz and enter:
@@ -225,7 +227,7 @@ Note: the CW telemetry should not be used, as it uses an older library and can c
 
 If you don't have a Digital Transceiver board plugged into your Pi, you will get the error:
 
-`ERROR: No AX5043 RF chip found`
+`ERROR: No AX5043 RF chip found` or `ERROR: Failed to initialize AX5043`
 
 To stop, Ctrl-C.  
 
