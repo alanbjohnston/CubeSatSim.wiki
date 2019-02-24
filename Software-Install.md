@@ -152,9 +152,9 @@ When asked if you want to reboot, select Yes.  After rebooting, log back in and 
 
 `sudo cp /boot/config.txt /bootconfig.txt.0`
 
-`sudo nano config.txt`
+`sudo nano /boot/config.txt`
 
-Use the down arror key to go down in the file until you find this line:
+Use the down arrow key to go down in the file until you find this line:
 
 `# Additional overlays and parameters are documented /boot/overlays/README `
 
