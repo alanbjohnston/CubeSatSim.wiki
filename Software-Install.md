@@ -205,7 +205,7 @@ Again, if it is not installed, you might get a message saying `Package 'wiringpi
 
 `./build`
 
-After it compiles, the library is ready to use.  Now get the CubeSatSim code from the repository:
+You can ignore any warnings during compilation.  After it compiles, the library is ready to use.  Now get the CubeSatSim code from the repository:
 
 `cd`
 
