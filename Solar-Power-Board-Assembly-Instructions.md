@@ -4,27 +4,27 @@
 
 1. Break 40 pin extra long male breakaway header into two 20 pin headers, and use for GPIO connector.  Solder into place, being careful that the two rows are parallel and at right angle to the board (A 2x20 pin stackable header could be inserted into them a short way to ensure this).  After it cools, test plugging Pi Zero W board with stackable header into the PCB. Note: not every pin needs to be soldered: required pins: 1,2,3,4,5,6,9,14,20,25,27,28,30,34,39.
 
-![PCB with GPIO header installed](https://countingfromzero.net/amsat/steps/0a.jpg)
+![PCB with GPIO header installed](https://countingfromzero.net/amsat/steps/0a.JPG)
 
 2. Break 40 pin regular length male breakaway header into 1x 12 pin (A combined J1 and J2 connector), 2x 2 pin (J3, J4), and 1x 5 pin (J5). Solder J1/J2, and J3, J4, and J5 into board.
 
-![PCB with J1 - J5 installed](https://countingfromzero.net/amsat/steps/1a.jpg)
+![PCB with J1 - J5 installed](https://countingfromzero.net/amsat/steps/1a.JPG)
 
 4. Break off 4 single pins from the regular length male breakaway header and solder into the four terminals of the PCB U1 for the Boost Converter Module for IN+, IN-, OUT+, and OUT-.  
 
-![PCB with U1 headers installed](https://countingfromzero.net/amsat/steps/2a.jpg)
+![PCB with U1 headers installed](https://countingfromzero.net/amsat/steps/2a.JPG)
 
 3. Solder resistors R1 and R2 vertically.
 
-![PCB with R1 and R2 installed](https://countingfromzero.net/amsat/steps/3a.jpg)
+![PCB with R1 and R2 installed](https://countingfromzero.net/amsat/steps/3a.JPG)
 
 Mount Boost Converter Module U1 onto the pins and solder in place.
 
-![PCB with Boost Converter installed](https://countingfromzero.net/amsat/steps/4a.jpg)
+![PCB with Boost Converter installed](https://countingfromzero.net/amsat/steps/4a.JPG)
 
 5. Solder diodes D1, D2, D3, D4, and D5 vertically.  Cathode (marked by a band on diode package) goes into the square hole (on left), while the Anode goes into the round hole (on right). Note: some solar panels have a built in diode, in which case the diode can be replaced with a jumper wire.
 
-![PCB with Diodes installed](https://countingfromzero.net/amsat/steps/5a.jpg)
+![PCB with Diodes installed](https://countingfromzero.net/amsat/steps/5a.JPG)
 ![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/7.jpg)
 
 6. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
