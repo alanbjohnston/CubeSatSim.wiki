@@ -31,4 +31,4 @@ This section assumes you have a built CubeSat Simulator and need to disassemble 
 13. Insert RBF switch pin and reconnect DC power pack.
 14. Press and release button to turn on.  Verify operation of Simulator before shutting down again.
 
-Back to the [Home](CubeSat Simulator Wiki Home).
+Back to the [CubeSat Simulator Wiki Home](Home).
