@@ -47,11 +47,13 @@
 
 ![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/9.jpg)
 
-Solder JST wires with female connector into the board.
+11. Solder JST wires with female connector into the board.
 
 ![PCB with J7-J12](https://countingfromzero.net/amsat/steps/7a.JPG)
 
-11. Test fit the INA219 boards vertically into connectors J7 through J12, but do not leave them plugged in.
+12. Test fit the INA219 boards vertically into connectors J7 through J12, but do not leave them plugged in.
 
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/12.jpg)
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/13.jpg)
+
+13. The board assembly is now complete.  Go on to the [Solar Board Testing Instructions](Solar-Power-Board-Testing-Instructions).
