@@ -1,0 +1,127 @@
+These are the instructions for testing and configuring the Solar Power Board.
+
+## Putting it all together and Testing
+
+1. Plug Pi Zero W board into this board. Power up Pi and make sure Pi works fine.  Check J6 for 3.3V (pin 2 to pin 3) and 5V supply (pin 1 to pin 3). On J7-J12, check pins 6 to 5 for 3.3V. Shutdown the Pi.
+
+2. Plug in INA219 boards to J7 - J12 and power up the Pi. Run `i2cdetect -y 1` command on Pi. You should see each INA219 Board you have plugged in (40, 41, and 44, and 45 for J7, J8, J9, and J10):
+
+ `. . 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f`
+
+`00:          -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`40: 40 41 -- -- 44 45 -- -- -- -- 4a -- -- -- -- -- `
+
+`50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`70: -- -- -- -- -- -- -- -- ` 
+
+ (If you have the Current Sensor module included in the MoPower UPS V2 board, you will also see it at 4a as well). If not, check A0 and A1 jumpers and soldering of the missing board.  If `i2cdetect -y 1` returns all dashes, did you bend two of the GPIO connector pins (pins 3 and 5) on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact? Run `i2cdetect -y 0` command on Pi. 
+
+ `. . 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f`
+
+`00:          -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`40: 40 41 -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
+
+`70: -- -- -- -- -- -- -- -- ` 
+
+You should see the other INA219 Board you have plugged in (40 and 41 for J11 and J12).  If not, check A0 and A1 jumpers and soldering of the missing board.
+
+3. Run the Sensor only software on the Pi:
+
+`python ~/CubeSatSim/python/telem.py`
+
+You should see results for all the boards. Plug in an illuminated solar panel into J1 for X+ (pin 1 to + and pin 2 to -) and rerun the Sensor only software - you should see the X+ voltage (open circuit voltage of the solar panel), and current (approximately zero) and power (approximately zero). Repeat for Y+, Z+, X-, and Y- (if you have them) (pins 3 and 4, pins 5 and 6, pins 7 and 8, and pins 9 and 10). For example, with just one solar panel plugged in, you might see:
+
+`X+ (0x40) v= 3.772 V i= -0.0914634146341 mA p= 0.0 mW`
+
+`Y+ (0x41) v= 1.32 V i= -0.0914634146341 mA p= 0.0 mW`
+ 
+`Z+ (0x44) v= 1.3 V i= 0.0 mA p= 0.0 mW`
+ 
+`X- (0x45) v= 0 V i= 0 mA p= 0 mW`
+ 
+`5V Supply(0x4a) v= 5.088 V i= 200.0 mA p= 849.085365854 mW` 
+
+4. Illuminate at least one solar panel (if you are using a halogen light, be careful not to get it too hot - keep a safe distance between the lamp and the Simulator). Plug a connector wire into J4 and measure the voltage, red to black (pins 
+1 to 2). With the RBF pin in, you should measure 0V. Remove the RBF pin and this should jump to around 30V.  Shutdown the Pi (by pressing and holding the button on the MoPower board for 3 seconds, or by typing `sudo shutdown now`. Unplug the solar board from the rest of the board stack by unplugging the GPIO connector.
+
+5. With the Pi not plugged in, you can adjust the trimpot using a jewelers screwdriver or trimpot adjuster on the boost converter U1 so that the voltage on J4 pins 1 to 2 reads around 15V when at least one solar panel is in full illumination. Turning clockwise will reduce the output voltage. It may take approximately 3 turns. Put the RBF pin back in, and the voltage on J4 pins 1 to 2 should drop to zero.
+
+6. With the RBF pin plugged in, plug in the DC in barrel power cable into J3.  With a DC power pack plugged in, you should read around 15V on J4 pin 1 to 2.  
+
+7. On the MoPower UPS V2 board, solder a male connector cable into the Vin2 + (red) and - (black) holes.   
+
+
+![MoPower Cable](https://countingfromzero.net/amsat/steps/20.jpg)
+![MoPower Cable](https://countingfromzero.net/amsat/steps/21.jpg)
+![MoPower Cablep](https://countingfromzero.net/amsat/steps/22.jpg)
+
+ If a DC power pack is plugged into the MoPower board, unplug it.  Put the stack back together (Solar power board, MoPower board, Pi Zero W, and Digital Transceiver board). Connect the Vin2 connector to J4.  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify that the battery pack is charging by typing:
+
+`mpcmd ADC_VIN_VOLTS`
+
+You should see a voltage such as this:
+
+`*ADC_VIN_VOLTS=15.120`
+
+which indicates that the battery is charging by the DC power pack through the Solar Power Board.  Check the battery voltage by typing:
+
+`mpcmd ADC_VBATT_VOLTS`
+
+You should see a value between 9 and 7.5 Volts.  If it is close to 7.5 Volts, you should charge for a while until the battery voltage is above 8 V.
+
+8. Remove RBF pin removed and with the solar panels not illuminated, read the input voltage again by typing `mpcmd ADC_VIN_VOLTS`.  You should see a voltage close to zero.  Note the battery voltage by typing `mpcmd ADC_VBATT_VOLTS`.  Illuminate at least one solar panel, and check the charging voltage by typing `mpcmd ADC_VIN_VOLTS`.  You should read a voltage that is slightly lower than the battery voltage - this indicates that the solar panel is supplying power to the Simulator.
+
+9. Unplug the battery from the MoPower board and plug it into one connector of the Battery Monitoring cable.  Measure the voltage at the other connector of the Battery Monitoring cable.  You should read around 9 V, positive is the smaller connector, negative, the larger connector.  If the voltage and polarity are correct, plug this end of the Battery Monitoring cable into the MoPower battery connector.  Check the voltage `mpcmd ADC_VBATT_VOLTS` to verify that it is connected.  Run the Sensor only software `python ~/CubeSatSim/python/telem.py` and you should see a row for the battery:
+
+`Battery (0x45) v= 9.472 V i= -6.29268292683 mA p= 59.2682926829 mW`
+
+You might see `v=0` in which case you need to unplug the battery and the MoPower board and switch the connectors - then you should see both a voltage and current.  The negative current indicates that the battery is being charged. Unplug the DC power in or remove the RBF pin with the solar panels not illuminated.  Check the battery voltage again `python ~/CubeSatSim/python/telem.py` and you should see something like:
+
+`Battery (0x45) v= 9.092 V i= 129.091463415 mA p= 1022.56097561 mW `
+
+`5V Supply(0x4a) v= 5.088 V i= 200.990853659 mA p= 852.134146341 mW `  
+
+The battery voltage will be slightly lower than previously since it was under charge then and now is under load.  The current will be positive and large since the battery is supplying all the power to the Simulator.  With the power from the batter (1023 mW in my example) and the 5V power to the Simulator (852 mW in my example), we can calculate the efficiency of the MoPower UPS board (83% in this example).
+
+11. Remove the RBF pin and illuminate at lease one solar panel.  Now look at the telemetry `python ~/CubeSatSim/python/telem.py`
+
+`X+ (0x40) v= 3.212 V i= 121.298780488 mA p= 389.634146341 mW `
+
+`Y+ (0x41) v= 1.256 V i= -0.201219512195 mA p= 0.0 mW `
+
+`Z+ (0x44) v= 1.248 V i= -0.0914634146341 mA p= 0.0 mW `
+
+`Battery (0x45) v= 9.048 V i= 95.8902439024 mA p= 758.414634146 mW `
+
+`5V Supply(0x4a) v= 5.08 V i= 197.027439024 mA p= 939.024390244 mW` 
+
+The battery current and power have dropped (from 129 mA to 95 mA, and 1022 mW to 758 mW) since the solar panel is supplying 390 mW.  Your Simulator is fully functional!  
+
+12. Mount everything inside the frame and verify functionality.
+
+13. On the Pi, run the ./radioafsk application and note the telemetry.  Vary the illumination level and position, and you should see that reflected in the telemetry.
+
+14. Place the Sim on the turntable in front of the halogen lamp and switch on to lowest rotation rate.  Capture the telemetry and analyze using the spreadsheet.  You should be able to calculate the rotation rate of the Sim based on the period of the solar panel current waveforms.
+
+Back to the Solar Power Board Instructions.
