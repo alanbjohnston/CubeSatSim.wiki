@@ -1,4 +1,8 @@
-Note: this page is for the CubeSat Simulator Solar Power Board version vB
+Note: this archived page is for the CubeSat Simulator Solar Power Board version vB1.
+
+If you are a Beta builder who is using the first generation beta board, vB1, then follow these instructions.  Otherwise, follow the instructions on [Solar Power Board](Solar-Power-Board)
+
+Back to the [CubeSat Simulator Wiki Home](Home).
 
 ### Schematic:
 
