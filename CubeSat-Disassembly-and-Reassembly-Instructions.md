@@ -5,8 +5,8 @@ This section assumes you have a built CubeSat Simulator and need to disassemble 
 1. Make sure Simulator is shut down. If it is shut down, there will be no glowing red LED at the top of the board stack.  A small red LED may blink occasionally.  If the red LED is glowing, then press and hold the button for 3 seconds to shut down the Simulator.  This takes about ten seconds. 
 2. Unplug the RBF pin and the DC power cord if plugged in.
 3. Pop open the top and slide out antenna so it is hanging loose.
-4. Gently lift out the 9V battery by the wires and unplug it once it is outside.  
-5. Gently pull out other 9V clip connector by pulling on the wires.
+4. Gently pull out back-to-back 9V clip connector by pulling on the wires.
+5. Gently lift out the 9V battery by the wires and unplug it once it is outside.  
 6. If you just need to lift out the board stack for diagnostics or repairs, you don't need to unplug all of the solar panel connectors.  But you will most likely need to unplug one panel, the +X panel lead that goes across the top of the board stack.
 7. Lay the Simulator on its side so that the RBF pin switch is facing up (+X side facing up) and unscrew 4 bolts on bottom.  Don't lose them when they come loose!  The board stack will feel loose once the last bolt is removed.
 8. Slide the board down so that the RBF switch detaches from the hole in the frame. The board stack should now move freely inside the frame.
