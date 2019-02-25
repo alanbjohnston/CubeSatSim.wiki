@@ -32,7 +32,7 @@
 
 Mount Boost Converter Module U1 onto the pins and solder in place.
 
-![PCB with Boost Converter installed](https://countingfromzero.net/amsat/steps/8a.JPG)
+![PCB with Boost Converter installed](https://countingfromzero.net/amsat/steps/6a.JPG)
 
 
 6. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
@@ -57,7 +57,7 @@ Mount Boost Converter Module U1 onto the pins and solder in place.
 
 Solder J7-J12 onto the board.
 
-![PCB with J7-J12](https://countingfromzero.net/amsat/steps/11.jpg)
+![PCB with J7-J12](https://countingfromzero.net/amsat/steps/7a.jpg)
 
 10. Test fit the INA219 boards vertically into connectors J7 through J12, but do not leave them plugged in.
 
