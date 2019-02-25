@@ -24,7 +24,7 @@ This section assumes you have a built CubeSat Simulator and need to disassemble 
 6. Slide board so RBF switch goes into the hole in the frame.
 7. Rest the Simulator on its side with the RBF pin facing down (-X side facing up) and move the board around until the 4 holes on bottom panel line up.  Put on the bolts and tighten until snug - don’t overtighten.  Only use a tool if it jams half way through.
 8. Double check that all connectors are connected and are not under stress.
-9. Reconnect the battery battery and lower into corner on the -X side between the board stack and the frame wall.
+9. Reconnect the battery battery and lower into corner on the -Y side between the board stack and the frame wall.
 10. Carefully feed in the second 9V connector. 
 11. Route the antenna coax on opposite side to RBF switch (-X side) and slide into slot on top.
 12. Place top on Simulator, gently moving around wires as needed - do not force!
