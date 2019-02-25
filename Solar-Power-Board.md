@@ -24,13 +24,13 @@ Here is the built board. It is complete except for two diodes and three pairs of
 
 ![Solar Board Built](https://countingfromzero.net/amsat/solar-board-built.jpg)
 
-### Building Instructions
+## Building Instructions
 
-List of Materials for the Solar Power Board.
+### [Parts List for the Solar Power Board](Solar-Board-Parts-List).
 
-Assembly Instructions for Solar Power Board.
+### Assembly Instructions for Solar Power Board.
 
-Testing Instructions for Solar Power Board.
+### Testing Instructions for Solar Power Board.
 
 Back to the [CubeSat Simulator Wiki Home](Home).
 
