@@ -20,7 +20,7 @@ Here is the PCB Design, Beta vB2
 
 ![PCB Layout](https://countingfromzero.net/amsat/PCBvB2.jpg)
 
-Here is the built board. It is complete except for two diodes.
+Here is the built board. It is complete except for two diodes and three pairs of wires.
 
 ![Solar Board Built](https://countingfromzero.net/amsat/solar-board-built.jpg)
 
