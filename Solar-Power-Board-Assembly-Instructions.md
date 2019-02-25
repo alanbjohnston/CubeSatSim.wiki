@@ -10,13 +10,15 @@
 
 ![PCB with J1 - J5 installed](https://countingfromzero.net/amsat/steps/1a.JPG)
 
-2. Solder J17 into board.
+4. Break off 4 single pins from the regular length male breakaway header and solder into the four terminals of the PCB U1 for the Boost Converter Module for IN+, IN-, OUT+, and OUT-. 
+
+
 
 ![PCB with J1 - J5 installed](https://countingfromzero.net/amsat/steps/2a.JPG)
 
-4. Break off 4 single pins from the regular length male breakaway header and solder into the four terminals of the PCB U1 for the Boost Converter Module for IN+, IN-, OUT+, and OUT-.  
+2. Solder J17 into board. 
 
-![PCB with U1 headers installed](https://countingfromzero.net/amsat/steps/2a.JPG)
+![PCB with U1 headers installed](https://countingfromzero.net/amsat/steps/3a.JPG)
 
 3. Solder resistors R1 and R2 vertically.
 
