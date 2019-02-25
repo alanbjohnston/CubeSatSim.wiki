@@ -8,11 +8,13 @@ This section assumes you have a built CubeSat Simulator and need to disassemble 
 4. Gently pull out back-to-back 9V clip connector by pulling on the wires.
 5. Gently lift out the 9V battery by the wires and unplug it once it is outside.  
 6. If you just need to lift out the board stack for diagnostics or repairs, you don't need to unplug all of the solar panel connectors.  But you will most likely need to unplug one panel, the +X panel lead that goes across the top of the board stack.
-7. Lay the Simulator on its side so that the RBF pin switch is facing up (+X side facing up) and unscrew 4 bolts on bottom.  Don't lose them when they come loose!  The board stack will feel loose once the last bolt is removed.
-8. Slide the board down so that the RBF switch detaches from the hole in the frame. The board stack should now move freely inside the frame.
-9. Place your hand over the open top of the frame and turn the Simulator upside down.  As you raise the frame, the board stack should pull out of the frame - keep checking to make sure none of the connector wires get jamed or prevent the extraction.
-10. Once the bottom board stack (yellow Solar Power Board is outside the frame, turn the board stack 45 degrees and rotate back upright.  Rest the board stack on top of the frame.  It should stay or almost stay with a light hand.
-11. You can now do your inspection or maintenance on the board.
+7. If you need to completely remove the board stack, unplug the +X, -X, +Y, and -Y solar cells.
+8. Lay the Simulator on its side so that the RBF pin switch is facing up (+X side facing up) and unscrew 4 bolts on bottom.  Don't lose them when they come loose!  The board stack will feel loose once the last bolt is removed.
+9. Slide the board down so that the RBF switch detaches from the hole in the frame. The board stack should now move freely inside the frame.
+10. Place your hand over the open top of the frame and turn the Simulator upside down.  As you raise the frame, the board stack should pull out of the frame - keep checking to make sure none of the connector wires get jamed or prevent the extraction.
+11. If you only unplugged the +X solar cell, once the bottom board stack (yellow Solar Power Board is outside the frame, turn the board stack 45 degrees and rotate back upright.  Rest the board stack on top of the frame.  It should stay or almost stay with a light hand.
+12. If you removed the +X, -X, +Y, and -Y solar cells, the board stack will come completely out from under the frame.
+13. You can now do your inspection or maintenance on the board.
 
 ## Here are the steps to reassemble a CubeSat Simulator
 
