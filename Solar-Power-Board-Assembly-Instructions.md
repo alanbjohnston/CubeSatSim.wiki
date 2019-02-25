@@ -22,16 +22,18 @@
 
 3. Solder resistors R1 and R2 vertically.
 
-![PCB with R1 and R2 installed](https://countingfromzero.net/amsat/steps/3a.JPG)
+![PCB with R1 and R2 installed](https://countingfromzero.net/amsat/steps/4a.JPG)
 
-Mount Boost Converter Module U1 onto the pins and solder in place.
-
-![PCB with Boost Converter installed](https://countingfromzero.net/amsat/steps/4a.JPG)
 
 5. Solder diodes D1, D2, D3, D4, and D5 vertically.  Cathode (marked by a band on diode package) goes into the square hole (on left), while the Anode goes into the round hole (on right). Note: some solar panels have a built in diode, in which case the diode can be replaced with a jumper wire.
 
 ![PCB with Diodes installed](https://countingfromzero.net/amsat/steps/5a.JPG)
 ![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/7.jpg)
+
+Mount Boost Converter Module U1 onto the pins and solder in place.
+
+![PCB with Boost Converter installed](https://countingfromzero.net/amsat/steps/8a.JPG)
+
 
 6. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
 
