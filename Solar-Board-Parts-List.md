@@ -1,0 +1,28 @@
+Here is a parts list for the solar board:
+
+* Solar Power Board PCB, vB2
+* Adafruit INA219 DC current/voltage sensor board
+* Solar Cells, 4V,160mA  70mm x 70mm
+* SMA M-F Cable, 6"
+* SMA 90 Degree M-F
+* SMA Antenna 433MHz
+* SC1464-ND 3.50mm Headphone Phone Jack Stereo (3 Conductor, TRS) for RBF switch
+* 490-SP-3530A 3.5mm Male plug
+* Remove Before Flight keyring tag
+* 5x Schottky Diodes 1N5817
+* DC-DC Boost Converter Module XL6009
+* Momentary pushbutton switch SPST
+* CP-5-ND Barrel PowerJack for DC charger 2.1mm x 5.5mm
+* 2x 9V clip hard shell connector
+* JST cable pairs, 22AWG wire
+* 250W Halogen Work Lamp
+* 1x40 pin Male and Female breakaway headers 2.54mm
+* 1x40 pin Male extra long breakaway header 2.54mm 19mm length
+* 1x40 pin Single row 90 degree breakaway header 2.54mm
+* Battery powered turntable
+* Mounting square, foam
+* 3D printed frame
+
+If you need a detailed parts list with ordering links, email me ku2y at amsat dot org.
+
+Back to [Solar Power Board](Solar-Power-Board).
