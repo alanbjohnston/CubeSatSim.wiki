@@ -4,11 +4,15 @@
 
 1. Break 40 pin extra long male breakaway header into two 20 pin headers, and use for GPIO connector.  Solder into place, being careful that the two rows are parallel and at right angle to the board (A 2x20 pin stackable header could be inserted into them a short way to ensure this).  After it cools, test plugging Pi Zero W board with stackable header into the PCB. Note: not every pin needs to be soldered: required pins: 1,2,3,4,5,6,9,14,20,25,27,28,30,34,39.
 
-![PCB with GPIO header installed](https://countingfromzero.net/amsat/steps/0a.JPG)
+![PCB with GPIO header installed](https://countingfromzero.net/amsat/steps/Oa.JPG)
 
-2. Break 40 pin regular length male breakaway header into 1x 12 pin (A combined J1 and J2 connector), 2x 2 pin (J3, J4), and 1x 5 pin (J5). Solder J1/J2, and J3, J4, and J5 into board.
+9. Cut two 40 pin female headers into 1x 5 pin (J6), 6x 6 pin (J7, J8, J9, J10, J11, J12).  See https://www.instructables.com/id/How-to-cut-pin-headers/ for good tips on how to sacrifice one pin to ensure the cut header has full stregth. 
 
 ![PCB with J1 - J5 installed](https://countingfromzero.net/amsat/steps/1a.JPG)
+
+2. Solder J17 into board.
+
+![PCB with J1 - J5 installed](https://countingfromzero.net/amsat/steps/2a.JPG)
 
 4. Break off 4 single pins from the regular length male breakaway header and solder into the four terminals of the PCB U1 for the Boost Converter Module for IN+, IN-, OUT+, and OUT-.  
 
@@ -43,7 +47,7 @@ Mount Boost Converter Module U1 onto the pins and solder in place.
 
 ![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/9.jpg)
 
-9. Cut two 40 pin female headers into 1x 5 pin (J6), 6x 6 pin (J7, J8, J9, J10, J11, J12).  See https://www.instructables.com/id/How-to-cut-pin-headers/ for good tips on how to sacrifice one pin to ensure the cut header has full stregth. 
+
 
 ![PCB with Female Headers](https://countingfromzero.net/amsat/steps/10.jpg)
 
