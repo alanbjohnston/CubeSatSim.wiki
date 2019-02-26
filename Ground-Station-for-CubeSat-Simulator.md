@@ -18,7 +18,7 @@ One option that does not require installing SDR USB dongle drivers on any PC is 
 
 A good inexpensive OpenWrt Router is the GL-AR150, although any router with OpenWrt installed and a USB port should work.  Here are the install steps for it:
 
-First, setup your GL-AR150 router.
+First, setup your GL-AR150 router by following these instructions.[Setup](GL-AR150-Open-Source-OpenWrt-Router-Configuration)
 
 Next, install the RTL-SDR software by typing:
 
