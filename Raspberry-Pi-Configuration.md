@@ -14,7 +14,17 @@ If you are using a Raspberry Pi Zero W, then you will most likely need a mini HD
 
 Plug a monitor (through HDMI mini adapter) and a mouse (through the USB micro to USB adapter, using the connector closest to the HDMI connector) to the Raspberry Pi Zero W.  Insert the micro SD card (at least 16GB preloaded with NOOBS or Raspbian Stretch) into the Pi.  Then connect a power cord into the other micro USB connector and the Pi will turn on - the green LED will flicker.
 
-On the monitor, after some flashing colors you will see a message saying welcome to Raspberry Pi.  You will need to to make some initial configurations using the mouse and keyboard.  Click Next to begin.  First you will need to Set the Country: select United States, American English, and New York Time Zone then click Next.  Next is a Change of Password setting, click Next.  Then you can Select a WiFi Network - choose the WiFi name from the list.  Now you will need to unplug the mouse and plug in the keyboard to enter the WiFi password.  After you click Next, you will have an option to Update Software - this will take a while and when it is finished, you will need to click OK to reboot.
+On the monitor, after some flashing colors you will see a message saying welcome to Raspberry Pi.  You will need to to make some initial configurations using the mouse and keyboard.  Click Next to begin.  
+
+First you will need to Set the Country: select United States, American English, and New York Time Zone then click Next.
+
+Next is a Change of Password setting, click Next.  
+
+Then you can Select a WiFi Network - choose the WiFi name from the list.  
+
+Now you will need to unplug the mouse and plug in the keyboard to enter the WiFi password.  
+
+After you click Next, you will have an option to Update Software - this will take a while and when it is finished, you will need to click OK to reboot.
 
 After the reboot, check to see if you are connected to the WiFi and what your IP address is so you can SSH into it.  Note that you will need to know the IP address of the Pi in order to connect. 
 
