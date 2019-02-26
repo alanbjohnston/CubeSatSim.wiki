@@ -1,4 +1,8 @@
-Download SDR#
+Here are the steps to configure an SDR ground station with Windows, SDR#, and an RTL-SDR SDR dongle.
+
+First, download the RTL-SDR drivers by following the steps here: [https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/](https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/)
+
+Next, download the free SDR# application
 
 https://airspy.com/?ddownload=3130
 
