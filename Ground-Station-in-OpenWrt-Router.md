@@ -8,6 +8,8 @@ If you are looking for a ground station for the CubeSat Simulator Lite, then any
 
 Any 70cm ham radio that receives FM can be used to receive the AFSK telemetry from the CubeSat Simulator. In addition,  you will need a Terminal Node Controller or TNC, which interprets the AX.25 packets.  However, in order to decode and interpret the telemetry, a PC running SDR (Software Defined Radio) is preferred.  In this case, the TNC is just software, as is the radio demodulation.
 
+[PC Ground Station with SDR# Configuration](PC-Ground-Station-with-SDR-Configuration)
+
 # Ground Station in an OpenWrt Router
 
 One option that does not require installing SDR USB dongle drivers on any PC is to use an OpenWrt Router with a USB port for the Ground Station.  This is a great option when the Raspberry Pi used in the CubeSat Simulator is a Pi Zero W which only has WiFi connectivity.  The CubeSat Simulator can connect over WiFi with the OpenWrt Router.  The Router can then be plugged into any Ethernet port to provide connectivity.  Any PC can join the WiFi on the Router and hence be able to SSH into the CubeSat Simulator.  In addition, the RTL-SDR USB dongle can be plugged into the USB port on OpenWrt Router, and RTL-TCP server software installed.  This allows a PC on the WiFi to connect to the RTL-SDR dongle using RTL-TCP using SDR software such as SDR#, and hence demodulate and decode the CubeSat Simulator telemetry.
@@ -70,25 +72,7 @@ On the PC, run SDR# software, and under the Source menu, select "RTP-SDR (TCP)".
 
 Power off and on the Router and after it reboots, connect to the WiFi with the PC and verify that you can connect to the rtl_tcp server using SDR#.  An error message might indicate a WiFi connectivity issue.  If you connect but don't receive any signals (silence and nothing on the waterfall), this might mean that the RTL-SDR has been unplugged or disconnected.   Note that if the RTL-SDR dongle gets unplugged, you might need to power off and on the Router so that it finds it again (Note: using the Reset button on the Router doesn't usually work).  Alternatively, you could log into the Router by opening a web page at http://192.168.8.1 and logging in with the password.  The reboot button at the top should cause the Router to reconnect to the RTL-SDR dongle again.
 
-# PC as a Ground Station
 
-A PC running SDR software with a RTL-SDR USB dongle makes an ideal ground station. For example, on Windows, SDR# (SDR-Sharp) can be used. It can be downloaded for free at:
-
-https://airspy.com/?ddownload=3130
-
-The drivers need to be installed manually for the RTL-SDR USB dongle before you plug it in. The instructions are:
-
-https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/
-
-After you have installed the drivers and plugged in the RTL-SDR, run SDR# and select the Source as RTL-SDR (USB) and click the Play icon (triangle) at the top.
-
-# Ground Station PC Demodulation
-
-On the Radio section, select CW and 435 MHz to hear the Morse, or select NFM and 440 MHz to hear the AFSK 1200 X.25 telemetry.  See the screenshots below:
-
-![SDR# Decoding CW Telemetry](http://countingfromzero.net/amsat/sdrsharp.JPG)
-
-![SDR# Decoding AFSK Telemetry](http://countingfromzero.net/amsat/SDR_AFSK.JPG)
 
 
 
