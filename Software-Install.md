@@ -45,10 +45,13 @@ Next shutdown the Pi by typing:
 
 and disconnect your micro USB power source.  
 
+### SSH into Raspberry Pi
+
+From now on you don't need to connect the HDMI monitor, mouse and keyboard - you can SSH into the Pi directly.  Linux PCs will have a built in SSH client.  On Windows, you can install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).  After installation, run PuTTY and for the hostname put in the IP address that you determined earlier.  Leave the port set to the default 22.  Click connect and you will be prompted for the username (pi) and password (whatever you set it to earlier).  You can now copy and paste the software installation commands into the window.
 
 ### MoPower UPS board installation
 
-From now on, you will use the MoPower UPS board which supplies 5V power through pin 2 of the GPIO board.  **DO NOT plug in the USB power source as well!**
+From now on, you will use the MoPower UPS board which supplies 5V power through pin 2 of the GPIO board.  **DO NOT plug in a USB power source as well!**
 
 Since you will need to stack the Digital Transceiver for the Raspberry Pi on top of the MoPower UPS board, the MoPower UPS board needs to have a stackable header installed. If your MoPower UPS board has a 2x5 pin GPIO header installed, you will need to unsolder and remove it.  If you ordered a MoPower UPS board without a GPIO connector, then you can skip this step.
 
