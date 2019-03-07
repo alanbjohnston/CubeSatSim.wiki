@@ -26,11 +26,11 @@ Here is a [Parts List to build the Three Board stack for the CubeSat Simulator](
 
 [Software Install](Software-Install) Instructions to build and install the software for the CubeSat Simulator Three Board Stack.
 
-Instructions to Build the Solar Power Board.
+Instructions to [Build the Solar Power Board](Solar-Power-Board).
 
-Instructions for Testing and Using the Solar Power Board.
+Instructions for [Testing and Using the Solar Power Board](Solar-Power-Board-Testing-Instructions).
 
-Ground Station setup instructions.
+[Ground Station Setup Instructions](Ground-Station).
 
 
 
