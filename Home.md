@@ -1,4 +1,4 @@
-# Welcome to the CubeSatSim wiki!
+# Welcome to the CubeSatSim Wiki!
 
 Here you will find documentation about this project and detailed install instructions.
 
@@ -13,6 +13,14 @@ Here are the four boards that make up the complete board stack
 Here is the built board stack
 
 ![CubeSat Simulator Board Stack](https://countingfromzero.net/amsat/board-stack.JPG)
+
+The build has two main parts. First, a Three Board Stack of the off-the-shelf boards (Raspberry Pi Zero W CPU, MoPower UPS V2, and Digital Transceiver) and software install.  This is pictured here:
+
+![Three Board Stack](https://countingfromzero.net/amsat/three_board_stack.JPG)
+
+Second, building the custom Solar Power Board, pictured here:
+
+
 
 [Parts List](Parts-List) to build the basic CubeSat Simulator board stack. 
 
