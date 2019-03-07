@@ -1,6 +1,10 @@
 ## Parts List
 
-This Parts List is for the CubeSat Simulator board stack.  There is a separate parts list for the Solar Power Board.
+This Parts List is for the CubeSat Simulator  Three Board Stack.  There is a separate parts list for the Solar Power Board.
+
+Here are all the parts:
+
+![Three Board Stack Parts](https://countingfromzero.net/amsat/flat_cubesatsim.jpg)
 
 Raspberry Pi Zero W CPU (can be purchased as a kit, but don't get one with the GPIO header installed. Any Pi 3 will also work although it will draw much more current from your solar panels) https://www.raspberrypi.org/products/raspberry-pi-zero-w/ You will also need a 2x20 stackable header - see below.)
 
@@ -29,5 +33,11 @@ RTL-SDR USB dongle for PC ( https://www.rtl-sdr.com/ or other SDR dongle such as
 Ethernet cable
 
 SMA Antenna 433MHz, Quantity: 2
+
+The assembled Three Board Stack:
+
+![Three Board Stack Assembled](https://countingfromzero.net/amsat/three_board_stack.JPG) 
+
+Assembly and software install instructions.
 
 Back to the [CubeSat Simulator Home Page](home)
