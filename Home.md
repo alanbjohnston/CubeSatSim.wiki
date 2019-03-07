@@ -20,11 +20,19 @@ The build has two main parts. First, a Three Board Stack of the off-the-shelf bo
 
 Second, building the custom Solar Power Board, pictured here:
 
+![Solar Power Board vB2 Built](https://countingfromzero.net/amsat/solar_board_vB2.jpg)
+
+Here is a [Parts List to build the Three Board stack for the CubeSat Simulator](Parts-List). 
+
+[Software Install](Software-Install) Instructions to build and install the software for the CubeSat Simulator Three Board Stack.
+
+Instructions to Build the Solar Power Board.
+
+Instructions for Testing and Using the Solar Power Board.
+
+Ground Station setup instructions.
 
 
-[Parts List](Parts-List) to build the basic CubeSat Simulator board stack. 
-
-[Software Install](Software-Install) Instructions installs the software for the CubeSat Simulator board stack.
 
 
 
