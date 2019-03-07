@@ -15,3 +15,7 @@ Any laptop or PC with an SDR USB dongle can act as a ground station for the your
 Here are the [Instructions for Configuring the SDR Software](SDR-Ground-Station-Configuration). 
 
 # Ground Station in an OpenWrt Router
+
+Here are the instructions for [Configuring a GL-AR150 Open-Source OpenWrt Router as a Ground Station](GL-AR150-Open-Source-OpenWrt-Router-Configuration)
+
+Back to the [CubeSat Simulator Wiki Home](Home)
