@@ -12,5 +12,6 @@ Any 70cm ham radio that receives FM can be used to receive the AFSK telemetry fr
 
 Any laptop or PC with an SDR USB dongle can act as a ground station for the your CubeSat Simulator.  For example, on Windows, the SDR# free software and the RTL-SDR USB dongle ($22 on Amazon) is a good choice.
 
+Here are the [Instructions for Configuring the SDR Software](SDR-Ground-Station-Configuration). 
 
 # Ground Station in an OpenWrt Router
