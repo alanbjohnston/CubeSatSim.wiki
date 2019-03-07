@@ -4,7 +4,7 @@ This Parts List is for the CubeSat Simulator  Three Board Stack.  There is a sep
 
 Here are all the parts:
 
-![Three Board Stack Parts](https://countingfromzero.net/amsat/flat_cubesatsim.jpg)
+![Three Board Stack Parts](https://countingfromzero.net/amsat/three_board_stack_parts.jpg)
 
 Raspberry Pi Zero W CPU (can be purchased as a kit, but don't get one with the GPIO header installed. Any Pi 3 will also work although it will draw much more current from your solar panels) https://www.raspberrypi.org/products/raspberry-pi-zero-w/ You will also need a 2x20 stackable header - see below.)
 
@@ -38,6 +38,6 @@ The assembled Three Board Stack:
 
 ![Three Board Stack Assembled](https://countingfromzero.net/amsat/three_board_stack.JPG) 
 
-Assembly and software install instructions.
+[Assembly and software install instructions](Software-Install).
 
 Back to the [CubeSat Simulator Home Page](home)
