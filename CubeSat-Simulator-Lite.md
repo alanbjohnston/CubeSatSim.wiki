@@ -68,3 +68,4 @@ Find out the private IP address of your Raspberry Pi by typing `ifconfig` when t
 
 7. The green LED will blink for a few seconds then go dark.  The FM transmissions will stop. It is now safe to turn off the powerpack or unplug the power cord to power off the Pi. The red LED on the Pi will go out.  PuTTY will pop up an error `Putty Fatal Error` which is normal. You can now close Putty, unplug the Ethernet cable and turn WiFi back on the laptop.  
 
+Back to the [CubeSat Simulator Wiki Home](Home)
