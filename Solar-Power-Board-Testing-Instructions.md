@@ -54,15 +54,15 @@ You should see the other INA219 Board you have plugged in (40 and 41 for J11 and
 
 `python ~/CubeSatSim/python/telem.py`
 
-You should see results for all the boards. Plug in an illuminated solar panel into J1 for X+ (pin 1 to + and pin 2 to -) and rerun the Sensor only software - you should see the X+ voltage (open circuit voltage of the solar panel), and current (approximately zero) and power (approximately zero). Repeat for Y+, Z+, X-, and Y- (if you have them) (pins 3 and 4, pins 5 and 6, pins 7 and 8, and pins 9 and 10). For example, with just one solar panel plugged in, you might see:
+You should see results for all the boards. Plug in an illuminated solar panel into J1 for +X (pin 1 to + and pin 2 to -) and rerun the Sensor only software - you should see the +X voltage (open circuit voltage of the solar panel), and current (approximately zero) and power (approximately zero). Repeat for +Y, +Z, -X, and -Y (if you have them) (pins 3 and 4, pins 5 and 6, pins 7 and 8, and pins 9 and 10). For example, with just one solar panel plugged in, you might see:
 
-`X+ (0x40) v= 3.772 V i= -0.0914634146341 mA p= 0.0 mW`
+`+X (0x40) v= 3.772 V i= -0.0914634146341 mA p= 0.0 mW`
 
-`Y+ (0x41) v= 1.32 V i= -0.0914634146341 mA p= 0.0 mW`
+`+Y (0x41) v= 1.32 V i= -0.0914634146341 mA p= 0.0 mW`
  
-`Z+ (0x44) v= 1.3 V i= 0.0 mA p= 0.0 mW`
+`+Z (0x44) v= 1.3 V i= 0.0 mA p= 0.0 mW`
  
-`X- (0x45) v= 0 V i= 0 mA p= 0 mW`
+`-X (0x45) v= 0 V i= 0 mA p= 0 mW`
  
 `5V Supply(0x4a) v= 5.088 V i= 200.0 mA p= 849.085365854 mW` 
 
@@ -110,11 +110,11 @@ The battery voltage will be slightly lower than previously since it was under ch
 
 11. Remove the RBF pin and illuminate at lease one solar panel.  Now look at the telemetry `python ~/CubeSatSim/python/telem.py`
 
-`X+ (0x40) v= 3.212 V i= 121.298780488 mA p= 389.634146341 mW `
+`+X (0x40) v= 3.212 V i= 121.298780488 mA p= 389.634146341 mW `
 
-`Y+ (0x41) v= 1.256 V i= -0.201219512195 mA p= 0.0 mW `
+`+Y (0x41) v= 1.256 V i= -0.201219512195 mA p= 0.0 mW `
 
-`Z+ (0x44) v= 1.248 V i= -0.0914634146341 mA p= 0.0 mW `
+`+Z (0x44) v= 1.248 V i= -0.0914634146341 mA p= 0.0 mW `
 
 `Battery (0x45) v= 9.048 V i= 95.8902439024 mA p= 758.414634146 mW `
 
