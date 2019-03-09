@@ -4,7 +4,7 @@ These are the instructions for testing and configuring the Solar Power Board.
 
 1. Plug Pi Zero W board into the Solar Power Board board. The stack should now look like this.
 
-![Board Stack Built](https://countingfromzero.net/amsat/board-stack.JPG)
+![Board Stack Built](https://countingfromzero.net/amsat/board_stackvB2.JPG)
 
 Power up Pi and make sure Pi works fine.  Check J6 for 3.3V (pin 2 to pin 3) and 5V supply (pin 1 to pin 3). On J7-J12, check pins 6 to 5 for 3.3V. Shutdown the Pi.
 
