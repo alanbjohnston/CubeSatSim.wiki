@@ -8,7 +8,7 @@ If you don't have the time or money to build a CubeSat Simulator that transmits 
 
 Here are the four boards that make up the complete board stack
 
-![4 Boards of CubeSat Simulator](https://countingfromzero.net/amsat/flat_cubesatsim.jpg)
+![4 Boards of CubeSat Simulator](https://countingfromzero.net/amsat/flat_cubesatsim2.jpg)
 
 Here is the built board stack
 
