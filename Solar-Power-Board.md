@@ -30,7 +30,7 @@ Here is the built board. It is complete except for two diodes and three pairs of
 
 * ### [Assembly Instructions for Solar Power Board](Solar-Power-Board-Assembly-Instructions) Solar-Power-Board-Assembly-Instructions
 
-* ### Testing Instructions for Solar Power Board.
+* ### [Testing Instructions for Solar Power Board](Solar-Power-Board-Testing-Instructions).
 
 Back to the [CubeSat Simulator Wiki Home](Home).
 
