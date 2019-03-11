@@ -18,12 +18,13 @@ Here are the steps for the a particular printer (Lulzbot TAZ 6) - the steps for 
 
 5. Next to Print Setup, click the Custom button .  Scroll down and click on Material.  Scroll down to Diameter and set it to 1.75mm.  Scroll down and click on Support.  Make sure support is not enabled.
 
-6. Click Save to File and save your gcode file.  
+6. Click Save to File and save your gcode file.  Note down the print time - it is a good idea to put this in the filename as filename_xh_ym.gcode where it will take x hours and y minutes to print.
 
-7. On the printer, load the PLA material (grey or translucent, depending on the part).  Put your gcode file on the SD card (you might need a USB SD Card reader.
+7. On the printer, load the PLA material (grey or translucent, depending on the part).  If you need to change spools, set the Nozzle temperature to 240 degrees, loosen two clamp nuts, and move the wheel backwards to back out the existing material.  Rewind remaining onto the spool and poke the end through a hole so it does not unwind.  Feed in new spool, and push through nozzle until the right color comes out.  Retighten two clamp nuts.  
 
-8. Print!
+8. Put your gcode file on the SD card (you might need a USB SD Card reader) and insert in the printer.  Select Print from SD and select your file.
 
+9. Watch it start printing at least two layers to confirm that it is sticking to the bed properly before leaving.  Come back in x hours and y minutes (noted from Cura or from the gcode filename) and remove the print and take off the spool.
 
 Carefully identify the parts.  The bottom has the + shaped opening, and the top is identified by a "T".  The side with the "T" must face the side panel with the hole for the RBF switch in it.  The sides snap into the post pieces after the bottom has been put in place.  Once the four sides have been snapped in place, test fit the top, but do not finally snap it in place.
 
