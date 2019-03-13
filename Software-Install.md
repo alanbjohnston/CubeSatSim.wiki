@@ -47,7 +47,7 @@ and disconnect your micro USB power source.
 
 ### SSH into Raspberry Pi
 
-From now on you don't need to connect the HDMI monitor, mouse and keyboard - you can SSH into the Pi directly.  Linux PCs will have a built in SSH client.  On Windows, you can install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).  After installation, run PuTTY and for the hostname put in the IP address that you determined earlier.  Leave the port set to the default 22.  Click connect and you will be prompted for the username (pi) and password (whatever you set it to earlier).  You can now copy and paste the software installation commands into the window.
+From now on you don't need to connect the HDMI monitor, mouse and keyboard - you can SSH into the Pi directly.  Linux PCs will have a built in SSH client.  On Windows, you can install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).  After installation, run PuTTY and for the hostname put in the IP address that you determined earlier.  Leave the port set to the default 22.  Click connect and you will be prompted for the username (pi) and password (whatever you set it to earlier).  You can now copy and paste the software installation commands into the window.  Note that in PuTTY you use a mouse right click to Paste.
 
 ### MoPower UPS board installation
 
