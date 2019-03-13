@@ -169,7 +169,7 @@ Add the following three lines under it:
 
 `dtparam=i2c_vc=on`
 
-Type Control-X then `y` then hit Enter to save the file and exit the editor.  Reboot by typing:
+Press Ctrl-X then type `y` then hit Enter to save the file and exit the editor. You should back at the pi@... prompt. Reboot by typing:
 
 `sudo reboot`
 
