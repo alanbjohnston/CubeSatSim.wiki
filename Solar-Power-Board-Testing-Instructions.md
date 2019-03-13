@@ -50,7 +50,13 @@ Power up Pi and make sure the Pi works fine.  Check J6 for 3.3V (pin 2 to pin 3)
 
 You should see the other INA219 Board you have plugged in (40 and 41 for J11 and J12).  If not, check A0 and A1 jumpers and soldering of the missing board.
 
-3. Run the Sensor only software on the Pi:
+3. Check to make sure the CubeSat Simulator software is up to date.  Type
+
+`cd ~/CubeSatSim`
+
+`git pull`
+
+Run the Sensor only software on the Pi:
 
 `python ~/CubeSatSim/python/telem.py`
 
