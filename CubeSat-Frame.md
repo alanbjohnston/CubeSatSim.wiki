@@ -14,7 +14,7 @@ Here are the steps for the a particular printer (Lulzbot TAZ 6) - the steps for 
 
 3. On the upper right side of screen, it should say Lulzbot TAZ 6.  Under catagory choose All.  Under Material choose PLA (Verbatim).  Under Profile, choose Standard - 0.25mm
 
-4. Download the STL files for frame.  We print the rails in grey and the remaining sides, top, and bottom in translucent.  Click on the Open File on the right hand side and select your downloaded file.
+4. Download the STL files for frame.  We print the rails in grey and the remaining sides, top, and bottom in translucent.  Click on the Open File on the right hand side and select your downloaded file.  You will most likely have to Rotate the part until it is flat (you can't print it standing vertically - it will fall over!).  A 90 degree rotation on the X axis should do the trick.  Place and arrange the parts.  Make sure they are all on the bed - they will be a solid color when resting on the bed, and a grey cross hatched color when they are not.
 
 5. Next to Print Setup, click the Custom button .  Scroll down and click on Material.  Scroll down to Diameter and set it to 1.75mm.  Scroll down and click on Support.  Make sure support is not enabled.
 
