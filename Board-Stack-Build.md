@@ -8,7 +8,7 @@ Here are the [parts you need to build it](Parts-List).
 
 You will need to install the stackable header on the Raspberry Pi Zero W.  Make sure you solder it in the right way.  Insert the stackable header from the bottom of the Raspberry Pi Zero W board (the side without the chips and other components). Flip the board over and solder the header pins. Be careful not to let the solder climb too high on the header or you may have difficulty plugging the MoPower UPS V2 board into it.   The pins should face up when the Pi Zero W board is face up (chips and components on top), as shown here:
 
-Install the 2.5mm standoff hardware so that the board sits flat.
+Install the 2.5mm standoff hardware so that the board sits flat and is ready for the next board to plug in.
 
 Insert you micro SD card so it is ready to boot when you start the software installation. 
 
@@ -28,11 +28,13 @@ If you plan to build the Solar Power Board, then you will need to solder JST RCY
 
 Plug in the modified MoPower V2 UPS board header socket into the Pi Zero W header pins. The stack will look like this:
 
-
+Install the 2.5mm standoff hardware so the next board is ready to plug in.
 
 ### Digital Transceiver for the Pi
 
 The transceiver board plugs into the MoPower board pins without modification. You should screw an antenna into the female SMA connector on the transceiver.  If you try to transmit without an antenna, you may not receive the signal.
+
+Install the four screws into the board to secure it.  Don't over tighten the screws - just tighten until snug.
 
 You are now ready to [Install the software](Software-Install).
 
