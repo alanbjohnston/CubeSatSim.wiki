@@ -133,6 +133,6 @@ The battery current and power have dropped (from 129 mA to 95 mA, and 1022 mW to
 
 14. Place the Sim on the turntable in front of the halogen lamp and switch on to lowest rotation rate.  Capture the telemetry and analyze using the spreadsheet.  You should be able to calculate the rotation rate of the Sim based on the period of the solar panel current waveforms.
 
-If you have configured an [SDR ground station](DR-Ground-Station-Configuration), you can follow the steps to [decode the telemetry](Decoding-Telemetry).
+If you have configured an [SDR ground station](SDR-Ground-Station-Configuration), you can follow the steps to [decode the telemetry](Decoding-Telemetry).
 
 Back to the [Solar Power Board Instructions](Solar-Power-Board).
