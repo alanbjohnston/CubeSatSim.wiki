@@ -20,19 +20,25 @@ Also right click the normal speaker/headphone output and also right click and se
 
 ![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable3.PNG)  
 
-  Both VBCable and your normal speaker/headphone output should be green.
+Both VBCable and your normal speaker/headphone output should have a green check indicating that they are enabled.
+
+![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable4.PNG)
 
 Under Recording, right click Cable Output VBCable and select "Set as Default Device". 
 
-![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable5.PNG)  
+![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable6.PNG)  
 
  Right click again and select Properties.
 
 ![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable6.PNG)   
 
- Under Listen tab, check the box "Listen to this Device"   
+ Under Listen tab, check the box "Listen to this Device" and select Speakers from the drop down menu  
 
-![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable7.PNG)  
+![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable12.PNG)  
+
+Click on the Advanced tab, and make sure the Default Format is set to "2 channel, 16 bit, 48000 Hz (DVD Quality)"
+
+![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable17.PNG)
 
 Audio playing will cause green bars to show in the Playback tab in both VBCable and your Speaker/Headset devices.  The same audio should also show green bars in the Recording tab in the VBCable device.
 
