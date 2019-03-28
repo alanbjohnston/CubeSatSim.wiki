@@ -8,7 +8,7 @@ In order to connect (or "pipe") the audio from SDR# to the AFSK decoding softwar
 
 Extract all files and run installer VBCABLE_Setup_x64.exe as Adminstrator (Right click then choose "Run as administrator" - you may need to enter a password).
 
-Next, you need to configure VBCable by running the Windows Sound Control Panel.
+Next, you need to configure VBCable by running the Windows Sound Control Panel.  Note that your Speaker device will have a different name, and you may have additional devices if you have headphones plugged in or additional sound cards.
 
 ![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable1.PNG)  
 
@@ -16,11 +16,7 @@ Under Playback, right click Cable Input VBCable and select "Set as Default Devic
 
 ![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable2.PNG)  
 
-Also right click the normal speaker/headphone output and also right click and select "Set as Default Device".
-
-![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable3.PNG)  
-
-Both VBCable and your normal speaker/headphone output should have a green check indicating that they are enabled.
+Also right click the normal speaker/headphone output and also right click and select "Set as Default Device". Both VBCable and your normal speaker/headphone output should have a green check indicating that they are enabled.
 
 ![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable4.PNG)
 
