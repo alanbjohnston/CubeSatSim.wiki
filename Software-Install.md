@@ -2,6 +2,8 @@ This section covers the installation of the software for the CubeSat Simulator. 
 
 Or, you can go back to the [CubeSat Simulator](Home) Home Page.
 
+This page assumes that you have built the [three board stack board](Stack-Build). 
+
 ## Software Install Instructions
 
 ### Raspberry Pi Zero W installation
