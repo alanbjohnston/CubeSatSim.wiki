@@ -2,6 +2,8 @@ This section covers the building of the three board stack for the CubeSat Simula
 
 Or, you can go back to the [CubeSat Simulator](Home) Home Page.
 
+Here are the [parts you need to build it](Parts-List).
+
 ## Software Install Instructions
 
 ### Raspberry Pi Zero W installation
