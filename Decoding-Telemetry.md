@@ -24,11 +24,7 @@ Under Recording, right click Cable Output VBCable and select "Set as Default Dev
 
 ![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable6.PNG)  
 
- Right click again and select Properties.
-
-![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable6.PNG)   
-
- Under Listen tab, check the box "Listen to this Device" and select Speakers from the drop down menu  
+ Right click Cable Output again and select Properties (or double click). Under Listen tab, check the box "Listen to this Device" and select Speakers from the drop down menu  
 
 ![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable12.PNG)  
 
