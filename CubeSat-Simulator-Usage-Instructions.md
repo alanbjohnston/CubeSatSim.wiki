@@ -6,6 +6,8 @@ The Remove Before Flight switch is a pin (actually a 3.5mm audio plug) that has 
 
 To "launch" the simulator, unplug the DC power input.  Remove the RBF pin.  Do a countdown, then press and release the push button on the Simulator.  After about 45 seconds, the Simulator will start transmitting telemetry.
 
+To get the nice current pulses in your telemetry, place the Simulator on the rotating turntable.  This will simulate the rotation (spinning) of CubeSats in space.
+
 If you run out of battery, the Simulator will automatically shut down.  You will then need to plug in the RBF pin and the DC power in and charge for a little while before powering it up again.
 
 To shut it down, press and hold the button for about 3 seconds.  If you just press and release it, the Simulator will reboot.
