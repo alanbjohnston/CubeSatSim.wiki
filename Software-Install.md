@@ -2,7 +2,7 @@ This section covers the installation of the software for the CubeSat Simulator. 
 
 Or, you can go back to the [CubeSat Simulator](Home) Home Page.
 
-This page assumes that you have built the [three board stack board](Stack-Build). 
+This page assumes that you have built the [three board stack board](Board-Stack-Build). 
 
 ## Software Install Instructions
 
@@ -20,14 +20,15 @@ Your Pi will have a username of `pi` and a default password of `raspberry` unles
 
 If you are using a Raspberry Pi Zero W, then you will most likely need a mini HDMI to HDMI adapter, and a micro USB to USB adapter (USB OTG micro B to A cable) so you can connect a monitor and a keyboard/mouse (to plug both in, you will need a USB hub. There is only one micro USB port on the Pi Zero, and it is next to the mini HDMI connector.  The other connector is only for micro USB power input, which we won't use since we will supply the Pi Zero through the GPIO connector.  Alternatively, it is possible to switch them, unplugging and plugging as necessary).  Also, the Pi Zero W usually comes without the GPIO pins installed.  In order to stack all the boards, don't install these pins.  Instead, install a stackable header.
 
-Plug a monitor (through HDMI mini adapter) and a mouse (through the USB micro to USB adapter, using the connector closest to the HDMI connector) to the Raspberry Pi Zero W.  Insert the micro SD card (at least 16GB preloaded with NOOBS or Raspbian Stretch) into the Pi.  Then connect a power cord into the other micro USB connector and the Pi will turn on - the green LED will flicker.
+Plug a monitor (through HDMI mini adapter) and a mouse (through the USB micro to USB adapter, using the connector closest to the HDMI connector) to the Raspberry Pi Zero W.  Make sure a micro SD card (at least 16GB preloaded with NOOBS or Raspbian Stretch) is installed in the Pi. 
+
+Then connect either a 9V NiMH battery (never connect a non-rechargable 9V battery) or the DC power plug to the MoPower board, and the Pi will turn on and boot.  A yellow LED on the MoPower board will blink for a few seconds then go out.  A red LED will then come on and blink once per second.  The green activity light on the Pi Zero W will glow. 
 
 On the monitor, after some flashing colors you will see a message saying welcome to Raspberry Pi.  You will need to to make some initial configurations using the mouse and keyboard.  Click Next to begin.  First you will need to Set the Country: select United States, American English, and New York Time Zone then click Next.  Next is a Change of Password setting, click Next.  Then you can Select a WiFi Network - choose the WiFi name from the list.  Now you will need to unplug the mouse and plug in the keyboard to enter the WiFi password.  After you click Next, you will have an option to Update Software - this will take a while and when it is finished, you will need to click OK to reboot.
 
 After the reboot, check to see if you are connected to the WiFi and what your IP address is so you can SSH into it.  Note that you will need to know the IP address of the Pi in order to connect. 
 
 After the reboot, you will either have a login screen (black screen with Username prompt) or the graphical user interface.  If you have the graphical user interface, click on the black Terminal icon in the top left of the screen and a black window will open. Click on that window, then unplug the mouse and plug in the keyboard.
-
 
 After you are logged into your Pi using the keyboard and monitor, you can type:
 
@@ -41,33 +42,11 @@ Back at the command prompt, type
 
 And look for the IP address (it will probably be `192.168.x.y` where x and y are numbers 0-255 although it could be `10.x.y.z` or have other forms)
 
-Next shutdown the Pi by typing:
-
-`sudo shutdown now`
-
-and disconnect your micro USB power source.  
-
-### SSH into Raspberry Pi
-
 From now on you don't need to connect the HDMI monitor, mouse and keyboard - you can SSH into the Pi directly.  Linux PCs will have a built in SSH client.  On Windows, you can install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).  After installation, run PuTTY and for the hostname put in the IP address that you determined earlier.  Leave the port set to the default 22.  Click connect and you will be prompted for the username (pi) and password (whatever you set it to earlier).  You can now copy and paste the software installation commands into the window.  Note that in PuTTY you use a mouse right click to Paste.
 
 ### MoPower UPS board installation
 
-From now on, you will use the MoPower UPS board which supplies 5V power through pin 2 of the GPIO board.  **DO NOT plug in a USB power source as well!**
-
-Since you will need to stack the Digital Transceiver for the Raspberry Pi on top of the MoPower UPS board, the MoPower UPS board needs to have a stackable header installed. If your MoPower UPS board has a 2x5 pin GPIO header installed, you will need to unsolder and remove it.  If you ordered a MoPower UPS board without a GPIO connector, then you can skip this step.
-
-Carefully solder in a 2x20 stackable header (make sure you solder it in with the pins facing the same way!).  In order to get current telemetry on the CubeSat Sim, you will need to bend two of the GPIO connector pins (pins 3 and 5) on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact.  If you do not want to bend pins, you just won't get any current telemetry.  See this picture:
-
-![](https://countingfromzero.net/amsat/bent_pins.jpg)
-
-This picture also shows wires soldered to SW3 (Switch 3) on the MoPower Board.  This allows a momentary SPST push button switch to be mounted on the CubeSat frame for shutdown and reboot.  If the Solar Power Board is going to be used, the DC Input will not use the barrel connector on the MoPower board, but instead will plug into a barrel connector that connects to the Solar Power Board, connector J4.  90 degree female header pins should be installed on the Vin2 input on the MoPower Board to provide DC power input to the MoPower Board.  See this image:
-
-![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/MoPower_Vin2_Wiring.jpg)
-
-Plug in the modified MoPower V2 UPS board into the GPIO connector of the Pi Zero W. Carefully connect the NiMH battery (could be a 9V or six AA or AAA batteries in series). A yellow LED will blink for a few seconds then go out.  Plug in the DC power adapter to the MoPower Board.  The Pi will boot up.  SSH into the Pi and login.
-
-Follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
+To configure the MoPower UPS board, follow the software install instructions from http://www.allspectrum.com/mopower/ which are reproduced here:
 
 `cd `
 
@@ -107,7 +86,7 @@ You should see a series of lines like this:
 
 With the DC power adapter is plugged in, you will see VIN of about 15 V. If your INA219 current and voltage sensor built into the MoPower board is working, you will see the 5V= line indicating the Raspberry Pi 5V power rail voltage/current (in mA)/power (in mW).
 
-If you unplug the DC power adapter, you will now be running on the battery alone.  The log will show VIN drop to about the same voltage as VBATT, which will gradually get lower as the battery discharges.  Plug the DC power adapter back in to save the battery. 
+If you have the 9V battery plugged in, you can unplug the DC power adapter and will now be running on the battery alone.  The log will show VIN drop to about the same voltage as VBATT, which will gradually get lower as the battery discharges.  Plug the DC power adapter back in to save the battery. 
 
 To set the charging settings, type:
 
@@ -129,25 +108,11 @@ Note that this setting is reset after a reboot.
 
 Next, follow the instructions in https://brandenburgtech.files.wordpress.com/2018/05/getting-started-with-the-digital-transceiver-for-the-raspberry-pi.pdf  You don't have to clone the examples archive, but you can if you want to play around with the Digital Transceiver board and write your own code.
 
-Plug the Digital Transceiver board into the MoPower UPS V2 board. **Make sure you have bent GPIO pins 3 and 5 on the MoPower board so that they do not plug into the Digital Pi GPIO connector.**  If you don't, the INA219 current and voltage sensor will stop working, and there will be no 5V= field in the detail logs.
-
 The main steps for installing the Digital Transceiver board are listed here:
 
 `sudo raspi-config`
 
- • Change User Password – always a good idea, especially if SSH is enabled
-
- • Boot Options → Desktop / CLI – set to your preferences
-
- • Localisation Options → Change Locale – set to en_US.UTF-8 UTF-8 or you locality
-
- • Localisation Options → Change Timezone – set to desired timezone
-
- • Localisation Options → Change Keyboard Layout – set to Generic 104-key PC → Other → English (US) → English (US) then accept the default keyboard or your keyboard type
-
- • Localisation Options → Change Wi-fi Country – set to desired location 
-
- • Interfacing Options  → SSH – enable
+Make these changes:
 
  • Interfacing Options → SPI – enable
 
@@ -228,6 +193,8 @@ It should say `Already up-to-date`.  Compile the code by:
 
 `make rebuild`
 
+In order to verify that the board stack is transmitting, you will need a ground station.  You can choose one of the [gorund station options](Ground-Station).
+
 To hear CW telemetry (Morse code), tune your radio or SDR to 435.297 MHz and enter:
 
 `./radiocw`
@@ -244,7 +211,7 @@ To hear AFSK telemetry (X.25 data), your radio or SDR to 440.389 MHz FM, and you
 
 `./radioafsk`
 
-See below for SDR# decode screenshots.
+Once you are receiving the AFSK telemetry on your SDR, you can then start decoding the telemetry by following these [telemetry decoding setup instructions](Decoding-Telemetry). 
 
 ### Autoboot Configuration
 
