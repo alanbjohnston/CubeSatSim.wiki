@@ -4,9 +4,7 @@ Or, you can go back to the [CubeSat Simulator](Home) Home Page.
 
 Here are the [parts you need to build it](Parts-List).
 
-## Software Install Instructions
-
-### Raspberry Pi Zero W installation
+### Raspberry Pi Zero W
 
 [Raspberry Pi Configuration](Raspberry-Pi-Configuration)
 
