@@ -6,7 +6,7 @@ In order to connect (or "pipe") the audio from SDR# to the AFSK decoding softwar
 
 [https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack43.zip](https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack43.zip)
 
-Extract all files and run installer VBCABLE_Setup_x64.exe as Adminstrator (Right click then choose "Run as administrator" - you may need to enter a password).
+Extract all files and run installer VBCABLE_Setup_x64.exe as Administrator (Right click then choose "Run as administrator" - you may need to enter a password).
 
 Next, you need to configure VBCable by running the Windows Sound Control Panel.  Note that your Speaker device will have a different name, and you may have additional devices if you have headphones plugged in or additional sound cards.
 
