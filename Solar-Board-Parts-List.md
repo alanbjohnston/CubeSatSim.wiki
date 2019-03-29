@@ -21,7 +21,7 @@ Here is a parts list for the solar board:
 * 1x40 pin Single row 90 degree breakaway header 2.54mm
 * Battery powered turntable
 * Mounting square, foam
-* 3D printed frame
+* [3D printed frame] (CubeSat-Frame)
 
 If you need a detailed parts list with ordering links, email me ku2y at amsat dot org.
 
