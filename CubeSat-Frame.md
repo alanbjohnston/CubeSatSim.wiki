@@ -28,7 +28,9 @@ Here are the steps for the a particular printer (Lulzbot TAZ 6) - the steps for 
 
 Carefully identify the parts.  The bottom has the + shaped opening, and the top is identified by a "T".  The side with the "T" must face the side panel with the hole for the RBF switch in it.  The sides snap into the post pieces after the bottom has been put in place.  Once the four sides have been snapped in place, test fit the top, but do not finally snap it in place.
 
-Solder the male JST connectors onto each of the solar cells, red to +, black to - side.  You might want to test the solar cells before soldering and mounting them.  Cut four small 3mm square pieces of the mounting square for each cell and stick on the back of the four corners.  Remove the paper and stick them onto the panel.  The panels can be centered, except for the +X panel (with the hole for the RBF) which will need to be raised slightly or the holes will be covered.  Also make sure the holes and slots on the top are not covered.  The JST connector wires should feed inside the frame.
+Solder the female JST RCY connectors onto each of the solar cells, red to +, black to - side.  Hot glue the wire insulation to the solar panel - this will provide strain relief so the wires don't pull out.
+
+You might want to test the solar cells before soldering and mounting them.  Cut four small 3mm square pieces of the mounting square for each cell and stick on the back of the four corners.  Remove the paper and stick them onto the panel.  The panels can be centered, except for the +X panel (with the hole for the RBF) which will need to be raised slightly or the holes will be covered.  Also make sure the holes and slots on the top are not covered.  The JST RCY connector wires should feed inside the frame.
 
 Attach the SMA male to female coax and the right angle SMA adapter to the Digital Transceiver Board. 
 
