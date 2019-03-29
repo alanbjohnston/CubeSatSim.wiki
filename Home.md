@@ -6,7 +6,7 @@ Here you will find documentation about this project and detailed install instruc
 
 If you don't have the time or money to build a CubeSat Simulator that transmits real telemetry, you can build a [CubeSat Simulator Lite](CubeSat-Simulator-Lite)!
 
-Here are the four boards that make up the complete board stack
+Here are the four boards that make up the complete board stack.  Left to right: custom solar panel board, Raspberry Pi Zero W, MoPower UPS V2, and Digital Transceiver board.
 
 ![4 Boards of CubeSat Simulator](https://countingfromzero.net/amsat/flat_cubesatsim2.jpg)
 
