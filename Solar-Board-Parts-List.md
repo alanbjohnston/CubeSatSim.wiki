@@ -6,7 +6,7 @@ Here is a parts list for the solar board:
 * SMA M-F Cable, 6"
 * SMA 90 Degree M-F
 * SMA Antenna 433MHz
-* SC1464-ND 3.50mm Headphone Phone Jack Stereo (3 Conductor, TRS) for RBF switch
+* SC1464-ND 3.50mm Headphone Phone Jack Stereo (3 Conductor, TRS, with two switches) for RBF switch
 * 490-SP-3530A 3.5mm Male plug
 * Remove Before Flight keyring tag
 * 5x Schottky Diodes 1N5817
