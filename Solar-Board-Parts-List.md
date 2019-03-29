@@ -14,7 +14,7 @@ Here is a parts list for the solar board:
 * Momentary pushbutton switch SPST
 * CP-5-ND Barrel PowerJack for DC charger 2.1mm x 5.5mm
 * 2x 9V clip hard shell connector
-* JST cable pairs, 22AWG wire
+* JST RCY cable pairs, 22AWG wire
 * 250W Halogen Work Lamp
 * 1x40 pin Male and Female breakaway headers 2.54mm
 * 1x40 pin Male extra long breakaway header 2.54mm 19mm length
