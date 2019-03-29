@@ -2,7 +2,7 @@ This section assumes you have a built the four board stack and the frame and are
 
 If you have a CubeSat Simulator and need to remove the board stack, skip down to the next section.
 
-## Here are the steps to reassemble a CubeSat Simulator
+## Here are the steps to assemble a CubeSat Simulator
 
 1. Make sure RBF pin, battery, and DC power are unplugged. 
 2. Secure any unconnected solar panel connectors to the outside of the top with tape to prevent them falling under the board stack.  Make sure the battery cable and coax to antenna are out of the way.
