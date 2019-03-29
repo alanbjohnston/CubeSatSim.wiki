@@ -34,7 +34,7 @@ The assembled Three Board Stack:
 
 ![Three Board Stack Assembled](https://countingfromzero.net/amsat/three_board_stack.JPG) 
 
-Here's how to build the (Three Board Stack)[Board-Stack-Build].
+Here's how to build the [Three Board Stack](Board-Stack-Build).
 
 Here's how to [Install and Configure the Software](Software-Install).
 
