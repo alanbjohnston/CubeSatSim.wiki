@@ -40,5 +40,5 @@ Make sure the nut is not present on the RBF switch.
 
 The board stack should have standoffs installed.
 
-Follow the [Assembly Instructions](CubeSat-Disassembly-and-Reassembly-Instructions)
+Follow the [Assembly Instructions](CubeSat-Assembly-and-Disassembly-Instructions)
 
