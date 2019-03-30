@@ -41,7 +41,7 @@ This image shows a full set installed on the vB2 board:
 
 6. Solder diodes D1, D2, D3, D4, and D5 vertically (Note that D6 is for the -Z panel and is not needed).  Cathode (marked by a band on diode package) goes into the square hole (on left), while the Anode goes into the round hole (on right). Note: some solar panels have a built in diode, in which case the diode can be replaced with a jumper wire.  This picture only shows D5 and D6 installed.
 
-![PCB with Diodes installed](https://countingfromzero.net/amsat/steps/5aa.JPG)
+![PCB with Diodes installed](https://countingfromzero.net/amsat/steps/5aa.jpg)
 ![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/7.jpg)
 
 5. Solder resistors R1 and R2 vertically.
