@@ -34,9 +34,11 @@ You might want to test the solar cells before soldering and mounting them.  Cut 
 
 Attach the SMA male to female coax and the right angle SMA adapter to the Digital Transceiver Board. 
 
-Solder the push button switch to the MoPower UPS V2 board.
+Solder the momentary push button switch to a female JST RCY connector, ready to plug into the MoPower board.  The complete frame should look like:
 
-Make sure the nut is not present on the RBF switch.
+![3D printed parts](https://countingfromzero.net/amsat/finished_frame.JPG)
+
+Make sure the nut is not present on the RBF switch - it is not used.
 
 Follow the [Assembly Instructions](CubeSat-Assembly-and-Disassembly-Instructions)
 
