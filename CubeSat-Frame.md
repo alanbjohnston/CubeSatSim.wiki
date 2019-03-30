@@ -38,7 +38,5 @@ Solder the push button switch to the MoPower UPS V2 board.
 
 Make sure the nut is not present on the RBF switch.
 
-The board stack should have standoffs installed.
-
 Follow the [Assembly Instructions](CubeSat-Assembly-and-Disassembly-Instructions)
 
