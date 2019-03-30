@@ -72,7 +72,7 @@ The Cathode (marked by a band on diode package) goes into the square hole (on le
 
 11. Solder JST RCY wires with male connector into the board.  Label the connectors with a fine point sharpie.
 
-![PCB with J7-J12](https://countingfromzero.net/amsat/steps/7a.JPG)
+![PCB with J7-J12](https://countingfromzero.net/amsat/steps/7aa.jpg)
 
 12. Test fit the INA219 boards vertically into connectors J7 through J12, but do not leave them plugged in.
 
