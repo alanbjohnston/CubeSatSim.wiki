@@ -26,7 +26,9 @@ Third, there is a 3D printed frame, including solar panels:
 
 ![Solar Power Board vB2 Built](https://countingfromzero.net/amsat/frame_complete.JPG)
 
-Here is a [Parts List to build the Three Board stack for the CubeSat Simulator](Parts-List). 
+[Parts List to build the Three Board stack for the CubeSat Simulator](Parts-List). 
+
+Instructions to build the [Three Board Stack](Board-Stack-Build).
 
 [Software Install](Software-Install) Instructions to build and install the software for the CubeSat Simulator Three Board Stack.
 
