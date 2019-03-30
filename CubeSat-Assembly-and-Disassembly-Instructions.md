@@ -12,7 +12,7 @@ If you have a CubeSat Simulator and need to remove the board stack, skip down to
 6. Slide board so RBF switch goes into the hole in the frame.
 7. Rest the Simulator on its side with the RBF pin facing down (-X side facing up) and move the board around until the 4 holes on bottom panel line up.  Screw on the 5mm standoff hardware as shown here:
 
-![Standoff bottom view](https://countingfromzero.net/amsat/standoff_bottom.JPG)
+![Standoff bottom view](https://countingfromzero.net/amsat/standoff_bottom.jpg)
 
 Tighten until snug - don’t overtighten.  Only use a tool if it jams half way through.
 8. Double check that all connectors are connected and are not under stress.
