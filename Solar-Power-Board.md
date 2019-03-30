@@ -20,7 +20,7 @@ KiCad files [https://github.com/alanbjohnston/CubeSatSim/tree/master/kicad](http
 
 Here is the PCB Design, Beta vB2
 
-![PCB Layout](https://countingfromzero.net/amsat/PCBvB2.jpg)
+![PCB Layout](https://countingfromzero.net/amsat/PCBvB3.jpg)
 
 Here is the built board. It is complete except for two diodes and three pairs of wires.
 
