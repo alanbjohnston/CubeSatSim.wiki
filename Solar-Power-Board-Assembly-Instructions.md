@@ -50,6 +50,10 @@ The Cathode (marked by a band on diode package) goes into the square hole (on le
 
 ![PCB with R1 and R2 installed](https://countingfromzero.net/amsat/steps/4aa.jpg)
 
+11. Solder the barrel connector J1 into the board.
+
+![PCB with J7-J12](https://countingfromzero.net/amsat/steps/barrel.jpg)
+
 8. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
 
 ![PCB with 90 Degree Headers](https://countingfromzero.net/amsat/steps/8.jpg)
@@ -65,10 +69,6 @@ The Cathode (marked by a band on diode package) goes into the square hole (on le
 10. Solder the 6 pin 90 degree headers into the boards so the pins face downward.
 
 ![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/9.jpg)
-
-11. Solder the barrel connector J1 into the board.
-
-![PCB with J7-J12](https://countingfromzero.net/amsat/steps/barrel.JPG)
 
 11. Solder JST RCY wires with male connector into the board.  Label the connectors with a fine point sharpie.
 
