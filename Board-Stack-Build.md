@@ -2,7 +2,9 @@ This section covers the building of the three board stack for the CubeSat Simula
 
 Or, you can go back to the [CubeSat Simulator](Home) Home Page.
 
-Here are the [parts you need to build it](Parts-List).
+Here are the [parts you need to build it](Parts-List).  The 2.5mm standoff hardware needed for one side is shown below for reference:
+
+![Pi Zero W with Standoffs](https://countingfromzero.net/amsat/standoff.jpg)
 
 ### Raspberry Pi Zero W
 
@@ -43,7 +45,7 @@ The transceiver board plugs into the MoPower board pins without modification. Yo
 
 Install the four screws into the board to secure it.  Don't over tighten the screws - just tighten until snug.
 
-![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/pi_added.JPG)
+![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/pi_added.jpg)
 
 You are now ready to [Install the software](Software-Install).
 
