@@ -22,7 +22,7 @@ Here is the PCB Design, Beta vB2
 
 ![PCB Layout](https://countingfromzero.net/amsat/PCBvB3.jpg)
 
-Here is the built board. It is complete except for two diodes and three pairs of wires.
+Here is the built board without the current and voltage sensor boards plugged in.
 
 ![Solar Board Built](https://countingfromzero.net/amsat/solar_built_vB3.jpg)
 
