@@ -37,5 +37,3 @@ Look for CubeSatSim WiFi and join. You will need to re-enter the Password to wha
 Configure your CubeSat Simulator with the SSID and the password and now you will be able to SSH into the CubeSat Simulator Raspberry Pi Zero W.
 
 You can also configure the [GL-AR150 as a Ground Station](GL-AR150-WiFi-Router-as-a-Ground-Station).
-
-Back to 
