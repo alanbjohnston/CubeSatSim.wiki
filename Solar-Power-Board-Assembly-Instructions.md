@@ -32,7 +32,7 @@ This image shows a full set installed on the vB2 board:
 
 4. Mount Boost Converter Module U1 onto the pins and solder the pins on the top of the board in place.
 
-![PCB with Boost Converter installed](https://countingfromzero.net/amsat/steps/6a.JPG)
+![PCB with Boost Converter installed](https://countingfromzero.net/amsat/steps/6a.jpg)
 
 5. Solder J17 into board. 
 
