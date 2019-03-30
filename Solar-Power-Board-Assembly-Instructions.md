@@ -78,7 +78,7 @@ The Cathode (marked by a band on diode package) goes into the square hole (on le
 
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/12.JPG)
 
-13. Make the battery cable using a female JST RCY cable and 2x 9V battery connectors.
+13. Make the battery cable using a female JST RCY cable and 2x 9V battery connectors.  Solder the black lead from one 9V connector to the red lead of the other 9V connector.  Then solder the remaining red and black leads to the red and black leads of the female JST RCY connector.  Heat shrink or tape the connections:
 
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/battery_cable.JPG)
 
