@@ -24,7 +24,7 @@ Here is the PCB Design, Beta vB2
 
 Here is the built board. It is complete except for two diodes and three pairs of wires.
 
-![Solar Board Built](https://countingfromzero.net/amsat/solar-board-built.jpg)
+![Solar Board Built](https://countingfromzero.net/amsat/solar_built_vB3.jpg)
 
 ## Building Instructions
 
