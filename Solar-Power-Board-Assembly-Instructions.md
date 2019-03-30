@@ -28,7 +28,7 @@ This image shows a full set installed on the vB2 board:
 
 3. Break off 4 single pins from the regular length male breakaway header and solder into the four terminals of the PCB U1 for the Boost Converter Module for IN+, IN-, OUT+, and OUT-. 
 
-![PCB with J1 - J5 installed](https://countingfromzero.net/amsat/steps/2a.JPG)
+![PCB with J1 - J5 installed](https://countingfromzero.net/amsat/steps/2a.jpg)
 
 4. Mount Boost Converter Module U1 onto the pins and solder the pins on the top of the board in place.
 
