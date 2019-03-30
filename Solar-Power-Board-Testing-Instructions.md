@@ -81,15 +81,9 @@ You should see results for all the boards. Plug in an illuminated solar panel in
 
 5. With the Pi not plugged in, you can adjust the trimpot using a jewelers screwdriver or trimpot adjuster on the boost converter U1 so that the voltage on J4 pins 1 to 2 reads around 15V when at least one solar panel is in full illumination. Turning clockwise will reduce the output voltage. It may take approximately 3 turns. Put the RBF pin back in, and the voltage on J4 pins 1 to 2 should drop to zero.
 
-6. With the RBF pin plugged in, plug in the DC in barrel power cable into J3.  With a DC power pack plugged in, you should read around 15V on J4 pin 1 to 2.  
+6. With the RBF pin plugged in, plug in the DC in barrel power cable into J3.  With a DC power pack plugged in, you should read around 15V on Vout on J4 pin 1 to 2.  
 
-7. On the MoPower UPS V2 board, solder a male connector cable into the Vin2 + (red) and - (black) holes.   
-
-![MoPower Cable](https://countingfromzero.net/amsat/steps/20.jpg)
-![MoPower Cable](https://countingfromzero.net/amsat/steps/21.jpg)
-![MoPower Cablep](https://countingfromzero.net/amsat/steps/22.jpg)
-
- If a DC power pack is plugged into the MoPower board, unplug it.  Put the stack back together (Solar power board, MoPower board, Pi Zero W, and Digital Transceiver board). Connect the Vin2 connector to J4.  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify that the battery pack is charging by typing:
+7. If the DC power pack is plugged into the MoPower board, unplug it.  Put the stack back together (Solar power board, MoPower board, Pi Zero W, and Digital Transceiver board). Connect the Vin2 connector to Vout J4.  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify that the battery pack is charging by typing:
 
 `mpcmd ADC_VIN_VOLTS`
 
