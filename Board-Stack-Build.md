@@ -27,15 +27,15 @@ In order to get current telemetry on the CubeSat Sim, you will need to bend two 
 
 Plug in the modified MoPower V2 UPS board header socket into the Pi Zero W header pins.  Install the 2.5mm hardware (2x 11mm fully threaded) so the stack will look like this:
 
-![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/mopower_added.JPG)
+![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/mopower_added.jpg)
 
 Since the MoPower board is the first full sized board in the stack, you will need to build two legs out of standoffs (2x 20mm, 8x 11mm) as shown:
 
-![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/mopower_leg.JPG)
+![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/mopower_leg.jpg)
 
 Finally, install the 2.5mm hardware (2x 11mm fully threaded) so the board is ready for the Digital Transceiver board:
 
-![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/mopower_ready.JPG)
+![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/mopower_ready.jpg)
 
 ### Digital Transceiver for the Pi
 
