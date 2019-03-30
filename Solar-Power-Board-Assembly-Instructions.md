@@ -34,9 +34,9 @@ This image shows a full set installed on the vB2 board:
 
 ![PCB with Boost Converter installed](https://countingfromzero.net/amsat/steps/6a.jpg)
 
-5. Solder J17 into board. 
+5. Solder J3 RBF switch into board. 
 
-![PCB with U1 headers installed](https://countingfromzero.net/amsat/steps/3a.JPG)
+![PCB with U1 headers installed](https://countingfromzero.net/amsat/steps/3a.jpg)
 
 5. Solder resistors R1 and R2 vertically.
 
