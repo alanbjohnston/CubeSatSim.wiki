@@ -76,7 +76,6 @@ The Cathode (marked by a band on diode package) goes into the square hole (on le
 
 12. Test fit the INA219 boards vertically into connectors J7 through J12, but do not leave them plugged in.
 
-![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/12.jpg)
-![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/13.jpg)
+![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/12.JPG)
 
 13. The board assembly is now complete.  Go on to the [Solar Board Testing Instructions](Solar-Power-Board-Testing-Instructions).
