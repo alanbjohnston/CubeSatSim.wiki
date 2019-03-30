@@ -20,7 +20,7 @@ Here are all the parts:
 
 * 9V NiMH battery
 
-* 2.5mm PCB standoff set (sizes: 2x20mm, 12x11mm,  6x5mm, 14 nuts)
+* 2.5mm PCB standoff set (sizes: 2x 20mm, 18x 11mm, 8x 5mm, 4x 11mm fully threaded, 10x nuts, 4x screws)
 
 * OpenWrt WiFi Hub (GL-iNET GL-AR150 or similar). If you have a WiFi hub then you don't need this, but having one dedicated to the CubeSat Simulator makes it completely portable.
 
