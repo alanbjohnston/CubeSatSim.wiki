@@ -18,4 +18,10 @@ Here are the [Instructions for Configuring the SDR Software](SDR-Ground-Station-
 
 Here are the instructions for [Configuring a GL-AR150 Open-Source OpenWrt Router as a Ground Station](GL-AR150-Open-Source-OpenWrt-Router-Configuration)
 
+# Web SDR Ground Station using OpenWebRX
+
+You can also use a Web SDR Ground Station so that others can connect to your SDR using just a web browser and can monitor and decode the telemetry as if the ground station was running on their PC.
+
+The [OpenWebRX https://sdr.hu/openwebrx](https://sdr.hu/openwebrx) is one way to do this.
+
 Back to the [CubeSat Simulator Wiki Home](Home)
