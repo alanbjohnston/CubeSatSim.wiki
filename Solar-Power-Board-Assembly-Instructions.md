@@ -38,16 +38,15 @@ This image shows a full set installed on the vB2 board:
 
 ![PCB with U1 headers installed](https://countingfromzero.net/amsat/steps/3aa.jpg)
 
+
+6. Solder diodes D1, D2, D3, D4, and D5 vertically (Note that D6 is for the -Z panel and is not needed).  Cathode (marked by a band on diode package) goes into the square hole (on left), while the Anode goes into the round hole (on right). Note: some solar panels have a built in diode, in which case the diode can be replaced with a jumper wire.  This picture only shows D5 and D6 installed.
+
+![PCB with Diodes installed](https://countingfromzero.net/amsat/steps/5aa.JPG)
+![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/7.jpg)
+
 5. Solder resistors R1 and R2 vertically.
 
 ![PCB with R1 and R2 installed](https://countingfromzero.net/amsat/steps/4a.JPG)
-
-6. Solder diodes D1, D2, D3, D4, and D5 vertically.  Cathode (marked by a band on diode package) goes into the square hole (on left), while the Anode goes into the round hole (on right). Note: some solar panels have a built in diode, in which case the diode can be replaced with a jumper wire.
-
-![PCB with Diodes installed](https://countingfromzero.net/amsat/steps/5a.JPG)
-![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/7.jpg)
-
-
 
 8. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
 
