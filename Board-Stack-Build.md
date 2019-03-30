@@ -43,7 +43,7 @@ The transceiver board plugs into the MoPower board pins without modification. Yo
 
 Install the four screws into the board to secure it.  Don't over tighten the screws - just tighten until snug.
 
-![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/pi_added.jpg)
+![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/pi_added.JPG)
 
 You are now ready to [Install the software](Software-Install).
 
