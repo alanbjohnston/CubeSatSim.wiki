@@ -16,7 +16,7 @@ Here are the [Instructions for Configuring the SDR Software](SDR-Ground-Station-
 
 # Ground Station in an OpenWrt Router
 
-Here are the instructions for [Configuring a GL-AR150 Open-Source OpenWrt Router as a Ground Station](GL-AR150-Open-Source-OpenWrt-Router-Configuration)
+Here are the instructions for [Configuring a GL-AR150 Open-Source OpenWrt Router as a Ground Station](GL-AR150-WiFi-Router-as-a-Ground-Station)
 
 # Web SDR Ground Station using OpenWebRX
 
