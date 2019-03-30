@@ -48,7 +48,7 @@ The Cathode (marked by a band on diode package) goes into the square hole (on le
 
 5. Solder resistors R1 and R2 vertically.
 
-![PCB with R1 and R2 installed](https://countingfromzero.net/amsat/steps/4aa.jpg)
+![PCB with R1 and R2 installed](https://countingfromzero.net/amsat/steps/4aa.JPG)
 
 8. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
 
