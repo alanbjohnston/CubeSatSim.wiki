@@ -78,4 +78,8 @@ The Cathode (marked by a band on diode package) goes into the square hole (on le
 
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/12.JPG)
 
+13. Make the battery cable using a female JST RCY cable and 2x 9V battery connectors.
+
+![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/battery_cable.JPG)
+
 13. The board assembly is now complete.  Go on to the [Solar Board Testing Instructions](Solar-Power-Board-Testing-Instructions).
