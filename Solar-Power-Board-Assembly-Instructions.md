@@ -46,19 +46,19 @@ The Cathode (marked by a band on diode package) goes into the square hole (on le
 
 ![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/7.jpg)
 
-5. Solder resistors R1 and R2 vertically.
+7. Solder resistors R1 and R2 vertically.
 
 ![PCB with R1 and R2 installed](https://countingfromzero.net/amsat/steps/4aa.jpg)
 
-11. Solder the barrel connector J1 into the board.
+8. Solder the barrel connector J1 into the board.
 
 ![PCB with J7-J12](https://countingfromzero.net/amsat/steps/barrel.jpg)
 
-8. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
+9. Cut 90 degree breakaway headers into 6x 6 pin lengths.  
 
 ![PCB with 90 Degree Headers](https://countingfromzero.net/amsat/steps/8.jpg)
 
-9. Set the correct I2C bus address on the 6x INA219 boards by adding solder to jumpers to bridge A0 and A1 as needed.  See instructions at https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout/assembly (Note: do not use the pins and connectors that came with the INA219 board).  Set the jumpers using this list:
+10. Set the correct I2C bus address on the 6x INA219 boards by adding solder to jumpers to bridge A0 and A1 as needed.  See instructions at https://learn.adafruit.com/adafruit-ina219-current-sensor-breakout/assembly (Note: do not use the pins and connectors that came with the INA219 board).  Set the jumpers using this list:
 * J7 +X Board: Bus /dev/i2c-1 Address = 0x40 Offset = binary 00000 (no jumpers required)
 * J8 +Y Board: Bus /dev/i2c-1 Address = 0x41 Offset = binary 00001 (bridge A0)
 * J9 +Z Board: Bus /dev/i2c-1 Address = 0x44 Offset = binary 00100 (bridge A1)
@@ -66,24 +66,24 @@ The Cathode (marked by a band on diode package) goes into the square hole (on le
 * J11 -X Board: Bus /dev/i2c-0 Address = 0x40 Offset = binary 00000 (no jumpers required)
 * J12 -Y Board: Bus /dev/i2c-0 Address = 0x41 Offset = binary 00001 (bridge A0)
 
-10. Solder the 6 pin 90 degree headers into the boards so the pins face downward.
+11. Solder the 6 pin 90 degree headers into the boards so the pins face downward.
 
 ![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/9.jpg)
 
-11. Solder JST RCY wires with male connector into J2 and J7 on the board.  Label the connectors with a fine point sharpie.
+12. Solder JST RCY wires with male connector into J2 and J7 on the board.  Label the connectors with a fine point sharpie.
 
 ![PCB with J7-J12](https://countingfromzero.net/amsat/steps/7aa.jpg)
 
-12. Test fit the INA219 boards vertically into connectors J7 through J12, but do not leave them plugged in.
+13. Test fit the INA219 boards vertically into connectors J7 through J12, but do not leave them plugged in.
 
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/12.JPG)
 
-13. Make the battery cable using a female JST RCY cable and 2x 9V battery connectors.  Solder the black lead from one 9V connector to the red lead of the other 9V connector.  Then solder the remaining red and black leads to the red and black leads of the female JST RCY connector.  Heat shrink or tape the connections:
+14. Make the battery cable using a female JST RCY cable and 2x 9V battery connectors.  Solder the black lead from one 9V connector to the red lead of the other 9V connector.  Then solder the remaining red and black leads to the red and black leads of the female JST RCY connector.  Heat shrink or tape the connections:
 
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/battery_cable.JPG)
 
-14. Make the Remove Before Flight (RBF) pin out of a 3.5mm stereo plug and the RBF tag.  Unscrew the cap on the 3.5mm stereo plug.  Put the split ring of the RBF tag through the hole.  Solder a very short jumper wire between the center and the outer conductors.
+15. Make the Remove Before Flight (RBF) pin out of a 3.5mm stereo plug and the RBF tag.  Unscrew the cap on the 3.5mm stereo plug.  Put the split ring of the RBF tag through the hole.  Solder a very short jumper wire between the center and the outer conductors.
 
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/rbf_build.jpg)
 
-13. The board assembly is now complete.  Go on to the [Solar Board Testing Instructions](Solar-Power-Board-Testing-Instructions).
+16. The board assembly is now complete.  Go on to the [Solar Board Testing Instructions](Solar-Power-Board-Testing-Instructions).
