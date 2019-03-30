@@ -36,7 +36,7 @@ This image shows a full set installed on the vB2 board:
 
 5. Solder J3 RBF switch into board. 
 
-![PCB with U1 headers installed](https://countingfromzero.net/amsat/steps/3a.jpg)
+![PCB with U1 headers installed](https://countingfromzero.net/amsat/steps/3aa.jpg)
 
 5. Solder resistors R1 and R2 vertically.
 
