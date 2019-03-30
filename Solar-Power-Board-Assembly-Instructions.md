@@ -20,7 +20,7 @@ Solder the 2x20 header into place, being careful that it is at a right angle to 
 
 2. Solder the 7x 1x6 female headers (J7, J8, J9, J10, J11, J12, J13) and 1x 1x5 female header (J6) (You could also cut two 40 pin female headers into 1x5 pin , 6x 6 pin .  See https://www.instructables.com/id/How-to-cut-pin-headers/ for good tips on how to sacrifice one pin to ensure the cut header has full strength.)  Note that J13 is for the -Z panel which isn't needed.  This image only shows a few of the headers installed on the vB3 board:
 
-![PCB with J1 - J5 installed](https://countingfromzero.net/amsat/steps/1aa.JPG)
+![PCB with J1 - J5 installed](https://countingfromzero.net/amsat/steps/1aa.jpg)
 
 This image shows a full set installed on the vB2 board:
 
