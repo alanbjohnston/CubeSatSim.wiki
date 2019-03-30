@@ -16,7 +16,7 @@ You know have an extra long 2x20 header ready to solder into the PCB:
 
 Solder the 2x20 header into place, being careful that it is at a right angle to the board.  After it cools, test plugging Pi Zero W board with stackable header into the PCB. 
 
-![PCB with GPIO header installed](https://countingfromzero.net/amsat/steps/Oa.JPG)
+![PCB with GPIO header installed](https://countingfromzero.net/amsat/steps/Oa.jpg)
 
 2. Cut two 40 pin female headers into 1x 5 pin (J6), 6x 6 pin (J7, J8, J9, J10, J11, J12).  See https://www.instructables.com/id/How-to-cut-pin-headers/ for good tips on how to sacrifice one pin to ensure the cut header has full stregth. 
 
