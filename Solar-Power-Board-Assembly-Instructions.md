@@ -70,7 +70,7 @@ The Cathode (marked by a band on diode package) goes into the square hole (on le
 
 ![PCB with Diodes Closeup](https://countingfromzero.net/amsat/steps/9.jpg)
 
-11. Solder JST RCY wires with male connector into the board.  Label the connectors with a fine point sharpie.
+11. Solder JST RCY wires with male connector into J2 and J7 on the board.  Label the connectors with a fine point sharpie.
 
 ![PCB with J7-J12](https://countingfromzero.net/amsat/steps/7aa.jpg)
 
