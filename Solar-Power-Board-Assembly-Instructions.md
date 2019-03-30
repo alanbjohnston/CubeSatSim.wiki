@@ -82,4 +82,8 @@ The Cathode (marked by a band on diode package) goes into the square hole (on le
 
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/battery_cable.JPG)
 
+14. Make the Remove Before Flight (RBF) pin out of a 3.5mm stereo plug and the RBF tag.  Unscrew the cap on the 3.5mm stereo plug.  Put the split ring of the RBF tag through the hole.  Solder a very short jumper wire between the center and the outer conductors.
+
+![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/rbf_build.jpg)
+
 13. The board assembly is now complete.  Go on to the [Solar Board Testing Instructions](Solar-Power-Board-Testing-Instructions).
