@@ -1,6 +1,6 @@
 This section covers the parts, hardware, and testing needed to add the Solar Power Board to the CubeSat Simulator board stack.
 
-If you haven't built and tested a CubeSat Simulator board stack, then you should do that first.
+If you haven't built and tested a CubeSat Simulator [Three Board Stack](Board-Stack-Build), then you should do that first.
 
 ## Solar Power Board
 
@@ -10,7 +10,9 @@ Back to the [CubeSat Simulator](Home) Home Page.
 
 ### Schematic:
 
-![CubeSat Simulator Solar Panel Board Schematic](https://github.com/alanbjohnston/CubeSatSim/blob/master/kicad/Schematic.PNG)
+Here is the schematic for the vB3 Printed Circuit Board (PCB):
+
+![CubeSat Simulator Solar Panel Board Schematic](https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/master/kicad/Schematic_vB3.jpg)
 
 ## Board Information
 
