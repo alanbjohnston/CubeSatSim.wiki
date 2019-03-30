@@ -2,7 +2,12 @@
 
 ## Steps:
 
-1. Break 40 pin extra long male breakaway header into two 20 pin headers, and use for GPIO connector.  Solder into place, being careful that the two rows are parallel and at right angle to the board (A 2x20 pin stackable header could be inserted into them a short way to ensure this).  After it cools, test plugging Pi Zero W board with stackable header into the PCB. Note: not every pin needs to be soldered: required pins: 1,2,3,4,5,6,9,14,20,25,27,28,30,34,39.
+1. First make the 40 pin extra long male breakaway header into a 2x20 pin header for the GPIO connector.  You will need an extra stackable header, pliers, and glue, such as super glue gel.  Start by inserting the 40 pin header into the stackable header, and break it in half with the pliers
+
+[Header construction 1](https://countingfromzero.net/amsat/header1.jpg)
+
+
+Solder into place, being careful that the two rows are parallel and at right angle to the board (A 2x20 pin stackable header could be inserted into them a short way to ensure this).  After it cools, test plugging Pi Zero W board with stackable header into the PCB. Note: not every pin needs to be soldered: required pins: 1,2,3,4,5,6,9,14,20,25,27,28,30,34,39.
 
 ![PCB with GPIO header installed](https://countingfromzero.net/amsat/steps/Oa.JPG)
 
