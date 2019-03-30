@@ -6,8 +6,15 @@
 
 ![Header construction 1](https://countingfromzero.net/amsat/header1.JPG)
 
+Put a very small amount of glue on several of the plastic tabs, then insert the other piece and tape to hold while the glue sets.
 
-Solder into place, being careful that the two rows are parallel and at right angle to the board (A 2x20 pin stackable header could be inserted into them a short way to ensure this).  After it cools, test plugging Pi Zero W board with stackable header into the PCB. Note: not every pin needs to be soldered: required pins: 1,2,3,4,5,6,9,14,20,25,27,28,30,34,39.
+![Header construction 1](https://countingfromzero.net/amsat/header2.JPG)
+
+You know have an extra long 2x20 header ready to solder into the PCB:
+
+![Header construction 1](https://countingfromzero.net/amsat/header3.jpg)
+
+Solder the 2x20 header into place, being careful that it is at a right angle to the board.  After it cools, test plugging Pi Zero W board with stackable header into the PCB. 
 
 ![PCB with GPIO header installed](https://countingfromzero.net/amsat/steps/Oa.JPG)
 
