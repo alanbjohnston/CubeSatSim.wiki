@@ -12,7 +12,7 @@ Next, test your Arduino and your software install by doing the Blink tutorial (u
 
 If you have two Arduinos, you can test the I2C interface software by configuring one Arduino as the I2C Bus Master and the other as the I2C Bus Slave.  The one Arduino emulates the C&DH (the Raspberry Pi) and the other Arduino is the Payload Subsystem. Here is a tutorial that shows you how to test this:
 
-     [https://www.arduino.cc/en/Tutorial/MasterReader](https://www.arduino.cc/en/Tutorial/MasterReader)
+[https://www.arduino.cc/en/Tutorial/MasterReader](https://www.arduino.cc/en/Tutorial/MasterReader)
 
 
 Here is simple code which implements I2C register reads and is based on [http://nilhcem.com/android-things/arduino-as-an-i2c-slave](http://nilhcem.com/android-things/arduino-as-an-i2c-slave)
