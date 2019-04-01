@@ -4,11 +4,11 @@ Many different sensors can be interfaced with the Arduino.
 
 First install the Arduino IDE software by following these instructions:
 
-     [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
+[https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
 
 Next, test your Arduino and your software install by doing the Blink tutorial (use the built in LED so you don't need to wire anything):
 
-     [https://www.arduino.cc/en/tutorial/blink](https://www.arduino.cc/en/tutorial/blink)
+[https://www.arduino.cc/en/tutorial/blink](https://www.arduino.cc/en/tutorial/blink)
 
 If you have two Arduinos, you can test the I2C interface software by configuring one Arduino as the I2C Bus Master and the other as the I2C Bus Slave.  The one Arduino emulates the C&DH (the Raspberry Pi) and the other Arduino is the Payload Subsystem. Here is a tutorial that shows you how to test this:
 
