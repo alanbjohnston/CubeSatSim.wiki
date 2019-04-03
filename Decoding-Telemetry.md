@@ -42,7 +42,7 @@ Run the software ``afsk1200dec.exe``
 
 ![AFSK 1200 Decoder](https://countingfromzero.net/amsat/AFSK_Decoder1.PNG)  
 
-For input, select VBCable.  Click triangle to start.  In SDR#, make sure you are tuned into the AFSK radio signal, and that the audio is unmuted and at full volume. (The sound can be quite annoying in your speaker, but AFSK 1200 Decoder needs it full volume to decode properly.  You can open the Windows Sound setting and set the Level very low, e.g. 2 or 3, so you don't hear it loud - however everything else will be low volume until you reset this.)
+For input, select "Cable Output (VB-Audio Virtual)".  Click the triangle to start.  In SDR#, make sure you are tuned into the AFSK radio signal, and that the audio is unmuted and at full volume. (The sound can be quite annoying in your speaker, but AFSK 1200 Decoder needs it full volume to decode properly.  You can open the Windows Sound setting for your speaker and set the Level very low, e.g. 2 or 3, so you don't hear it loud - however everything else will be low volume until you reset this.)
 
 The decoded packet should appear in the window.
 
@@ -52,11 +52,11 @@ In AFSK 1200 Decoder, you should see green and red bars on the level each time a
 
 ![AFSK 1200 Decoder](https://countingfromzero.net/amsat/AFSK_Decoder3.PNG)  
 
-After you have enough packets, click on the packet window, Select All, Copy, then switch to your spreadsheet.
+After you have enough packets, click on the packet window, Select All, Copy, then switch to your spreadsheet.  
 
-Download the telemetry analysis spreadsheet at https://github.com/alanbjohnston/CubeSatSim/tree/master/spreadsheet
+Download the telemetry analysis spreadsheet at https://github.com/alanbjohnston/CubeSatSim/tree/master/spreadsheet  Note that there is an online spreadsheet if you don't have Excel installed.
 
-Open the spreadsheet.  You may need to Enable Editing
+Open the spreadsheet.  You may need to Enable Editing:
 
 ![Spreadsheet](https://countingfromzero.net/amsat/Spreadsheet_Enable_Editing.PNG)  
 
@@ -68,7 +68,7 @@ Now look at the Current Graphs tab and you should see updated graphs.
 
 ![Spreadsheet](https://countingfromzero.net/amsat/Spreadsheet_Current_Graphs.PNG)  
 
-You can also look at the Voltage and Temperature Graphs
+You can also look at the Voltage and Temperature Graphs.
 
 
 
