@@ -60,13 +60,15 @@ Open the spreadsheet.  You may need to Enable Editing
 
 ![Spreadsheet](https://countingfromzero.net/amsat/Spreadsheet_Enable_Editing.PNG)  
 
-In the Data Input tab, position the curser at the top (A1) and paste the data.
+In the Data Input tab, position the cursor at the top (A1) and paste the data.
 
 ![Spreadsheet](https://countingfromzero.net/amsat/Spreadsheet_Pasted_Data.PNG)  
 
-Now look at the Current tab and you should see updated graphs.
+Now look at the Current Graphs tab and you should see updated graphs.
 
 ![Spreadsheet](https://countingfromzero.net/amsat/Spreadsheet_Current_Graphs.PNG)  
+
+You can also look at the Voltage and Temperature Graphs
 
 
 
