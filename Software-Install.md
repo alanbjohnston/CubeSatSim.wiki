@@ -22,7 +22,7 @@ If you are using a Raspberry Pi Zero W, then you will most likely need a mini HD
 
 Plug a monitor (through HDMI mini adapter) and a mouse (through the USB micro to USB adapter, using the connector closest to the HDMI connector) to the Raspberry Pi Zero W.  Make sure a micro SD card (at least 16GB preloaded with NOOBS or Raspbian Stretch) is installed in the Pi. 
 
-Then connect either a 9V NiMH battery (never connect a non-rechargable 9V battery) or the DC power plug to the MoPower board, and the Pi will turn on and boot.  A yellow LED on the MoPower board will blink for a few seconds then go out.  A red LED will then come on and blink once per second.  The green activity light on the Pi Zero W will glow. 
+Then connect the DC power plug to the MoPower board, and the Pi will turn on and boot.  A yellow LED on the MoPower board will blink for a few seconds then go out.  A red LED will then come on and blink once per second.  The green activity light on the Pi Zero W will glow. You can now plug in the NiMH 9V battery (never connect a non rechargeable battery).
 
 On the monitor, after some flashing colors you will see a message saying welcome to Raspberry Pi.  You will need to to make some initial configurations using the mouse and keyboard.  Click Next to begin.  First you will need to Set the Country: select United States, American English, and New York Time Zone then click Next.  Next is a Change of Password setting, click Next.  Then you can Select a WiFi Network - choose the WiFi name from the list.  Now you will need to unplug the mouse and plug in the keyboard to enter the WiFi password.  After you click Next, you will have an option to Update Software - this will take a while and when it is finished, you will need to click OK to reboot.
 
