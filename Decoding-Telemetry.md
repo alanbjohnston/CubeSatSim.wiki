@@ -38,11 +38,17 @@ Now, download AFSK 1200 Decoder software:
 
 [https://sourceforge.net/projects/qtmm/](https://sourceforge.net/projects/qtmm/)
 
+Run the software ``afsk1200dec.exe``
+
+![AFSK 1200 Decoder](https://countingfromzero.net/amsat/AFSK_Decoder.PNG)  
+
 For input, select VBCable.  Click triangle to start.  In SDR#, make sure you are tuned into the AFSK radio signal, and that the audio is unmuted and at full volume. (The sound can be quite annoying in your speaker, but AFSK 1200 Decoder needs it full volume to decode properly.  You can open the Windows Sound setting and set the Level very low, e.g. 2 or 3, so you don't hear it loud - however everything else will be low volume until you reset this.)
 
 In AFSK 1200 Decoder, you should see green and red bars on the level each time a packet is received.
 
 The decoded packet should appear in the window.
+
+![AFSK 1200 Decoder](https://countingfromzero.net/amsat/AFSK_Decoder1.PNG)  
 
 After you have enough packets, click on the packet window, Select All, Copy, then switch to your spreadsheet.
 
