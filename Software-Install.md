@@ -169,9 +169,9 @@ Again, if it is not installed, you might get a message saying `Package 'wiringpi
 
 `git clone git://git.drogon.net/wiringPi`
 
-If you get a message saying git is not found, then you will need to install it by typing:
+(If you get a message saying git is not found, then you will need to install it by typing `sudo apt-get install git` then saying yes.  Then you can retry the previous command.)
 
-`sudo apt-get install git`
+Continue the install by typing:
 
 `cd ~/wiringPi`
 
