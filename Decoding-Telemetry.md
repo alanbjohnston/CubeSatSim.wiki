@@ -62,11 +62,11 @@ Open the spreadsheet.  You may need to Enable Editing
 
 In the Data Input tab, position the curser at the top (A1) and paste the data.
 
-![Spreadsheet](https://countingfromzero.net/amsat/Spreadsheet_Pasted_data.PNG)  
+![Spreadsheet](https://countingfromzero.net/amsat/Spreadsheet_Pasted_Data.PNG)  
 
 Now look at the Current tab and you should see updated graphs.
 
-![Spreadsheet](https://countingfromzero.net/amsat/Spreadsheet_Current_Graph.PNG)  
+![Spreadsheet](https://countingfromzero.net/amsat/Spreadsheet_Current_Graphs.PNG)  
 
 
 
