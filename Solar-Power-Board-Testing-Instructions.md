@@ -2,7 +2,11 @@ These are the instructions for testing and configuring the Solar Power Board.
 
 ## Putting it all together and Testing
 
-1. Plug Pi Zero W board into the Solar Power Board board. The stack should now look like this.
+1. Before you plug to Solar Power Board into the Three Board Stack, you need to adjust the Boost Converter.  Plug in one solar panel (the +Z panel on the top of the frame is convenient) to the +X connector on the Solar Power Board.  Illuminate at the solar panel (if you are using a halogen light, be careful not to get it too hot - keep a safe distance between the lamp and the Simulator). With the RBF pin removed, measure the voltage between the IN+ and IN- on the left side of the Boost Converter module (U1).  You should measure around 3 Volts.  If you read 2 Volts or lower, try moving the solar panel closer to the halogen lamp (don't put it too close or the plastic might melt!).  M
+
+2. Measure the voltage between OUT+ and OUT- on the Boost Converter module.  You will read a voltage above 20 V. Adjust the trimpot on the Boost Converter module U1 using a jewelers screwdriver or trimpot adjuster on the boost converter so that the voltage between OUT+ and OUT- is around 15V. Turning clockwise will reduce the output voltage. It may take approximately 3 turns. Put the RBF pin back in, and the voltage between OUT+ and OUT- should drop to zero.  Your Boost Converter is now adjusted.
+
+3. Plug Pi Zero W board into the Solar Power Board board. The stack should now look like this.
 
 ![Board Stack Built](https://countingfromzero.net/amsat/board_stackvB2.JPG)
 
@@ -10,7 +14,7 @@ Use four 5mm standoffs under the Solar Power Board to secure it to the three boa
 
 ![Board Stack Built](https://countingfromzero.net/amsat/solar_power_standoffs.JPG)
 
-2. Power up the Pi and make sure everything seems OK. Run `i2cdetect -y 1` command on Pi. You should see each INA219 Board you have plugged in (40, 41, and 44, and 45 for J7, J8, J9, and J10):
+4. Power up the Pi and make sure everything seems OK. Run `i2cdetect -y 1` command on Pi. You should see each INA219 Board you have plugged in (40, 41, and 44, and 45 for J7, J8, J9, and J10):
 
  `. . 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f`
 
@@ -30,7 +34,7 @@ Use four 5mm standoffs under the Solar Power Board to secure it to the three boa
 
 `70: -- -- -- -- -- -- -- -- ` 
 
- (If you have the Current Sensor module included in the MoPower UPS V2 board, you will also see it at 4a as well). If not, check A0 and A1 jumpers and soldering of the missing board.  If `i2cdetect -y 1` returns all dashes, did you bend two of the GPIO connector pins (pins 3 and 5) on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact? Run `i2cdetect -y 0` command on Pi. 
+ (If you have the Current Sensor module included in the MoPower UPS V2 board, you will also see it at 4a as well). If not, check A0 and A1 jumpers and soldering of the missing board.  If `i2cdetect -y 1` returns all dashes, check to make sure that two of the GPIO connector pins (pins 3 and 5) on the MoPower UPS board are bent so that when you plug the Digital Transceiver board into it, they do not make contact. Run `i2cdetect -y 0` command on the Pi to get: 
 
  `. . 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f`
 
@@ -52,7 +56,7 @@ Use four 5mm standoffs under the Solar Power Board to secure it to the three boa
 
 You should see the other INA219 Board you have plugged in (40 and 41 for J11 and J12).  If not, check A0 and A1 jumpers and soldering of the missing board.
 
-3. Check to make sure the CubeSat Simulator software is up to date.  Type
+5. Check to make sure the CubeSat Simulator software is up to date.  Type
 
 `cd ~/CubeSatSim`
 
@@ -76,14 +80,9 @@ You should see results for all the boards. Plug in an illuminated solar panel in
  
 `5V Supply(0x4a) v= 5.088 V i= 200.0 mA p= 849.085365854 mW` 
 
-4. Illuminate at least one solar panel (if you are using a halogen light, be careful not to get it too hot - keep a safe distance between the lamp and the Simulator). Plug a connector wire into J4 and measure the voltage, red to black (pins 
-1 to 2). With the RBF pin in, you should measure 0V. Remove the RBF pin and this should jump to around 30V.  Shutdown the Pi (by pressing and holding the button on the MoPower board for 3 seconds, or by typing `sudo shutdown now`. Unplug the solar board from the rest of the board stack by unplugging the GPIO connector.
+6. With the RBF pin plugged in, plug in the DC in barrel power cable into the Solar Power Board (from now on you won't plug it directly into the MoPower board unless the Solar Power Board is unplugged from the stack). 
 
-5. With the Pi not plugged in, you can adjust the trimpot using a jewelers screwdriver or trimpot adjuster on the boost converter U1 so that the voltage on J4 pins 1 to 2 reads around 15V when at least one solar panel is in full illumination. Turning clockwise will reduce the output voltage. It may take approximately 3 turns. Put the RBF pin back in, and the voltage on J4 pins 1 to 2 should drop to zero.
-
-6. With the RBF pin plugged in, plug in the DC in barrel power cable into the Solar Power Board.  With a DC power pack plugged in, you should read around 15V on Vout on J4 pin 1 to 2.  
-
-7. Put the stack back together (Solar power board, MoPower board, Pi Zero W, and Digital Transceiver board). Connect the Vin2 connector on the MoPower board to Vout J4 on the Solar Power Board.  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify that the battery pack is charging by typing:
+7. Connect the Vin2 connector on the MoPower board (female JST RCY connector) to Vout J4 on the Solar Power Board (male JST RCY connector).  With the DC power plugged into the Solar Panel Board and the RBF pin plugged in, verify that the battery pack is charging by typing:
 
 `mpcmd ADC_VIN_VOLTS`
 
@@ -97,7 +96,7 @@ which indicates that the battery is charging by the DC power pack through the So
 
 You should see a value between 9 and 7.5 Volts.  If it is close to 7.5 Volts, you should keep the DC power pack plugged in to charge for a while until the battery voltage is above 8 V.
 
-8. Remove the RBF pin and with the solar panels not illuminated, read the input voltage again by typing `mpcmd ADC_VIN_VOLTS`.  You should see a voltage close to zero.  Note the battery voltage by typing `mpcmd ADC_VBATT_VOLTS`.  Illuminate at least one solar panel, and check the charging voltage by typing `mpcmd ADC_VIN_VOLTS`.  You should read a voltage that is slightly lower than the battery voltage - this indicates that the solar panel is supplying power to the Simulator.
+8. Remove the RBF pin and with the solar panels not illuminated, read the input voltage again by typing `mpcmd ADC_VIN_VOLTS`.  You should see a voltage close to zero.   Illuminate at the solar panel, and check the charging voltage by typing `mpcmd ADC_VIN_VOLTS`.  You should read a voltage that is slightly lower than the battery voltage - this indicates that the solar panel is supplying power to the Simulator.
 
 9. Unplug the battery from the MoPower board and plug it into one connector of the Battery Monitoring cable.  Measure the voltage at the other connector of the Battery Monitoring cable.  You should read around 9 V, positive is the smaller connector, negative, the larger connector.  If the voltage and polarity are correct, plug this end of the Battery Monitoring cable into the MoPower battery connector.  Check the voltage by typing `mpcmd ADC_VBATT_VOLTS` to verify that it is connected.  Run the Sensor only software `python ~/CubeSatSim/python/telem.py` and you should see a row for the battery:
 
