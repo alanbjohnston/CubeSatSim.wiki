@@ -72,7 +72,7 @@ You should see results for all the boards. Plug in an illuminated solar panel in
  
 `+Z (0x44) v= 1.3 V i= 0.0 mA p= 0.0 mW`
  
-`-X (0x45) v= 0 V i= 0 mA p= 0 mW`
+`Battery (0x45) v= 0 V i= 0 mA p= 0 mW`
  
 `5V Supply(0x4a) v= 5.088 V i= 200.0 mA p= 849.085365854 mW` 
 
@@ -81,9 +81,9 @@ You should see results for all the boards. Plug in an illuminated solar panel in
 
 5. With the Pi not plugged in, you can adjust the trimpot using a jewelers screwdriver or trimpot adjuster on the boost converter U1 so that the voltage on J4 pins 1 to 2 reads around 15V when at least one solar panel is in full illumination. Turning clockwise will reduce the output voltage. It may take approximately 3 turns. Put the RBF pin back in, and the voltage on J4 pins 1 to 2 should drop to zero.
 
-6. With the RBF pin plugged in, plug in the DC in barrel power cable into J3.  With a DC power pack plugged in, you should read around 15V on Vout on J4 pin 1 to 2.  
+6. With the RBF pin plugged in, plug in the DC in barrel power cable into the Solar Power Board.  With a DC power pack plugged in, you should read around 15V on Vout on J4 pin 1 to 2.  
 
-7. If the DC power pack is plugged into the MoPower board, unplug it.  Put the stack back together (Solar power board, MoPower board, Pi Zero W, and Digital Transceiver board). Connect the Vin2 connector to Vout J4.  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify that the battery pack is charging by typing:
+7. Put the stack back together (Solar power board, MoPower board, Pi Zero W, and Digital Transceiver board). Connect the Vin2 connector on the MoPower board to Vout J4 on the Solar Power Board.  With the RBF pin inserted and the Pi powered up, plug the power pack into the barrel connector on the PCB and verify that the battery pack is charging by typing:
 
 `mpcmd ADC_VIN_VOLTS`
 
@@ -95,17 +95,17 @@ which indicates that the battery is charging by the DC power pack through the So
 
 `mpcmd ADC_VBATT_VOLTS`
 
-You should see a value between 9 and 7.5 Volts.  If it is close to 7.5 Volts, you should charge for a while until the battery voltage is above 8 V.
+You should see a value between 9 and 7.5 Volts.  If it is close to 7.5 Volts, you should keep the DC power pack plugged in to charge for a while until the battery voltage is above 8 V.
 
-8. Remove RBF pin and with the solar panels not illuminated, read the input voltage again by typing `mpcmd ADC_VIN_VOLTS`.  You should see a voltage close to zero.  Note the battery voltage by typing `mpcmd ADC_VBATT_VOLTS`.  Illuminate at least one solar panel, and check the charging voltage by typing `mpcmd ADC_VIN_VOLTS`.  You should read a voltage that is slightly lower than the battery voltage - this indicates that the solar panel is supplying power to the Simulator.
+8. Remove the RBF pin and with the solar panels not illuminated, read the input voltage again by typing `mpcmd ADC_VIN_VOLTS`.  You should see a voltage close to zero.  Note the battery voltage by typing `mpcmd ADC_VBATT_VOLTS`.  Illuminate at least one solar panel, and check the charging voltage by typing `mpcmd ADC_VIN_VOLTS`.  You should read a voltage that is slightly lower than the battery voltage - this indicates that the solar panel is supplying power to the Simulator.
 
-9. Unplug the battery from the MoPower board and plug it into one connector of the Battery Monitoring cable.  Measure the voltage at the other connector of the Battery Monitoring cable.  You should read around 9 V, positive is the smaller connector, negative, the larger connector.  If the voltage and polarity are correct, plug this end of the Battery Monitoring cable into the MoPower battery connector.  Check the voltage `mpcmd ADC_VBATT_VOLTS` to verify that it is connected.  Run the Sensor only software `python ~/CubeSatSim/python/telem.py` and you should see a row for the battery:
+9. Unplug the battery from the MoPower board and plug it into one connector of the Battery Monitoring cable.  Measure the voltage at the other connector of the Battery Monitoring cable.  You should read around 9 V, positive is the smaller connector, negative, the larger connector.  If the voltage and polarity are correct, plug this end of the Battery Monitoring cable into the MoPower battery connector.  Check the voltage by typing `mpcmd ADC_VBATT_VOLTS` to verify that it is connected.  Run the Sensor only software `python ~/CubeSatSim/python/telem.py` and you should see a row for the battery:
 
-`Battery (0x45) v= 9.472 V i= -6.29268292683 mA p= 59.2682926829 mW`
+`Vbatt (0x45) v= 9.472 V i= -6.29268292683 mA p= 59.2682926829 mW`
 
-You might see `v=0` in which case you need to unplug the battery and the MoPower board and switch the connectors - then you should see both a voltage and current.  The negative current indicates that the battery is being charged. Unplug the DC power in or remove the RBF pin with the solar panels not illuminated.  Check the battery voltage again `python ~/CubeSatSim/python/telem.py` and you should see something like:
+You might see `v=0` in which case you need to unplug the battery and the MoPower board and switch the connectors - then you should see both a voltage and current.  A negative current indicates that the battery is being charged. Unplug the DC power in or remove the RBF pin with the solar panels not illuminated.  Check the battery voltage again with `python ~/CubeSatSim/python/telem.py` and you should see something like:
 
-`Battery (0x45) v= 9.092 V i= 129.091463415 mA p= 1022.56097561 mW `
+`Vbatt (0x45) v= 9.092 V i= 129.091463415 mA p= 1022.56097561 mW `
 
 `5V Supply(0x4a) v= 5.088 V i= 200.990853659 mA p= 852.134146341 mW `  
 
