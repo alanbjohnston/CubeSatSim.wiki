@@ -86,7 +86,15 @@ Label the connectors with a fine point sharpie. Run a bead of hot glue between t
 
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/battery_cable.JPG)
 
-15. Make the Remove Before Flight (RBF) pin out of a 3.5mm stereo plug and the RBF tag.  Unscrew the cap on the 3.5mm stereo plug.  Put the split ring of the RBF tag through the hole.  Solder a very short jumper wire between the center and the outer conductors.
+15. To make the Remove Before Flight (RBF) pin, unscrew the cap on the 3.5mm stereo plug.  
+
+![PCB with Sensor Boards](https://countingfromzero.net/amsat/RBF_before.jpg)
+
+Bend the outer conductor lead against the inner conductor lead and solder:
+
+![PCB with Sensor Boards](https://countingfromzero.net/amsat/RBF_after.jpg)
+
+Screw the cap back on and put the split ring of the RBF tag through the hole: 
 
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/rbf_build.jpg)
 
