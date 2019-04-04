@@ -2,9 +2,13 @@ These are the instructions for testing and configuring the Solar Power Board.
 
 ## Putting it all together and Testing
 
-1. Before you plug to Solar Power Board into the Three Board Stack, you need to adjust the Boost Converter.  Plug in one solar panel (the +Z panel on the top of the frame is convenient) to the +X connector on the Solar Power Board.  Illuminate at the solar panel (if you are using a halogen light, be careful not to get it too hot - keep a safe distance between the lamp and the Simulator). With the RBF pin removed, measure the voltage between the IN+ and IN- on the left side of the Boost Converter module (U1).  You should measure around 3 Volts.  If you read 2 Volts or lower, try moving the solar panel closer to the halogen lamp (don't put it too close or the plastic might melt!).  M
+1. Before you plug to Solar Power Board into the Three Board Stack, you need to adjust the Boost Converter.  Plug in one solar panel (the +Z panel on the top of the frame is convenient) to the +X connector on the Solar Power Board.  Illuminate at the solar panel (if you are using a halogen light, be careful not to get it too hot - keep a safe distance between the lamp and the Simulator). With the RBF pin removed, measure the voltage between the IN+ and IN- on the left side of the Boost Converter module (U1), as shown circled in red here:
 
-2. Measure the voltage between OUT+ and OUT- on the Boost Converter module.  You will read a voltage above 20 V. Adjust the trimpot on the Boost Converter module U1 using a jewelers screwdriver or trimpot adjuster on the boost converter so that the voltage between OUT+ and OUT- is around 15V. Turning clockwise will reduce the output voltage. It may take approximately 3 turns. Put the RBF pin back in, and the voltage between OUT+ and OUT- should drop to zero.  Your Boost Converter is now adjusted.
+![Board Boost Conv](https://countingfromzero.net/amsat/board_boost_conv.JPG)
+
+You should measure around 3 Volts.  If you read 2 Volts or lower, try moving the solar panel closer to the halogen lamp (don't put it too close or the plastic might melt!). 
+
+2. Measure the voltage between OUT+ and OUT- on the Boost Converter module, shown circled in green in the image above.  You will read a voltage above 20 V. Find the trimpot voltage adjustment on the Boost Converter module, U1, circled in white in the above image.  Adjust the trimpot using a jewelers screwdriver or trimpot adjuster so that the voltage between OUT+ and OUT- is around 15V. Turning clockwise will reduce the output voltage. It may take approximately 3 turns. Put the RBF pin back in, and the voltage between OUT+ and OUT- should drop to zero.  Your Boost Converter is now adjusted.
 
 3. Plug Pi Zero W board into the Solar Power Board board. The stack should now look like this.
 
