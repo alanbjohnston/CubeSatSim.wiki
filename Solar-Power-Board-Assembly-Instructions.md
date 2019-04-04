@@ -94,7 +94,7 @@ Bend the outer conductor lead against the inner conductor lead and solder:
 
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/RBF_after.jpg)
 
-Screw the cap back on and put the split ring of the RBF tag through the hole: 
+Screw the cap back on.  Drill a hole through the end of the cap, then put the split ring of the RBF tag through the hole: 
 
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/rbf_build.jpg)
 
