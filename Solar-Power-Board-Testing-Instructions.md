@@ -6,13 +6,11 @@ These are the instructions for testing and configuring the Solar Power Board.
 
 ![Board Stack Built](https://countingfromzero.net/amsat/board_stackvB2.JPG)
 
-Use four 5mm standoffs under the board to secure it to the three board stack 
+Use four 5mm standoffs under the Solar Power Board to secure it to the three board stack: 
 
 ![Board Stack Built](https://countingfromzero.net/amsat/solar_power_standoffs.JPG)
 
-Power up Pi and make sure the Pi works fine.  Check J6 for 3.3V (pin 2 to pin 3) and 5V supply (pin 1 to pin 3). On J7-J12, check pins 6 to 5 for 3.3V. Shutdown the Pi.
-
-2. Plug in INA219 boards to J7 - J12 and power up the Pi. Run `i2cdetect -y 1` command on Pi. You should see each INA219 Board you have plugged in (40, 41, and 44, and 45 for J7, J8, J9, and J10):
+2. Power up the Pi and make sure everything seems OK. Run `i2cdetect -y 1` command on Pi. You should see each INA219 Board you have plugged in (40, 41, and 44, and 45 for J7, J8, J9, and J10):
 
  `. . 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f`
 
@@ -59,6 +57,8 @@ You should see the other INA219 Board you have plugged in (40 and 41 for J11 and
 `cd ~/CubeSatSim`
 
 `git pull`
+
+If you get any message other than "up to date" then type `make` to generate new executable files.
 
 Run the Sensor only software on the Pi:
 
