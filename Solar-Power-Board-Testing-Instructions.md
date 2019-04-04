@@ -2,7 +2,7 @@ These are the instructions for testing and configuring the Solar Power Board.
 
 ## Putting it all together and Testing
 
-1. Before you plug to Solar Power Board into the Three Board Stack, you need to adjust the Boost Converter.  Plug in one solar panel (the +Z panel on the top of the frame is convenient) to the +X connector on the Solar Power Board.  Illuminate at the solar panel (if you are using a halogen light, be careful not to get it too hot - keep a safe distance between the lamp and the Simulator). With the RBF pin removed, measure the voltage between the IN+ and IN- on the left side of the Boost Converter module (U1), as shown circled in red here:
+1. Before you plug to Solar Power Board into the Three Board Stack, you need to adjust the Boost Converter.  Plug in one solar panel (the +Z panel on the top of the frame is convenient) to the +X connector on the Solar Power Board.  Illuminate at the solar panel (if you are using a halogen light, be careful not to get it too hot - keep a safe distance between the lamp and the Simulator). With the RBF pin removed, measure the voltage between IN+ and IN- on the left side of the Boost Converter module (U1), as shown circled in red here:
 
 ![Board Boost Conv](https://countingfromzero.net/amsat/board_boost_conv.JPG)
 
