@@ -104,11 +104,11 @@ You should see a value between 9 and 7.5 Volts.  If it is close to 7.5 Volts, yo
 
 9. Unplug the battery from the MoPower board and plug it into one connector of the Battery Monitoring cable.  Measure the voltage at the other connector of the Battery Monitoring cable.  You should read around 9 V, positive is the smaller connector, negative, the larger connector.  If the voltage and polarity are correct, plug this end of the Battery Monitoring cable into the MoPower battery connector.  Check the voltage by typing `mpcmd ADC_VBATT_VOLTS` to verify that it is connected.  Run the Sensor only software `python ~/CubeSatSim/python/telem.py` and you should see a row for the battery:
 
-`Vbatt (0x45) v= 9.472 V i= -6.29268292683 mA p= 59.2682926829 mW`
+`Battery (0x45) v= 9.472 V i= -6.29268292683 mA p= 59.2682926829 mW`
 
 You might see `v=0` in which case you need to unplug the battery and the MoPower board and switch the connectors - then you should see both a voltage and current.  A negative current indicates that the battery is being charged. Unplug the DC power in or remove the RBF pin with the solar panels not illuminated.  Check the battery voltage again with `python ~/CubeSatSim/python/telem.py` and you should see something like:
 
-`Vbatt (0x45) v= 9.092 V i= 129.091463415 mA p= 1022.56097561 mW `
+`Battery (0x45) v= 9.092 V i= 129.091463415 mA p= 1022.56097561 mW `
 
 `5V Supply(0x4a) v= 5.088 V i= 200.990853659 mA p= 852.134146341 mW `  
 
