@@ -14,14 +14,14 @@ If you have a CubeSat Simulator and need to remove the board stack, skip down to
 
 ![Standoff bottom view](https://countingfromzero.net/amsat/standoff_bottom.jpg)
 
-Tighten until snug - don’t overtighten.  Only use a tool if it jams half way through.
-8. Double check that all connectors are connected and are not under stress.
-9. Reconnect the battery battery and lower into corner on the -Y side between the board stack and the frame wall.
-10. Carefully feed in the second 9V connector. 
-11. Route the antenna coax on opposite side to RBF switch (-X side) and slide into slot on top.
-12. Place top on Simulator, gently moving around wires as needed - do not force!
-13. Insert RBF switch pin and reconnect DC power pack.
-14. Press and release button to turn on.  Verify operation of Simulator before shutting down again.
+8. Tighten until snug - don’t overtighten.  Only use a tool if it jams half way through.
+9. Double check that all connectors are connected and are not under stress.
+10. Reconnect the battery battery and lower into corner on the -Y side between the board stack and the frame wall.
+11. Carefully feed in the second 9V connector. 
+12. Route the antenna coax on opposite side to RBF switch (-X side) and slide into slot on top.
+13. Place top on Simulator, gently moving around wires as needed - do not force!
+14. Insert RBF switch pin and reconnect DC power pack.
+15. Press and release button to turn on.  Verify operation of Simulator before shutting down again.
 
 ## Here are the steps to disassemble a CubeSat Simulator.
 
