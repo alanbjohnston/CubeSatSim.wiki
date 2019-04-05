@@ -10,7 +10,7 @@ You should measure around 3 Volts.  If you read 2 Volts or lower, try moving the
 
 2. Measure the voltage between OUT+ and OUT- on the Boost Converter module, shown circled in green in the image above.  You will read a voltage above 20 V. Find the trimpot voltage adjustment on the Boost Converter module, U1, circled in white in the above image.  Adjust the trimpot using a jewelers screwdriver or trimpot adjuster so that the voltage between OUT+ and OUT- is around 15V. Turning clockwise will reduce the output voltage. It may take approximately 3 turns. Put the RBF pin back in, and the voltage between OUT+ and OUT- should drop to zero.  Your Boost Converter is now adjusted.
 
-3. Plug Pi Zero W board into the Solar Power Board board. The stack should now look like this.
+3. Plug the Three Board Stack into the Solar Power Board board. The complete stack should now look like this.
 
 ![Board Stack Built](https://countingfromzero.net/amsat/board_stackvB2.JPG)
 
