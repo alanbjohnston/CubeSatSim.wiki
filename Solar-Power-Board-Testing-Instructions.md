@@ -128,7 +128,7 @@ The battery voltage will be slightly lower than previously since it was under ch
 
 The battery current and power have dropped (from 129 mA to 95 mA, and 1022 mW to 758 mW) since the solar panel is supplying 390 mW.  Your Simulator is fully functional!  
 
-12. Mount everything inside the frame and verify functionality.
+12. Follow the steps to [assemble the CubeSat Simulator in the frame](CubeSat-Assembly-and-Disassembly-Instructions).
 
 13. On the Pi, run the ./radioafsk application and note the telemetry.  Vary the illumination level and position, and you should see that reflected in the telemetry.
 
