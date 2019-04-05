@@ -28,7 +28,7 @@ If you have a CubeSat Simulator and need to remove the board stack, skip down to
 
 14. Insert RBF switch pin and reconnect DC power pack.
 
-15. Press and release button to turn on.  Verify operation of Simulator before shutting down again.
+15. Press and release button to turn on.  Verify operation of Simulator before shutting down again by pressing and holding the button for 3 seconds.
 
 ## Here are the steps to disassemble a CubeSat Simulator.
 
