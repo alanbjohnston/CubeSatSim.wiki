@@ -66,7 +66,7 @@ You should see the other INA219 Board you have plugged in (40 and 41 for J11 and
 
 `git pull`
 
-If you get any message other than "Already up-todate" then type `make` to generate new executable files.
+If you get any message other than "Already up-to-date" then type `make` to generate new executable files.
 
 Next, run the sensor only software on the Pi:
 
