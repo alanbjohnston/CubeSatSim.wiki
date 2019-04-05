@@ -6,6 +6,8 @@ Here are the [parts you need to build it](Parts-List).  The 2.5mm standoff hardw
 
 ![Pi Zero W with Standoffs](https://countingfromzero.net/amsat/standoff.jpg)
 
+Note, due to differences in the stackable headers, you may require a slightly different set of standoffs.  Don't stress the boards trying to make the suggested standoff arrangement work - just modify it so that the boards plug in snugly.
+
 ### Raspberry Pi Zero W
 
 You will need to install the stackable header on the Raspberry Pi Zero W.  Make sure you solder it in the right way.  Insert the stackable header from the bottom of the Raspberry Pi Zero W board (the side without the chips and other components). Flip the board over and solder the header pins. Be careful not to let the solder climb too high on the header or you may have difficulty plugging the MoPower UPS V2 board into it.   The pins should face up when the Pi Zero W board is face up (chips and components on top), as shown here:
