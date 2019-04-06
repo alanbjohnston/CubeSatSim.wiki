@@ -27,7 +27,7 @@ Here is how to connect the Arduino to the CubeSat Simulator using the Expansion 
 
 ![Arduino and CubeSat Simulator](https://countingfromzero.net/amsat/arduino-payload.jpg)
 
-The Simulator code will read from the Arduino at 0x4B and if it gets a reply, it will read four registers from the Arduino and append the values to the end of the telemetry string.
+The Simulator code will read from the Arduino at 0x4B and if it gets a reply, it will read four registers from the Arduino and append the values to the end of the telemetry string in hex format.
 
 
 
