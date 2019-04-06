@@ -25,7 +25,7 @@ Here is the back-to-back Arduino setup, showing the connections between A4 (data
 
 Here is how to connect the Arduino to the CubeSat Simulator using the Expansion Interface J6 connector:
 
-![Arduino and CubeSat Simulator](https://countingfromzero.net/amsat/Arduino_Payload.JPG)
+![Arduino and CubeSat Simulator](https://countingfromzero.net/amsat/arduino-payload.jpg)
 
 The Simulator code will read from the Arduino at 0x4B and if it gets a reply, it will read four registers from the Arduino and append the values to the end of the telemetry string.
 
