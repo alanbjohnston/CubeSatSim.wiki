@@ -19,6 +19,10 @@ Here is some simple code to show I2C register reading by a master from a slave:
 
 https://github.com/alanbjohnston/CubeSatSim/tree/master/arduino
 
+Here is the setup:
+
+![Arduino back to back](https://github.com/alanbjohnston/CubeSatSim/tree/master/arduino)
+
 
 
 
