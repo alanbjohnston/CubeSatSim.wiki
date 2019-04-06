@@ -23,9 +23,31 @@ Here is the back-to-back Arduino setup, showing the connections between A4 (data
 
 ![Arduino back to back](https://countingfromzero.net/amsat/arduino-back-to-back.jpg)
 
+Your payload software should continually update the sensor information data in the loop() part of the Arduino code.
+
 Here is how to connect the Arduino to the CubeSat Simulator using the Expansion Interface J6 connector:
 
 ![Arduino and CubeSat Simulator](https://countingfromzero.net/amsat/arduino-payload.jpg)
+
+When the Arduino is connected and has suitable slave software, you can detect it by typing the `i2cdetect -y 0` command on the Pi to get:
+
+`. . 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f`
+
+`00: . . . . -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+`10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+`20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+`30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+`40: 40 41 -- -- -- -- -- -- -- -- -- 4b -- -- -- --`
+
+`50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+`60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+`70: -- -- -- -- -- -- -- --`
 
 The Simulator code will read from the Arduino at 0x4B and if it gets a reply, it will read four registers from the Arduino and append the values to the end of the telemetry string in hex format.
 
