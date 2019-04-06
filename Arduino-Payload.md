@@ -29,7 +29,7 @@ Here is how to connect the Arduino to the CubeSat Simulator using the Expansion 
 
 ![Arduino and CubeSat Simulator](https://countingfromzero.net/amsat/arduino-payload.jpg)
 
-When the Arduino is connected and has suitable slave software, you can detect it by typing the `i2cdetect -y 0` command on the Pi to get:
+The Simulator code will read from the Arduino on I2C bus 0 address 0x4b and if it gets a reply, it will read four registers from the Arduino and append the values to the end of the telemetry string in hex format.  When the Arduino is connected and has suitable slave software, you will see a `4b` when you run the command `i2cdetect -y 0` command on the Pi to get:
 
 `. . 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f`
 
@@ -49,7 +49,7 @@ When the Arduino is connected and has suitable slave software, you can detect it
 
 `70: -- -- -- -- -- -- -- --`
 
-The Simulator code will read from the Arduino at 0x4B and if it gets a reply, it will read four registers from the Arduino and append the values to the end of the telemetry string in hex format.
+
 
 
 
