@@ -19,7 +19,7 @@ Here is some simple code to show I2C register reading by a master from a slave:
 
 https://github.com/alanbjohnston/CubeSatSim/tree/master/arduino
 
-Here is the setup:
+Here is the setup, showing the connections between A4 (data SDA), A5 (clock SCL), GND, and 5V between the two boards.
 
 ![Arduino back to back](https://countingfromzero.net/amsat/arduino-back-to-back.jpg)
 
