@@ -15,13 +15,17 @@ If you have two Arduinos, you can test the I2C interface software by configuring
 [https://www.arduino.cc/en/Tutorial/MasterReader](https://www.arduino.cc/en/Tutorial/MasterReader)
 
 
-Here is some simple code to show I2C register reading by a master from a slave:
+Here is some simple code to show I2C register reading by a master from a slave.  Using the Serial Monitor in the Arduino IDE over the USB cable, you can monitor the data transmitted over the I2C bus.
 
 https://github.com/alanbjohnston/CubeSatSim/tree/master/arduino
 
-Here is the setup, showing the connections between A4 (data SDA), A5 (clock SCL), GND, and 5V between the two boards.
+Here is the back-to-back Arduino setup, showing the connections between A4 (data SDA), A5 (clock SCL), GND, and 5V between the two boards.
 
 ![Arduino back to back](https://countingfromzero.net/amsat/arduino-back-to-back.jpg)
+
+Here is how to connect the Arduino to the CubeSat Simulator using the Expansion Interface J6
+
+
 
 
 
