@@ -21,7 +21,7 @@ https://github.com/alanbjohnston/CubeSatSim/tree/master/arduino
 
 Here is the setup:
 
-![Arduino back to back](https://github.com/alanbjohnston/CubeSatSim/tree/master/arduino)
+![Arduino back to back](https://countingfromzero.net/amsat/arduino-back-to-back.jpg)
 
 
 
