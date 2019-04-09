@@ -49,9 +49,27 @@ The Simulator code will read from the Arduino on I2C bus 0 address 0x4b and if i
 
 `70: -- -- -- -- -- -- -- --`
 
+If the sensor is also an I2C device, it can be connected in parallel with the Arduino on the same SCL and SDA pins (don't forget to connect ground and possibly 3.3V or 5V power, too) as long as the address is not 0x40, 0x41, or 0x4b.  For example, if the sensor is 0x4c, then when you run the command `i2cdetect -y 0` command you will see both the Arduino and the sensor:
 
+`. . 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f`
 
+`00: . . . . -- -- -- -- -- -- -- -- -- -- -- -- --`
 
+`10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+`20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+`30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+`40: 40 41 -- -- -- -- -- -- -- -- -- 4b 4c -- -- --`
+
+`50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+`60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
+
+`70: -- -- -- -- -- -- -- --`
+
+The code https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/i2c_slave_with_sensor_reading.ino sketch has placeholders for reading the sensor.
 
 
 
