@@ -16,7 +16,7 @@ Here are the steps for the a particular printer (Lulzbot TAZ 6) - the steps for 
 
 4. Download the STL files for frame.  We print the rails in grey and the remaining sides, top, and bottom in translucent.  Click on the Open File on the right hand side and select your downloaded file.  You will most likely have to Rotate the part until it is flat (you can't print it standing vertically - it will fall over!).  A 90 degree rotation on the X axis should do the trick.  Place and arrange the parts.  Make sure they are all on the bed - they will be a solid color when resting on the bed, and a grey cross hatched color when they are not.
 
-5. Next to Print Setup, click the Custom button .  Scroll down and click on Material.  Scroll down to Diameter and set it to 1.75mm.  Scroll down and click on Support.  Make sure support is not enabled.
+5. Next to Print Setup, click the Custom button .  Scroll down and click on Material.  Scroll down and click on Support.  Make sure support is not enabled.
 
 6. Click Save to File and save your gcode file.  Note down the print time - it is a good idea to put this in the filename as filename_xh_ym.gcode where it will take x hours and y minutes to print.
 
@@ -28,7 +28,9 @@ Here are the steps for the a particular printer (Lulzbot TAZ 6) - the steps for 
 
 Carefully identify the parts.  The bottom has the + shaped opening, and the top is identified by a "T".  The side with the "T" must face the side panel with the hole for the RBF switch in it.  The sides snap into the post pieces after the bottom has been put in place.  Once the four sides have been snapped in place, test fit the top, but do not finally snap it in place.
 
-Solder the female JST RCY connectors onto each of the solar cells, red to +, black to - side.  Hot glue the wire insulation to the solar panel - this will provide strain relief so the wires don't pull out.
+Solder the female JST RCY connectors onto each of the solar cells, red to +, black to - side.  Hot glue the wire insulation to the solar panel - this will provide strain relief so the wires don't pull out.  It should look like this:
+
+![3D printed parts](https://countingfromzero.net/amsat/solar_panel_glue.JPG)
 
 You might want to test the solar cells before soldering and mounting them.  Cut four small 3mm square pieces of the mounting square for each cell and stick on the back of the four corners.  Remove the paper and stick them onto the panel.  The panels can be centered, except for the +X panel (with the hole for the RBF) which will need to be raised slightly or the holes will be covered.  Also make sure the holes and slots on the top are not covered.  The JST RCY connector wires should feed inside the frame.
 
