@@ -9,11 +9,11 @@ A good inexpensive OpenWrt Router is the GL-AR150, although any router with Open
 
 First, setup your GL-AR150 router by [following these instructions](GL-AR150-Open-Source-OpenWrt-Router-Configuration)
 
-Next you will need an SSH client such as PUTTY - download it and install.
+Next you will need an SSH client such as PUTTY - download it and install it from https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html (Note: if you have a Mac or run Linux, you already have an SSH client.  Just type `ssh root@192.168.8.1` into a terminal window to connect.
 
-Join the WiFi for the Router, then enter this address into PUTTY 192.168.8.1
+Join the WiFi for the Router, then enter this address into PUTTY as Host Name or IP address field: `192.168.8.1` then click Open.
 
-You will need to enter the username of root and the password that you configured before.
+You will need to enter the username of `root` and the password that you configured before.
 
 Next, install the RTL-SDR software by typing:
 
