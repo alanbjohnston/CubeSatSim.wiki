@@ -22,6 +22,74 @@ Here are the instructions for [Configuring a GL-AR150 Open-Source OpenWrt Router
 
 You can also use a Web SDR Ground Station so that others can connect to your SDR using just a web browser and can monitor and decode the telemetry as if the ground station was running on their PC.
 
-The [OpenWebRX https://sdr.hu/openwebrx](https://sdr.hu/openwebrx) is one way to do this.
+Here are the steps:
+
+Boot up an Ubuntu PC.
+
+Open a Terminal Window.  (At bottom left corner, click on Show Applications button then type terminal in search box at the top.
+
+Don’t be too worried if you get some errors -just keep going. But if you keep getting many errors, get help.  You may need to type y to confirm install of packages.
+
+You may be prompted for the password.
+
+Copy and paste these commands into the terminal window:
+
+
+sudo apt install python
+
+sudo apt-get install build-essential git libfftw3-dev cmake libusb-1.0-0-dev
+
+sudo apt install git
+
+git clone git://git.osmocom.org/rtl-sdr.git
+
+sudo apt-get install libusb-1.0-0-dev
+
+cd rtl-sdr/
+
+mkdir build
+
+cd build
+
+cmake ../ -DINSTALL_UDEV_RULES=ON
+
+make
+
+sudo make install
+
+sudo ldconfig
+
+cd ../..
+
+sudo bash -c 'echo -e "\n# for RTL-SDR:\nblacklist dvb_usb_rtl28xxu\n" >> /etc/modprobe.d/blacklist.conf'
+
+sudo update-initramfs -u 
+
+sudo rmmod dvb_usb_rtl28xxu 
+
+git clone https://github.com/simonyiszk/openwebrx.git
+
+git clone https://github.com/simonyiszk/csdr.git
+
+cd csdr
+
+sudo apt-get install  libfftw3-dev
+
+sudo apt-get install g++
+
+make
+
+sudo make install
+
+nano ../openwebrx/config_webrx.py
+
+cd  ../openwebrx
+
+./openwebrx.py
+
+
+
+
+These steps are from [OpenWebRX https://sdr.hu/openwebrx](https://sdr.hu/openwebrx) .
 
 Back to the [CubeSat Simulator Wiki Home](Home)
