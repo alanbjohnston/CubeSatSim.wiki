@@ -112,7 +112,7 @@ Check the voltage by typing `mpcmd ADC_VBATT_VOLTS` to verify that it is connect
 
 `Battery (0x45) v= 9.472 V i= -6.29268292683 mA p= 59.2682926829 mW`
 
-You might see a voltage for the battery which is very close to zero (e.g. something like `v= 0.03212`) in which case you need to unplug the battery and the MoPower board and switch the connectors - then you should see both a voltage and current.  A negative current indicates that the battery is being charged. Unplug the DC power in or remove the RBF pin with the solar panels not illuminated.  Check the battery voltage again with `python ~/CubeSatSim/python/telem.py` and you should see something like:
+You might see a voltage for the battery which is very close to zero (e.g. something like `v= 0.03212`) in which case you need to unplug the battery and the MoPower board and switch the connectors - then you should see both a voltage and current.  A negative current indicates that the battery is being charged. Unplug the DC power in or remove the RBF pin with the solar panels not illuminated.  If you see a battery voltage but close to zero current, there might be a short on your board - check the soldering.  Check the battery voltage again with `python ~/CubeSatSim/python/telem.py` and you should see something like:
 
 `Battery (0x45) v= 9.092 V i= 129.091463415 mA p= 1022.56097561 mW `
 
