@@ -64,7 +64,7 @@ and typing `y` when prompted.
 
 `sudo ./INSTALL-Raspbian.sh`
 
-When it prompts `You must reboot for the changes to take effect, reboot now? (y/n)`, type `y`. You will need to log back into the Pi, then type:
+When it prompts `You must reboot for the changes to take effect, reboot now? (y/n)`, type `y`. Putty will disconnect from the Pi (it may say "inactive" on the window or give you a popup message). You will need to exit Putty and rerun it again, putting in the IP address of your Pi to log back into the Pi, then type:
 
 `sudo apt-get -y install python-pip`
 
