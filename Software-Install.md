@@ -72,7 +72,14 @@ When it prompts `You must reboot for the changes to take effect, reboot now? (y/
 
 `sudo raspi-config`
 
-under Interface Options enable I2C. Reboot:
+under Interface Options enable I2C. 
+
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-1.png)
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-2.png)
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-3.png)
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-4.png)
+
+Reboot:
 
 `sudo reboot now`
 
