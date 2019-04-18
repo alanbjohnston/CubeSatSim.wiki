@@ -85,11 +85,11 @@ under Interface Options enable I2C.
 ![raspi-config](https://countingfromzero.net/amsat/raspi-config-3.png)
 ![raspi-config](https://countingfromzero.net/amsat/raspi-config-4.png)
 
-Reboot:
+Reboot by typing:
 
 `sudo reboot now`
 
-After logging back in, see if the battery logging is working by typing:
+After the reboot, you will need to reconnect using Putty and log back into the Pi.  See if the battery logging is working by typing:
 
 `sudo cat /run/shm/mopower/mopower-upslog.detail`
 
