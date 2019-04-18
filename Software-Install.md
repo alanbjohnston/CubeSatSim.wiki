@@ -36,6 +36,12 @@ After you are logged into your Pi using the keyboard and monitor, you can type:
 
 And under `Interface Options` select `SSH` then `Enable`.
 
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-1.png)
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-2a.png)
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-3a.png)
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-3b.png)
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-4.png)
+
 Back at the command prompt, type
 
 `ifconfig`
