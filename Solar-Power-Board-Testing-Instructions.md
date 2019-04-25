@@ -108,7 +108,7 @@ You should see a value between 9 and 7.5 Volts.  If it is close to 7.5 Volts, yo
 
 ![Battery Cable Connection](https://countingfromzero.net/amsat/battery_cable_connection.jpg)
 
-Check the voltage by typing `mpcmd ADC_VBATT_VOLTS` to verify that it is connected.  Run the Sensor only software `python ~/CubeSatSim/python/telem.py` and you should see a row for the battery:
+10. Check the voltage by typing `mpcmd ADC_VBATT_VOLTS` to verify that it is connected.  Run the Sensor only software `python ~/CubeSatSim/python/telem.py` and you should see a row for the battery:
 
 `Battery (0x45) v= 9.472 V i= -6.29268292683 mA p= 59.2682926829 mW`
 
