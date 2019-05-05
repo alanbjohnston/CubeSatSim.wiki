@@ -1,6 +1,6 @@
 # Welcome to the AMSAT® CubeSatSim Simulator Project Wiki
 
-CubeSat Simulators are low cost satellite emulators that run on solar panels and batteries, transmit UHF radio telemetry, have a 3D printed frame, and can be extended by additional sensors and modules.  This project is sponsored by the not-for-profit [Radio Amateur Satellite Corporation, AMSAT®](https://amsat.org).
+The CubeSat Simulator is a low cost satellite emulator that run on solar panels and batteries, transmits UHF radio telemetry, has a 3D printed frame, and can be extended by additional sensors and modules.  This project is sponsored by the not-for-profit [Radio Amateur Satellite Corporation, AMSAT®](https://amsat.org).
 
 Here you will find documentation about this project and detailed install instructions.
 
