@@ -30,7 +30,7 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 
 ## To Launch:
 
-1. Have a PC Ground Station with the telemetry decoding software installed.  For detailed instructions, see https://github.com/alanbjohnston/CubeSatSim/wiki/Decoding-Telemetry
+1. Have a PC Ground Station with the telemetry decoding software installed.  For detailed instructions, see https://github.com/alanbjohnston/CubeSatSim/wiki/Decoding-Telemetry  You can download a telemetry spreadhseet from https://github.com/alanbjohnston/CubeSatSim/tree/master/spreadsheet or if you have a Google Account, you can copy and edit the online Google Docs spreadsheet https://countingfromzero.net/cubesatsim/telem 
 
 2. Unplug the DC power cable from Simulator.
 
