@@ -14,6 +14,8 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 * RTL-SDR Dongle with Antenna for PC Ground Station
 * WiFi Hub (with Ethernet cable and power cable) Note: this is only used for Troubleshooting - not needed for normal operation. 
 
+![CubeSat Simulator Kit](https://countingfromzero.net/amsat/CubeSatSim%20Kit.JPG)
+
 ## Getting Ready to Launch:
 
 1. Place the Turntable on a table near two electrical outlets.
