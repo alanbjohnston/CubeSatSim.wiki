@@ -34,6 +34,8 @@ Click on the Advanced tab, and make sure the Default Format is set to "2 channel
 
 Audio playing will cause green bars to show in the Playback tab in both VBCable and your Speaker/Headset devices.  The same audio should also show green bars in the Recording tab in the VBCable device.
 
+If you don't see the green bars in VBCable, try Disabling the Speakers under Playback.  You also might need to re-enable VB Cable.  You will not hear the packets anymore, but if you see green bars next to VBCable in the Recording tab, then the telemetry decoding should work.
+
 Now, download AFSK 1200 Decoder software:
 
 [https://sourceforge.net/projects/qtmm/](https://sourceforge.net/projects/qtmm/)
