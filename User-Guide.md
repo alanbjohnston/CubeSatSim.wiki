@@ -1,6 +1,8 @@
 # User Guide
 This User Guide describes how to setup and use your CubeSat Simulator.
 
+![AMSAT CubeSat Simulator](https://countingfromzero.net/amsat/AMSAT_CubeSat_Simulator.jpg)
+
 ## Unpacking
 If you received an AMSAT CubeSat Simulator kit, this section describes how to unpack it.  Kit contents:
 
