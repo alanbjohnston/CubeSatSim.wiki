@@ -4,7 +4,7 @@ The CubeSat Simulator is a low cost satellite emulator that run on solar panels 
 
 Here you will find documentation about this project and detailed install instructions.
 
-![CubeSat Simulator 1U Frame](https://countingfromzero.net/amsat/SimNewFrame_sm.jpg)  
+![CubeSat Simulator 1U Frame](https://countingfromzero.net/amsat/AMSAT_CubeSat_Simulator.jpg)  
 
 If you don't have the time or money to build a CubeSat Simulator that transmits real telemetry, you can build a [CubeSat Simulator Lite](CubeSat-Simulator-Lite)!
 
