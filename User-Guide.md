@@ -52,6 +52,9 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 
 6. The speed switch on the turntable can be used to change the spin rate (H or L speed).  Tilting the Simulator on the turntable simulates off-axis spins.
 
+
+![Launch Illumination](https://countingfromzero.net/amsat/tilt.jpg)
+
 7. Under most conditions, the Simulator battery will discharge in about 30 minutes, even with the lamps illuminated.  If the battery voltage drops below 7.4 Volts, the Simulator will be automatically shut down.  To avoid this, unplug the lamp, stop the turntable, plug in the RBF switch, and plug in the DC charging cable when you aren't gathering telemetry data to recharge the battery.
 
 ## To Shutdown
