@@ -30,6 +30,8 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 
 6. Place the turntable in front of the lamp.  You are now ready for launch!
 
+![Ready to Launch](https://countingfromzero.net/amsat/ready_for_launch.jpg)
+
 ## To Launch:
 
 1. Have a PC Ground Station with the telemetry decoding software installed.  For detailed instructions, see https://github.com/alanbjohnston/CubeSatSim/wiki/Decoding-Telemetry  You can download a telemetry spreadhseet from https://github.com/alanbjohnston/CubeSatSim/tree/master/spreadsheet or if you have a Google Account, you can copy and edit the online Google Docs spreadsheet https://countingfromzero.net/cubesatsim/telem 
@@ -40,7 +42,11 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 
 4. Launch by turning on turntable to simulate spin. Start with the low speed (L).
 
+![Launch Eclipse](https://countingfromzero.net/amsat/launch_eclipse.JPG)
+
 5. With the lamp off, the Simulator is in eclipse (no sunlight).  To come out of eclipse, turn the lamp on.
+
+![Launch Illumination](https://countingfromzero.net/amsat/launch_illumination.JPG)
 
 6. The speed switch on the turntable can be used to change the spin rate (H or L speed).  Tilting the Simulator on the turntable simulates off-axis spins.
 
