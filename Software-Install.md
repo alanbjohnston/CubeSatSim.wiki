@@ -103,7 +103,7 @@ If you have the 9V battery plugged in, you can unplug the DC power adapter and w
 
 To set the charging settings, type:
 
-`mpcmd CHARGE_STOP_BVOLTS=9.6`
+`mpcmd CHARGE_STOP_BVOLTS=9.5`
 
 `mpcmd CHARGE_START_BVOLTS=9.4`
 
