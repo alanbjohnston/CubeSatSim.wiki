@@ -18,7 +18,7 @@ Here is the schematic for the vB3 Printed Circuit Board (PCB):
 
 KiCad files [https://github.com/alanbjohnston/CubeSatSim/tree/master/kicad](https://github.com/alanbjohnston/CubeSatSim/tree/master/kicad)
 
-Here is the PCB Design, Beta vB2
+Here is the PCB Design, Beta vB3
 
 ![PCB Layout](https://countingfromzero.net/amsat/PCBvB3.jpg)
 
