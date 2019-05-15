@@ -16,7 +16,8 @@ Here is a parts list for the solar board:
 * 2x 9V clip hard shell connector
 * JST RCY cable pairs, 22AWG wire
 * 250W Halogen Work Lam
-* 1x40 pin Male and Female breakaway headers 2.54mm
+* 1x40 pin Male breakaway headers 2.54mm
+* 8x 6 pin female header 2.5mm spacing (remove one pin from one to make it a 5 pin)
 * 1x40 pin Male extra long breakaway header 2.54mm 19mm length
 * 1x40 pin Single row 90 degree breakaway header 2.54mm
 * Battery powered turntable
