@@ -212,7 +212,7 @@ Compile the code by typing
 
 `make rebuild`
 
-In order to verify that the board stack is transmitting, you will need a ground station.  You can choose one of the [gorund station options](Ground-Station).
+In order to verify that the board stack is transmitting, you will need a ground station.  You can choose one of the [ground station options](Ground-Station).
 
 To hear CW telemetry (Morse code), tune your radio or SDR to 435.297 MHz and enter:
 
