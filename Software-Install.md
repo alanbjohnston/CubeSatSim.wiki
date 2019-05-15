@@ -202,7 +202,13 @@ You can ignore any warnings during compilation.  After it compiles, the library 
 
 `git pull origin`
 
-It should say `Already up-to-date`.  Compile the code by:
+It should say `Already up-to-date`.  Edit the file afsk/main.c to include your ham radio callsign.  For example, using the nano editor
+
+`nano afsk/main.c`
+
+Then use the down arrow to find the line `#define CALLSIGN "" // Put your callsign here!`  position the cursor inside the double quotes `"` and enter your callsign.  Press Ctrl-X then type `y` then hit Enter to save the file and exit the editor.  
+
+Compile the code by typing
 
 `make rebuild`
 
