@@ -8,7 +8,7 @@ Here are all the parts:
 
 * Raspberry Pi Zero W CPU (can be purchased as a kit, but don't get one with the GPIO header installed. Any Pi 3 will also work although it will draw much more current from your solar panels) https://www.raspberrypi.org/products/raspberry-pi-zero-w/ You will also need a 2x20 stackable header - see below.) Mini HDMI to HDMI adapter cable (so you can connect your Pi to a monitor, a right angle one is handy but not necessary). Micro USB Male to USB Female adapter cable, also known as an OTG cable (so you can connect a keyboard or mouse, a right angle one is handy but not necessary). I recommend the Argon Forty Barebones or Basic kits.  Make sure you get the Pi Zero W model (otherwise you won't have WiFi). The Barebones kit includes good USB and HDMI adapter cables.  The Basics kit also includes a camera adapter.  The Complete Starter Kit also includes an 8GB micro SD Card and a power supply (you don't need the power supply if you have the MoPower UPS V2 board).
 
-* 16GB micro SD Card with Raspian Stretch (we recommend Raspbian Stretch Lite version https://www.raspberrypi.org/downloads/raspbian/)
+* 16GB micro SD Card with Raspian Stretch (we recommend Raspbian Stretch or NOOBS so you can install Raspbian  https://www.raspberrypi.org/downloads/raspbian/)
 
 * 2x20 pin stackable header GPIO, Quantity: 2 (needed for the Pi Zero W and the MoPower V2 UPS board) 
 
@@ -22,7 +22,7 @@ Here are all the parts:
 
 * 2.5mm PCB standoff set (sizes: 2x 20mm, 18x 11mm, 8x 5mm, 4x 11mm fully threaded, 10x nuts, 4x screws)
 
-* OpenWrt WiFi Hub (GL-iNET GL-AR150 or similar). If you have a WiFi hub then you don't need this, but having one dedicated to the CubeSat Simulator makes it completely portable.
+* OpenWrt WiFi Hub (GL-iNET GL-AR150 or similar). If you have a WiFi hub then you don't need this, but having one dedicated to the CubeSat Simulator makes it completely portable.  It comes with a USB cable, but you will also need an Ethernet cable and a USB wall adapter.
 
 * RTL-SDR USB dongle for PC ( https://www.rtl-sdr.com/ or other SDR dongle such as FUNcube, AirSpy, LimeSDR Mini, etc) 
 
