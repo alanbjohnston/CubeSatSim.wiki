@@ -1,4 +1,4 @@
-Here is a parts list for the solar board:
+Here is a parts check list for the solar board. Here is a complete [Bill of Materials including ordering links](https://cubesatsim.org/bom).
 
 * Solar Power Board PCB, vB3 is the latest Beta version
 * 6x Adafruit INA219 DC current/voltage sensor board (Note 7 are needed if you put a solar panel on the bottom -Z)
