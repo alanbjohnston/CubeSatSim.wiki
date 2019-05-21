@@ -58,6 +58,16 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 
 7. Under most conditions, the Simulator battery will discharge in about 30 minutes, even with the lamps illuminated.  If the battery voltage drops below 7.4 Volts, the Simulator will be automatically shut down.  To avoid this, unplug the lamp, stop the turntable, plug in the RBF switch, and plug in the DC charging cable when you aren't gathering telemetry data to recharge the battery.  The battery will take about 2 hours to recharge fully up to 9.4 Volts.  If you fully discharge the battery, switch to the other battery which should be fully charged.  Don't forget to recharge that battery overnight.
 
+## To Change Batteries
+
+1. Make sure Simulator is either shut down (see below) or has the DC power pack plugged in and the RBF pin inserted.  
+
+2. Open the top of the frame by using the handle (the small raised tab near the antenna).  It should snap open.  There will be two wires still attached - the antenna and the push button, so carefully open it.  
+
+3. You will see the 9 Volt battery either on top or down the side of the frame.  Carefully lift out the battery and unclip it.  
+
+4. Clip in the new battery and snap the top closed again.  Don't forget to recharge that battery by having the DC power pack plugged in for about 2.5 hours with the RBF pin inserted.
+
 ## To Shutdown
 
 1. Turn off the lamp and the turntable.
