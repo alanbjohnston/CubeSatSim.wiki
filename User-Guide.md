@@ -14,6 +14,7 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 * Lamp (in 3 pieces: need philips screwdriver and 10mm wrench to reassemble)
 * User Guide print out and return shipping label to AMSAT Education
 * RTL-SDR Dongle with Antenna for PC Ground Station
+* Power strip with on/off switch
 * WiFi Hub (with Ethernet cable and power cable) Note: this is only used for Troubleshooting - not needed for normal operation. 
 
 ![CubeSat Simulator Kit](https://countingfromzero.net/amsat/CubeSatSim%20Kit.JPG)
