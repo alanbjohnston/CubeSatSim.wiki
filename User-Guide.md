@@ -25,9 +25,9 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 
 2. Place CubeSat Simulator on the Turntable and insert the RBF pin into the CubeSat Simulator.
 
-3. Plug in the CD charging cable to the CubeSat Simulator and plug into one outlet.
+3. Plug in the DC charging cable to the CubeSat Simulator and plug into one outlet.
 
-4. Press the button on the top of the CubeSat Simulator for 1 second then release.  This will power up the Simulator after about 30 seconds.  The Simulator will automatically start transmitting telemetry in about 45 seconds.  You can check this using a radio or a PC running SDR software and dongle, such as a Windows PC running SDR# with an RTL-SDR dongle and an antenna.  Tune to around 440.1 MHz for the FM signal.  For the detailed instructions see https://github.com/alanbjohnston/CubeSatSim/wiki/SDR-Ground-Station-Configuration 
+4. Press the button on the top of the CubeSat Simulator for 1 second then release.  This will power up the Simulator after about 30 seconds.  The Simulator will automatically start transmitting telemetry in about 45 seconds.  You can check this using a radio or a PC running SDR software and dongle, such as a Windows PC running SDR# with an RTL-SDR dongle and an antenna.  Tune to around 440.337 MHz for the FM signal.  For the detailed instructions see https://github.com/alanbjohnston/CubeSatSim/wiki/SDR-Ground-Station-Configuration 
 
 5. Assemble the lamp by attaching the handle using a Philips screwdriver, and the base using screws (finger tight is fine).
 
@@ -37,11 +37,11 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 
 ## To Launch:
 
-1. Have a PC Ground Station with the telemetry decoding software installed.  For detailed instructions, see https://github.com/alanbjohnston/CubeSatSim/wiki/Decoding-Telemetry  You can download a telemetry spreadhseet from https://github.com/alanbjohnston/CubeSatSim/tree/master/spreadsheet or if you have a Google Account, you can copy and edit the online Google Docs spreadsheet https://countingfromzero.net/cubesatsim/telem 
+1. Have a PC Ground Station with the telemetry decoding software installed.  For detailed instructions, see https://github.com/alanbjohnston/CubeSatSim/wiki/Decoding-Telemetry  You can download a telemetry spreadsheet from https://github.com/alanbjohnston/CubeSatSim/tree/master/spreadsheet or if you have a Google Account, you can copy and edit the online Google Docs spreadsheet https://cubesatsim.org/telem 
 
 2. Unplug the DC power cable from Simulator.
 
-3. Remove Remove Before Flight pin from Simulator,
+3. Remove Remove Before Flight pin from Simulator.
 
 4. Launch by turning on turntable to simulate spin. Start with the low speed (L).
 
@@ -56,7 +56,7 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 
 ![Launch Illumination](https://countingfromzero.net/amsat/tilt.jpg)
 
-7. Under most conditions, the Simulator battery will discharge in about 30 minutes, even with the lamps illuminated.  If the battery voltage drops below 7.4 Volts, the Simulator will be automatically shut down.  To avoid this, unplug the lamp, stop the turntable, plug in the RBF switch, and plug in the DC charging cable when you aren't gathering telemetry data to recharge the battery.
+7. Under most conditions, the Simulator battery will discharge in about 30 minutes, even with the lamps illuminated.  If the battery voltage drops below 7.4 Volts, the Simulator will be automatically shut down.  To avoid this, unplug the lamp, stop the turntable, plug in the RBF switch, and plug in the DC charging cable when you aren't gathering telemetry data to recharge the battery.  The battery will take about 2 hours to recharge fully up to 9.4 Volts.  If you fully discharge the battery, switch to the other battery which should be fully charged.  Don't forget to recharge that battery overnight.
 
 ## To Shutdown
 
