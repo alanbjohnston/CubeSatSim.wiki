@@ -14,7 +14,6 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 * Lamp (in 3 pieces: need philips screwdriver and 10mm wrench to reassemble)
 * User Guide print out and return shipping label to AMSAT Education
 * RTL-SDR Dongle with Antenna for PC Ground Station
-* Power strip with on/off switch
 * WiFi Hub (with Ethernet cable and power cable) Note: this is only used for Troubleshooting - not needed for normal operation. 
 
 ![CubeSat Simulator Kit](https://countingfromzero.net/amsat/CubeSatSim%20Kit.JPG)
@@ -37,7 +36,7 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 
 ## To Launch:
 
-1. Have a PC Ground Station with the telemetry decoding software installed.  For detailed instructions, see https://github.com/alanbjohnston/CubeSatSim/wiki/Decoding-Telemetry  You can download a telemetry spreadsheet from https://github.com/alanbjohnston/CubeSatSim/tree/master/spreadsheet or if you have a Google Account, you can copy and edit the online Google Docs spreadsheet https://cubesatsim.org/telem 
+1. Have a PC Ground Station with the telemetry decoding software installed. For a quick start guide for SDR# watch https://youtu.be/YZqpQuk8Gzw  For detailed instructions, see https://github.com/alanbjohnston/CubeSatSim/wiki/Decoding-Telemetry  You can download a telemetry spreadsheet from https://github.com/alanbjohnston/CubeSatSim/tree/master/spreadsheet or if you have a Google Account, you can copy and edit the online Google Docs spreadsheet https://cubesatsim.org/telem 
 
 2. Unplug the DC power cable from Simulator.
 
@@ -47,12 +46,11 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 
 ![Launch Eclipse](https://countingfromzero.net/amsat/launch_eclipse.JPG)
 
-5. With the lamp off, the Simulator is in eclipse (no sunlight).  To come out of eclipse, turn the lamp on.
+5. With the lamp off, the Simulator is in eclipse (no sunlight).  To come out of eclipse, turn the lamp on by plugging it in.
 
 ![Launch Illumination](https://countingfromzero.net/amsat/launch_illumination.JPG)
 
 6. The speed switch on the turntable can be used to change the spin rate (H or L speed).  Tilting the Simulator on the turntable simulates off-axis spins.
-
 
 ![Launch Illumination](https://countingfromzero.net/amsat/tilt.jpg)
 
