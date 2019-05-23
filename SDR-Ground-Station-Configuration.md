@@ -8,9 +8,7 @@ https://airspy.com/?ddownload=3130
 
 Extract all files (will go into an sdrsharp-x86 folder)
 
-
-
-Run SDR# (SDRSharp.exe).  Under "Source:" select "File Player".  You will get an error about empty path name - click OK.  Click on the Gear icon and select the WAV file you downloaded earlier.  Click on the triangle Play button to listen to the recording.
+Run SDR# (SDRSharp.exe).  Under "Source:" select "RTL-SDR (USB)". Click on the triangle Play button to listen to the radio.
 
 To use SDR# for the first time, see this video https://youtu.be/YZqpQuk8Gzw 
 
