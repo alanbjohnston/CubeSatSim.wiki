@@ -117,6 +117,14 @@ This will save these charging settings so they will still be in effect after a r
 
 Note that this setting is reset after a reboot.
 
+An experimental battery configuration is to use two 9 V NiMH batteries in parallel.  This could be useful for long running demonstrations, to avoid having to swap out batteries frequently.  For this configuration, the charging current of the MoPower UPS V2 can be set to 50 mA (by soldering jumpers) and the charging settings would be:
+
+`mpcmd CHARGE_STOP_BVOLTS=9.35`
+
+`mpcmd CHARGE_START_BVOLTS=9.15`
+
+`mpcmd EEPROM SAVE`
+
 ### Digital Transceiver for the Pi
 
 Next, follow the instructions in https://brandenburgtech.files.wordpress.com/2018/05/getting-started-with-the-digital-transceiver-for-the-raspberry-pi.pdf  You don't have to clone the examples archive, but you can if you want to play around with the Digital Transceiver board and write your own code.
