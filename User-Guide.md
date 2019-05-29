@@ -4,17 +4,17 @@ This User Guide describes how to setup and use your CubeSat Simulator.
 ![AMSAT CubeSat Simulator](https://countingfromzero.net/amsat/AMSAT_CubeSat_Simulator.jpg)
 
 ## Unpacking
-If you received an AMSAT CubeSat Simulator kit, this section describes how to unpack it.  Kit contents:
+If you received an AMSAT CubeSat Simulator kit, this section describes how to unpack it.  Kit contents (your kit may vary slightly, check enclosed packing list):
 
-* CubeSat Simulator (with NiMH 9V battery inside) with 
+* CubeSat Simulator
 * Remove Before Flight pin
 * DC charging cable
-* Spare 9V NiMH battery
+* 9V NiMH battery and spare battery
 * Turntable (with 2x C alkaline batteries inside)
-* Lamp (in 3 pieces: need philips screwdriver and 10mm wrench to reassemble)
-* User Guide print out and return shipping label to AMSAT Education
+* Lamp (in 3 pieces: you will need a philips screwdriver to reassemble)
 * RTL-SDR Dongle with Antenna for PC Ground Station
-* WiFi Hub (with Ethernet cable and power cable) Note: this is only used for Troubleshooting - not needed for normal operation. 
+* WiFi Hub (with Ethernet cable and power cable) Note: this is only used for Troubleshooting - not needed for normal operation.
+* Packing list and return shipping instructions  
 
 ![CubeSat Simulator Kit](https://countingfromzero.net/amsat/CubeSatSim%20Kit.JPG)
 
@@ -24,13 +24,15 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 
 2. Place CubeSat Simulator on the Turntable and insert the RBF pin into the CubeSat Simulator.
 
-3. Plug in the DC charging cable to the CubeSat Simulator and plug into one outlet.
+3. Open top of CubeSat Simulator. There is a small handle tab on one side - it has wires attached, so tilt so you can see inside. Find the 9 V battery connector inside and connect the 9 V battery.  The Simulator will start to turn on with a red LED illuminated.
 
-4. Press the button on the top of the CubeSat Simulator for 1 second then release.  This will power up the Simulator after about 30 seconds.  The Simulator will automatically start transmitting telemetry in about 45 seconds.  You can check this using a radio or a PC running SDR software and dongle, such as a Windows PC running SDR# with an RTL-SDR dongle and an antenna.  Tune to around 440.337 MHz for the FM signal.  For the detailed instructions see https://github.com/alanbjohnston/CubeSatSim/wiki/SDR-Ground-Station-Configuration 
+4. Plug in the DC charging cable to the CubeSat Simulator and plug into one outlet.
 
-5. Assemble the lamp by attaching the handle using a Philips screwdriver, and the base using screws (finger tight is fine).
+5. If you do t see a red LED lit, double check battery and RBF pin insertion and press the button on the top of the CubeSat Simulator for 1 second then release.  This will power up the Simulator after about 30 seconds.  The Simulator will automatically start transmitting telemetry in about 45 seconds.  You can check this using a radio or a PC running SDR software and dongle, such as a Windows PC running SDR# with an RTL-SDR dongle and an antenna.  Tune to around 440.337 MHz for the FM signal.  For the detailed instructions see https://github.com/alanbjohnston/CubeSatSim/wiki/SDR-Ground-Station-Configuration The green LED will glow each time a packet of telemetry is transmitted.
 
-6. Place the turntable in front of the lamp.  You are now ready for launch!
+6. Snap the top closed and assemble the lamp by attaching the handle using a Philips screwdriver, and the base using screws (finger tight is fine).
+
+7. Place the turntable in front of the lamp.  You are now ready for launch!
 
 ![Ready to Launch](https://countingfromzero.net/amsat/ready_for_launch.jpg)
 
@@ -75,4 +77,3 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 3. Plug in the charging cable into the Simulator
 
 4. Press and hold the button on the top for three seconds then release.  The Simulator will shutdown in about 20 seconds.
-
