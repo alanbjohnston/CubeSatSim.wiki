@@ -34,8 +34,6 @@ Each telemetry packet will will cause the green bar to show in the Cable Output 
 
 ![VBCable Recording Configuration](https://countingfromzero.net/amsat/7CableOutputWorking.PNG)
 
-If you don't see the green bars in VBCable, try Disabling the Speakers under Playback.  You also might need to re-enable VB Cable.  You will not hear the packets anymore, but if you see green bars next to VBCable in the Recording tab, then the telemetry decoding should work.
-
 Now, download AFSK 1200 Decoder software:
 
 [https://sourceforge.net/projects/qtmm/](https://sourceforge.net/projects/qtmm/)
