@@ -30,7 +30,11 @@ Right click Cable Output again and select Properties (or double click). Click on
 
 ![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable17.PNG)
 
-Each telemetry packet will will cause the green bar to show in the Cable Output device in the Recording tab.  If you see the green bar in Playback but not Recording, you might have your microphone muted.  To fix this, double click on the Cable Output device, and click on the  Levels tab.  If you see a red circle with a slash on the speaker icon like this:
+Each telemetry packet will will cause the green bar to show in the Cable Output device in the Recording tab.  
+
+![VBCable Recording Configuration](https://countingfromzero.net/amsat/7CableOutputWorking.PNG)
+
+If you see the green bar in Playback but not Recording, you might have your microphone muted.  To fix this, double click on the Cable Output device, and click on the  Levels tab.  If you see a red circle with a slash on the speaker icon like this:
 
 ![Microphone Muted](https://countingfromzero.net/amsat/MicrophoneMuted.PNG)
 
