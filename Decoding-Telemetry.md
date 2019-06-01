@@ -14,7 +14,7 @@ Next, you need to configure VBCable by running the Windows Sound Control Panel. 
 
 ![VBCable Configuration](https://countingfromzero.net/amsat/3SoundBefore.PNG)  
 
-Under Playback, right click Cable Input VBCable and select "Enable".
+Under Playback, right click Cable Input VBCable and select "Enable" or "Set as Default Device".
 
 ![VBCable Configuration](https://countingfromzero.net/amsat/4VBCableEnabled.PNG)  
 
