@@ -2,7 +2,7 @@ This page shows you how to configure your PC to decode the telemetry received fr
 
 This assumes that you have installed and configured a [PC SDR ground station](SDR-Ground-Station-Configuration).  You should be hearing the telemetry packets as they arrive when you have SDR# tuned in like this:
 
-[SDR# Receiving](https://countingfromzero.net/amsat/2SDRSharpReceiving.PNG)
+![SDR# Receiving](https://countingfromzero.net/amsat/2SDRSharpReceiving.PNG)
 
 In order to connect (or "pipe") the audio from SDR# to the AFSK decoding software, we need to install VBCable software. Download it at:
 
