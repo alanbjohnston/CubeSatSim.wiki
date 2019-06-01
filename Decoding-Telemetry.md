@@ -38,8 +38,6 @@ then your microphone is muted.  Click on it to Unmute it:
 
 ![Microphone Unmuted](https://countingfromzero.net/amsat/MicrophoneUnMuted.PNG)
 
-![VBCable Recording Configuration](https://countingfromzero.net/amsat/7CableOutputWorking.PNG)
-
 Now, download AFSK 1200 Decoder software:
 
 [https://sourceforge.net/projects/qtmm/](https://sourceforge.net/projects/qtmm/)
@@ -54,13 +52,9 @@ Click the triangle to start.  In SDR#, make sure you are tuned into the AFSK rad
 
 In AFSK 1200 Decoder, you should see green and red bars on the level each time a packet is received.
 
-![AFSK 1200 Decoder](https://countingfromzero.net/amsat/AFSK_Decoder3.PNG)  
-
 After you have enough packets, click on the packet window, Select All, Copy, then switch to your spreadsheet.  
 
-Download the telemetry analysis spreadsheet at https://github.com/alanbjohnston/CubeSatSim/tree/master/spreadsheet  Note that there is an online spreadsheet if you don't have Excel installed.
-
-Open the spreadsheet.  You may need to Enable Editing:
+Download the telemetry analysis spreadsheet at https://github.com/alanbjohnston/CubeSatSim/tree/master/spreadsheet  Note that there is an online spreadsheet if you have a Google account but don't have a spreadsheet application.  On the online spreadsheet, you will need to make a copy so you can edit it.  On the downloaded spreadsheet, you will need to open the spreadsheet and Enable Editing by clicking the button:
 
 ![Spreadsheet](https://countingfromzero.net/amsat/Spreadsheet_Enable_Editing.PNG)  
 
