@@ -12,7 +12,7 @@ Extract all files and run installer VBCABLE_Setup_x64.exe as Administrator (Righ
 
 Next, you need to configure VBCable by running the Windows Sound Control Panel.  Note that your Speaker device may have a different name, and you may have additional devices if you have headphones plugged in or additional sound cards.
 
-![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable1.PNG)  
+![VBCable Configuration](https://countingfromzero.net/amsat/3SoundBefore.PNG)  
 
 Under Playback, right click Cable Input VBCable and select "Enable".
 
