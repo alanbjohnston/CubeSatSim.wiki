@@ -18,19 +18,21 @@ Under Playback, right click Cable Input VBCable and select "Enable".
 
 ![VBCable Configuration](https://countingfromzero.net/amsat/4VBCableEnabled.PNG)  
 
-Under Recording, right click Cable Output VBCable and select "Set as Default Device". 
+With your Playback configured correctly, the Cable Input should show green when a packet arrives, but you will not hear it anymore.  Adjust the volume on SDR# to maximum, and also set the volume on your PC to maximum as well.
 
-![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable6.PNG)  
+![VBCable Playback Configuration](https://countingfromzero.net/amsat/5VBCableWorking.PNG)
 
- Right click Cable Output again and select Properties (or double click). Under Listen tab, check the box "Listen to this Device" and select Speakers from the drop down menu  
+Under Recording, right click Cable Output VBCable and select "Enable". 
 
-![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable12.PNG)  
+![VBCable Configuration](https://countingfromzero.net/amsat/6CableOutputEnable.PNG)  
 
-Click on the Advanced tab, and make sure the Default Format is set to "2 channel, 16 bit, 48000 Hz (DVD Quality)"
+Right click Cable Output again and select Properties (or double click). Click on the Advanced tab, and make sure the Default Format is set to "2 channel, 16 bit, 48000 Hz (DVD Quality)"
 
 ![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable17.PNG)
 
-Audio playing will cause green bars to show in the Playback tab in both VBCable and your Speaker/Headset devices.  The same audio should also show green bars in the Recording tab in the VBCable device.
+Each telemetry packet will will cause the green bar to show in the Cable Output device in the Recording tab.
+
+![VBCable Recording Configuration](https://countingfromzero.net/amsat/7CableOutputWorking.PNG)
 
 If you don't see the green bars in VBCable, try Disabling the Speakers under Playback.  You also might need to re-enable VB Cable.  You will not hear the packets anymore, but if you see green bars next to VBCable in the Recording tab, then the telemetry decoding should work.
 
