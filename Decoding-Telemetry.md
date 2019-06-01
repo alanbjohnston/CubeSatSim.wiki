@@ -28,7 +28,7 @@ Under Recording, right click Cable Output VBCable and select "Enable".
 
 Right click Cable Output again and select Properties (or double click). Click on the Advanced tab, and make sure the Default Format is set to "2 channel, 16 bit, 48000 Hz (DVD Quality)"
 
-![VBCable Configuration](https://countingfromzero.net/amsat/steps/VBCable17.PNG)
+![VBCable Configuration](https://countingfromzero.net/amsat/8CableOutputAdvanced.PNG)
 
 Each telemetry packet will will cause the green bar to show in the Cable Output device in the Recording tab.  
 
