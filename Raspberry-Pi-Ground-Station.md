@@ -16,5 +16,12 @@ In order to login to the Pi, you will need to join the same WiFi network as the 
 
 Run your SSH client or open PuTTY.  In the Hostname or IP Address field, type in the address of the Pi.  Leave the port at the default of 22.  Click the Open button, and a black window will open and prompt you for a username.  Type pi then hit enter.  Next, enter the password.  You should see a login screen - you are now connected to the Pi.
 
+VNC is a great way to remotely access your Pi Ground Station.  Download and install the software from https://www.realvnc.com.  On the Raspberry Pi, the /boot/config.txt file needs to have these two lines added, otherwise, the screen resolution of the VNC screen is only 480x320 pixels.
+
+hdmi_group=2
+hdmi_mode=16
+
+Note that VNC does not give you access to the sound from the Raspberry Pi.
+
 
 
