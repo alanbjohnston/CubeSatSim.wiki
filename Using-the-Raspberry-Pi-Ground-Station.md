@@ -52,7 +52,7 @@ On your laptop connected to the CubeSatSim WiFi, or another laptop, open a web b
 
 ![OpenWebRX Starting](https://countingfromzero.net/amsat/OpenWebRXStarting.PNG)
 
-Click on the triangle to start, and you should see the waterfall.  If your CubeSat Simultor is running and transmitting telemetry, you should see data packets arriving, looking like this:
+Click on the triangle to start, and you should see the waterfall.  If your CubeSat Simulator is running and transmitting telemetry, you should see data packets arriving, looking like this:
 
 ![OpenWebRX Started](https://countingfromzero.net/amsat/OpenWebRXStarted.PNG)
 
