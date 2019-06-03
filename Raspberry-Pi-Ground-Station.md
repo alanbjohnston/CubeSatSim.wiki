@@ -22,7 +22,19 @@ Run your SSH client or open PuTTY.  In the Hostname or IP Address field, type in
 
 ## Automatic Telemetry Decoding 
 
-Once you have used PuTTY to SSH into the Raspberry Pi, you can run the 
+Once you have used PuTTY to SSH into the Raspberry Pi, you can run the auto decode script.  When you have a command prompt, such as
+
+pi@pi-003:
+
+type 
+
+cd telem
+
+then type
+
+./autodecode.sh
+
+and you 
 
 
 ## VNC Graphical Remote Access to the Raspberry Pi
@@ -116,18 +128,40 @@ make
 
 sudo make install
 
-sudo rtl_fm -f 440.386M -s 22050 -g 48 - | multimon-ng -a AFSK1200 -A -t raw -
-
-cd ../../
+cd
 
 mkdir telem
 
 cd telem
 
-wget https://github.com/alanbjohnston/CubeSatSim/blob/master/spreadsheet/CubeSatSim%20TLM%20Analysis.xlsx?raw=true
+create a file called autodecode.sh and put in it:
 
-mv "CubeSatSim TLM Analysis.xlsx?raw=true" CubeSatSimTLMAnalysis.xlsx
+#!/bin/bash
+# script to auto decode CubeSat Simulator telemetry
 
+echo "Script to auto decode CubeSat Simulator telemetry"
+
+sudo sudo rtl_fm -f 440.386M -s 22050 -g 48 - | multimon-ng -a AFSK1200 -A -t raw -
+
+Save this file, then type
+
+chmod 755 autodecode.sh
+
+Test the decoder by typing
+
+./autodecode.sh
+
+and you should see the decoder running.
+
+Download a copy of the telemtry decoding spreadsheet into the directory:
+
+wget https://github.com/alanbjohnston/CubeSatSim/blob/master/spreadsheet/CubeSatSim%20TLM%20Analysis.xlsx?raw=true -o "CubeSatSim TLM Analysis.xls"
+
+## Decoding Telemetry on the Raspberry Pi
+
+Since the Raspberry Pi comes with LibreOffice Calc pre-installed, you can use the spreadsheet directly in the Raspberry Pi.  You will need to use the Raspberry Pi Desktop, so you will either need to use VNC to login (see above) or connect an HDMI monitor, and USB mouse and keyboard to the Raspberry Pi.
+
+From the GUI, run 
 
 Run Office/LibreOffice Calc
 
