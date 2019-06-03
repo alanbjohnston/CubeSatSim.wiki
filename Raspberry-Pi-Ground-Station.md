@@ -157,9 +157,16 @@ Edit the configuration file:
 
 `cd ../openwebrx`
 
-To run, type:
 
-`sudo ./openwebrx.py`
+# Running OpenWebRX SDR on Raspberry Pi
+
+`cd telem`
+
+`./sdr.sh`
+
+You will see the script startup:
+
+![SDR Starting](https://countingfromzero.net/amsat/SDRStarting.PNG)
 
 On your laptop connected to the CubeSatSim WiFi, or another laptop, open a web browser such as Chrome or Firefox.  In the address bar type the IP address of the Pi from before (192.168.8.xxx) then type :8073 then hit enter.  The OpenWebRX web page should load as shown here.
 
