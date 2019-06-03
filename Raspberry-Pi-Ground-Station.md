@@ -8,6 +8,8 @@ The Raspberry Pi Ground Station can do the following:
 * Analyze the CubeSat Simulator telemetry data using LibreOffice Calc
 * Connect to the CubeSat Simulator by using the Raspberry Pi as a WiFi hub
 
+If it isn't already enabled, you need to enable SSH access to the Pi.  With a connected HDMI monitor, keyboard, and mouse, run sudo raspi-config and set Interface Options to enable SSH.  Reboot.
+
 In order to connect to the Raspberry Pi, you will need SSH client software.  This is built in to Linux and Mac computers, but on Windows, you will need to download and install PuTTY.  Follow the instructions here https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
 Make sure your GL AR-150 WiFi hub is powered up and the CubeSatSim WiFi is active.  Connect your Raspberry Pi power supply.  If you have a wired Ethernet connection, connect it to the Ethernet jack on the Pi.  Your Pi will turn on as soon as power is supplied.  After about 30 seconds, you will be able to login using SSH.
