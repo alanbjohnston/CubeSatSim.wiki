@@ -36,6 +36,9 @@ and you will see the startup results:
 
 ![Auto Decode Started](https://countingfromzero.net/amsat/AutoDecodeStarted.PNG)
 
+If the CubeSat Simulator is transmitting telemetry, you will see packets decoded like this:
+
+You can select and copy and paste them into a spreadsheet for analysis.
 
 
 ## VNC Graphical Remote Access to the Raspberry Pi
