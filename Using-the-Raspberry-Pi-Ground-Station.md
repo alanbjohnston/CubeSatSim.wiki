@@ -10,7 +10,7 @@ Make sure your GL AR-150 WiFi hub is powered up and the CubeSatSim WiFi is activ
 
 In order to login to the Pi, you will need to join the same WiFi network as the Pi and you will need to know the IP address of the Pi.  On a PC or laptop, join the CubeSatSim WiFi network.  The password is written on the WiFi hub.  On the Pi case will be written the IP address of the Pi - it will be in the form of 192.168.8.xxx where xxx is a number from 0 to 255.  The login password will also be written there.
 
-Run your SSH client or open PuTTY.  In the Hostname or IP Address field, type in the address of the Pi.  Leave the port at the default of 22.  Click the Open button, and a black window will open and prompt you for a username.  Type pi then hit enter.  Next, enter the password.  You should see a login screen - you are now connected to the Pi.
+Run your SSH client or open PuTTY.  In the Hostname or IP Address field, type in the address of the Pi.  Leave the port at the default of 22.  Click the Open button, and a black window will open and prompt you for a username.  Type `pi` then hit enter.  Next, enter the password.  You should see a login screen - you are now connected to the Pi.
 
 ## Automatic Telemetry Decoding 
 
