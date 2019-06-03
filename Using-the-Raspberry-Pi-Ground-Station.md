@@ -34,6 +34,38 @@ If the CubeSat Simulator is transmitting telemetry, you will see packets decoded
 
 After you have enough packets decoded, hit Control-C to stop the decoding.  You can then select and copy and paste them into a spreadsheet for analysis.
 
+## Running OpenWebRX SDR on Raspberry Pi
+
+You can also run the OpenWebRX SDR software on the Raspberry Pi.  Then, instead of running SDR# and having to install the RTL-SDR drivers on your laptop, any laptop can just use a browser to access the SDR functionality and listen or decode telemetry.
+
+To run the SDR, in a command window type:
+
+`cd telem`
+
+`./sdr.sh`
+
+You will see the script startup:
+
+![SDR Starting](https://countingfromzero.net/amsat/SDRStarting.PNG)
+
+On your laptop connected to the CubeSatSim WiFi, or another laptop, open a web browser such as Chrome or Firefox.  In the address bar type the IP address of the Pi from before (192.168.8.xxx) then type :8073 then hit enter.  The OpenWebRX web page should load as shown here.
+
+![OpenWebRX Starting](https://countingfromzero.net/amsat/OpenWebRXStarting.PNG)
+
+Click on the triangle to start, and you should see the waterfall.  If your CubeSat Simultor is running and transmitting telemetry, you should see data packets arriving, looking like this:
+
+![OpenWebRX Started](https://countingfromzero.net/amsat/OpenWebRXStarted.PNG)
+
+Click on the middle of the packets to move the tuner (Yellow line near the frequency) to tune the telemetry.
+
+![OpenWebRX Tuned](https://countingfromzero.net/amsat/OpenWebRXTuned.PNG)
+
+If your Speaker or headphone is the Default Playback Device in the Windows Sound control panel, you will hear each data packet as it arrives.  If you have VBCable installed and configured, if you make the Cable Input the Default Playback Device in the Sound control panel, and the Cable Output the Default Recording Device in the Sound control panel, then AFSK 1200 Decoder should decode the telemetry packets.
+
+If the python process closes while the web page is open, the waterfall will stop moving, and you will get the WebSocket error in red in the bottom left corner
+
+![OpenWebRX Stopped](https://countingfromzero.net/amsat/OpenWebRXStopped.PNG)
+
 
 ## VNC Graphical Remote Access to the Raspberry Pi
 
@@ -87,33 +119,6 @@ Click OK to accept the defaults and clear the contents:
 
 ![VNC Cleared Contents](https://countingfromzero.net/amsat/TelemClearedContents.PNG)
 
-## Running OpenWebRX SDR on Raspberry Pi
-
-`cd telem`
-
-`./sdr.sh`
-
-You will see the script startup:
-
-![SDR Starting](https://countingfromzero.net/amsat/SDRStarting.PNG)
-
-On your laptop connected to the CubeSatSim WiFi, or another laptop, open a web browser such as Chrome or Firefox.  In the address bar type the IP address of the Pi from before (192.168.8.xxx) then type :8073 then hit enter.  The OpenWebRX web page should load as shown here.
-
-![OpenWebRX Starting](https://countingfromzero.net/amsat/OpenWebRXStarting.PNG)
-
-Click on the triangle to start, and you should see the waterfall.  If your CubeSat Simultor is running and transmitting telemetry, you should see data packets arriving, looking like this:
-
-![OpenWebRX Started](https://countingfromzero.net/amsat/OpenWebRXStarted.PNG)
-
-Click on the middle of the packets to move the tuner (Yellow line near the frequency) to tune the telemetry.
-
-![OpenWebRX Tuned](https://countingfromzero.net/amsat/OpenWebRXTuned.PNG)
-
-If your Speaker or headphone is the Default Playback Device in the Windows Sound control panel, you will hear each data packet as it arrives.  If you have VBCable installed and configured, if you make the Cable Input the Default Playback Device in the Sound control panel, and the Cable Output the Default Recording Device in the Sound control panel, then AFSK 1200 Decoder should decode the telemetry packets.
-
-If the python process closes while the web page is open, the waterfall will stop moving, and you will get the WebSocket error in red in the bottom left corner
-
-![OpenWebRX Stopped](https://countingfromzero.net/amsat/OpenWebRXStopped.PNG)
 
 ## Decoding Telemetry on the Raspberry Pi
 
