@@ -148,5 +148,29 @@ Download a copy of the telemetry decoding spreadsheet into the directory by typi
 
 `wget https://github.com/alanbjohnston/CubeSatSim/blob/master/spreadsheet/CubeSatSim%20TLM%20Analysis.xlsx?raw=true -o "CubeSatSim TLM Analysis.xls"`
 
+create a file called `sdr.sh` and put in it:
+
+`#!/bin/bash`
+
+`# script to run OpenWebRX SDR`
+
+`echo -e "Script to run OpenWebRX SDR for CubeSat Simulator Ground Station\n\n"`
+
+`echo -e "Connect to CubeSatSim WiFi and open browser to http://192.168.8.245:8073\n"
+
+`cd ../openwebrx`
+
+`sudo python openwebrx.py`
+
+Save this file, then type
+
+`chmod 755 sdr.sh`
+
+Test the SDR by typing
+
+`./sdr.sh`
+
+
+
 
 
