@@ -28,9 +28,13 @@ Once you have used PuTTY to SSH into the Raspberry Pi, you can run the auto deco
 
 then type
 
+![Auto Decode Starting](https://countingfromzero.net/amsat/AutoDecodeStarting.PNG)
+
 `./autodecode.sh`
 
-and you will see:
+and you will see the startup results:
+
+![Auto Decode Started](https://countingfromzero.net/amsat/AutoDecodeStarted.PNG)
 
 
 
