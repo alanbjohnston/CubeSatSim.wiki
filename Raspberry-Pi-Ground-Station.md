@@ -22,29 +22,29 @@ Run your SSH client or open PuTTY.  In the Hostname or IP Address field, type in
 
 ## Automatic Telemetry Decoding 
 
-Once you have used PuTTY to SSH into the Raspberry Pi, you can run the auto decode script.  When you have a command prompt, such as
+Once you have used PuTTY to SSH into the Raspberry Pi, you can run the auto decode script.  When you have a command prompt, such as  `pi@pi-003:`  type 
 
-pi@pi-003:
-
-type 
-
-cd telem
+`cd telem`
 
 then type
 
-./autodecode.sh
+`./autodecode.sh`
 
-and you 
+and you will see:
+
 
 
 ## VNC Graphical Remote Access to the Raspberry Pi
 
-VNC is a great way to remotely access your Pi Ground Station.  Download and install the software from https://www.realvnc.com.  On the Raspberry Pi, the /boot/config.txt file needs to have these two lines added, otherwise, the screen resolution of the VNC screen is only 480x320 pixels.  You also need to install these packages:
+VNC is a great way to remotely access your Pi Ground Station.  Download and install the software from https://www.realvnc.com.  On the Raspberry Pi, the /boot/config.txt file needs to have these two lines added, otherwise, the screen resolution of the VNC screen is only 480x320 pixels.  
 
-sudo apt-get install realvnc-vnc-server realvnc-vnc-viewer
+`hdmi_group=2`
 
-hdmi_group=2
-hdmi_mode=16
+`hdmi_mode=16`
+
+You also need to install these packages:
+
+`sudo apt-get install realvnc-vnc-server realvnc-vnc-viewer`
 
 Note that VNC does not give you access to the sound from the Raspberry Pi.
 
@@ -54,47 +54,49 @@ Here are the steps to install the Ground Station software on the Raspberry Pi
 
 First install OpenWebRX (using the instructions at http://www.n8mdp.com/openwebrx.php):
 
-sudo apt-get install build-essential git libfftw3-dev cmake libusb-1.0-0-dev nmap
+`sudo apt-get install build-essential git libfftw3-dev cmake libusb-1.0-0-dev nmap`
 
-git clone git://git.osmocom.org/rtl-sdr.git
+`git clone git://git.osmocom.org/rtl-sdr.git`
 
-cd rtl-sdr/
+`cd rtl-sdr`
 
-mkdir build
+`mkdir build`
 
-cd build
+`cd build`
 
-cmake ../ -DINSTALL_UDEV_RULES=ON
+`cmake ../ -DINSTALL_UDEV_RULES=ON`
 
-make
+`make`
 
-sudo make install
+`sudo make install`
 
-sudo ldconfig
+`sudo ldconfig`
 
-cd ../..
+`cd ../..`
 
-sudo bash -c 'echo -e "\n# for RTL-SDR:\nblacklist dvb_usb_rtl28xxu\n" >> /etc/modprobe.d/blacklist.conf'
+`sudo bash -c 'echo -e "\n# for RTL-SDR:\nblacklist dvb_usb_rtl28xxu\n" >> /etc/modprobe.d/blacklist.conf'`
 
-sudo rmmod dvb_usb_rtl28xxu # disable that kernel module for the current session
+`sudo rmmod dvb_usb_rtl28xxu # disable that kernel module for the current session`
 
-git clone https://github.com/simonyiszk/openwebrx.git
+`git clone https://github.com/simonyiszk/openwebrx.git`
 
-git clone https://github.com/simonyiszk/csdr.git
+`git clone https://github.com/simonyiszk/csdr.git`
 
-cd csdr
+`cd csdr`
 
-make
+`make`
 
-sudo make install
+`sudo make install`
 
-vi ../openwebrx/config_webrx.py
+Edit the configuration file:
 
-cd ../openwebrx
+`vi ../openwebrx/config_webrx.py`
+
+`cd ../openwebrx`
 
 To run, type:
 
-sudo ./openwebrx.py
+`sudo ./openwebrx.py`
 
 On your laptop connected to the CubeSatSim WiFi, or another laptop, open a web browser such as Chrome or Firefox.  In the address bar type the IP address of the Pi from before (192.168.8.xxx) then type :8073 then hit enter.  The OpenWebRX web page should load as shown here.
 
@@ -104,52 +106,53 @@ If your Speaker or headphone is the Default Playback Device in the Windows Sound
 
 multimon-ng install from http://tubbyaustin.blogspot.com/2013/03/compiling-multimon-ng-for-raspberry-pi.html
 
-sudo apt-get update 
+`sudo apt-get update`
 
-sudo apt-get install libpulse-dev libx11-dev qt4-qmake qt4-default
+`sudo apt-get install libpulse-dev libx11-dev qt4-qmake qt4-default`
 
-sudo apt-get install git cmake build-essential
+`sudo apt-get install git cmake build-essential`
 
-git clone https://github.com/EliasOenal/multimonNG.git
+`git clone https://github.com/EliasOenal/multimonNG.git`
 
-cd multimonNG/
+`cd multimonNG/`
 
-vi hdlc.c
+Edit the hdlc.c file by `vi hdlc.c` and change the following line:
 
-edit verbprintf(0, ":\n");
+`verbprintf(0, ":\n");`
 
-mkdir build
+`mkdir build`
 
-cd build
+`cd build`
 
-qmake ../multimon-ng.pro
+`qmake ../multimon-ng.pro`
 
-make
+`make`
 
-sudo make install
+`sudo make install`
 
-cd
+`cd`
 
-mkdir telem
+`mkdir telem`
 
-cd telem
+`cd telem`
 
-create a file called autodecode.sh and put in it:
+create a file called `autodecode.sh` and put in it:
 
-#!/bin/bash
-# script to auto decode CubeSat Simulator telemetry
+`#!/bin/bash`
 
-echo "Script to auto decode CubeSat Simulator telemetry"
+`# script to auto decode CubeSat Simulator telemetry`
 
-sudo sudo rtl_fm -f 440.386M -s 22050 -g 48 - | multimon-ng -a AFSK1200 -A -t raw -
+`echo "Script to auto decode CubeSat Simulator telemetry"`
+
+`sudo sudo rtl_fm -f 440.386M -s 22050 -g 48 - | multimon-ng -a AFSK1200 -A -t raw -`
 
 Save this file, then type
 
-chmod 755 autodecode.sh
+`chmod 755 autodecode.sh`
 
 Test the decoder by typing
 
-./autodecode.sh
+`./autodecode.sh`
 
 and you should see the decoder running.
 
