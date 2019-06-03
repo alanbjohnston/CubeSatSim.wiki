@@ -1,6 +1,6 @@
 A Raspberry Pi 3B or 3B+ can be used as a Ground Station for the CubeSat Simulator.
 
-This assumes you have setup and configured your Raspberry Pi Ground Station.
+This assumes you have setup and configured your [Raspberry Pi Ground Station](Raspberry-Pi-Ground-Station-Setup).
 
 ## SSH Access to the Raspberry Pi
 
@@ -60,7 +60,7 @@ Click on the middle of the packets to move the tuner (Yellow line near the frequ
 
 ![OpenWebRX Tuned](https://countingfromzero.net/amsat/OpenWebRXTuned.PNG)
 
-If your Speaker or headphone is the Default Playback Device in the Windows Sound control panel, you will hear each data packet as it arrives.  If you have VBCable installed and configured, if you make the Cable Input the Default Playback Device in the Sound control panel, and the Cable Output the Default Recording Device in the Sound control panel, then AFSK 1200 Decoder should decode the telemetry packets.
+If your Speaker or headphone is the Default Playback Device in the Windows Sound control panel, you will hear each data packet as it arrives.  If you have VBCable installed and configured, if you make the Cable Input the Default Playback Device in the Sound control panel, and the Cable Output the Default Recording Device in the Sound control panel, then AFSK 1200 Decoder should decode the telemetry packets.  You should be able to follow the steps in [Decoding Telemetry](Decoding-Telemetry).
 
 If the python process closes while the web page is open, the waterfall will stop moving, and you will get the WebSocket error in red in the bottom left corner
 
