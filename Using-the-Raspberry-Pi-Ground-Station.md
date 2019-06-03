@@ -105,7 +105,7 @@ Save the spreadsheet under a different filename, and you are ready to paste in d
 
 ![LibreOffice Calc Ready](https://countingfromzero.net/amsat/LibreOfficeCalcReady.PNG)
 
-From VNC, you can run a terminal window by clicking on a black window icon at the top and run ./autodecode.sh to decode the telemetry.
+You can run a terminal window by clicking on a black window icon at the top and type `cd telem` then `./autodecode.sh` to decode the telemetry.
 
 ![VNC Telemetry Received](https://countingfromzero.net/amsat/TelemReceiving.PNG)
 
