@@ -100,11 +100,23 @@ To run, type:
 
 On your laptop connected to the CubeSatSim WiFi, or another laptop, open a web browser such as Chrome or Firefox.  In the address bar type the IP address of the Pi from before (192.168.8.xxx) then type :8073 then hit enter.  The OpenWebRX web page should load as shown here.
 
+![OpenWebRX Starting](https://countingfromzero.net/amsat/OpenWebRXStarting.PNG)
+
 Click on the triangle to start, and you should see the waterfall.  If your CubeSat Simultor is running and transmitting telemetry, you should see data packets arriving, looking like this:
+
+![OpenWebRX Started](https://countingfromzero.net/amsat/OpenWebRXStarted.PNG)
+
+Click on the middle of the packets to move the tuner (Yellow line near the frequency) to tune the telemetry.
+
+![OpenWebRX Tuned](https://countingfromzero.net/amsat/OpenWebRXTuned.PNG)
 
 If your Speaker or headphone is the Default Playback Device in the Windows Sound control panel, you will hear each data packet as it arrives.  If you have VBCable installed and configured, if you make the Cable Input the Default Playback Device in the Sound control panel, and the Cable Output the Default Recording Device in the Sound control panel, then AFSK 1200 Decoder should decode the telemetry packets.
 
-multimon-ng install from http://tubbyaustin.blogspot.com/2013/03/compiling-multimon-ng-for-raspberry-pi.html
+If the python process closes while the web page is open, the waterfall will stop moving, and you will get the WebSocket error in red in the bottom left corner
+
+![OpenWebRX Stopped](https://countingfromzero.net/amsat/OpenWebRXStopped.PNG)
+
+Next, install multimon-ng from http://tubbyaustin.blogspot.com/2013/03/compiling-multimon-ng-for-raspberry-pi.html
 
 `sudo apt-get update`
 
@@ -164,9 +176,19 @@ wget https://github.com/alanbjohnston/CubeSatSim/blob/master/spreadsheet/CubeSat
 
 Since the Raspberry Pi comes with LibreOffice Calc pre-installed, you can use the spreadsheet directly in the Raspberry Pi.  You will need to use the Raspberry Pi Desktop, so you will either need to use VNC to login (see above) or connect an HDMI monitor, and USB mouse and keyboard to the Raspberry Pi.
 
-From the GUI, run 
+Run Office/LibreOffice Calc using the Desktop by clicking on the Raspberry, Office, LibreOffice Calc:
 
-Run Office/LibreOffice Calc
+![LibreOffice Calc Starting](https://countingfromzero.net/amsat/LibreOfficeCalcOpening.PNG)
+
+Open the CubeSat Simulator Telemetry spreadsheet by clicking Open, Recent Documents, and opening any TLM spreadsheet.
+
+![LibreOffice Calc Opening Spreadsheet](https://countingfromzero.net/amsat/LibreOfficeCalcOpeningFile.PNG)
+
+Save the spreadsheet under a different filename, and you are ready to paste in decoded telemetry.
+
+![LibreOffice Calc Ready](https://countingfromzero.net/amsat/LibreOfficeCalcReady.PNG)
+
+
 
 Open pi/telem
 
