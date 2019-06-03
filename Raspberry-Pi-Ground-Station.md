@@ -45,7 +45,25 @@ You can select and copy and paste them into a spreadsheet for analysis.
 
 ## VNC Graphical Remote Access to the Raspberry Pi
 
-VNC is a great way to remotely access your Pi Ground Station.  Download and install the software from https://www.realvnc.com.  On the Raspberry Pi, the /boot/config.txt file needs to have these two lines added, otherwise, the screen resolution of the VNC screen is only 480x320 pixels.  
+VNC is a great way to remotely access your Pi Ground Station.  Download and install the software from https://www.realvnc.com.  Run Real VNC after joining the CubeSatSim Wifi. On the Connect line, enter the IP address of the Pi, a colon, then 5900 then enter:
+
+![VNC Client](https://countingfromzero.net/amsat/VNCClient.PNG)
+
+You will get a Connecting message
+
+![VNC Connecting](https://countingfromzero.net/amsat/VNCConnecting.PNG)
+
+If this is your first time connecting, you will be prompted for the username (pi) and password of the Pi:
+
+![VNC Auth](https://countingfromzero.net/amsat/VNCAuth.PNG)
+
+Once connected, you will see the Raspberry Pi deskop as if you have an HDMI monitor connected!
+
+![VNC Connected](https://countingfromzero.net/amsat/VNCConnected.PNG)
+
+
+
+On the Raspberry Pi, the /boot/config.txt file needs to have these two lines added, otherwise, the screen resolution of the VNC screen is only 480x320 pixels.  
 
 `hdmi_group=2`
 
@@ -54,6 +72,8 @@ VNC is a great way to remotely access your Pi Ground Station.  Download and inst
 You also need to install these packages:
 
 `sudo apt-get install realvnc-vnc-server realvnc-vnc-viewer`
+
+
 
 Note that VNC does not give you access to the sound from the Raspberry Pi.
 
@@ -80,6 +100,14 @@ The telemetry data will be pasted in the spreadsheet:
 Click on the Current tab, and wait for the graphs to be drawn and displayed:
 
 ![VNC Current Graph](https://countingfromzero.net/amsat/TelemCurrent.PNG)
+
+To graph new data, you will need to highlight the old data in the Data Input tab and right click to Clear Contents:
+
+![VNC Clear Contents](https://countingfromzero.net/amsat/TelemClearContents.PNG)
+
+Click OK to accept the defaults and clear the contents:
+
+![VNC Cleared Contents](https://countingfromzero.net/amsat/TelemClearedContents.PNG)
 
 
 
