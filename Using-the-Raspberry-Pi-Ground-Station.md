@@ -37,7 +37,7 @@ After you have enough packets decoded, hit Control-C to stop the decoding.  You 
 
 ## VNC Graphical Remote Access to the Raspberry Pi
 
-VNC is a great way to remotely access your Pi Ground Station from your laptop or PC.  Download and install the software from https://www.realvnc.com on your laptop.  Run the VNC Viewer after joining the CubeSatSim Wifi. On the Connect line, enter the IP address of the Pi, a colon, then 5900 then enter:
+VNC is a great way to remotely access your Pi Ground Station from your laptop or PC.  Download and install the software from https://www.realvnc.com on your laptop.  Run the VNC Viewer after joining the CubeSatSim Wifi. On the Connect line, enter the IP address of the Pi then enter (you can also include a colon and the default port 5900, but you don't have to:
 
 ![VNC Client](https://countingfromzero.net/amsat/VNCClient.PNG)
 
