@@ -32,7 +32,7 @@ If the CubeSat Simulator is transmitting telemetry, you will see packets decoded
 
 ![Auto Decoding Telemetry](https://countingfromzero.net/amsat/AutoDecodeDecoding.PNG)
 
-You can select and copy and paste them into a spreadsheet for analysis.
+After you have enough packets decoded, hit Control-C to stop the decoding.  You can then select and copy and paste them into a spreadsheet for analysis.
 
 
 ## VNC Graphical Remote Access to the Raspberry Pi
