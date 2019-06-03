@@ -38,6 +38,8 @@ and you will see the startup results:
 
 If the CubeSat Simulator is transmitting telemetry, you will see packets decoded like this:
 
+![Auto Decoding Telemetry](https://countingfromzero.net/amsat/AutoDecodeDecoding.PNG)
+
 You can select and copy and paste them into a spreadsheet for analysis.
 
 
@@ -54,6 +56,32 @@ You also need to install these packages:
 `sudo apt-get install realvnc-vnc-server realvnc-vnc-viewer`
 
 Note that VNC does not give you access to the sound from the Raspberry Pi.
+
+From VNC, you can run a terminal window by clicking on a black window icon at the top and run ./autodecode.sh to decode the telemetry.
+
+![VNC Telemetry Received](https://countingfromzero.net/amsat/TelemReceiving.PNG)
+
+After enough telemetry has been decoded, type Control-C to stop the decoding.  Then highlight the desired telemetry, and right click and select Copy.
+
+![VNC Copying Telemetry](https://countingfromzero.net/amsat/TelemCopy.PNG)
+
+Click on LibreOffice Calc (or open) and select the Data Input tab, top left cell.  Right click and select Paste
+
+![VNC Telemetry Paste](https://countingfromzero.net/amsat/TelemPaste.PNG)
+
+Click on OK to select the default options:
+
+![VNC Paste OK](https://countingfromzero.net/amsat/TelemPasteOK.PNG)
+
+The telemetry data will be pasted in the spreadsheet:
+
+![VNC Telemetry Pasted](https://countingfromzero.net/amsat/TelemPasted.PNG)
+
+Click on the Current tab, and wait for the graphs to be drawn and displayed:
+
+![VNC Current Graph](https://countingfromzero.net/amsat/TelemCurrent.PNG)
+
+
 
 ## Installation of Software on the Raspberry Pi
 
