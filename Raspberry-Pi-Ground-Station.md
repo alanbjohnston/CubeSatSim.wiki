@@ -20,6 +20,10 @@ In order to login to the Pi, you will need to join the same WiFi network as the 
 
 Run your SSH client or open PuTTY.  In the Hostname or IP Address field, type in the address of the Pi.  Leave the port at the default of 22.  Click the Open button, and a black window will open and prompt you for a username.  Type pi then hit enter.  Next, enter the password.  You should see a login screen - you are now connected to the Pi.
 
+## Automatic Telemetry Decoding 
+
+Once you have used PuTTY to SSH into the Raspberry Pi, you can run the 
+
 
 ## VNC Graphical Remote Access to the Raspberry Pi
 
@@ -31,6 +35,103 @@ hdmi_group=2
 hdmi_mode=16
 
 Note that VNC does not give you access to the sound from the Raspberry Pi.
+
+## Installation of Software on the Raspberry Pi
+
+Here are the steps to install the Ground Station software on the Raspberry Pi
+
+First install OpenWebRX (using the instructions at http://www.n8mdp.com/openwebrx.php):
+
+sudo apt-get install build-essential git libfftw3-dev cmake libusb-1.0-0-dev nmap
+
+git clone git://git.osmocom.org/rtl-sdr.git
+
+cd rtl-sdr/
+
+mkdir build
+
+cd build
+
+cmake ../ -DINSTALL_UDEV_RULES=ON
+
+make
+
+sudo make install
+
+sudo ldconfig
+
+cd ../..
+
+sudo bash -c 'echo -e "\n# for RTL-SDR:\nblacklist dvb_usb_rtl28xxu\n" >> /etc/modprobe.d/blacklist.conf'
+
+sudo rmmod dvb_usb_rtl28xxu # disable that kernel module for the current session
+
+git clone https://github.com/simonyiszk/openwebrx.git
+
+git clone https://github.com/simonyiszk/csdr.git
+
+cd csdr
+
+make
+
+sudo make install
+
+vi ../openwebrx/config_webrx.py
+
+cd ../openwebrx
+
+To run, type:
+
+sudo ./openwebrx.py
+
+On your laptop connected to the CubeSatSim WiFi, or another laptop, open a web browser such as Chrome or Firefox.  In the address bar type the IP address of the Pi from before (192.168.8.xxx) then type :8073 then hit enter.  The OpenWebRX web page should load as shown here.
+
+Click on the triangle to start, and you should see the waterfall.  If your CubeSat Simultor is running and transmitting telemetry, you should see data packets arriving, looking like this:
+
+If your Speaker or headphone is the Default Playback Device in the Windows Sound control panel, you will hear each data packet as it arrives.  If you have VBCable installed and configured, if you make the Cable Input the Default Playback Device in the Sound control panel, and the Cable Output the Default Recording Device in the Sound control panel, then AFSK 1200 Decoder should decode the telemetry packets.
+
+multimon-ng install from http://tubbyaustin.blogspot.com/2013/03/compiling-multimon-ng-for-raspberry-pi.html
+
+sudo apt-get update 
+
+sudo apt-get install libpulse-dev libx11-dev qt4-qmake qt4-default
+
+sudo apt-get install git cmake build-essential
+
+git clone https://github.com/EliasOenal/multimonNG.git
+
+cd multimonNG/
+
+vi hdlc.c
+
+edit verbprintf(0, ":\n");
+
+mkdir build
+
+cd build
+
+qmake ../multimon-ng.pro
+
+make
+
+sudo make install
+
+sudo rtl_fm -f 440.386M -s 22050 -g 48 - | multimon-ng -a AFSK1200 -A -t raw -
+
+cd ../../
+
+mkdir telem
+
+cd telem
+
+wget https://github.com/alanbjohnston/CubeSatSim/blob/master/spreadsheet/CubeSatSim%20TLM%20Analysis.xlsx?raw=true
+
+mv "CubeSatSim TLM Analysis.xlsx?raw=true" CubeSatSimTLMAnalysis.xlsx
+
+
+Run Office/LibreOffice Calc
+
+Open pi/telem
 
 
 
