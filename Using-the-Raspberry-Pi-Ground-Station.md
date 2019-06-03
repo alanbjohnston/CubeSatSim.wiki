@@ -1,18 +1,10 @@
 A Raspberry Pi 3B or 3B+ can be used as a Ground Station for the CubeSat Simulator.
 
-This assumes you have a Pi running Raspbian Stretch.  If not, see the instructions here on how to setup and configure your Pi: https://projects.raspberrypi.org/en/pathways/getting-started-with-raspberry-pi
-
-The Raspberry Pi Ground Station can do the following:
-* Use an RTL-SDR to receive telemetry from the CubeSat Simulator.  We use OpenWebRX software.  This software also allows others to receive the telemetry using just a web browser.
-* Do automatic decoding of the AFSK 1200 AX.25 telemetry.  This uses multigen-ng software.
-* Analyze the CubeSat Simulator telemetry data using LibreOffice Calc
-* Connect to the CubeSat Simulator by using the Raspberry Pi as a WiFi hub
+This assumes you have setup and configured your Raspberry Pi Ground Station.
 
 ## SSH Access to the Raspberry Pi
 
-If it isn't already enabled, you need to enable SSH access to the Pi.  With a connected HDMI monitor, keyboard, and mouse, run sudo raspi-config and set Interface Options to enable SSH.  Reboot.
-
-In order to connect to the Raspberry Pi, you will need SSH client software.  This is built in to Linux and Mac computers, but on Windows, you will need to download and install PuTTY.  Follow the instructions here https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+In order to connect to the Raspberry Pi Ground Station, you will need SSH client software.  This is built in to Linux and Mac computers, but on Windows, you will need to download and install PuTTY.  Follow the instructions here https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
 Make sure your GL AR-150 WiFi hub is powered up and the CubeSatSim WiFi is active.  Connect your Raspberry Pi power supply.  If you have a wired Ethernet connection, connect it to the Ethernet jack on the Pi.  Your Pi will turn on as soon as power is supplied.  After about 30 seconds, you will be able to login using SSH.
 
@@ -61,20 +53,6 @@ Once connected, you will see the Raspberry Pi deskop as if you have an HDMI moni
 
 ![VNC Connected](https://countingfromzero.net/amsat/VNCConnected.PNG)
 
-
-
-On the Raspberry Pi, the /boot/config.txt file needs to have these two lines added, otherwise, the screen resolution of the VNC screen is only 480x320 pixels.  
-
-`hdmi_group=2`
-
-`hdmi_mode=16`
-
-You also need to install these packages:
-
-`sudo apt-get install realvnc-vnc-server realvnc-vnc-viewer`
-
-
-
 Note that VNC does not give you access to the sound from the Raspberry Pi.
 
 From VNC, you can run a terminal window by clicking on a black window icon at the top and run ./autodecode.sh to decode the telemetry.
@@ -109,56 +87,7 @@ Click OK to accept the defaults and clear the contents:
 
 ![VNC Cleared Contents](https://countingfromzero.net/amsat/TelemClearedContents.PNG)
 
-
-
-## Installation of Software on the Raspberry Pi
-
-Here are the steps to install the Ground Station software on the Raspberry Pi
-
-First install OpenWebRX (using the instructions at http://www.n8mdp.com/openwebrx.php):
-
-`sudo apt-get install build-essential git libfftw3-dev cmake libusb-1.0-0-dev nmap`
-
-`git clone git://git.osmocom.org/rtl-sdr.git`
-
-`cd rtl-sdr`
-
-`mkdir build`
-
-`cd build`
-
-`cmake ../ -DINSTALL_UDEV_RULES=ON`
-
-`make`
-
-`sudo make install`
-
-`sudo ldconfig`
-
-`cd ../..`
-
-`sudo bash -c 'echo -e "\n# for RTL-SDR:\nblacklist dvb_usb_rtl28xxu\n" >> /etc/modprobe.d/blacklist.conf'`
-
-`sudo rmmod dvb_usb_rtl28xxu # disable that kernel module for the current session`
-
-`git clone https://github.com/simonyiszk/openwebrx.git`
-
-`git clone https://github.com/simonyiszk/csdr.git`
-
-`cd csdr`
-
-`make`
-
-`sudo make install`
-
-Edit the configuration file:
-
-`vi ../openwebrx/config_webrx.py`
-
-`cd ../openwebrx`
-
-
-# Running OpenWebRX SDR on Raspberry Pi
+## Running OpenWebRX SDR on Raspberry Pi
 
 `cd telem`
 
@@ -186,62 +115,6 @@ If the python process closes while the web page is open, the waterfall will stop
 
 ![OpenWebRX Stopped](https://countingfromzero.net/amsat/OpenWebRXStopped.PNG)
 
-Next, install multimon-ng from http://tubbyaustin.blogspot.com/2013/03/compiling-multimon-ng-for-raspberry-pi.html
-
-`sudo apt-get update`
-
-`sudo apt-get install libpulse-dev libx11-dev qt4-qmake qt4-default`
-
-`sudo apt-get install git cmake build-essential`
-
-`git clone https://github.com/EliasOenal/multimonNG.git`
-
-`cd multimonNG/`
-
-Edit the hdlc.c file by `vi hdlc.c` and change the following line:
-
-`verbprintf(0, ":\n");`
-
-`mkdir build`
-
-`cd build`
-
-`qmake ../multimon-ng.pro`
-
-`make`
-
-`sudo make install`
-
-`cd`
-
-`mkdir telem`
-
-`cd telem`
-
-create a file called `autodecode.sh` and put in it:
-
-`#!/bin/bash`
-
-`# script to auto decode CubeSat Simulator telemetry`
-
-`echo "Script to auto decode CubeSat Simulator telemetry"`
-
-`sudo sudo rtl_fm -f 440.386M -s 22050 -g 48 - | multimon-ng -a AFSK1200 -A -t raw -`
-
-Save this file, then type
-
-`chmod 755 autodecode.sh`
-
-Test the decoder by typing
-
-`./autodecode.sh`
-
-and you should see the decoder running.
-
-Download a copy of the telemtry decoding spreadsheet into the directory:
-
-wget https://github.com/alanbjohnston/CubeSatSim/blob/master/spreadsheet/CubeSatSim%20TLM%20Analysis.xlsx?raw=true -o "CubeSatSim TLM Analysis.xls"
-
 ## Decoding Telemetry on the Raspberry Pi
 
 Since the Raspberry Pi comes with LibreOffice Calc pre-installed, you can use the spreadsheet directly in the Raspberry Pi.  You will need to use the Raspberry Pi Desktop, so you will either need to use VNC to login (see above) or connect an HDMI monitor, and USB mouse and keyboard to the Raspberry Pi.
@@ -259,8 +132,6 @@ Save the spreadsheet under a different filename, and you are ready to paste in d
 ![LibreOffice Calc Ready](https://countingfromzero.net/amsat/LibreOfficeCalcReady.PNG)
 
 
-
-Open pi/telem
 
 
 
