@@ -56,7 +56,7 @@ From VNC, you can run a terminal window by clicking on a black window icon at th
 
 Here are the steps to install the Ground Station software on the Raspberry Pi
 
-First install OpenWebRX (using the instructions at http://www.n8mdp.com/openwebrx.php), which are reproduced here:
+First install OpenWebRX (using the instructions at http://www.n8mdp.com/openwebrx.php), which are reproduced here.  You should copy and paste this commands to avoid typing mistakes.  Note that to paste in PuTTY is a right mouse click.
 
 `sudo apt-get install build-essential git libfftw3-dev cmake libusb-1.0-0-dev nmap`
 
