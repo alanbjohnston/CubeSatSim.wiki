@@ -182,8 +182,6 @@ The IP address will most likely be of the form 192.168.xxx.yyy or 10.xxx.yyy.zzz
 
 Test the SDR by typing
 
-`cd`
-
 `./sdr.sh`
 
 Open a browser on a computer connected to the same network as the Pi (or on the Pi Desktop) and type in the address bar the IP address of the Raspberry Pi then `:8073` and hit enter.  For example, if the IP address is 192.168.8.245, then the complete address would be `192.168.8.245:8073`  If the OpenWebRX SDR is running, you should get a web page loaded.  Hit Control-C to stop the SDR.
