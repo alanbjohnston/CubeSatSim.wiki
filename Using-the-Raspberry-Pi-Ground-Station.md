@@ -16,6 +16,8 @@ Run your SSH client or open PuTTY.  In the Hostname or IP Address field, type in
 
 Once you have used PuTTY to SSH into the Raspberry Pi, you can run the auto decode script.  When you have a command prompt, such as  `pi@pi-003:`  type 
 
+`cd` 
+
 `cd telem`
 
 then type
@@ -39,6 +41,8 @@ After you have enough packets decoded, hit Control-C to stop the decoding.  You 
 You can also run the OpenWebRX SDR software on the Raspberry Pi.  Then, instead of running SDR# and having to install the RTL-SDR drivers on your laptop, any laptop can just use a browser to access the SDR functionality and listen or decode telemetry.
 
 To run the SDR, in a command window type:
+
+`cd` 
 
 `cd telem`
 
