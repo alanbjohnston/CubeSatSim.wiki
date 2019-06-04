@@ -8,16 +8,25 @@ The Raspberry Pi Ground Station can do the following:
 
 ## Components
 
-* Raspberry Pi 3B+ with power supply.  A 3B and other Pis may work, too.
+* Raspberry Pi 3B+ with power supply. A 3B and other Pis may work, too, although they may run much slower
 * RTL-SDR USB dongle and antenna
+* micro SD card with Raspbian Stretch or NOOBs to install Raspbian
+
+If you haven't configured your Raspberry Pi yet, there are instructions here on how to setup and configure your Pi: https://projects.raspberrypi.org/en/pathways/getting-started-with-raspberry-pi 
 
 ## Initial Configuration of the Raspberry Pi
 
-This assumes you have a Pi running Raspbian Stretch.  If not, see the instructions here on how to setup and configure your Pi: https://projects.raspberrypi.org/en/pathways/getting-started-with-raspberry-pi  Note that unless you change it, the default login is username pi and password raspberry.
+Plug in the RTL-SDR with antenna into one of the USB ports (lower left is a good choice). Plug in the micro SD card Connect your Raspberry Pi power supply. Connect your HDMI monitor, USB keyboard, and USB mouse. If you have a wired Ethernet connection, connect it to the Ethernet jack on the Pi.  Your Pi will turn on as soon as power is supplied.
+
+Note that unless you change it, the default login is username pi and password raspberry. 
 
 ## SSH Access to the Raspberry Pi
 
-If it isn't already enabled, you need to enable SSH access to the Pi.  With a connected HDMI monitor, keyboard, and mouse, run `sudo raspi-config`
+The initial configuration of the Raspberry Pi must be done with an HDMI monitor, USB mouse and keyboard.  When you power up your Pi for the first time, follow the prompts to configure it.  You can also join your desired WiFi network by clicking on the network icon in the top right corner of the desktop.
+
+If you want to be able to access your Pi remotely from another computer, you need to enable SSH access to the Pi.  To do this, type
+ 
+`sudo raspi-config`
 
 And under `Interface Options` select `SSH` then `Enable`.
 
@@ -29,9 +38,7 @@ And under `Interface Options` select `SSH` then `Enable`.
 
 Say yes to rebooting if prompted, otherwise type `sudo reboot now`.
 
-In order to connect to the Raspberry Pi, you will need SSH client software.  This is built-in to Linux and Mac computers, but on Windows, you will need to download and install PuTTY.  Follow the instructions here https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
-
-Plug in the RTL-SDR with antenna into one of the USB ports (lower left is a good choice).  Connect your Raspberry Pi power supply.  If you have a wired Ethernet connection, connect it to the Ethernet jack on the Pi.  Your Pi will turn on as soon as power is supplied.  After about 30 seconds, you will be able to login using SSH.
+In order to connect to the Raspberry Pi, you will need SSH client software on the other computer.  This is built-in to Linux and Mac computers, but on Windows, you will need to download and install a program called PuTTY.  Follow the instructions here https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
 In order to remotely login to the Pi, you will need to be on the same network as the Pi and you will need to know the IP address of the Pi.  The Pi address can be learned with the `ifconfig` command - it will be in the form of 192.168.xxx.yyy where xxx and yyy are numbers from 0 to 255. 
 
