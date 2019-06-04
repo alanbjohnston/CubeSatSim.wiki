@@ -10,7 +10,17 @@ The Raspberry Pi Ground Station can do the following:
 
 ## SSH Access to the Raspberry Pi
 
-If it isn't already enabled, you need to enable SSH access to the Pi.  With a connected HDMI monitor, keyboard, and mouse, run sudo raspi-config and set Interface Options to enable SSH.  Reboot.
+If it isn't already enabled, you need to enable SSH access to the Pi.  With a connected HDMI monitor, keyboard, and mouse, run `sudo raspi-config`
+
+And under `Interface Options` select `SSH` then `Enable`.
+
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-1.png)
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-2a.png)
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-3a.png)
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-3b.png)
+![raspi-config](https://countingfromzero.net/amsat/raspi-config-4.png)
+
+Reboot.
 
 In order to connect to the Raspberry Pi, you will need SSH client software.  This is built in to Linux and Mac computers, but on Windows, you will need to download and install PuTTY.  Follow the instructions here https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
