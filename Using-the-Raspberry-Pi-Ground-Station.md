@@ -18,13 +18,9 @@ Once you have used PuTTY to SSH into the Raspberry Pi, you can run the auto deco
 
 `cd` 
 
-`cd telem`
-
-then type
-
 `./autodecode.sh`
 
-![Auto Decode Starting](https://countingfromzero.net/amsat/AutoDecodeStarting.PNG)
+![Auto Decode Starting](https://countingfromzero.net/amsat/DecodeStarting.PNG)
 
 and you will see the startup results:
 
@@ -44,13 +40,11 @@ To run the SDR, in a command window type:
 
 `cd` 
 
-`cd telem`
-
 `./sdr.sh`
 
 You will see the script startup:
 
-![SDR Starting](https://countingfromzero.net/amsat/SDRStarting.PNG)
+![SDR Starting](https://countingfromzero.net/amsat/SDRStarting2.PNG)
 
 On your laptop connected to the CubeSatSim WiFi, or another laptop, open a web browser such as Chrome or Firefox.  In the address bar type the IP address of the Pi from before (192.168.8.xxx) then type :8073 then hit enter.  The OpenWebRX web page should load as shown here.
 
