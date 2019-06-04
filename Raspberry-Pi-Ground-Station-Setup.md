@@ -20,7 +20,7 @@ And under `Interface Options` select `SSH` then `Enable`.
 ![raspi-config](https://countingfromzero.net/amsat/raspi-config-3b.png)
 ![raspi-config](https://countingfromzero.net/amsat/raspi-config-4.png)
 
-Reboot.
+Say yes to rebooting if prompted, otherwise type `sudo reboot now`.
 
 In order to connect to the Raspberry Pi, you will need SSH client software.  This is built in to Linux and Mac computers, but on Windows, you will need to download and install PuTTY.  Follow the instructions here https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
