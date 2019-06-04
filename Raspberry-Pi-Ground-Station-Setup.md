@@ -1,6 +1,6 @@
 A Raspberry Pi 3B or 3B+ can be used as a Ground Station for the CubeSat Simulator.
 
-This assumes you have a Pi running Raspbian Stretch.  If not, see the instructions here on how to setup and configure your Pi: https://projects.raspberrypi.org/en/pathways/getting-started-with-raspberry-pi
+This assumes you have a Pi running Raspbian Stretch.  If not, see the instructions here on how to setup and configure your Pi: https://projects.raspberrypi.org/en/pathways/getting-started-with-raspberry-pi  Note that unless you change it, the default login is username pi and password raspberry.
 
 The Raspberry Pi Ground Station can do the following:
 * Use an RTL-SDR to receive telemetry from the CubeSat Simulator.  We use OpenWebRX software.  This software also allows others to receive the telemetry using just a web browser.
