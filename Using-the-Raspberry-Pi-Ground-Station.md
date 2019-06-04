@@ -81,9 +81,9 @@ Once connected, you will see the Raspberry Pi deskop as if you have an HDMI moni
 
 Note that VNC does not give you access to the sound from the Raspberry Pi.
 
-## Decoding Telemetry on the Raspberry Pi
+## Analyzing Telemetry on the Raspberry Pi
 
-Once you have a graphical interface such as VNC to access your Pi, or if you have an HDMI monitor, and USB keyboard and mouse plugged into your Pi, you can decode telemetry directly on your Pi Ground Station.
+Once you have a graphical interface such as VNC to access your Pi, or if you have an HDMI monitor, and USB keyboard and mouse plugged into your Pi, you can analyze the telemetry directly on your Pi Ground Station.  However, it is generally a lot easier to do the spreadsheet analysis on another laptop, but SSH into the Pi Ground Station to decode the telemetry.  However, this is an option.
 
 The Raspberry Pi comes with LibreOffice Calc pre-installed, you can use the spreadsheet directly in the Raspberry Pi.  You will need to use the Raspberry Pi Desktop, so you will either need to use VNC to login (see above) or connect an HDMI monitor, and USB mouse and keyboard to the Raspberry Pi.
 
