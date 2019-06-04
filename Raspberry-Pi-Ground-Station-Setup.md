@@ -164,9 +164,21 @@ Save the file, then compile it:
 
 `chmod 755 sdr.sh`
 
+`cp ../CubeSatSim/groundstation/ipaddress.sh .`
+
+`chmod 755 ipaddress.sh`
+
 `cp CubeSatSim/spreadsheet/CubeSatSim TLM Analysis.xlsx Documents/.`
 
 ## Testing the Ground Station
+
+You can find out the IP address of the Pi by typing:
+
+`cd`
+
+`./ipaddress.sh`
+
+The IP address will most likely be of the form 192.168.xxx.yyy or 10.xxx.yyy.zzz where xxx, yyy, and zzz are numbers 0 - 255.  You will need this address in order to connect via SSH, VNC, or to access the SDR from a web browser.
 
 Test the SDR by typing
 
