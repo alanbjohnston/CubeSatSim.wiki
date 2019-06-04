@@ -156,19 +156,19 @@ Save the file, then compile it:
 
 `cd`
 
-`cp ../CubeSatSim/groundstation/decode.sh .`
+`cp CubeSatSim/groundstation/decode.sh .`
 
 `chmod 755 decode.sh`
 
-`cp ../CubeSatSim/groundstation/sdr.sh .`
+`cp CubeSatSim/groundstation/sdr.sh .`
 
 `chmod 755 sdr.sh`
 
-`cp ../CubeSatSim/groundstation/ipaddress.sh .`
+`cp CubeSatSim/groundstation/ipaddress.sh .`
 
 `chmod 755 ipaddress.sh`
 
-`cp CubeSatSim/spreadsheet/CubeSatSim TLM Analysis.xlsx Documents/.`
+`cp "CubeSatSim/spreadsheet/CubeSatSim TLM Analysis.xlsx" Documents/.`
 
 ## Testing the Ground Station
 
