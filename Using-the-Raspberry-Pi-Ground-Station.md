@@ -18,17 +18,13 @@ Once you have used PuTTY to SSH into the Raspberry Pi, you can run the auto deco
 
 `cd` 
 
-`./autodecode.sh`
+`./decode.sh`
 
 ![Auto Decode Starting](https://countingfromzero.net/amsat/DecodeStarting.PNG)
 
-and you will see the startup results:
-
-![Auto Decode Started](https://countingfromzero.net/amsat/AutoDecodeStarted.PNG)
-
 If the CubeSat Simulator is transmitting telemetry, you will see packets decoded like this:
 
-![Auto Decoding Telemetry](https://countingfromzero.net/amsat/AutoDecodeDecoding.PNG)
+![Auto Decoding Telemetry](https://countingfromzero.net/amsat/DecodeRunning.PNG)
 
 After you have enough packets decoded, hit Control-C to stop the decoding.  You can then select and copy and paste them into a spreadsheet for analysis.
 
