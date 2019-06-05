@@ -76,7 +76,7 @@ Click on the middle of the packets to move the tuner (Yellow line near the frequ
 
 If your Speaker or headphone is the Default Playback Device in the Windows Sound control panel, you will hear each data packet as it arrives.  If you have VBCable installed and configured, if you make the Cable Input the Default Playback Device in the Sound control panel, and the Cable Output the Default Recording Device in the Sound control panel, then AFSK 1200 Decoder should decode the telemetry packets.  You should be able to follow the steps in [Decoding Telemetry](Decoding-Telemetry).
 
-If the python process closes while the web page is open, the waterfall will stop moving, and you will get the WebSocket error in red in the bottom left corner
+If the openwebrx process quits (or the Terminal window where it is running is closed) while the web page is open, the waterfall will stop moving, and you will get the WebSocket error in red in the bottom left corner
 
 ![OpenWebRX Stopped](https://countingfromzero.net/amsat/OpenWebRXStopped.PNG)
 
