@@ -30,8 +30,8 @@ The initial configuration of the Raspberry Pi must be done with an HDMI monitor,
 
 If you want to be able to access your Pi remotely from another computer, you need to enable SSH access to the Pi.  To do this, open a terminal window (black window)
 
-![Opening Terminal Window](https://countingfromzero.net/amsat/VNCOpenTerminal.PNG)
-![Terminal Window](https://countingfromzero.net/amsat/VNCTerminalWindow.PNG)
+![Opening Terminal Window](https://countingfromzero.net/amsat/OpenTerminal.PNG)
+![Terminal Window](https://countingfromzero.net/amsat/TerminalWindow.PNG)
 
 And type this in the window:
  
