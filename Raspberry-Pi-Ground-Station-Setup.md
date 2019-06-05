@@ -32,7 +32,7 @@ If you want to be able to access your Pi remotely from another computer, you nee
  
 `sudo raspi-config`
 
-And under `Interface Options` select `SSH` then `Enable`.
+And under `Interfacing Options` select `SSH` then select `Yes` to enable.
 
 ![raspi-config](https://countingfromzero.net/amsat/raspi-config-1.png)
 ![raspi-config](https://countingfromzero.net/amsat/raspi-config-2a.png)
@@ -54,7 +54,7 @@ VNC gives you a remote graphical interface to the Raspberry Pi desktop.  You nee
 
 `sudo raspi-config`
 
-and selecting `Interface Options` then `VNC` and `Enable`.
+and selecting `Interfacing Options` then `VNC` then selecting `Yes` to enable.
 
 You will also need to install VNC software by typing:
 
