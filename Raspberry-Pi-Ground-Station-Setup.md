@@ -89,6 +89,8 @@ In order to use VNC, you will need to reboot your Pi by typing:
 
 `sudo reboot now`
 
+You will be immediately logged out.  If you are remotely logged in using PuTTY, you will need to close the window run PuTTY again to log back into your Pi in about 30 seconds after it has finished booting.
+
 ## Installation of Software on the Raspberry Pi
 
 Here are the steps to install the Ground Station software on the Raspberry Pi.
