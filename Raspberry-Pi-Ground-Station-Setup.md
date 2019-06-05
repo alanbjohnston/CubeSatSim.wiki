@@ -28,9 +28,12 @@ Note that unless you change it, the default login is username pi and password ra
 
 The initial configuration of the Raspberry Pi must be done with an HDMI monitor, USB mouse and keyboard.  When you power up your Pi for the first time, follow the prompts to configure it.  You can also join your desired WiFi network by clicking on the network icon in the top right corner of the desktop.
 
-If you want to be able to access your Pi remotely from another computer, you need to enable SSH access to the Pi.  To do this, open a terminal window (black window)
+If you want to be able to access your Pi remotely from another computer, you need to enable SSH access to the Pi.  To do this, open a Terminal window (by clicking on the black window on the top)
 
 ![Opening Terminal Window](https://countingfromzero.net/amsat/OpenTerminal.PNG)
+
+A Terminal window will be open.
+
 ![Terminal Window](https://countingfromzero.net/amsat/TerminalWindow.PNG)
 
 And type this in the window:
