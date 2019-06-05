@@ -113,9 +113,9 @@ You will be immediately logged out.  If you are remotely logged in using PuTTY, 
 
 Here are the steps to install the Ground Station software on the Raspberry Pi.
 
-First we will install OpenWebRX (using the instructions from http://www.n8mdp.com/openwebrx.php), which are reproduced here.  You should copy and paste these commands to avoid typing mistakes.  Note that to paste in PuTTY is a right mouse click.  To paste in VNC on the Pi is a right mouse click then select Paste.  For some of these commands, you may need to type a 'y' for yes to continue.
+First we will install OpenWebRX (using the instructions from http://www.n8mdp.com/openwebrx.php), which are reproduced here.  These commands are typed into a Terminal window, which you can open using PuTTY, VNC, or directly if you have an HDMI monitor, mouse, and keyboard plugged into your Pi.
 
-These commands are typed into a Terminal window.
+You should copy and paste these commands from this Wiki into the Pi Terminal window to avoid typing mistakes.  Note that paste in PuTTY is a right mouse click.  Paste in VNC on the Pi is a right mouse click then select Paste.  For some of these commands, you may need to type a 'y' for yes to continue.
 
 `cd` 
 
