@@ -138,12 +138,6 @@ Next, install multimon-ng from http://tubbyaustin.blogspot.com/2013/03/compiling
 
 `cd multimonNG/`
 
-Edit the hdlc.c file by running `vi hdlc.c` and change the following line:
-
-`verbprintf(0, ":\n");`
-
-Save the file, then compile it:
-
 `mkdir build`
 
 `cd build`
