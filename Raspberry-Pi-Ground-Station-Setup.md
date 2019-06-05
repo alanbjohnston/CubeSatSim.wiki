@@ -38,6 +38,9 @@ And under `Interfacing Options` select `SSH` then select `Yes` to enable.
 ![raspi-config](https://countingfromzero.net/amsat/raspi-config-2a.png)
 ![raspi-config](https://countingfromzero.net/amsat/raspi-config-3a.png)
 ![raspi-config](https://countingfromzero.net/amsat/raspi-config-3b.png)
+
+When you are done, select `Finish` to exit.
+
 ![raspi-config](https://countingfromzero.net/amsat/raspi-config-4.png)
 
 Say yes to rebooting if prompted, otherwise type `sudo reboot now`.
