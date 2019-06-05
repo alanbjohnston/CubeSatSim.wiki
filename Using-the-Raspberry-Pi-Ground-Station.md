@@ -40,7 +40,9 @@ If the CubeSat Simulator is transmitting telemetry, you will see packets decoded
 
 ![Auto Decoding Telemetry](https://countingfromzero.net/amsat/DecodeRunning.PNG)
 
-After you have enough packets decoded, hit Control-S to pause the decoding and scrolling.  You can then select and copy and paste them into a spreadsheet for analysis.  
+After you have enough packets decoded, hit Control-S to pause the decoding and scrolling.  You can then select and copy and paste them into a spreadsheet for analysis.  Note that it is important that the highlighted text for copying begins with the header "APRS:..." and ends with the telemetry data "6XX" where XX is either 49, 50, or 51, as shown here:
+
+![Decode Copying](https://countingfromzero.net/amsat/DecodeCopy.PNG)
 
 Hit Control-Q to resume decoding, although you will have missed the packets during the pause.  When you are finished gathering telemetry data, hit Control-C to quit or close the Terminal window.
 
