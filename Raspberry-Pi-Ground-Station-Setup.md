@@ -28,7 +28,12 @@ Note that unless you change it, the default login is username pi and password ra
 
 The initial configuration of the Raspberry Pi must be done with an HDMI monitor, USB mouse and keyboard.  When you power up your Pi for the first time, follow the prompts to configure it.  You can also join your desired WiFi network by clicking on the network icon in the top right corner of the desktop.
 
-If you want to be able to access your Pi remotely from another computer, you need to enable SSH access to the Pi.  To do this, open a terminal window (black window) and type
+If you want to be able to access your Pi remotely from another computer, you need to enable SSH access to the Pi.  To do this, open a terminal window (black window)
+
+![Opening Terminal Window](https://countingfromzero.net/amsat/VNCOpenTerminal.PNG)
+![Terminal Window](https://countingfromzero.net/amsat/VNCTerminalWindow.PNG)
+
+And type this in the window:
  
 `sudo raspi-config`
 
@@ -49,7 +54,13 @@ In order to connect to the Raspberry Pi, you will need SSH client software on th
 
 In order to remotely login to the Pi, you will need to be on the same network as the Pi and you will need to know the IP address of the Pi.  The Pi address can be learned with the `./ipaddress.sh` script - it will most likely be in the form of 192.168.xxx.yyy where xxx and yyy are numbers from 0 to 255. 
 
-Run your SSH client or open PuTTY.  In the Hostname or IP Address field, type in the address of the Pi.  Leave the port at the default of 22.  Click the Open button, and a black window will open and prompt you for a username.  Type pi then hit enter.  Next, enter the password.  You should see a login screen - you are now connected to the Pi.
+Run your SSH client or open PuTTY.  In the Hostname or IP Address field, type in the address of the Pi.  Leave the port at the default of 22.  Click the Open button, and a black window will open and prompt you for a username.  Type pi then hit enter.  Next, enter the password.  
+
+![PuTTY Logging In](https://countingfromzero.net/amsat/Login.PNG)
+
+You should see a login message - you are now connected to the Pi in a Terminal window.
+
+![PuTTY Logged In](https://countingfromzero.net/amsat/LoggedIn.PNG)
 
 ## VNC Access to the Raspberry Pi Desktop
 
