@@ -6,7 +6,11 @@ This assumes you have setup and configured your [Raspberry Pi Ground Station](Ra
 
 In order to connect to the Raspberry Pi Ground Station, you will need SSH client software.  This is built in to Linux and Mac computers, but on Windows, you will need to download and install PuTTY.  Follow the instructions here https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
-Make sure your GL AR-150 WiFi hub is powered up and the CubeSatSim WiFi is active.  Make sure SD card is inserted in Raspberry Pi.  Connect your Raspberry Pi power supply.  If you have a wired Ethernet connection, connect it to the Ethernet jack on the Pi.  Your Pi will turn on as soon as power is supplied.  After about 30 seconds, you will be able to login using SSH.
+Make sure your WiFi hub is powered up and the CubeSatSim WiFi is active.  Make sure SD card is inserted in the Raspberry Pi and the RTL-SDR with an antenna is plugged into a USB port.  Connect your Raspberry Pi power supply.  If you have a wired Ethernet connection, connect it to the Ethernet jack on the Pi.  Your Pi will turn on as soon as power is supplied. 
+
+![Pi Ground Station](https://countingfromzero.net/amsat/PiGroundStationRunning.jpg) 
+
+After about 30 seconds, you will be able to login using SSH.
 
 In order to login to the Pi, you will need to join the same WiFi network as the Pi and you will need to know the IP address of the Pi.  On a PC or laptop, join the CubeSatSim WiFi network.  The password is written on the WiFi hub.  On the Pi case will be written the IP address of the Pi - it will be in the form of 192.168.8.xxx where xxx is a number from 0 to 255.  The login password will also be written there.
 
