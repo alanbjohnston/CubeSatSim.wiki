@@ -40,7 +40,9 @@ If the CubeSat Simulator is transmitting telemetry, you will see packets decoded
 
 ![Auto Decoding Telemetry](https://countingfromzero.net/amsat/DecodeRunning.PNG)
 
-After you have enough packets decoded, hit Control-S to pause the decoding and scrolling.  You can then select and copy and paste them into a spreadsheet for analysis.  Hit Control-Q to resume decoding, although you will have missed the packets during the pause.
+After you have enough packets decoded, hit Control-S to pause the decoding and scrolling.  You can then select and copy and paste them into a spreadsheet for analysis.  
+
+Hit Control-Q to resume decoding, although you will have missed the packets during the pause.
 
 ## Running OpenWebRX SDR on Raspberry Pi
 
@@ -117,7 +119,11 @@ You can run a terminal window by clicking on a black window icon at the top and 
 
 ![VNC Telemetry Received](https://countingfromzero.net/amsat/TelemReceiving.PNG)
 
-After enough telemetry has been decoded, hit Control-S to pause the decoding and scrolling.  Then highlight the desired telemetry, and right click and select Copy. Hit Control-Q to resume decoding, although you will have missed the packets during the pause.
+After enough telemetry has been decoded, hit Control-S to pause the decoding and scrolling.  Then highlight the desired telemetry, and right click and select Copy. It is important that the text block copied begins with the header "APRS:..." and ends with the telemetry date "6XX" where XX is 49, 50, or 51, as shown in this figure:
+
+![Decode Copying](https://countingfromzero.net/amsat/DecodeCopy.PNG)
+
+Hit Control-Q to resume decoding, although you will have missed the packets during the pause.
 
 ![VNC Copying Telemetry](https://countingfromzero.net/amsat/TelemCopy.PNG)
 
