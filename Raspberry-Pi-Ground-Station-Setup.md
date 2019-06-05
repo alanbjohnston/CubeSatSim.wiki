@@ -28,7 +28,7 @@ Note that unless you change it, the default login is username pi and password ra
 
 The initial configuration of the Raspberry Pi must be done with an HDMI monitor, USB mouse and keyboard.  When you power up your Pi for the first time, follow the prompts to configure it.  You can also join your desired WiFi network by clicking on the network icon in the top right corner of the desktop.
 
-If you want to be able to access your Pi remotely from another computer, you need to enable SSH access to the Pi.  To do this, type
+If you want to be able to access your Pi remotely from another computer, you need to enable SSH access to the Pi.  To do this, open a terminal window (black window) and type
  
 `sudo raspi-config`
 
@@ -54,11 +54,13 @@ VNC gives you a remote graphical interface to the Raspberry Pi desktop.  You nee
 
 `sudo raspi-config`
 
-and selecting Interface Options then Enable VNC.
+and selecting `Interface Options` then `VNC` and `Enable`.
 
 You will also need to install VNC software by typing:
 
 `sudo apt-get install realvnc-vnc-server realvnc-vnc-viewer`
+
+This will take a little while, and you will have to type `y` for yes to confirm the installation.
 
 Also, the /boot/config.txt file needs to have these two lines added, otherwise, the screen resolution of the VNC screen is only 480x320 pixels.  Do this by typing 
 
