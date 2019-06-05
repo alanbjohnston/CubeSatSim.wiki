@@ -18,7 +18,7 @@ If you haven't configured your Raspberry Pi yet, there are instructions here on 
 
 ## Initial Configuration of the Raspberry Pi
 
-Plug in the RTL-SDR with antenna into one of the USB ports (lower left is a good choice). Plug in the micro SD card Connect your Raspberry Pi power supply. Connect your HDMI monitor, USB keyboard, and USB mouse. If you have a wired Ethernet connection, connect it to the Ethernet jack on the Pi.  Your Pi will turn on as soon as power is supplied.
+Plug in the RTL-SDR with antenna into one of the USB ports (lower right is a good choice). Plug in the micro SD card Connect your Raspberry Pi power supply. Connect your HDMI monitor, USB keyboard, and USB mouse. If you have a wired Ethernet connection, connect it to the Ethernet jack on the Pi.  Your Pi will turn on as soon as power is supplied.
 
 ![Pi Ground Station](https://countingfromzero.net/amsat/PiGroundStationRunning.jpg)
 
