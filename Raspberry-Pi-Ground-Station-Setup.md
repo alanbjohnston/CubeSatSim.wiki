@@ -85,6 +85,10 @@ Note that VNC does not give you access to the sound from the Raspberry Pi.
 
 From VNC, you can run a terminal window by clicking on the black window icon at the top.
 
+In order to use VNC, you will need to reboot your Pi by typing:
+
+`sudo reboot now`
+
 ## Installation of Software on the Raspberry Pi
 
 Here are the steps to install the Ground Station software on the Raspberry Pi.
