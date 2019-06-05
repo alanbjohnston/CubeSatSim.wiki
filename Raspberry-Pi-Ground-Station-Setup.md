@@ -57,7 +57,11 @@ In order to connect to the Raspberry Pi, you will need SSH client software on th
 
 In order to remotely login to the Pi, you will need to be on the same network as the Pi and you will need to know the IP address of the Pi.  The Pi address can be learned with the `./ipaddress.sh` script - it will most likely be in the form of 192.168.xxx.yyy where xxx and yyy are numbers from 0 to 255. 
 
-Run your SSH client or open PuTTY.  In the Hostname or IP Address field, type in the address of the Pi.  Leave the port at the default of 22.  Click the Open button, and a black window will open and prompt you for a username.  Type pi then hit enter.  Next, enter the password.  
+Run your SSH client or open PuTTY.  In the Hostname or IP Address field, type in the address of the Pi.  Leave the port at the default of 22.  
+
+![PuTTY Configuration](https://countingfromzero.net/amsat/PuTTYConfig.PNG)
+
+Click the Open button, and a black window will open and prompt you for a username.  Type pi then hit enter.  Next, enter the password.  
 
 ![PuTTY Logging In](https://countingfromzero.net/amsat/Login.PNG)
 
