@@ -173,7 +173,7 @@ Next, install multimon-ng using the steps from http://tubbyaustin.blogspot.com/2
 
 `git clone https://github.com/alanbjohnston/multimon-ng.git`
 
-`cd multimonNG/`
+`cd multimon-ng`
 
 `mkdir build`
 
