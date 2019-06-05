@@ -1,7 +1,7 @@
 A Raspberry Pi 3B or 3B+ can be used as a Ground Station for the CubeSat Simulator.
 
 The Raspberry Pi Ground Station can do the following:
-* Use an RTL-SDR to receive telemetry from the CubeSat Simulator.  We use OpenWebRX software.  This software also allows others to receive the telemetry using just a web browser.
+* Use an RTL-SDR to receive telemetry from the CubeSat Simulator.  We use OpenWebRX software (https://sdr.hu/openwebrx).  This software also allows others to receive the telemetry using just a web browser.
 * Do automatic decoding of the AFSK 1200 AX.25 telemetry.  This uses multigen-ng software.
 * Analyze the CubeSat Simulator telemetry data using LibreOffice Calc
 * Connect to the CubeSat Simulator by using the Raspberry Pi as a WiFi hub
