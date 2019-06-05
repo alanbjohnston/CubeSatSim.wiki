@@ -71,7 +71,7 @@ You should see a login message - you are now connected to the Pi in a Terminal w
 
 ## VNC Access to the Raspberry Pi Desktop
 
-VNC gives you a remote graphical interface to the Raspberry Pi desktop.  You need to enable it on the Pi by typing
+VNC gives you a remote graphical interface to the Raspberry Pi desktop. You can use it instead of PuTTY if you want, but PuTTY works just fine for everything we need to do.  It is enabled on the Pi by typing in a Terminal window:
 
 `sudo raspi-config`
 
