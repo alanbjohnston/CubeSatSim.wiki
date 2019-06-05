@@ -65,7 +65,11 @@ You will also need to install VNC software by typing:
 
 This will take a little while, and you will have to type `y` for yes to confirm the installation.
 
-Also, the /boot/config.txt file needs to have these two lines added, otherwise, the screen resolution of the VNC screen is only 480x320 pixels.  Do this by typing 
+Also, the /boot/config.txt file needs to have these two lines added, otherwise, the screen resolution of the VNC screen is only 480x320 pixels.  First make a backup of your /boot/config.txt file in case you make a mistake while editing:
+
+`sudo cp /boot/config.txt /boot/config.txt.0`
+
+Now edit the file using the nano editor:
 
 `sudo nano /boot/config.txt`
 
