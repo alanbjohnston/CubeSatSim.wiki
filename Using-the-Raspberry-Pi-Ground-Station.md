@@ -24,6 +24,8 @@ Click the Open button, and a black window will open and prompt you for a usernam
 
 You should see a login message - you are now connected to the Pi in a Terminal window.
 
+![PuTTY Logged In](https://countingfromzero.net/amsat/LoggedIn.PNG)
+
 ## Automatic Telemetry Decoding 
 
 Once you have used PuTTY to SSH into the Raspberry Pi, you can run the auto decode script.  When you have a command prompt, such as  `pi@pi-003:`  type 
