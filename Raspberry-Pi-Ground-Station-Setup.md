@@ -169,9 +169,9 @@ Next, install multimon-ng using the steps from http://tubbyaustin.blogspot.com/2
 
 `sudo apt-get install git cmake build-essential`
 
-`git clone https://github.com/alanbjohnston/multimon-ng.git`
-
 `cd`
+
+`git clone https://github.com/alanbjohnston/multimon-ng.git`
 
 `cd multimonNG/`
 
