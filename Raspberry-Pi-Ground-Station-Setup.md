@@ -126,7 +126,7 @@ First we will install OpenWebRX (using the instructions from http://www.n8mdp.co
 
 `cp ../CubeSatSim/groundstation/config_webrx.py .`
 
-Next, install multimon-ng from http://tubbyaustin.blogspot.com/2013/03/compiling-multimon-ng-for-raspberry-pi.html
+Next, install multimon-ng using the steps from http://tubbyaustin.blogspot.com/2013/03/compiling-multimon-ng-for-raspberry-pi.html
 
 `sudo apt-get update`
 
