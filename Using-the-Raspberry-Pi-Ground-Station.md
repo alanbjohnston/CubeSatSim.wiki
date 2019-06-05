@@ -42,7 +42,9 @@ If the CubeSat Simulator is transmitting telemetry, you will see packets decoded
 
 After you have enough packets decoded, hit Control-S to pause the decoding and scrolling.  You can then select and copy and paste them into a spreadsheet for analysis.  
 
-Hit Control-Q to resume decoding, although you will have missed the packets during the pause.
+Hit Control-Q to resume decoding, although you will have missed the packets during the pause.  When you are finished gathering telemetry data, hit Control-C to quit or close the Terminal window.
+
+![Decoding Stopped](https://countingfromzero.net/amsat/DecodeStopped.PNG)
 
 ## Running OpenWebRX SDR on Raspberry Pi
 
