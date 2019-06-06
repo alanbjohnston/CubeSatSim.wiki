@@ -245,30 +245,24 @@ Plug in your LCD display and boot up your Pi.  The screen will initially be all 
 
 `sudo ./MHS35-show`
 
-The script will automatically reboot your Pi when it completes.  The screen should now be on but the touchscreen is rotated 90 degrees.  Log back into your Pi and type
+The script will automatically reboot your Pi when it completes.  The screen should now be on. My touchscreen input was rotated 90 degrees, and this was the fix for it https://raspberrypi.stackexchange.com/questions/65814/ads7846-touchscreen-configuration.  Log back into your Pi and type:
 
 `sudo apt-get install xserver-xorg-input-evdev`
 
 `sudo cp -rf /usr/share/X11/xorg.conf.d/10-evdev.conf /usr/share/X11/xorg.conf.d/45-evdev.conf`
-
-Finally, edit this file with nano or another editor:
-
-`sudo nano /etc/X11/xorg.conf.d/99-calibration.conf`
-
-Insert this line before the last line:
-
-`Option "InvertX" "true"`
-
-Then save the file and reboot:
 
 `sudo reboot now'
 
 Now your touch screen should be correctly aligned.  If you want a higher resolution screen (important if you use VNC or connect a monitor directly to your Pi), then edit /boot/config.txt and comment out the last five lines by inserting a `#` then save the file:
 
 `#hdmi_group=2`
+
 `#hdmi_mode=1`
+
 `#hdmi_mode=87`
+
 `#hdmi_cvt 480 320 60 6 0 0 0`
+
 `#hdmi_drive=2`
 
 Next install a touch keyboard:
