@@ -30,16 +30,15 @@ You can also use a Web SDR Ground Station so that others can connect to your SDR
 
 Here are the steps:
 
-Boot up an Ubuntu PC.
+Boot up an Ubuntu PC.  For example, if you have windows and a USB memory stick, you can create a bootable device to run or install Ubuntu https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows
 
 Open a Terminal Window.  (At bottom left corner, click on Show Applications button then type terminal in search box at the top.
 
-Don’t be too worried if you get some errors -just keep going. But if you keep getting many errors, get help.  You may need to type y to confirm install of packages.
+You will need to type `y` to confirm install of packages.
 
 You may be prompted for the password.
 
 Copy and paste these commands into the terminal window:
-
 
 `sudo apt install python`
 
