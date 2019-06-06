@@ -233,6 +233,8 @@ Adding a 3.5" LCD display to the Pi is a great way to make the Pi Ground Station
 
 Plug in your LCD display and boot up your Pi.  The screen will initially be all white.  Follow the instructions for your display.  For mine, it was
 
+`cd`
+
 `sudo rm -rf LCD-show`
 
 `git clone https://github.com/goodtft/LCD-show.git` 
