@@ -251,9 +251,9 @@ The script will automatically reboot your Pi when it completes.  The screen shou
 
 `sudo cp -rf /usr/share/X11/xorg.conf.d/10-evdev.conf /usr/share/X11/xorg.conf.d/45-evdev.conf`
 
-`sudo reboot now'
+`sudo reboot now`
 
-Now your touch screen should be correctly aligned.  If you want a higher resolution screen (important if you use VNC or connect a monitor directly to your Pi), then edit /boot/config.txt and comment out the last five lines by inserting a `#` then save the file:
+Now your touch screen should be correctly aligned.  If you want a higher resolution screen (important if you use VNC or connect a monitor directly to your Pi), then edit /boot/config.txt and comment out these last five lines by inserting a `#` then save the file:
 
 `#hdmi_group=2`
 
@@ -270,6 +270,11 @@ Next install a touch keyboard:
 `sudo apt-get install matchbox-keyboard`
 
 After rebooting, you will find it under Accessories.
+
+Next, you can add menu items for the Ground Station Scripts.  On the desktop, click the Raspberry, Preferences, Main Menu Editor.  Select "New Item" and you will get a "Launcher Preferences" box.  For Name, put in "SDR OpenWebRX".  Click on the Browse button, then the Home icon, and click on the sdr.sh file.  Check the "Launch in terminal" checkbox.  Click on OK
+
+
+
 
 
  
