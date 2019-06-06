@@ -281,7 +281,17 @@ Click OK to close the Main Menu Editor.
 
 Reboot to see the new menu items by selecting Raspberry, Shutdown, Reboot in the menu, or by typing `sudo reboot now` in a Terminal window.
 
-Now to start the SDR, you can just click on the Raspberry the click on the "SDR OpenWebRX" item.
+Now test starting the SDR by click on the Raspberry the click on the "SDR OpenWebRX" item.  A terminal window should open and the script run.
+
+Click on the Globe icon at the top to open the browser.  In the address field, type:
+
+`localhost:8073`
+
+when you hit enter, the OpenWebRX web page should load.  Next to the address field, click on the star icon to add it as a bookmark.  Now you can open it by just clicking on the name in the bookmark bar.
+
+
+
+
 
 
 
