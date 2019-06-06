@@ -227,6 +227,12 @@ Note that you cannot run both the decoder and the SDR at the same time unless yo
 
 See the [Using the Raspberry Pi Ground Station](Using-the-Raspberry-Pi-Ground-Station) page for more information.
 
+## LCD Display
+
+Adding a 3.5" LCD display to the Pi is a great way to make the Pi Ground Station self-contained.  I used this display https://www.amazon.com/gp/product/B07N38B86S
+
+
+
 
 
 
