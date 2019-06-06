@@ -11,6 +11,7 @@ The Raspberry Pi Ground Station can do the following:
 * Raspberry Pi 3B+ with power supply. A 3B and other Pis may work, too, although they may run much slower
 * RTL-SDR USB dongle and antenna
 * micro SD card with Raspbian Stretch or NOOBs to install Raspbian
+* Optional 3.5" LCD display (see section below for instructions)
 
 ![Pi Ground Station Parts](https://countingfromzero.net/amsat/PiGroundStationParts.jpg)
 
