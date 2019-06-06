@@ -271,7 +271,20 @@ Next install a touch keyboard:
 
 After rebooting, you will find it under Accessories.
 
-Next, you can add menu items for the Ground Station Scripts.  On the desktop, click the Raspberry, Preferences, Main Menu Editor.  Select "New Item" and you will get a "Launcher Preferences" box.  For Name, put in "SDR OpenWebRX".  Click on the Browse button, then the Home icon, and click on the sdr.sh file.  Check the "Launch in terminal" checkbox.  Click on OK
+Next, you can add menu items for the Ground Station Scripts.  On the desktop, click the Raspberry, Preferences, Main Menu Editor.  Select "New Item" and you will get a "Launcher Preferences" box.  For Name, put in "SDR OpenWebRX".  Click on the Browse button, then the Home icon, and click on the `sdr.sh` file.  Check the "Launch in terminal" checkbox.  Click on OK.
+
+Do the same for the "Decode Telemetry" script `decode.sh` and "Find IP Address" script `ipaddress.sh`.
+
+Scroll to the bottom of the list and select one of the new menu items, such as "SDR OpenWebRX". Click the Move Up button until it is at the top.  Do the same for the other items you created.
+
+Click OK to close the Main Menu Editor.
+
+Reboot to see the new menu items by selecting Raspberry, Shutdown, Reboot in the menu, or by typing `sudo reboot now` in a Terminal window.
+
+Now to start the SDR, you can just click on the Raspberry the click on the "SDR OpenWebRX" item.
+
+
+
 
 
 
