@@ -231,6 +231,20 @@ See the [Using the Raspberry Pi Ground Station](Using-the-Raspberry-Pi-Ground-St
 
 Adding a 3.5" LCD display to the Pi is a great way to make the Pi Ground Station self-contained.  I used this display https://www.amazon.com/gp/product/B07N38B86S
 
+Plug in your LCD display and boot up your Pi.  The screen will initially be all white.  Follow the instructions for your display.  For mine, it was
+
+`sudo rm -rf LCD-show`
+
+`git clone https://github.com/goodtft/LCD-show.git` 
+
+`chmod -R 755 LCD-show` 
+
+`cd LCD-show/` 
+
+`sudo ./MHS35-show`
+
+ 
+
 
 
 
