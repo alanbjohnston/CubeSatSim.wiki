@@ -14,6 +14,12 @@ Any laptop or PC with an SDR USB dongle can act as a ground station for the your
 
 Here are the [Instructions for Configuring the SDR Software](SDR-Ground-Station-Configuration). 
 
+# Raspberry Pi Ground Station
+
+A Raspberry Pi 3B with an SDR USB dongle makes a good ground station too.  The OpenWebRX SDR can be run on the Pi, along with an automatic AFSK 1200 decoder for decoding telemetry.
+
+Here are the [Instructions for Configuring a Raspberry Pi Ground Station](Raspberry-Pi-Ground-Station-Setup)
+
 # Ground Station in an OpenWrt Router
 
 Here are the instructions for [Configuring a GL-AR150 Open-Source OpenWrt Router as a Ground Station](GL-AR150-WiFi-Router-as-a-Ground-Station)
@@ -35,59 +41,57 @@ You may be prompted for the password.
 Copy and paste these commands into the terminal window:
 
 
-sudo apt install python
+`sudo apt install python`
 
-sudo apt-get install build-essential git libfftw3-dev cmake libusb-1.0-0-dev
+`sudo apt-get install build-essential git libfftw3-dev cmake libusb-1.0-0-dev`
 
-sudo apt install git
+`sudo apt install git`
 
-git clone git://git.osmocom.org/rtl-sdr.git
+`git clone git://git.osmocom.org/rtl-sdr.git`
 
-sudo apt-get install libusb-1.0-0-dev
+`sudo apt-get install libusb-1.0-0-dev`
 
-cd rtl-sdr/
+`cd rtl-sdr/`
 
-mkdir build
+`mkdir build`
 
-cd build
+`cd build`
 
-cmake ../ -DINSTALL_UDEV_RULES=ON
+`cmake ../ -DINSTALL_UDEV_RULES=ON`
 
-make
+`make`
 
-sudo make install
+`sudo make install`
 
-sudo ldconfig
+`sudo ldconfig`
 
-cd ../..
+`cd ../..`
 
-sudo bash -c 'echo -e "\n# for RTL-SDR:\nblacklist dvb_usb_rtl28xxu\n" >> /etc/modprobe.d/blacklist.conf'
+`sudo bash -c 'echo -e "\n# for RTL-SDR:\nblacklist dvb_usb_rtl28xxu\n" >> /etc/modprobe.d/blacklist.conf'`
 
-sudo update-initramfs -u 
+`sudo update-initramfs -u` 
 
-sudo rmmod dvb_usb_rtl28xxu 
+`sudo rmmod dvb_usb_rtl28xxu `
 
-git clone https://github.com/simonyiszk/openwebrx.git
+`git clone https://github.com/simonyiszk/openwebrx.git`
 
-git clone https://github.com/simonyiszk/csdr.git
+`git clone https://github.com/simonyiszk/csdr.git`
 
-cd csdr
+`cd csdr`
 
-sudo apt-get install  libfftw3-dev
+`sudo apt-get install  libfftw3-dev`
 
-sudo apt-get install g++
+`sudo apt-get install g++`
 
-make
+`make`
 
-sudo make install
+`sudo make install`
 
-nano ../openwebrx/config_webrx.py
+`cd  ../openwebrx`
 
-cd  ../openwebrx
+`cp ../CubeSatSim/groundstation/config_webrx.py .`
 
-./openwebrx.py
-
-
+`sudo ./openwebrx.py`
 
 
 These steps are from [OpenWebRX https://sdr.hu/openwebrx](https://sdr.hu/openwebrx) .
