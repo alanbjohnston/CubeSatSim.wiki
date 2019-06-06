@@ -263,7 +263,19 @@ Then save the file and reboot:
 
 `sudo reboot now'
 
-Now your touch screen should be correctly aligned.
+Now your touch screen should be correctly aligned.  If you want a higher resolution screen (important if you use VNC or connect a monitor directly to your Pi), then edit /boot/config.txt and comment out the last five lines by inserting a `#` then save the file:
+
+`#hdmi_group=2`
+`#hdmi_mode=1`
+`#hdmi_mode=87`
+`#hdmi_cvt 480 320 60 6 0 0 0`
+`#hdmi_drive=2`
+
+Next install a touch keyboard:
+
+`sudo apt-get install matchbox-keyboard`
+
+After rebooting, you will find it under Accessories.
 
 
  
