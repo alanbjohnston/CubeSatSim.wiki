@@ -245,6 +245,27 @@ Plug in your LCD display and boot up your Pi.  The screen will initially be all 
 
 `sudo ./MHS35-show`
 
+The script will automatically reboot your Pi when it completes.  The screen should now be on but the touchscreen is rotated 90 degrees.  Log back into your Pi and type
+
+`sudo apt-get install xserver-xorg-input-evdev`
+
+`sudo cp -rf /usr/share/X11/xorg.conf.d/10-evdev.conf /usr/share/X11/xorg.conf.d/45-evdev.conf`
+
+Finally, edit this file with nano or another editor:
+
+`sudo nano /etc/X11/xorg.conf.d/99-calibration.conf`
+
+Insert this line before the last line:
+
+`Option "InvertX" "true"`
+
+Then save the file and reboot:
+
+`sudo reboot now'
+
+Now your touch screen should be correctly aligned.
+
+
  
 
 
