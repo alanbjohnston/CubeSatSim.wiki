@@ -272,6 +272,8 @@ Next install a touch keyboard:
 
 After rebooting, you will find it under Accessories.
 
+![Pi Ground Station with LCD Display](https://countingfromzero.net/amsat/PiGroundStationLCD.jpg)
+
 Next, you can add menu items for the Ground Station Scripts.  On the desktop, click the Raspberry, Preferences, Main Menu Editor.  Select "New Item" and you will get a "Launcher Preferences" box.  For Name, put in "SDR OpenWebRX".  Click on the Browse button, then the Home icon, and click on the `sdr.sh` file.  Check the "Launch in terminal" checkbox.  Click on OK.
 
 Do the same for the "Decode Telemetry" script `decode.sh` and "Find IP Address" script `ipaddress.sh`.
@@ -289,6 +291,8 @@ Click on the Globe icon at the top to open the browser.  In the address field, t
 `localhost:8073`
 
 when you hit enter, the OpenWebRX web page should load.  Next to the address field, click on the star icon to add it as a bookmark.  Now you can open it by just clicking on the name in the bookmark bar.
+
+![Pi Ground Station LCD SDR](https://countingfromzero.net/amsat/PiGroundStationSDR.jpg)
 
 
 
