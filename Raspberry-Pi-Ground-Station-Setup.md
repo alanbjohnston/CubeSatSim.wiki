@@ -98,7 +98,7 @@ Use the down arrow key to go down to the end of the file then add these two line
 
 `hdmi_mode=16`
 
-Press Ctrl-X then type `y` then hit Enter to save the file and exit the editor. You should back at the pi@... prompt.
+Press Ctrl-X then type `y` then hit Enter to save the file and exit the editor. You should be back at the pi@... prompt.
 
 Note that VNC does not give you access to the sound from the Raspberry Pi.
 
