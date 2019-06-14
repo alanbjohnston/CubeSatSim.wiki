@@ -162,7 +162,7 @@ Start by typing:
 
 `cp ../CubeSatSim/groundstation/config_webrx.py .`
 
-Next, install multimon-ng using the steps from http://tubbyaustin.blogspot.com/2013/03/compiling-multimon-ng-for-raspberry-pi.html
+Next, install multimon-ng using the steps from http://tubbyaustin.blogspot.com/2013/03/compiling-multimon-ng-for-raspberry-pi.html which are reproduced here:
 
 `sudo apt-get update`
 
