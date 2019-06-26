@@ -10,7 +10,7 @@ Put a very small amount of glue on several of the plastic tabs, then insert the 
 
 ![Header construction 1](https://countingfromzero.net/amsat/header2.JPG)
 
-You know have an extra long 2x20 header ready to solder into the PCB:
+You now have an extra long 2x20 header ready to solder into the PCB:
 
 ![Header construction 1](https://countingfromzero.net/amsat/header3.jpg)
 
