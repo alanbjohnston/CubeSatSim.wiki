@@ -15,7 +15,7 @@ Here is a parts check list for the solar board. Here is a complete [Bill of Mate
 * CP-5-ND Barrel PowerJack for DC charger 2.1mm x 5.5mm
 * 2x 9V clip hard shell connector
 * JST RCY cable pairs, 22AWG wire
-* 250W Halogen Work Lam
+* 250W Halogen Work Lamp
 * 1x40 pin Male breakaway headers 2.54mm
 * 8x 6 pin female header 2.5mm spacing (remove one pin from one to make it a 5 pin)
 * 1x40 pin Male extra long breakaway header 2.54mm 19mm length
