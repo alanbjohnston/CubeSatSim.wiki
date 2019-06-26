@@ -132,7 +132,7 @@ The battery voltage will be slightly lower than previously since it was under ch
 
 `5V Supply(0x4a) v= 5.08 V i= 197.027439024 mA p= 939.024390244 mW` 
 
-The battery current and power have dropped (from 129 mA to 95 mA, and 1022 mW to 758 mW) since the solar panel is supplying 390 mW.  Your Simulator is fully functional!  
+You should see a current of around 100 mA from the +X solar panel, indicating that it is supplying power (in this example it is 121 mA).  The battery current and power have dropped (from 129 mA to 95 mA, and 1022 mW to 758 mW) since the solar panel is supplying 390 mW.  Your Simulator is fully functional!  
 
 12. Follow the steps to [assemble the CubeSat Simulator in the frame](CubeSat-Assembly-and-Disassembly-Instructions).
 
