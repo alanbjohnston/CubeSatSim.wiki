@@ -20,6 +20,9 @@ Here is a parts check list for the solar board. Here is a complete [Bill of Mate
 * 8x 6 pin female header 2.5mm spacing (remove one pin from one to make it a 5 pin)
 * 1x40 pin Male extra long breakaway header 2.54mm 19mm length
 * 1x40 pin Single row 90 degree breakaway header 2.54mm
+* 2x 4.7k Ohm resistors, 1/4 Watt
+* 220 Ohm resistor, 1/4 Watt
+* Green LED (clear lens for maximum brightness)
 * Battery powered turntable
 * Mounting square, foam
 * [3D printed frame](CubeSat-Frame)
