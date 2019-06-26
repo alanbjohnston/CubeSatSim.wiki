@@ -78,6 +78,8 @@ Label the connectors with a fine point sharpie. Run a bead of hot glue between t
 
 ![PCB with J7-J12](https://countingfromzero.net/amsat/steps/7aa.jpg)
 
+Note: D7 (green LED) and R3 are shown soldered in behind the connectors.  This shows the LED soldered directly onto the board.  For better illumination, you can use a 1.5 inch length of red and black wire to extend the leads so the LED is close to the top of the frame. On the LED, the Anode is labeled on the PCB with a "A" and is the longer of the leads.  The other is the Cathode, which is the shorter lead, and the lead with the flat side of the lens.
+
 13. Test fit the INA219 boards vertically into connectors J7 through J12, but do not leave them plugged in.
 
 ![PCB with Sensor Boards](https://countingfromzero.net/amsat/steps/12.JPG)
