@@ -111,7 +111,7 @@ Run Office/LibreOffice Calc using the Desktop by clicking on the Raspberry, Offi
 
 ![LibreOffice Calc Starting](https://countingfromzero.net/amsat/LibreOfficeCalcOpening.PNG)
 
-Open the CubeSat Simulator Telemetry spreadsheet by clicking Open, Recent Documents, and opening any TLM spreadsheet.
+Open the CubeSat Simulator Telemetry spreadsheet by clicking Open - you should see at least one TLM spreadsheet.
 
 ![LibreOffice Calc Opening Spreadsheet](https://countingfromzero.net/amsat/LibreOfficeCalcOpeningFile.PNG)
 
