@@ -141,7 +141,7 @@ Make these changes:
 
  • Interfacing Options → I2C – enable 
 
-When asked if you want to reboot, select Yes.  After rebooting, log back in and type:
+If asked if you want to reboot, select Yes.  After rebooting, log back in and type:
 
 `sudo cp /boot/config.txt /bootconfig.txt.0`
 
