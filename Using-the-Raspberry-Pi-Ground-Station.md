@@ -6,13 +6,13 @@ This assumes you have setup and configured your [Raspberry Pi Ground Station](Ra
 
 In order to connect to the Raspberry Pi Ground Station, you will need SSH client software.  This is built in to Linux and Mac computers, but on Windows, you will need to download and install PuTTY.  Follow the instructions here https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
-Make sure your WiFi hub is powered up and the CubeSatSim WiFi is active.  Make sure SD card is inserted in the Raspberry Pi and the RTL-SDR with an antenna is plugged into a USB port.  Connect your Raspberry Pi power supply.  If you have a wired Ethernet connection, connect it to the Ethernet jack on the Pi.  Your Pi will turn on as soon as power is supplied. 
+Make sure your Pi is connected to a network, either wired Ethernet or WiFi.  Make sure SD card is inserted in the Raspberry Pi and the RTL-SDR with an antenna is plugged into a USB port.  Connect your Raspberry Pi power supply. Your Pi will turn on as soon as power is supplied. 
 
 ![Pi Ground Station](https://countingfromzero.net/amsat/PiGroundStationRunning.jpg) 
 
 After about 30 seconds, you will be able to login using SSH.
 
-In order to login to the Pi, you will need to join the same WiFi network as the Pi and you will need to know the IP address of the Pi.  On a PC or laptop, join the CubeSatSim WiFi network.  The password is written on the WiFi hub.  On the Pi case will be written the IP address of the Pi - it will be in the form of 192.168.8.xxx where xxx is a number from 0 to 255.  The login password will also be written there.
+In order to login to the Pi, you will need to be connected to the same network as the Pi and you will need to know the IP address of the Pi. 
 
 Run your SSH client or open PuTTY.  In the Hostname or IP Address field, type in the address of the Pi.  Leave the port at the default of 22.   
 
@@ -66,7 +66,9 @@ On your laptop connected to the CubeSatSim WiFi, or another laptop, open a web b
 
 ![OpenWebRX Starting](https://countingfromzero.net/amsat/OpenWebRXStarting.PNG)
 
-Click on the triangle to start, and you should see the waterfall.  If your CubeSat Simulator is running and transmitting telemetry, you should see data packets arriving, looking like this:
+Click on the triangle to start, and you should see the waterfall.  Sometimes, especially if you are running Raspbian Buster, this may take more than a few seconds for the waterfall movement to start.
+
+If your CubeSat Simulator is running and transmitting telemetry, you should see data packets arriving, looking like this:
 
 ![OpenWebRX Started](https://countingfromzero.net/amsat/OpenWebRXStarted.PNG)
 
@@ -74,9 +76,11 @@ Click on the middle of the packets to move the tuner (Yellow line near the frequ
 
 ![OpenWebRX Tuned](https://countingfromzero.net/amsat/OpenWebRXTuned.PNG)
 
-If your Speaker or headphone is the Default Playback Device in the Windows Sound control panel, you will hear each data packet as it arrives.  If you have VBCable installed and configured, if you make the Cable Input the Default Playback Device in the Sound control panel, and the Cable Output the Default Recording Device in the Sound control panel, then AFSK 1200 Decoder should decode the telemetry packets.  You should be able to follow the steps in [Decoding Telemetry](Decoding-Telemetry).
+If you are running the browser on your Raspberry Pi, you will hear the sound on your HDMI monitor or on the headphone jack on the Pi (VNC does not relay sound).  
 
-If the openwebrx process quits (or the Terminal window where it is running is closed) while the web page is open, the waterfall will stop moving, and you will get the WebSocket error in red in the bottom left corner
+If you are using your PC, and your Speaker or headphone is the Default Playback Device in the Windows Sound control panel, you will hear each data packet as it arrives.  If you have VBCable installed and configured, if you make the Cable Input the Default Playback Device in the Sound control panel, and the Cable Output the Default Recording Device in the Sound control panel, then AFSK 1200 Decoder should decode the telemetry packets.  You should be able to follow the steps in [Decoding Telemetry](Decoding-Telemetry).
+
+If the openwebrx process quits (or the Terminal window where it is running is closed) while the web page is open, the waterfall will stop moving, and you will get a WebSocket error in red in the bottom left corner
 
 ![OpenWebRX Stopped](https://countingfromzero.net/amsat/OpenWebRXStopped.PNG)
 
