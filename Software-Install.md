@@ -46,9 +46,9 @@ And under `Interface Options` select `SSH` then `Enable`.
 
 Back at the command prompt, type
 
-`ifconfig`
+`hostname -I|cut -f1 -d ' '`
 
-And look for the IP address (it will probably be `192.168.x.y` where x and y are numbers 0-255 although it could be `10.x.y.z` or have other forms)
+And look for the IP address displayed (it will probably be `192.168.x.y` or `10.1.x.y.z` where x, y and z are numbers 0-255.
 
 From now on you don't need to connect the HDMI monitor, mouse and keyboard - you can SSH into the Pi directly.  Linux PCs will have a built in SSH client.  On Windows, you can install [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).  After installation, run PuTTY and for the Host Name or Ip Address put in the IP address that you determined earlier.  Leave the port set to the default 22.  Click Open to connect and you will be prompted for the username `pi` and password (whatever you set it to earlier).  You can now copy and paste the software installation commands into the window.  Note that in PuTTY you use a mouse right click to Paste.
 
