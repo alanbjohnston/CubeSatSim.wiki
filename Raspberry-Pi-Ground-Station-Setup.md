@@ -10,7 +10,7 @@ The Raspberry Pi Ground Station can do the following:
 
 * Raspberry Pi 3B+ with power supply. A 3B and other Pis may work, too, although they may run much slower
 * RTL-SDR USB dongle and antenna
-* micro SD card with Raspbian Stretch or NOOBs to install Raspbian
+* micro SD card with Raspbian Stretch or Buster, or NOOBs to install Raspbian
 * Optional 3.5" LCD display (see section below for instructions)
 
 ![Pi Ground Station Parts](https://countingfromzero.net/amsat/PiGroundStationParts.jpg)
@@ -18,6 +18,8 @@ The Raspberry Pi Ground Station can do the following:
 If you haven't configured your Raspberry Pi yet, there are instructions here on how to setup and configure your Pi: https://projects.raspberrypi.org/en/pathways/getting-started-with-raspberry-pi 
 
 ## Initial Configuration of the Raspberry Pi
+
+Note: these installation steps work for Raspbian Stretch and also Raspbian Buster.
 
 Plug in the RTL-SDR with antenna into one of the USB ports (lower right is a good choice). Plug in the micro SD card Connect your Raspberry Pi power supply. Connect your HDMI monitor, USB keyboard, and USB mouse. If you have a wired Ethernet connection, connect it to the Ethernet jack on the Pi.  Your Pi will turn on as soon as power is supplied.
 
