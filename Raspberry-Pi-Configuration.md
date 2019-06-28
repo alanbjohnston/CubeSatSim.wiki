@@ -12,7 +12,7 @@ Your Pi will have a username of `pi` and a default password of `raspberry` unles
 
 If you are using a Raspberry Pi Zero W, then you will most likely need a mini HDMI to HDMI adapter, and a micro USB to USB adapter (USB OTG micro B to A cable) so you can connect a monitor and a keyboard/mouse (to plug both in, you will need a USB hub. There is only one micro USB port on the Pi Zero, and it is next to the mini HDMI connector.  The other connector is only for micro USB power input, which we won't use since we will supply the Pi Zero through the GPIO connector.  Alternatively, it is possible to switch them, unplugging and plugging as necessary).  Also, the Pi Zero W usually comes without the GPIO pins installed.  In order to stack all the boards, don't install these pins.  Instead, install a stackable header.
 
-Plug a monitor (through HDMI mini adapter) and a mouse (through the USB micro to USB adapter, using the connector closest to the HDMI connector) to the Raspberry Pi Zero W.  Insert the micro SD card (at least 16GB preloaded with NOOBS or Raspbian Stretch) into the Pi.  Then connect a power cord into the other micro USB connector and the Pi will turn on - the green LED will flicker.
+Plug a monitor (through HDMI mini adapter) and a mouse (through the USB micro to USB adapter, using the connector closest to the HDMI connector) to the Raspberry Pi Zero W.  Insert the micro SD card (at least 16GB preloaded with NOOBS or Raspbian Stretch or Raspbian Buster) into the Pi.  Then connect a power cord into the other micro USB connector and the Pi will turn on - the green LED will flicker.
 
 On the monitor, after some flashing colors you will see a message saying welcome to Raspberry Pi.  You will need to to make some initial configurations using the mouse and keyboard.  Click Next to begin.  
 
@@ -29,7 +29,6 @@ After you click Next, you will have an option to Update Software - this will tak
 After the reboot, check to see if you are connected to the WiFi and what your IP address is so you can SSH into it.  Note that you will need to know the IP address of the Pi in order to connect. 
 
 After the reboot, you will either have a login screen (black screen with Username prompt) or the graphical user interface.  If you have the graphical user interface, click on the black Terminal icon in the top left of the screen and a black window will open. Click on that window, then unplug the mouse and plug in the keyboard.
-
 
 After you are logged into your Pi using the keyboard and monitor, you can type:
 
