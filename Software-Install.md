@@ -8,7 +8,7 @@ This page assumes that you have built the [three board stack board](Board-Stack-
 
 ### Raspberry Pi Zero W installation
 
-Note: These instructions are for Raspbian Stretch.  They have not been tested with Raspbian Buster.
+Note: These instructions are for Raspbian Stretch and Raspbian Buster.
 
 [Raspberry Pi Configuration](Raspberry-Pi-Configuration)
 
@@ -22,7 +22,7 @@ Your Pi will have a username of `pi` and a default password of `raspberry` unles
 
 If you are using a Raspberry Pi Zero W, then you will most likely need a mini HDMI to HDMI adapter, and a micro USB to USB adapter (USB OTG micro B to A cable) so you can connect a monitor and a keyboard/mouse (to plug both in, you will need a USB hub. There is only one micro USB port on the Pi Zero, and it is next to the mini HDMI connector.  The other connector is only for micro USB power input, which we won't use since we will supply the Pi Zero through the GPIO connector.  Alternatively, it is possible to switch them, unplugging and plugging as necessary).  Also, the Pi Zero W usually comes without the GPIO pins installed.  In order to stack all the boards, don't install these pins.  Instead, install a stackable header.
 
-Plug a monitor (through HDMI mini adapter) and a mouse (through the USB micro to USB adapter, using the connector closest to the HDMI connector) to the Raspberry Pi Zero W.  Make sure a micro SD card (at least 16GB preloaded with NOOBS or Raspbian Stretch) is installed in the Pi. 
+Plug a monitor (through HDMI mini adapter) and a mouse (through the USB micro to USB adapter, using the connector closest to the HDMI connector) to the Raspberry Pi Zero W.  Make sure a micro SD card (at least 16GB preloaded with NOOBS or Raspbian Stretch or Raspbian Buster) is installed in the Pi. 
 
 Then connect the DC power plug to the MoPower board, and the Pi will turn on and boot.  A yellow LED on the MoPower board will blink for a few seconds then go out.  A red LED will then come on and blink once per second.  The green activity light on the Pi Zero W will glow. You can now plug in the NiMH 9V battery (never connect a non rechargeable battery).
 
