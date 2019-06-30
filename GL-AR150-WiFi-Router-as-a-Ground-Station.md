@@ -29,41 +29,33 @@ To see if the RTL-SDR is working type:
 
 And if you get a message that says "Found 1 device(s)..." then it is working.  Hit Control-C to exit.  Now you need to configure the rtl_tcp server to run on startup.  
 
-Type `vi /etc/init.d/rtl` then hit `i` then copy and paste the following 10 lines (remember paste in Putty is Right Mouse Click) the following lines:
+Type `vi /etc/config/rtl_tcp` then hit `i` then copy and paste the following lines (remember paste in Putty is Right Mouse Click) the following lines:
 
-`#!/bin/sh /etc/rc.common`
+`config rtl_tcp main`
 
-`# Copyright (C) 2007 OpenWrt.org`
+`	option disabled '0'`
 
+`	option respawn '1'`
 
-`START=95`
+`	option device_index ''`
 
-`STOP=15`
+`	option address '192.168.8.1'`
 
+`	option port ''`
 
-`start() {`
+`	option frequency ''`
 
-   `echo start`
+`	option gain ''`
 
-`# commands to launch application`
+`	option samplerate ''`
 
-   `sleep 10`
+`	option buffers '8'`
 
-   `rtl_tcp -a 192.168.8.1 >/dev/null 2>&1&`
+`	option num_linked_lists '8'`
 
-`}`
+`	option ppm_error ''`
 
-Then hit the Esc key, hit the `:` key then `w` key then `q` key then hit the Enter key.  You should be back to the command prompt. Type:
-
-`chmod +x /etc/init.d/rtl`
-
-To enable the service, type:
-
-`/etc/init.d/rtl enable`
-
-Test that the rtl_tcp server runs by starting it by typing:
-
-`/etc/init.d/rtl start`
+Save by typing ':' then 'w' then 'q'.  Reboot by unplugging the power and plugging back in again.
 
 On your PC, join the WiFi network of the Router, and open the SDR# software.  Under the Source menu, select "RTP-SDR (TCP)".  Next, click on the gear icon to configure the server. Enter the IP address as `192.168.8.1` and leave the port at the default of 1234. Close the configuration box by clicking the X.  Next, click the Start button (triangle at the top) and if you are on the WiFi of the Router, you will connect using rtl_tcp to the RTL-SDR that is plugged into the Router.  If you get an error message, check in Putty that the rtl_start application is still running OK.
 
