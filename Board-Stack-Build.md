@@ -24,7 +24,7 @@ The MoPower UPS board needs to have a stackable header installed. If you ordered
 
 Carefully solder in a 2x20 stackable header.  The components on the MoPower UPS V2 board are mounted on the bottom, so the header pins should face down when the MoPower board is face up (chips and components are on the top).  Insert the stackable header on the component side of the MoPower board, then flip the board over and solder the pins.  It should look like this:
 
-In order to get current telemetry on the CubeSat Sim, you will need to bend two of the GPIO connector pins (pins 3 and 5) on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact.  If you do not want to bend pins, you just won't get any current telemetry, as shown in the pictures below. If you plan to build the Solar Power Board, then you will need to solder JST RCY connectors to the switch SW3 and Vin2.  The switch connector is a male while Vin2 is a female connector, as shown here:
+In order to get current telemetry on the CubeSat Sim, you will need to bend two of the GPIO connector pins (pins 3 and 5 see the image below, or use the reference https://pinout.xyz/) on the MoPower UPS board so that when you plug the Digital Transceiver board into it, they do not make contact.  If you do not want to bend pins, you just won't get any current telemetry, as shown in the pictures below. If you plan to build the Solar Power Board, then you will need to solder JST RCY connectors to the switch SW3 and Vin2.  The switch connector is a male while Vin2 is a female connector, as shown here:
 
 ![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/mopower_top.jpg)
 ![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/mopower_bottom.jpg)
