@@ -10,15 +10,17 @@ Next, download https://ftp.osmocom.org/binaries/windows/rtl-sdr/rtl-sdr-64bit-20
 
 Now run the Command Prompt in Windows.  Change directory to the multimon-ng folder:
 
-cd Documents\multimon-ng
+`cd Documents\multimon-ng`
 
 Copy the files
 
-copy rtl-sdr-64bit-20190609 .
+`copy rtl-sdr-64bit-20190609 .`
 
 Test that the RTL-SDR is available by typing:
 
+`rtl_test`
+
 To run the demodulator and decoder,  type:
 
-rtl_fm -f 440.386M -s 22050 -g 48 - | multimon-ng -a AFSK1200 -A -t raw -
+`rtl_fm -f 440.386M -s 22050 -g 48 - | multimon-ng -a AFSK1200 -A -t raw -`
 
