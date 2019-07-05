@@ -14,7 +14,7 @@ Now run the Command Prompt in Windows (by typing Command Prompt in the Windows s
 
 Copy the files
 
-`copy rtl-sdr-64bit-20190609 .`
+`copy rtl-sdr-64bit-20190630 .`
 
 Test that the RTL-SDR is available by typing:
 
