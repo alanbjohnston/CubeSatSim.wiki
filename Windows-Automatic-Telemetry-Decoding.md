@@ -12,7 +12,7 @@ Now run the Command Prompt in Windows (by typing Command Prompt in the Windows s
 
 `cd Documents\multimon-ng`
 
-Copy the files
+Copy the files so they are all in the same folder by typing:
 
 `copy rtl-sdr-64bit-20190630 .`
 
