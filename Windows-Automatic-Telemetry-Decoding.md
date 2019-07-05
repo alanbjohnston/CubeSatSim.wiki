@@ -8,7 +8,7 @@ First download https://github.com/cuppa-joe/multimon-ng/releases/download/WIN32-
 
 Next, download https://ftp.osmocom.org/binaries/windows/rtl-sdr/rtl-sdr-64bit-20190630.zip. Extract the files into the same multimon-ng folder.
 
-Now run the Command Prompt in Windows.  Change directory to the multimon-ng folder:
+Now run the Command Prompt in Windows (by typing Command Prompt in the Windows search bar and hitting Enter).  Change directory to the multimon-ng folder:
 
 `cd Documents\multimon-ng`
 
