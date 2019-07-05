@@ -1,6 +1,6 @@
 This experimental command line approach automatically demodulated and decodes the CubeSat Simulator telemtry.  It is run instead of SDR#, VBCable, and AFSK 1200 Decoder.
 
-If you haven't already installed the RTL-SDR drivers, you need to do that.  Download Zadig from https://zadig.akeo.ie and run the Steps 8-11 of instructions at https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/
+If you haven't already installed the RTL-SDR drivers, you need to do that by downloading Zadig from https://zadig.akeo.ie and running the Steps 8-11 of instructions at https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/.
 
 You will need to download rtl_fm and multimon-ng applications.
 
