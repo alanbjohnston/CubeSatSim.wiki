@@ -16,11 +16,12 @@ Copy the files
 
 `copy rtl-sdr-64bit-20190630 .`
 
-Test that the RTL-SDR is available by typing:
-
-`rtl_test`
-
 To run the demodulator and decoder,  type:
 
 `rtl_fm -f 440.386M -s 22050 -g 48 - | multimon-ng -a AFSK1200 -A -t raw -`
 
+and if the CubeSat Simulator is transmitting on that frequency, you should see frames of telemetry displayed. 
+
+To cut and paste the telemetry, highlight the frames of telemetry and copy (Control-C)
+
+Note that SDR# cannot be running at the same time as rtl_fm.  If SDR# is running or you haven't installed the RTL-SDR drivers (see above), then you will get an error.
