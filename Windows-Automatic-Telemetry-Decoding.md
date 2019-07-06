@@ -20,7 +20,7 @@ To run the demodulator and decoder,  type:
 
 `rtl_fm -f 440.386M -s 22050 -g 48 - | multimon-ng -a AFSK1200 -A -t raw -`
 
-and if the CubeSat Simulator is transmitting on that frequency, you should see frames of telemetry displayed. 
+and if the CubeSat Simulator is transmitting on that frequency, you should see frames of telemetry displayed. If your Simulator is transmitting on a slightly different frequency than 440.386 MHz, then you might need to adjust the -f frequency parameter in the command.
 
 To cut and paste the telemetry, highlight the frames of telemetry and copy (Control-C) then paste into the "MultiMon Input" tab of the CubeSatSim TLM Experimental.xlsx spreadsheet https://github.com/alanbjohnston/CubeSatSim/blob/master/spreadsheet/CubeSatSim%20TLM%20Analysis%20-%20Experimental.xlsx 
 
