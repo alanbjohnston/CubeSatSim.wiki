@@ -1,0 +1,1 @@
+The instructions have to moved to here [here](RTL-SDR-on-OpenWrt-Router).
