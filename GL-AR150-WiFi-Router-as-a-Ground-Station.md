@@ -41,7 +41,9 @@ Find out the IP address of your Router by typing:
 
 `ifconfig | grep "inet addr:" | cut -f2 -d ':'`
 
-The first address should be the IP address.
+The first address should be the IP address -  you will need this to configure your SDR application.
+
+## Testing with an SDR
 
 On your PC, join the WiFi network of the Router, and open the SDR# software.  For Android or iOS, run the SDR application and follow their instructions for a RTL-TCP connection.
 
