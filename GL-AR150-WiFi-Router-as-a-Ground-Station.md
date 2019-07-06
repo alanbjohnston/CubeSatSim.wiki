@@ -29,6 +29,12 @@ To see if the RTL-SDR is working type:
 
 And if you get a message that says "Found 1 device(s)..." then it is working.  Hit Control-C to exit.  Now you need to configure the rtl_tcp server to run on startup.  
 
+Type this command to download a file and copy it to the right location:
+
+`wget http://countingfromzero.net/amsat/rtl_tcp.txt`
+
+`cp rtl_tcp.txt /etc/config/rtl_tcp`
+
 Type `vi /etc/config/rtl_tcp` then hit `i` then copy and paste the following lines (remember paste in Putty is Right Mouse Click) the following lines:
 
 `config rtl_tcp main`
