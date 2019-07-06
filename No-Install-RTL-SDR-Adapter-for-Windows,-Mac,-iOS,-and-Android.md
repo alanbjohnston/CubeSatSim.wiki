@@ -18,7 +18,7 @@ Now, you are all set!
 
 For laptop operation, you can use an Ethernet cable between the Router and your computer and a USB port to power the Router.  
 
-[No Install PC](https://countingfromzero.net/amsat/NoInstallPC.jpg)
+![No Install PC](https://countingfromzero.net/amsat/NoInstallPC.jpg)
 
 Or, you can join the Router WiFi network, although this will disrupt your existing WiFi connection.  But this has the advantage of allowing remote operation.  For truly portable operation, use a USB powerpack to power the Router.
 
