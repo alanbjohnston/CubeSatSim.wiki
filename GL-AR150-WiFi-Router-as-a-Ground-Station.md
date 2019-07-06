@@ -13,7 +13,11 @@ Next you will need an SSH client such as PUTTY - download it and install it from
 
 Join the WiFi for the Router, then enter this address into PUTTY as Host Name or IP address field: `192.168.8.1` then click Open.
 
-You will need to enter the username of `root` and the password that you configured before.
+![PuTTY Login](https://countingfromzero.net/amsat/RouterPuttyLogin.PNG)
+
+A terminal window will open, and you  will need to enter the username of `root` and the password that you configured earlier:
+
+![Router Logged In](https://countingfromzero.net/amsat/RouterLoggedIn.PNG)
 
 Next, install the RTL-SDR software by typing:
 
@@ -47,7 +51,19 @@ The first address should be the IP address -  you will need this to configure yo
 
 On your PC, join the WiFi network of the Router, and open the SDR# software.  For Android or iOS, run the SDR application and follow their instructions for a RTL-TCP connection.
 
-In SDR#, under the Source menu, select "RTL-SDR (TCP)".  Next, click on the gear icon to configure the server. Enter the IP address, such as `192.168.8.1` for my router, and leave the port at the default of 1234. Close the configuration box by clicking the X.  Next, click the Start button (triangle at the top) and if you are on the WiFi of the Router, you will connect using rtl_tcp to the RTL-SDR that is plugged into the Router.  If you get an error message, check in Putty that the rtl_start application is still running OK.
+In SDR#, under the Source menu, select "RTL-SDR (TCP)".  
+
+![SDR# Source Selection](https://countingfromzero.net/amsat/RouterSDRSource.PNG)
+
+Next, click on the gear icon to configure the server. 
+
+![SDR# Configure Source Button](https://countingfromzero.net/amsat/RouterSDRSourceConfigurationOpen.PNG)
+
+A small window will open.  Enter the IP address, such as `192.168.8.1` for my router, and leave the port at the default of 1234. 
+
+![SDR# Source Configuration Settings](https://countingfromzero.net/amsat/RouterSDRSourceConfiguration.PNG)
+
+Close the configuration box by clicking the X.  Next, click the Start button (triangle at the top) and if you are on the WiFi of the Router, you will connect using rtl_tcp to the RTL-SDR that is plugged into the Router.  If you get an error message, check in Putty that the rtl_start application is still running OK.
 
 You will need to adjust the RF Gain and the Sample Rate under the settings (gear icon), but the RF Gain can only be set while the rtl_tcp connection is playing, while the Sample Rate can only be set while the rtl_tcp connection is stopped.  The RF Gain defaults to 0, so you will first need to click on the gear icon again and adjust the slider to set the Gain to around 30dB.  The default 2.048 MSPS (Mega Samples Per Second) Sample Rate is likely to be too high for the  Router - the playback might be jumpy and start and stop, so reducing the rate will improve listening quality.  Click on the Stop button (square icon at the top) then click on the gear icon to adjust the Sample Rate.  Set the Sample Rate to 0.25 MSPS, the lowest setting.   Close the configuration box and click the Start button and you should again be connected to the radio.  Try tuning an FM station and verify that it works OK.
 
