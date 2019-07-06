@@ -59,11 +59,13 @@ Next, click on the gear icon to configure the server.
 
 ![SDR# Source Configuration Settings](https://countingfromzero.net/amsat/RouterSDRSourceConfiguration2.PNG)
 
-A small window will open.  Enter the IP address, such as `192.168.8.1` for my router, and leave the port at the default of 1234. The default Sample Rate of 2.048 MSPS (Mega Samples Per Second) is likely to be too high for the Router - the playback might be jumpy and start and stop, so reducing the rate will improve listening quality. Set the Sample Rate to 0.25 MSPS, the lowest setting.  
+A small window called RTL-TCP Settings will open.  In the Host field, enter the IP address, such as `192.168.8.1` for my router, and leave the port at the default of 1234. The default Sample Rate of 2.048 MSPS (Mega Samples Per Second) is likely to be too high for the Router - the playback might be jumpy and start and stop, so reducing the rate will improve listening quality. Set the Sample Rate to 0.25 MSPS, the lowest setting.  
 
 ![SDR# Source Configuration](https://countingfromzero.net/amsat/RouterSDRSourceConfigurationFirst2.PNG)
 
-Close the configuration box by clicking the X.  Next, click the Start button (triangle at the top).
+Next, click the Start button (triangle at the top of SDR#).  The waterfall will start to move, but you won't see any signals since the RTL-SDR Gain defaults to 0.  In the Configure Source RTL-SDR Settings window, slide the RF gain to at least 3/4 of the way across.  Now you should start seeing signals on the waterfall.
+
+![SDR# Source Start](https://countingfromzero.net/amsat/RouterSDRSourceConfigurationSecond.PNG)
 
 ![SDR# Source Start](https://countingfromzero.net/amsat/RouterSDRStart.PNG)
 
