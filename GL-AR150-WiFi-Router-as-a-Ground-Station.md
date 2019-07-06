@@ -61,7 +61,7 @@ Next, click on the gear icon to configure the server.
 
 A small window will open.  Enter the IP address, such as `192.168.8.1` for my router, and leave the port at the default of 1234. The default Sample Rate of 2.048 MSPS (Mega Samples Per Second) is likely to be too high for the Router - the playback might be jumpy and start and stop, so reducing the rate will improve listening quality. Set the Sample Rate to 0.25 MSPS, the lowest setting.  
 
-[SDR# Source Configuration](https://countingfromzero.net/amsat/RouterSDRSourceConfigurationFirst2.PNG)
+![SDR# Source Configuration](https://countingfromzero.net/amsat/RouterSDRSourceConfigurationFirst2.PNG)
 
 Close the configuration box by clicking the X.  Next, click the Start button (triangle at the top).
 
