@@ -63,7 +63,7 @@ A small window called RTL-TCP Settings will open.  In the Host field, enter the 
 
 ![SDR# Source Configuration](https://countingfromzero.net/amsat/RouterSDRSourceConfigurationFirst2.PNG)
 
-Next, click the Start button (triangle at the top of SDR#).  The waterfall will start to move, but you won't see any signals since the RTL-SDR Gain defaults to 0.  In the Configure Source RTL-SDR Settings window, slide the RF gain to at least 3/4 of the way across.  Now you should start seeing signals on the waterfall.
+Next, click the Start button (triangle at the top of SDR#).  The waterfall will start to move, but you won't see any signals since the RTL-SDR Gain defaults to 0.  Open the Configure Source RTL-SDR Settings window by clicking on the gear icon, and slide the RF gain to at least 3/4 of the way across.  Now you should start seeing signals on the waterfall.
 
 ![SDR# Source Start](https://countingfromzero.net/amsat/RouterSDRSourceConfigurationSecond.PNG)
 
