@@ -59,7 +59,7 @@ Next, click on the gear icon to configure the server.
 
 ![SDR# Source Configuration Settings](https://countingfromzero.net/amsat/RouterSDRSourceConfiguration2.PNG)
 
-A small window will open.  Enter the IP address, such as `192.168.8.1` for my router, and leave the port at the default of 1234. 
+A small window will open.  Enter the IP address, such as `192.168.8.1` for my router, and leave the port at the default of 1234. The default Sample Rate of 2.048 MSPS (Mega Samples Per Second) is likely to be too high for the Router - the playback might be jumpy and start and stop, so reducing the rate will improve listening quality. Set the Sample Rate to 0.25 MSPS, the lowest setting.  
 
 [SDR# Source Configuration](https://countingfromzero.net/amsat/RouterSDRSourceConfiguration3.PNG)
 
@@ -67,13 +67,15 @@ Close the configuration box by clicking the X.  Next, click the Start button (tr
 
 ![SDR# Source Start](https://countingfromzero.net/amsat/RouterSDRStart.PNG)
 
+You will need to adjust the RF Gain and the Sample Rate under the settings (gear icon), but the RF Gain can only be set while the rtl_tcp connection is playing, while the Sample Rate can only be set while the rtl_tcp connection is stopped.  The RF Gain defaults to 0, so you will first need to click on the gear icon again and adjust the slider to set the Gain to around 30dB.
+
 If you are on the WiFi of the Router, you will connect using rtl_tcp to the RTL-SDR that is plugged into the Router.  The waterfall display should begin to move, and you should see some signals displayed if an antenna is connected to the RTL-SDR.
 
 ![SDR# Source Start](https://countingfromzero.net/amsat/RouterSDRStarted.PNG)
 
  If you get an error message, check in Putty that the rtl_start application is still running OK.
 
-You will need to adjust the RF Gain and the Sample Rate under the settings (gear icon), but the RF Gain can only be set while the rtl_tcp connection is playing, while the Sample Rate can only be set while the rtl_tcp connection is stopped.  The RF Gain defaults to 0, so you will first need to click on the gear icon again and adjust the slider to set the Gain to around 30dB.  The default 2.048 MSPS (Mega Samples Per Second) Sample Rate is likely to be too high for the  Router - the playback might be jumpy and start and stop, so reducing the rate will improve listening quality.  Click on the Stop button (square icon at the top) then click on the gear icon to adjust the Sample Rate.  Set the Sample Rate to 0.25 MSPS, the lowest setting.   Close the configuration box and click the Start button and you should again be connected to the radio.  Try tuning an FM station and verify that it works OK.
+The default 2.048 MSPS (Mega Samples Per Second) Sample Rate is likely to be too high for the  Router - the playback might be jumpy and start and stop, so reducing the rate will improve listening quality.  Click on the Stop button (square icon at the top) then click on the gear icon to adjust the Sample Rate.  Set the Sample Rate to 0.25 MSPS, the lowest setting.   Close the configuration box and click the Start button and you should again be connected to the radio.  Try tuning an FM station and verify that it works OK.
 
 Next, power off and on the Router and after it reboots, connect to the WiFi with the PC and verify that you can connect to the rtl_tcp server using SDR#.  An error message might indicate a WiFi connectivity issue.  If you connect but don't receive any signals (silence and nothing on the waterfall), this might mean that the RTL-SDR has been unplugged or disconnected.   Note that if the RTL-SDR dongle gets unplugged, you might need to power off and on the Router so that it finds it again (Note: using the Reset button on the Router doesn't usually work).  Alternatively, you could log into the Router by opening a web page at http://192.168.8.1 and logging in with the password.  The reboot button at the top should cause the Router to reconnect to the RTL-SDR dongle again.
 
