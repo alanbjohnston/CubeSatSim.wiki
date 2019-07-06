@@ -35,33 +35,7 @@ Type this command to download a file and copy it to the right location:
 
 `cp rtl_tcp.txt /etc/config/rtl_tcp`
 
-Type `vi /etc/config/rtl_tcp` then hit `i` then copy and paste the following lines (remember paste in Putty is Right Mouse Click) the following lines:
-
-`config rtl_tcp main`
-
-`	option disabled '0'`
-
-`	option respawn '1'`
-
-`	option device_index ''`
-
-`	option address '192.168.8.1'`
-
-`	option port ''`
-
-`	option frequency ''`
-
-`	option gain ''`
-
-`	option samplerate ''`
-
-`	option buffers '8'`
-
-`	option num_linked_lists '8'`
-
-`	option ppm_error ''`
-
-Save by typing ':' then 'w' then 'q'.  Reboot by unplugging the power and plugging back in again.
+Reboot by unplugging the power and plugging back in again.  You will need to run ssh or PuTTY to log back into the router.
 
 Find out the IP address of your Router by typing:
 
