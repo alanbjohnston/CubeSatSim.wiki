@@ -12,7 +12,7 @@ All you have to do is follow the steps here to install the RTL-SDR drivers and r
 
 First, configure the Router.  For mine, [These were the steps.](GL-AR150-Open-Source-OpenWrt-Router-Configuration)
 
-Next, [install the RTL-SDR drivers and software on the Router.](GTL-SDR-on-OpenWrt-Router)
+Next, [install the RTL-SDR drivers and software on the Router.](RTL-SDR-on-OpenWrt-Router)
 
 Now, you are all set! 
 
