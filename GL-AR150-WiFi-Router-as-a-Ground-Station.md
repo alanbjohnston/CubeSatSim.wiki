@@ -61,7 +61,7 @@ Next, click on the gear icon to configure the server.
 
 A small window will open.  Enter the IP address, such as `192.168.8.1` for my router, and leave the port at the default of 1234. 
 
-[SDR# Source Configuration](https://countingfromzero.net/amsat/RouterSDRSourceConfiguration.PNG)
+[SDR# Source Configuration](https://countingfromzero.net/amsat/RouterSDRSourceConfiguration3.PNG)
 
 Close the configuration box by clicking the X.  Next, click the Start button (triangle at the top).
 
