@@ -39,13 +39,13 @@ Type this command to download a file and copy it to the right location:
 
 `cp rtl_tcp.txt /etc/config/rtl_tcp`
 
-Reboot by unplugging the power and plugging back in again.  You will need to run ssh or PuTTY to log back into the router.
-
 Find out the IP address of your Router by typing:
 
 `ifconfig | grep "inet addr:" | cut -f2 -d ':'`
 
-The first address should be the IP address -  you will need this to configure your SDR application.
+The first address should be the IP address -  you will need this to configure your SDR application in the next section.
+
+Reboot the router by unplugging the power and plugging back in again. You should no longer need to use SSH or PuTTY as on boot the rtl_tcp application should automatically run.
 
 ## Testing with an SDR
 
@@ -71,12 +71,7 @@ If an antenna is connected to the RTL-SDR, you should see stations.  You can cha
 
 If the waterfall freezes or stops responding, the WiFi router might need resetting by powering it on and off.
 
-![SDR# Source Start](https://countingfromzero.net/amsat/RouterSDRStarted.PNG)
 
- If you get an error message, check in Putty that the rtl_start application is still running OK.
-
-
-Next, power off and on the Router and after it reboots, connect to the WiFi with the PC and verify that you can connect to the rtl_tcp server again using SDR#.  An error message might indicate a WiFi connectivity issue.  If you connect but don't receive any signals (silence and nothing on the waterfall), this might mean that the RTL-SDR has been unplugged or disconnected.   Note that if the RTL-SDR dongle gets unplugged, you might need to power off and on the Router so that it finds it again (Note: using the Reset button on the Router doesn't usually work).  Alternatively, you could log into the Router by opening a web page at http://192.168.8.1 and logging in with the password.  The reboot button at the top should cause the Router to reconnect to the RTL-SDR dongle again.
 
 
 
