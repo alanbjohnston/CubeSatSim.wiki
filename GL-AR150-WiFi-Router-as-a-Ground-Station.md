@@ -11,7 +11,7 @@ First, setup your GL-AR150 router by [following these instructions](GL-AR150-Ope
 
 Next you will need an SSH client such as PUTTY - download it and install it from https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html (Note: if you have a Mac or run Linux, you already have an SSH client.  Just type `ssh root@192.168.8.1` into a terminal window to connect.
 
-Join the WiFi for the Router, then enter this address into PUTTY as Host Name or IP address field: `192.168.8.1` then click Open.
+Join the WiFi for the Router, open the PuTTY application, then enter this address into PUTTY as Host Name or IP address field: `192.168.8.1` then click Open.
 
 ![PuTTY Login](https://countingfromzero.net/amsat/RouterPuttyLogin.PNG)
 
@@ -19,7 +19,7 @@ A terminal window will open, and you  will need to enter the username of `root` 
 
 ![Router Logged In](https://countingfromzero.net/amsat/RouterLoggedIn.PNG)
 
-Next, install the RTL-SDR software by typing:
+Next, install the RTL-SDR software by typing these commands in the window, hitting Enter at the end of each line and waiting for the operation to complete:
 
 `opkg update`
 
