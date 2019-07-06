@@ -1,13 +1,10 @@
+Installing RTL-SDR drivers on a computer can be complex, and is not possible on some operating systems.  An alternative is to plug the RTL-SDR into an inexpensive OpenWrt WiFi Router using this simple installation procedure.  SDR applications across all operating systems support connecting to an RTL-SDR over a network connection, which could be the WiFi of the router or the LAN Ethernet port.
 
-# Ground Station in an OpenWrt Router
-
-One option that does not require installing SDR USB dongle drivers on any PC is to use an OpenWrt Router with a USB port for the Ground Station.  This is a great option when the Raspberry Pi used in the CubeSat Simulator is a Pi Zero W which only has WiFi connectivity.  The CubeSat Simulator can connect over WiFi with the OpenWrt Router.  The Router can then be plugged into any Ethernet port to provide connectivity.  Any PC can join the WiFi on the Router and hence be able to SSH into the CubeSat Simulator.  In addition, the RTL-SDR USB dongle can be plugged into the USB port on OpenWrt Router, and RTL-TCP server software installed.  This allows a PC on the WiFi to connect to the RTL-SDR dongle using RTL-TCP using SDR software such as SDR#, and hence demodulate and decode the CubeSat Simulator telemetry.
+The GL-AR150 is an example of a low cost OpenWrt router that comes with OpenWrt preinstalled and has been tested with these instructions.
 
 ## OpenWrt Router Configuration
 
-A good inexpensive OpenWrt Router is the GL-AR150, although any router with OpenWrt installed and a USB port should work.  Here are the install steps for it:
-
-First, setup your GL-AR150 router by [following these instructions](GL-AR150-Open-Source-OpenWrt-Router-Configuration)
+First, setup your OpenWrt router.  These instructions are for the [GL-AR150](GL-AR150-Open-Source-OpenWrt-Router-Configuration.)  You will need to know the administrator password.
 
 Next you will need an SSH client such as PUTTY - download it and install it from https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html (Note: if you have a Mac or run Linux, you already have an SSH client.  Just type `ssh root@192.168.8.1` into a terminal window to connect.
 
