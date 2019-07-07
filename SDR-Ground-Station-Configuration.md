@@ -1,6 +1,6 @@
 Here are the steps to configure an SDR ground station with Windows, SDR#, and an RTL-SDR SDR dongle.
 
-First, download the RTL-SDR drivers by following the steps here: [https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/](https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/)
+First, download the RTL-SDR drivers by following the steps here: [https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/](https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/)  Note that you need to install the x32 drivers for the RTL-SDR NOT the x64 drivers - I don't know why but it may have to do with the fact that SDR# is a 32 bit application.
 
 Next, download the free SDR# application
 
