@@ -4,7 +4,7 @@ If you haven't already installed the RTL-SDR drivers, you need to do that by dow
 
 You will need to download rtl_fm and multimon-ng applications.
 
-First download https://github.com/cuppa-joe/multimon-ng/releases/download/WIN32-0415/multimon-ng-WIN32.zip and extract all the files into a folder called multimon-ng. (You might get a warning from Windows saying that this file is not commonly downloaded and may be dangerous - select Keep to continue the download.)  To extract all the files, open Windows File Manager, navigate to Downloads, and right click on the multimon-ng-WIN32.zip file and select Extract All. Alternatively, double click on the file icon, then click the Extract All button in the top left of File Manager. 
+First download https://github.com/cuppa-joe/multimon-ng/releases/download/WIN32-0415/multimon-ng-WIN32.zip and extract all the files into a new folder in Documents called multimon-ng. (You might get a warning from Windows saying that this file is not commonly downloaded and may be dangerous - select Keep to continue the download.)  To extract all the files, open Windows File Manager, navigate to Downloads, and right click on the multimon-ng-WIN32.zip file and select Extract All. Alternatively, double click on the file icon, then click the Extract All button in the top left of File Manager. 
 
 Next, download https://ftp.osmocom.org/binaries/windows/rtl-sdr/rtl-sdr-64bit-20190630.zip. Extract the files into the same multimon-ng folder.
 
