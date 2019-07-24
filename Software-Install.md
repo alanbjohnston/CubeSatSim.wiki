@@ -234,6 +234,10 @@ If you don't have a Digital Transceiver board plugged into your Pi, you will get
 
 `ERROR: No AX5043 RF chip found` or `ERROR: Failed to initialize AX5043`
 
+If your SPI interface isn't enabled (using `sudo raspi-config`) you will get the error:
+
+`Unable to open SPI device: No such file or directory`
+
 To stop, Ctrl-C.  
 
 To hear AFSK telemetry (X.25 data), your radio or SDR to 440.389 MHz FM, and you should receive telemetry from the CubeSat Sim:
