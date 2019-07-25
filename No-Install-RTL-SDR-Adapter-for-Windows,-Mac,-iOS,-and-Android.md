@@ -6,7 +6,7 @@ Higher priced SDRs don't require this driver installation, but they are, well, m
 
 Here is a simple solution that allows using an RTL-SDR on Windows, Mac, Linux, and even iPhone and Android phones!  And the cost is about $20, and takes only a few minutes to configure!
 
-All you will need OpenWrt Router. My favorite is the GL.iNET GL-MT300N-V2, available for $20 on Amazon. These routers usually come with a USB to micro USB power cable, but now power plug to plug it into the wall.  If your computer has a spare USB port, you can just plug it in there and no power adapter is needed.  If you want to operate portable, you could use a USB power stick to power the Router and RTL-SDR.
+All you will need OpenWrt Router. My favorite is the GL.iNET GL-MT300N-V2, available for $20 on Amazon. These routers usually come with a USB to micro USB power cable, but no power plug to plug it into the wall.  If your computer has a spare USB port, you can just plug it in there and no power adapter is needed.  If you want to operate portable, you could use a USB power stick to power the Router and RTL-SDR.
 
 All you have to do is follow the steps here to install the RTL-SDR drivers and rtl_tcp application on the Router using these instructions. 
 
