@@ -24,11 +24,15 @@ Next, install the RTL-SDR software by typing these commands in the window, hitti
 
 `opkg install librtlsdr`
 
+Now plug the RTL-SDR into the USB port on the router.
+
 To see if the RTL-SDR is working type:
 
 `rtl_test`
 
-And if you get a message that says "Found 1 device(s)..." then it is working.  Hit Control-C to exit.  Now you need to configure the rtl_tcp server to run on startup.  
+And if you get a message that says "Found 1 device(s)..." then it is working.  Hit Control-C to exit.  If you get a "not found" error, double check that the three installation commands above didn't generate any errors, and that your RTL-SDR is plugged into the USB port on the router.
+
+Now you need to configure the rtl_tcp server to run on startup.  
 
 Type this command to download a file and copy it to the right location:
 
