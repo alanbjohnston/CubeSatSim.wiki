@@ -48,7 +48,7 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 
 ![Launch Eclipse](https://countingfromzero.net/amsat/launch_eclipse.JPG)
 
-5. With the lamp off, the Simulator is in eclipse (no sunlight).  To come out of eclipse, turn the lamp on by plugging it in.
+5. With the lamp off, the Simulator is in eclipse (no sunlight).  To come out of eclipse, turn the lamp on by plugging it in.  Very Important: the Simulator will get very hot under the lamp, so make sure it is always turning on the turntable, or a distance of at least 8 inches from the lamp.
 
 ![Launch Illumination](https://countingfromzero.net/amsat/launch_illumination.JPG)
 
