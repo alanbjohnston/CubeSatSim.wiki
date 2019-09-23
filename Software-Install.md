@@ -179,34 +179,19 @@ Next, install I2Ctools by typing:
 
 If it is already installed, you might get a message saying `i2c-tools is already the newest version` which is fine.
  
-Next install the wiringPi library. The instructions for installing the wiringPi library are at  http://wiringpi.com/download-and-install/ but are reproduced here:
+Next install the wiringPi library by typing:
 
-`sudo apt-get purge wiringpi`
+`sudo apt-get install wiringpi`
 
-Again, if it is not installed, you might get a message saying `Package 'wiringpi' is not installed, so not removed
-` which is fine.
+You may be prompted to enter `y` for yes to complete the install.
 
-`hash -r`
-
-`cd`
-
-`git clone git://git.drogon.net/wiringPi`
-
-(If you get a message saying git is not found, then you will need to install it by typing `sudo apt-get install git` then saying yes.  Then you can retry the previous command.)
-
-Continue the install by typing:
-
-`cd ~/wiringPi`
-
-`git pull origin`
-
-`./build`
-
-You can ignore any warnings during compilation.  After it compiles, the library is ready to use.  Now get the CubeSatSim code from the repository:
+Now get the CubeSatSim code from the repository:
 
 `cd`
 
 `git clone http://github.com/alanbjohnston/CubeSatSim.git`
+
+(If you get a message saying git is not found, then you will need to install it by typing `sudo apt-get install git` then saying yes.  Then you can retry the previous command.)
 
 `cd CubeSatSim`
 
