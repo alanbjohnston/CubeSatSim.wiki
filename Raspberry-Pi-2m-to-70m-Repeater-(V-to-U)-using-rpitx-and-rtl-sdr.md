@@ -47,11 +47,11 @@ cd rpitx
 
 ./install.sh
 
-(Takes a while). It will prompt you if you want to modify /boot/config.txt file. Type a y and the script will complete.
+(Takes a while). It will prompt you if you want to modify /boot/config.txt file. Type a y and the script will complete.  You will need to restart your Pi for the changes to take effect.  Do this by typing:
 
 sudo reboot now
 
-After rebooting, type:
+After rebooting, you will need to log in again, then type:
 
 cd rpitx
 
