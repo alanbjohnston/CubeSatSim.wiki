@@ -5,6 +5,8 @@ First make sure your Raspbian is fully up to date:
 sudo apt-get update
 sudo apt-get upgrade
 
+Note: these instructions have been tested with Raspbian Stretch on a Pi 3B - they have not been tested with Buster.  I don't think the Pi 4B works with rpitx yet.
+
 sudo apt-get install rtl-sdr
 
 Plug in your RTL-SDR into your Pi and test it:
