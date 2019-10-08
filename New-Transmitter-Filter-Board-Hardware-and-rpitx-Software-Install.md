@@ -41,7 +41,7 @@ Steps:
 
 ![Parts](https://countingfromzero.net/amsat/TFB/7.JPG)
 
-7. Bend longer lead of LED at a right angle and cut off excess.  Insert other lead into J-4 so that the bent lead touches the header pin at I-5.  Solder header pin at I-5 to LED lead.
+7. Bend longer lead (anode) of LED at a right angle and cut off excess.  Insert other lead into J-4 so that the bent lead touches the header pin at I-5.  Solder header pin at I-5 to LED lead.
 
 ![Parts](https://countingfromzero.net/amsat/TFB/8.JPG)
 
