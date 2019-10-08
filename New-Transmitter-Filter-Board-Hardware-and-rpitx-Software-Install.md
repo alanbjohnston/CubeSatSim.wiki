@@ -57,7 +57,7 @@ Insert other lead into J-4 so that the bent lead touches the header pin at I-5. 
 
 ![Parts](https://countingfromzero.net/amsat/TFB/12a.JPG)
 
-10. Unsolder the SMA connector in the BPF input
+10. Unsolder the SMA connector in the BPF input.  Do this by laying your soldering iron horizontally so it is touching all three solder joints, apply pressure outward when the solder is molten, and the connector should slide off.  You may need to apply a small amount of solder to your iron so it heats up all three leads at the same time.
 
 ![Parts](https://countingfromzero.net/amsat/TFB/11.JPG)
 
