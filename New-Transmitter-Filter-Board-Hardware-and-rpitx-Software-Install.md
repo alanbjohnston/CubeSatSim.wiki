@@ -47,7 +47,7 @@ Steps:
 
 8. On the underside of the board, bend the 220 Ohm lead so that it touches the LED lead, solder together, and trim excess.
 
-![Parts](https://countingfromzero.net/amsat/TFB/10.jpg)
+![Parts](https://countingfromzero.net/amsat/TFB/10.JPG)
 
 9. Solder the lead from the 1k resistor to the wire at E-1.
 
