@@ -4,7 +4,7 @@ This section has the steps for the experimental rpitx transmitter/filter board.
 
 Bill of Materials:
 
-- Bandpass Filter (center frequency 433 MHz, bandwidth 2 MHz) with SMA connectors
+- Bandpass Filter (center frequency 433 MHz, bandwidth 2 MHz) with SMA connectors. Here is a (good inexpensive one)[https://www.amazon.com/Bandpass-Filter-Anti-interference-Denoise-Interface/dp/B07R8Y1PM4] 
 - 2x20 female header
 - 1k resistor
 - 200 resistor
