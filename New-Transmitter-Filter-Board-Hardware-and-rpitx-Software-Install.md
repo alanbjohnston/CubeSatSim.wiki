@@ -41,17 +41,21 @@ Steps:
 
 ![Parts](https://countingfromzero.net/amsat/TFB/7.JPG)
 
-7. Bend longer lead (anode) of LED at a right angle and cut off excess.  Insert other lead into J-4 so that the bent lead touches the header pin at I-5.  Solder header pin at I-5 to LED lead.
+7. Bend longer lead (anode) of LED at a right angle and cut off excess.  
 
 ![Parts](https://countingfromzero.net/amsat/TFB/8.JPG)
 
-8. On the underside of the board, bend the 220 Ohm lead so that it touches the LED lead, solder together, and trim excess.
+Insert other lead into J-4 so that the bent lead touches the header pin at I-5.  Solder header pin at I-5 to LED lead.
 
 ![Parts](https://countingfromzero.net/amsat/TFB/9.JPG)
 
-9. Solder the lead from the 1k resistor to the wire at E-1.
+8. On the underside of the board, bend the 220 Ohm lead so that it touches the LED lead, solder together, and trim excess.
 
 ![Parts](https://countingfromzero.net/amsat/TFB/10.JPG)
+
+9. Solder the lead from the 1k resistor to the wire at E-1.
+
+![Parts](https://countingfromzero.net/amsat/TFB/12a.JPG)
 
 10. Unsolder the SMA connector in the BPF input
 
