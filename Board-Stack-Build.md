@@ -43,6 +43,8 @@ Finally, install the 2.5mm hardware (2x 11mm fully threaded) so the board is rea
 
 ### Digital Transceiver for the Pi
 
+NOTE: There is a new experimental Transmitter/Filter Board instead of the Digital Transceiver Board.  If you are using this, skip the instructions below and follow the [steps here](New-Transmitter-Filter-Board-Hardware-and-rpitx-Software-Install).
+
 The transceiver board plugs into the MoPower board pins without modification. You should screw an antenna into the female SMA connector on the transceiver.  If you try to transmit without an antenna, you may not receive the signal.
 
 Install the four screws into the board to secure it.  Don't over tighten the screws - just tighten until snug.
