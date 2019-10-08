@@ -4,7 +4,7 @@ This section has the steps for the experimental rpitx transmitter/filter board.
 
 Bill of Materials:
 
-- Bandpass Filter with SMA connectors
+- Bandpass Filter (center frequency 433 MHz, bandwidth 2 MHz) with SMA connectors
 - 2x20 female header
 - 1k resistor
 - 200 resistor
