@@ -25,7 +25,7 @@ Steps:
 
 ![Parts](https://countingfromzero.net/amsat/TFB/3.JPG)
 
-3. Insert 1k resistor into G-1 and bend over so other lead touches the header pin at G-5.  Solder onto header pin at G-5. Cut off excess and save for later.
+3. Insert 1k Ohm resistor into G-1 and bend over so other lead touches the header pin at G-5.  Solder onto header pin at G-5. Cut off excess and save for later.
 
 ![Parts](https://countingfromzero.net/amsat/TFB/4.JPG)
 
