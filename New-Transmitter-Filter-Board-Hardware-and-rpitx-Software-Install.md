@@ -11,36 +11,65 @@ Bill of Materials:
 - LED, blue
 - 2cm x 8cm protoboard
 
+These parts are shown here:
+
+![Parts](https://countingfromzero.net/amsat/TFB/1.jpg)
+
 Steps:
 
 1. Cut 2cm x 8cm protoboard in half using hacksaw (cut at row "O")
 
+![Parts](https://countingfromzero.net/amsat/TFB/2.jpg)
+
 2. Insert 2x20 header into board, columns A-N, rows 5-6.  Solder a few pins at the end to hold in place.
+
+![Parts](https://countingfromzero.net/amsat/TFB/3.jpg)
 
 3. Insert 1k resistor into G-1 and bend over so other lead touches the header pin at G-5.  Solder onto header pin at G-5. Cut off excess and save for later.
 
+![Parts](https://countingfromzero.net/amsat/TFB/4.jpg)
+
 4. On underside, insert end of 1k through E-1.
+
+![Parts](https://countingfromzero.net/amsat/TFB/5.jpg)
 
 5. Insert 220 Ohm resistor into H-1 and bend over so other lead touches the header pin at H-5.  Solder onto header pin at H-5.  Cut off excess and save for later.
 
+![Parts](https://countingfromzero.net/amsat/TFB/6.jpg)
+
 6. Solder off-cuts from 220 Ohm and 1k Ohm resistors to the header pins at D-5 and D-6 so they lay flat across the protoboard
+
+![Parts](https://countingfromzero.net/amsat/TFB/7.jpg)
 
 7. Bend longer lead of LED at a right angle and cut off excess.  Insert other lead into J-4 so that the bent lead touches the header pin at I-5.  Solder header pin at I-5 to LED lead.
 
+![Parts](https://countingfromzero.net/amsat/TFB/8.jpg)
+
 8. On the underside of the board, bend the 220 Ohm lead so that it touches the LED lead, solder together, and trim excess.
+
+![Parts](https://countingfromzero.net/amsat/TFB/10.jpg)
 
 9. Solder the lead from the 1k resistor to the wire at E-1.
 
+![Parts](https://countingfromzero.net/amsat/TFB/9.jpg)
+
 10. Unsolder the SMA connector in the BPF input
+
+![Parts](https://countingfromzero.net/amsat/TFB/11.jpg)
 
 11. Bend the two leads and trim so they line up with the center and outer connectors.
 
+![Parts](https://countingfromzero.net/amsat/TFB/12a.JPG)
+
 12. Solder BPF
 
-13. Test board
+![Parts](https://countingfromzero.net/amsat/TFB/TransmitterFilterBoard.JPG)
+
+13. Test board (install software as described below)  The blue LED should blink 4 times when the code starts
+
+![Parts](https://countingfromzero.net/amsat/TFB/14.jpg)
 
 14. Hot glue the BPF to the board.
-
 
 
 ## Installing the Software
