@@ -21,7 +21,7 @@ Steps:
 
 ![Parts](https://countingfromzero.net/amsat/TFB/2.JPG)
 
-2. Insert 2x20 header into board, columns A-N, rows 5-6.  Solder a few pins at the end to hold in place.
+2. Insert 2x20 header into board, columns A-M, rows 5-6.  Solder a few pins at the end to hold in place.
 
 ![Parts](https://countingfromzero.net/amsat/TFB/3.JPG)
 
