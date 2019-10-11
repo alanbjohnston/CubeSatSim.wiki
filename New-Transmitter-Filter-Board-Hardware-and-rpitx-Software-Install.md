@@ -11,6 +11,10 @@ Bill of Materials:
 - LED, blue
 - 2cm x 8cm protoboard
 
+Here is the schematic:
+
+![TFB Schematic](https://countingfromzero.net/amsat/TFB/TFB_Schematic.PNG)
+
 These parts are shown here:
 
 ![Parts](https://countingfromzero.net/amsat/TFB/1.jpg)
