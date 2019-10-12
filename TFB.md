@@ -7,3 +7,5 @@ The Transmitter/Filter Board (on the right in the photo) is a replacement for th
 It can emulate the 1200 bps AFSK AX.25 mode, but also future Fox emulation modes.
 
 [Here are the instructions to build it!](New-Transmitter-Filter-Board-Hardware-and-rpitx-Software-Install)
+
+[Here are the instructions to use the experimental Fox Emulation mode with the new TFB.](Fox-Emulation)
