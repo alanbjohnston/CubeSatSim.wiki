@@ -1,43 +1,57 @@
-If you are using the new Transmitter/Filter Board and an experimental Fox Emulation mode software branch (such as fox) then you can use FoxTelem to receive and decode telemetry by following these instructions.
+If you are using the new beta Transmitter/Filter Board and an experimental Fox Emulation mode software branch (such as fox) then you can use FoxTelem to receive and decode telemetry by following these instructions.
 
-https://github.com/alanbjohnston/CubeSatSim/tree/fox-encoding-demo/spacecraft
+You have the [new beta Transmitter/Filter Board if you built this.](TFB)
 
-download 1.09a
+To run the experimental Fox Emulation mode software,  SSH into your Pi and type:
 
-run.
+cd ~/CubeSatSim
 
-if already have FoxTelem, get message about updating files.  If haven't, get message about location.
+git checkout fox
 
-download .master files
+make
 
-Spacecraft/Add then select Master files
+./radioafsk
 
-Input tab, select RTL SDR with FSK DUV selected and IQ button. 
+You will need a particular version of FoxTelem.  Go to the directory https://github.com/alanbjohnston/CubeSatSim/tree/fox-encoding-demo/spacecraft and note the highest version number in the directory.  Then go to https://www.g0kla.com/foxtelem/downloads/test/ and download that version number.  
 
-Put Center Frequency as 434900 Click Start
+Run that version of FoxTelem.
+
+if already have FoxTelem installed, you will get message about updating files - say yes.  If haven't already had FoxTelem installed, you will be prompted about a directory location and if you want to add various spacecraft - say yes.
+
+Now, download the two CubeSat Simulator .MASTER files from the GitHub directory https://github.com/alanbjohnston/CubeSatSim/tree/fox-encoding-demo/spacecraft that correspond to the version of FoxTelem that you are running.
+
+In FoxTelem, select the menu Spacecraft/Add then select MASTER files that you downloaded.
+
+In the Input tab, select RTL SDR with FSK DUV selected and IQ button (you will need to have your RTL-SDR plugged into a USB port). 
+
+Put Center Frequency as 434900 and then click Start
 
 Click Stop.  Set Gain to 36. then click Start again.
 
+Drag the bottom of the FoxTelem window down and the FFT spectrum plot window will appear.  You should see a telemetry signal from your CubeSat Simulator.
+
 Watch for Frames and Payloads counts to increment in bottom left corner of window.
 
-Click on CubeSat Simulator FSK tab.  
+Click on the CubeSat Simulator FSK tab.  
 
-At the top right, you should see Telemetry Payloads Decoded showing the number of payloads decoded.
+At the top right, you should see Telemetry Payloads Decoded showing the number of payloads you have decoded.
 
-At the bottom, click on the "Display Raw Values" button.  At a minimum, you should see a non-zero value under Computer Temperature (if you divide by 10, you will get the Raspberry Pi CUP temperature in degrees C).
+At the bottom, click on the "Display Raw Values" box.  At a minimum, you should see a non-zero value under Computer Temperature (if you divide by 10, you will get the Raspberry Pi CUP temperature in degrees C).
 
-Click on the value to see a real-time graph.
+Click on the Computer Temperature value to see a real-time graph.
 
 Uptime is the time in seconds since the Raspberry Pi was last rebooted.  The Resets is a count of the number of times the software has been run.
 
-In the Input tab, click Stop.  Click yes to the popup.
+In the Input tab, click Stop.  Click yes to the popup asking if you want to Stop decoding while pass in progress.
 
 Select BPSK Costas then click Start.
 
-Watch for Frames and Payloads counts to increment in bottom left corner of window.
+Watch for Frames and Payloads counts to increase in bottom left corner of window.
 
-Click on CubeSat Simulator BPSK tab.  If it isn't already checked at the bottom, click on the "Display Raw Values" button.  At a minimum, you should see a non-zero value under Computer Temperature (if you divide by 10, you will get the Raspberry Pi CUP temperature in degrees C).
+Click on the CubeSat Simulator BPSK tab.  If it isn't already checked at the bottom, click on the "Display Raw Values" box.  At a minimum, you should see a non-zero value under Computer Temperature (if you divide by 10, you will get the Raspberry Pi CUP temperature in degrees C).
 
 Click on the value to see a real-time graph.
+
+
 
 
