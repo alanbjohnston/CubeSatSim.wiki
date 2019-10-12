@@ -1,8 +1,8 @@
-New Transmitter/Filter Board.
+New Transmitter/Filter Board
 
-The Transmitter/Filter Board
+![Old and New Transmitter](https://countingfromzero.net/amsat/old_and_new_tx.jpg)
 
-is a replacement for the Digital Transceiver Board
+The Transmitter/Filter Board (on the right in the photo) is a replacement for the Digital Transceiver Board (on the left in the photo).
 
 It can emulate the 1200 bps AFSK AX.25 mode, but also future Fox emulation modes.
 
