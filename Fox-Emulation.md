@@ -12,9 +12,7 @@ make
 
 ./radioafsk
 
-You will need a particular version of FoxTelem.  Go to the directory https://github.com/alanbjohnston/CubeSatSim/tree/fox-encoding-demo/spacecraft and note the highest version number in the directory.  Then go to https://www.g0kla.com/foxtelem/downloads/test/ and download that version number.  
-
-Run that version of FoxTelem.
+You will need a particular version of FoxTelem.  Go to the directory https://github.com/alanbjohnston/CubeSatSim/tree/fox-encoding-demo/spacecraft and note the highest version number in the directory.  Then go to https://www.g0kla.com/foxtelem/downloads/test/ and download that version number.  Unzip the files and run that version of FoxTelem.
 
 if already have FoxTelem installed, you will get message about updating files - say yes.  If haven't already had FoxTelem installed, you will be prompted about a directory location and if you want to add various spacecraft - say yes.
 
