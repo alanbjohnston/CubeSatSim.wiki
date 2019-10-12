@@ -22,13 +22,11 @@ In FoxTelem, select the menu Spacecraft/Add then select the CubeSat Simulator .M
 
 In the Input tab, select RTL SDR with FSK DUV selected and IQ button (you will need to have your RTL-SDR plugged into a USB port). 
 
-Put Center Frequency as 434900 and then click Start
-
-Click Stop.  Set Gain to 36. then click Start again.
+Set the Center Frequency as 434900 and then click Start
 
 Drag the bottom of the FoxTelem window down and the FFT spectrum plot window will appear.  You should see a telemetry signal from your CubeSat Simulator.
 
-Watch for Frames and Payloads counts to increment in bottom left corner of window.
+Watch for Frames and Payloads counts to increment in bottom right corner of window.
 
 Click on the CubeSat Simulator FSK tab.  
 
@@ -38,7 +36,7 @@ At the bottom, click on the "Display Raw Values" box.  At a minimum, you should 
 
 Click on the Computer Temperature value to see a real-time graph.
 
-Uptime is the time in seconds since the Raspberry Pi was last rebooted.  The Resets is a count of the number of times the software has been run.
+The time axis shows the Uptime, the time in seconds since the Raspberry Pi was last rebooted, and the Resets, a count of the number of times the software has been run on the Pi.
 
 In the Input tab, click Stop.  Click yes to the popup asking if you want to Stop decoding while pass in progress.
 
