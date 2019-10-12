@@ -1,4 +1,4 @@
-New Transmitter/Filter Board
+## New Transmitter/Filter Board
 
 ![Old and New Transmitter](https://countingfromzero.net/amsat/old_and_new_tx.jpg)
 
