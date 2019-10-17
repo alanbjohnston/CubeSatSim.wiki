@@ -4,13 +4,13 @@ You have the [new beta Transmitter/Filter Board if you built this.](TFB)
 
 To run the experimental Fox Emulation mode software,  SSH into your Pi and type:
 
-cd ~/CubeSatSim
+`cd ~/CubeSatSim`
 
-git checkout fox
+`git checkout fox`
 
-make
+`make`
 
-./radioafsk
+`./demo.sh`
 
 You will need a particular version of FoxTelem.  Go to the directory https://github.com/alanbjohnston/CubeSatSim/tree/fox-encoding-demo/spacecraft and note the highest version number in the directory.  Then go to https://www.g0kla.com/foxtelem/downloads/test/ and download that version number.  Unzip the files and run that version of FoxTelem.
 
