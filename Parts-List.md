@@ -4,7 +4,7 @@ This Parts List is for the CubeSat Simulator  Three Board Stack.  There is a sep
 
 Here are all the parts:
 
-![Three Board Stack Parts](https://countingfromzero.net/amsat/three_board_stack_parts.jpg)
+![Three Board Stack Parts](https://countingfromzero.net/amsat/TFB/three_board_stack_parts2.jpg)
 
 * Raspberry Pi Zero W CPU (can be purchased as a kit, but don't get one with the GPIO header installed. Any Pi 3 will also work although it will draw much more current from your solar panels) https://www.raspberrypi.org/products/raspberry-pi-zero-w/ You will also need a 2x20 stackable header - see below.) Mini HDMI to HDMI adapter cable (so you can connect your Pi to a monitor, a right angle one is handy but not necessary). Micro USB Male to USB Female adapter cable, also known as an OTG cable (so you can connect a keyboard or mouse, a right angle one is handy but not necessary). I recommend the Argon Forty Barebones or Basic kits.  Make sure you get the Pi Zero W model (otherwise you won't have WiFi). The Barebones kit includes good USB and HDMI adapter cables.  The Basics kit also includes a camera adapter.  The Complete Starter Kit also includes an 8GB micro SD Card and a power supply (you don't need the power supply if you have the MoPower UPS V2 board).
 
@@ -12,7 +12,7 @@ Here are all the parts:
 
 * 2x20 pin stackable header GPIO, Quantity: 2 (needed for the Pi Zero W and the MoPower V2 UPS board) 
 
-* Raspberry Pi Digital Transceiver board 
+* Transmitter/Filter Board.  Here are the parts and instructions for (building it)[New-Transmitter-Filter-Board-Hardware-and-rpitx-Software-Install].
 
 * MoPower V2 UPS board for Pi (http://www.allspectrum.com/mopower/ Order the Add-On INA219 Current Sensor so that you can monitor the 5 V power rail current supply. In your order notes, ask for a board without the GPIO header installed - this will save you having to unsolder it.  You will also need a 2x20 stackable header - see below.)
 
