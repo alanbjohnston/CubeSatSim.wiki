@@ -12,7 +12,7 @@ Here are all the parts:
 
 * 2x20 pin stackable header GPIO, Quantity: 2 (needed for the Pi Zero W and the MoPower V2 UPS board) 
 
-* Transmitter/Filter Board.  Here are the parts and instructions for (building it)[New-Transmitter-Filter-Board-Hardware-and-rpitx-Software-Install].
+* Transmitter/Filter Board.  Here are the parts and instructions for [building it](New-Transmitter-Filter-Board-Hardware-and-rpitx-Software-Install).
 
 * MoPower V2 UPS board for Pi (http://www.allspectrum.com/mopower/ Order the Add-On INA219 Current Sensor so that you can monitor the 5 V power rail current supply. In your order notes, ask for a board without the GPIO header installed - this will save you having to unsolder it.  You will also need a 2x20 stackable header - see below.)
 
@@ -32,7 +32,7 @@ Here are all the parts:
 
 The assembled Three Board Stack:
 
-![Three Board Stack Assembled](https://countingfromzero.net/amsat/three_board_stack.JPG) 
+![Three Board Stack Assembled](https://countingfromzero.net/amsat/TFB/TFBThreeBoard.JPG) 
 
 Here's how to build the [Three Board Stack](Board-Stack-Build).
 
