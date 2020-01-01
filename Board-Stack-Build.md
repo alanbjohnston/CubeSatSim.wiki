@@ -41,15 +41,13 @@ Finally, install the 2.5mm hardware (2x 11mm fully threaded) so the board is rea
 
 ![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/mopower_ready.jpg)
 
-### Digital Transceiver for the Pi
+### Transmitter/Filter Board
 
-NOTE: There is a new experimental Transmitter/Filter Board instead of the Digital Transceiver Board.  If you are using this, skip the instructions below and follow the [steps here](New-Transmitter-Filter-Board-Hardware-and-rpitx-Software-Install).
+NOTE: These instructions are for the experimental Transmitter/Filter Board instead of the Digital Transceiver Board.  If you are using the old Digital Transceiver Board, skip these steps and follow the [steps here](Board-Stack-Build-Old).
 
-The transceiver board plugs into the MoPower board pins without modification. You should screw an antenna into the female SMA connector on the transceiver.  If you try to transmit without an antenna, you may not receive the signal.
+The Transmitter/Filter Board just plugs into the top of the board stack as shown here:
 
-Install the four screws into the board to secure it.  Don't over tighten the screws - just tighten until snug.
-
-![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/pi_added.jpg)
+![TFB Install](https://countingfromzero.net/amsat/TFB/NewThreeBoard.JPG)
 
 You are now ready to [Install the software](Software-Install).
 
