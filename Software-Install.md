@@ -1,5 +1,7 @@
 This section covers the installation of the software for the CubeSat Simulator.  There is separate software for each board, so the installation steps are broken down by board.
 
+NOTE: This is for three board stacks built with the Transmitter/Filter Board (TFB) using [these instructions](Board-Stack-Build).  For the  Raspberry Pi Digital Transceiver Board three board stack, use [these instructions](Software-Install-Old). 
+
 Or, you can go back to the [CubeSat Simulator](Home) Home Page.
 
 This page assumes that you have built the [three board stack board](Board-Stack-Build). 
@@ -127,19 +129,15 @@ An experimental battery configuration is to use two 9 V NiMH batteries in parall
 
 `mpcmd EEPROM SAVE`
 
-### Digital Transceiver for the Pi
+### Transmitter/Filter Board (TFB)
 
-NOTE: There is a new experimental Transmitter/Filter Board instead of the Digital Transceiver Board.  If you are using this, skip the instructions below and follow the [steps here](New-Transmitter-Filter-Board-Hardware-and-rpitx-Software-Install).
+NOTE: These instructions are for the new experimental Transmitter/Filter Board (TFB) instead of the Digital Transceiver Board.  If you are using the Digital Transceiver Board, skip the instructions below and follow the [steps here](Software-Install-Old).
 
-Next, follow the instructions in https://brandenburgtech.files.wordpress.com/2018/05/getting-started-with-the-digital-transceiver-for-the-raspberry-pi.pdf  You don't have to clone the examples archive, but you can if you want to play around with the Digital Transceiver board and write your own code.
-
-The main steps for installing the Digital Transceiver board are listed here:
+The main steps for installing the TFB board are listed here:
 
 `sudo raspi-config`
 
 Make these changes:
-
- • Interfacing Options → SPI – enable
 
  • Interfacing Options → I2C – enable 
 
@@ -187,19 +185,17 @@ Next install the wiringPi library by typing:
 
 You may be prompted to enter `y` for yes to complete the install.
 
-Now get the CubeSatSim code from the repository:
+When logged into the Pi type:
 
 `cd`
 
 `git clone http://github.com/alanbjohnston/CubeSatSim.git`
 
-(If you get a message saying git is not found, then you will need to install it by typing `sudo apt-get install git` then saying yes.  Then you can retry the previous command.)
-
 `cd CubeSatSim`
 
-`git pull origin`
+`git checkout aprs-rpitx`
 
-It should say `Already up-to-date`.  Edit the file afsk/main.c to include your ham radio callsign.  For example, using the nano editor, type:
+Edit the file afsk/main.c to include your ham radio callsign.  For example, using the nano editor, type:
 
 `nano afsk/main.c`
 
@@ -209,25 +205,48 @@ Compile the code by typing
 
 `make rebuild`
 
+Follow these steps to install DireWolf.
+
+`sudo apt-get install libasound2-dev`
+
+`cd ~/CubeSatSim`
+
+`git clone https://www.github.com/wb2osz/direwolf`
+
+`cd direwolf`
+
+`make -j`
+
+(takes a while)
+
+`sudo make install`
+
+`make install-rpi`
+
+Install rpitx by typing
+
+`cd ~/CubeSatSim`
+
+`git clone https://github.com/F5OEO/rpitx.git`
+
+`cd rpitx`
+
+`./install.sh`
+
+(Takes a while).  It will prompt you if you want to modify /boot/config.txt file.  Type a `y` and the script will complete.
+
+`sudo reboot now`
+
+After rebooting, type:
+
+`cd CubeSatSim`
+
+`./radioafsk`
+
+
 In order to verify that the board stack is transmitting, you will need a ground station.  You can choose one of the [ground station options](Ground-Station).
 
-To hear CW telemetry (Morse code), tune your radio or SDR to 435.297 MHz and enter:
-
-`./radiocw`
-
-Note: the CW telemetry should not be used, as it uses an older library and can cause the code to lock up.  If this happens, you will need to reboot the Pi.
-
-If you don't have a Digital Transceiver board plugged into your Pi, you will get the error:
-
-`ERROR: No AX5043 RF chip found` or `ERROR: Failed to initialize AX5043`
-
-If your SPI interface isn't enabled (using `sudo raspi-config`) you will get the error:
-
-`Unable to open SPI device: No such file or directory`
-
-To stop, Ctrl-C.  
-
-To hear AFSK telemetry (X.25 data), your radio or SDR to 440.389 MHz FM, and you should receive telemetry from the CubeSat Sim:
+To hear AFSK telemetry (X.25 data), your radio or SDR to 434.9 MHz FM, and you should receive telemetry from the CubeSat Sim:
 
 `./radioafsk`
 
