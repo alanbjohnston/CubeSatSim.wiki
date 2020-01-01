@@ -135,14 +135,6 @@ NOTE: These instructions are for the new experimental Transmitter/Filter Board (
 
 The main steps for installing the TFB board are listed here:
 
-`sudo raspi-config`
-
-Make these changes:
-
- • Interfacing Options → I2C – enable 
-
-If asked if you want to reboot, select Yes.  After rebooting, log back in and type:
-
 `sudo cp /boot/config.txt /bootconfig.txt.0`
 
 `sudo nano /boot/config.txt`
