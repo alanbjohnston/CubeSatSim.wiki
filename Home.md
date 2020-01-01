@@ -14,7 +14,7 @@ Here are the four boards that make up the complete board stack.  Left to right: 
 
 Here is the built board stack
 
-![CubeSat Simulator Board Stack](https://countingfromzero.net/amsat/board_stackvB2.JPG)
+![CubeSat Simulator Board Stack](https://countingfromzero.net/amsat/TFB/TFBBoardStack.JPG)
 
 The build has two main parts. First, a Three Board Stack of the off-the-shelf boards (Raspberry Pi Zero W CPU, MoPower UPS V2, and Digital Transceiver) and software install.  This is pictured here:
 
