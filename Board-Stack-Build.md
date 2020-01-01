@@ -47,7 +47,7 @@ NOTE: These instructions are for the experimental Transmitter/Filter Board inste
 
 The Transmitter/Filter Board just plugs into the top of the board stack as shown here:
 
-![TFB Install](https://countingfromzero.net/amsat/TFB/NewThreeBoard.JPG)
+![TFB Install](https://countingfromzero.net/amsat/TFB/TFBThreeBoard.JPG)
 
 You are now ready to [Install the software](Software-Install).
 
