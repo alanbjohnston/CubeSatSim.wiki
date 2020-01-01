@@ -18,7 +18,7 @@ Here is the built board stack
 
 The build has two main parts. First, a Three Board Stack of the off-the-shelf boards (Raspberry Pi Zero W CPU, MoPower UPS V2, and Digital Transceiver) and software install.  This is pictured here:
 
-![Three Board Stack](https://countingfromzero.net/amsat/three_boards.jpg)
+![Three Board Stack](https://countingfromzero.net/amsat/TFB/TFBThreeBoard.JPG)
 
 Second, building the custom Solar Power Board, pictured here:
 
