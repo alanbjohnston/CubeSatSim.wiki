@@ -133,7 +133,7 @@ An experimental battery configuration is to use two 9 V NiMH batteries in parall
 
 NOTE: There is a new experimental Transmitter/Filter Board instead of the Digital Transceiver Board.  If you are using this, skip the instructions below and follow the [steps here](New-Transmitter-Filter-Board-Hardware-and-rpitx-Software-Install).
 
-Next, follow the instructions in https://brandenburgtech.files.wordpress.com/2018/05/getting-started-with-the-digital-transceiver-for-the-raspberry-pi.pdf  You don't have to clone the examples archive, but you can if you want to play around with the Digital Transceiver board and write your own code.
+Next, follow the instructions in https://countingfromzero.net/amsat/getting-started-with-the-digital-transceiver-for-the-raspberry-pi.pdf  You don't have to clone the examples archive, but you can if you want to play around with the Digital Transceiver board and write your own code.
 
 The main steps for installing the Digital Transceiver board are listed here:
 
