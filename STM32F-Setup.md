@@ -32,9 +32,9 @@ You should now wire up your micro-controller to the Pi as follows:
 
 `Raspberry Pi GND (pin 6) to STM32 GND`
 
-`Raspberry Pi TX (pin 8) to STM32 RX (pin A10)`
+`Raspberry Pi TX (pin 8) to STM32 RX (pin PA10)`
 
-`Raspberry Pi RX (pin 10) to STM32 TX (pin A9)`
+`Raspberry Pi RX (pin 10) to STM32 TX (pin PA9)`
 
 STM32 Pinout https://circuitdigest.com/sites/default/files/inlineimages/u/STM32-Pin-Details_0.png
 Raspberry Pi Pinout https://pinout.xyz/
