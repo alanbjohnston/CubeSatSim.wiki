@@ -36,7 +36,7 @@ Raspberry Pi Pinout https://pinout.xyz/
 
 Set the STM32 BOOT0 jumper to 1 (away from micro USB connector)
 
-Flashing a boot-loader
+### Flashing a boot-loader
 
 If you want to use the Arduino IDE  you can use the image below, alternatively you could flash your own compiled binary directly to the micro-controller.
 
@@ -47,6 +47,8 @@ Press the RESET button on your micro controller before running stm32flash
 stm32flash -v -w ./generic_boot20_pc13.bin /dev/serial0
 
 Restore the jumpers to their original configuration (jumper close to micro USB connector)
+
+### Arduino Programming IDE
 
 To use the Arduino IDE to program the STM32; plug the STM32 into a usb port follow the STM32duino installation instructions here:
 
