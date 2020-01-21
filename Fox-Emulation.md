@@ -6,6 +6,10 @@ To run the experimental Fox Emulation mode software,  SSH into your Pi and type:
 
 `cd ~/CubeSatSim`
 
+`sudo apt-get update`
+
+`sudo apt-get install libcurl4-openssl-dev`
+
 `git checkout fox`
 
 `make`
