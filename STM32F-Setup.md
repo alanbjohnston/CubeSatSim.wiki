@@ -4,32 +4,32 @@ Instructions from https://siliconjunction.wordpress.com/2017/03/21/flashing-the-
 
 Install the stm32flash utility:
 
-git clone https://git.code.sf.net/p/stm32flash/code stm32flash-code
-cd stm32flash-code
-sudo make install
+`git clone https://git.code.sf.net/p/stm32flash/code stm32flash-code`
+`cd stm32flash-code`
+`sudo make install`
 
 Move the high performance UART from the Bluetooth device to  the GPIO pins:
 
-sudo nano /boot/config.txt
+`sudo nano /boot/config.txt`
 
 Add the following line:
 
-dtoverlay=pi3-miniuart-bt
+`dtoverlay=pi3-miniuart-bt`
 
 Edit cmdline.txt:
 
-sudo nano /boot/cmdline.txt
+`sudo nano /boot/cmdline.txt`
 
 Remove the following text in cmdline.txt to prevent a console from running on the serial port:
 
-console=serial0,115200
+`console=serial0,115200`
 
 You should now wire up your micro-controller to the Pi as follows:
 
-Raspberry Pi 3.3V (pin 1) to STM32 3.3V
-Raspberry Pi GND (pin 6) to STM32 GND
-Raspberry Pi TX (pin 8) to STM32 RX (pin A10)
-Raspberry Pi RX (pin 10) to STM32 TX (pin A9)
+`Raspberry Pi 3.3V (pin 1) to STM32 3.3V`
+`Raspberry Pi GND (pin 6) to STM32 GND`
+`Raspberry Pi TX (pin 8) to STM32 RX (pin A10)`
+`Raspberry Pi RX (pin 10) to STM32 TX (pin A9)`
 
 STM32 Pinout https://circuitdigest.com/sites/default/files/inlineimages/u/STM32-Pin-Details_0.png
 Raspberry Pi Pinout https://pinout.xyz/
@@ -40,11 +40,11 @@ Set the STM32 BOOT0 jumper to 1 (away from micro USB connector)
 
 If you want to use the Arduino IDE  you can use the image below, alternatively you could flash your own compiled binary directly to the micro-controller.
 
-wget https://github.com/rogerclarkmelbourne/STM32duino-bootloader/raw/master/binaries/generic_boot20_pc13.bin
+`wget https://github.com/rogerclarkmelbourne/STM32duino-bootloader/raw/master/binaries/generic_boot20_pc13.bin`
 
 Press the RESET button on your micro controller before running stm32flash
 
-stm32flash -v -w ./generic_boot20_pc13.bin /dev/serial0
+`stm32flash -v -w ./generic_boot20_pc13.bin /dev/serial0`
 
 Restore the jumpers to their original configuration (jumper close to micro USB connector)
 
