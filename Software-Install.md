@@ -250,19 +250,14 @@ To make the CubeSat Simulator transmit automatically on boot, follow these steps
 
 Log into the Pi and type:
 
-`cd ~/CubeSatSim/systemd`
 
-`sudo cp custom.target /etc/systemd/system/custom.target`
+`sudo cp /CubeSatSim/systemd/cubesatsim.service /etc/systemd/system/cubesatsim.service`
 
-`sudo mkdir /etc/systemd/system/custom.target.wants`
+Now reboot:
 
-`sudo cp cubesatsim.service /etc/systemd/system/custom.target.wants/cubesatsim.service`
+`sudo reboot now`
 
-`sudo systemctl isolate custom.target`
-
-`sudo ln -sf /etc/systemd/system/custom.target /etc/systemd/system/default.target`
-
-Now after a reboot (`sudo reboot now`), the demo.sh script will run automatically, and the console will log to ~/CubeSatSim/log.txt To see it:
+When the Pi starts up again, the demo.sh script will run automatically, and the console will log to ~/CubeSatSim/log.txt To see it, you can log back into the Pi and type:
 
 `tail ~/CubeSatSim/log.txt`
 
@@ -274,7 +269,4 @@ You should see `Active: active (running)`.  Also the PID will be displayed, whic
 
 If you want to make changes to the auto boot script, edit the demo.sh script.
 
-Test that the transmitter automatically starts by rebooting the Pi (either by typing `sudo reboot now` or by pressing and holding the button on the MoPower board under the red blinking LED for three seconds then releasing.)  Verify using your Ground Station that you receive telemetry.
-
 Back to the [CubeSat Simulator](Home) Home Page.
-
