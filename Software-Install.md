@@ -246,12 +246,14 @@ Once you are receiving the AFSK telemetry on your SDR, you can then start decodi
 
 ### Autoboot Configuration
 
-To make the CubeSat Simulator transmit automatically on boot, follow these steps to setup systemd, which were derived from https://www.mauras.ch/systemd-run-it-last.html
+To make the CubeSat Simulator transmit automatically on boot, follow these steps to setup systemd, which were derived from https://www.raspberrypi.org/documentation/linux/usage/systemd.md
 
 Log into the Pi and type:
 
 
 `sudo cp /CubeSatSim/systemd/cubesatsim.service /etc/systemd/system/cubesatsim.service`
+
+`sudo systemctl enable cubesatsim`
 
 Now reboot:
 
