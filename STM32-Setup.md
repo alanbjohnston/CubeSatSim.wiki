@@ -1,4 +1,4 @@
-Instructions from https://siliconjunction.wordpress.com/2017/03/21/flashing-the-stm32f-board-using-a-raspberry-pi-3/specifically for the STM32F103C8T6 "blue pill" Mini Maya Arduino compatible board.
+Instructions from https://siliconjunction.wordpress.com/2017/03/21/flashing-the-stm32f-board-using-a-raspberry-pi-3/ specifically for the STM32F103C8T6 "blue pill" Mini Maya Arduino compatible board.
 
 First install software on a Raspberry Pi, wire STM32 up to Pi, flash bootloader onto STM32, then unplug from Pi, install software and drivers on PC, then plug micro USB cable into PC and test programming using Blink program.
 
