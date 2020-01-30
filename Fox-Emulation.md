@@ -16,11 +16,11 @@ To run the experimental Fox Emulation mode software,  SSH into your Pi and type:
 
 `./demo.sh`
 
-You will need a particular version of FoxTelem.  Go to the directory https://github.com/alanbjohnston/CubeSatSim/tree/fox-encoding-demo/spacecraft and note the highest version number in the directory.  Then go to https://www.g0kla.com/foxtelem/downloads/test/ and download that version number.  Unzip the files and run that version of FoxTelem.
+You will need a particular version of FoxTelem.  Go to the directory https://github.com/alanbjohnston/CubeSatSim/tree/fox/spacecraft and note the highest version number in the directory.  Then go to https://www.g0kla.com/foxtelem/downloads/test/ and download that version number.  Unzip the files and run that version of FoxTelem.
 
 if already have FoxTelem installed, you will get message about updating files - say yes.  If haven't already had FoxTelem installed, you will be prompted about a directory location for your data, and if you want to add various spacecraft - say yes.
 
-Now, download the two CubeSat Simulator .MASTER files from the [https://github.com/alanbjohnston/CubeSatSim/tree/fox/spacecraft](GitHub directory)  that correspond to the version of FoxTelem that you are running.  You can do this by opening the particular .MASTER file, then right click on the Raw button and select Save Link As... and save them in the spacecraft folder of your FoxTelem software folder.  
+Now, download the two CubeSat Simulator .MASTER files from the Github Directory https://github.com/alanbjohnston/CubeSatSim/tree/fox/spacecraft  that correspond to the version of FoxTelem that you are running.  You can do this by opening the particular .MASTER file, then right click on the Raw button and select Save Link As... and save them in the spacecraft folder of your FoxTelem software folder.  
 
 In FoxTelem, select the menu Spacecraft/Add then select the CubeSat Simulator .MASTER files that you downloaded.  You should then see a CubeSat Simulator FSK tab and a CubeSat Simulator BPSK tab - this is because we use different Fox ids for the two different telemetry modes.  The FSK mode emulates Fox-1A, 1B, 1C, and 1D, while the BPSK mode emulates Fox-1E and HuskySat-1.
 
