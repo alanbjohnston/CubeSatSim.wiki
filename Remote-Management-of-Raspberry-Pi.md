@@ -8,13 +8,13 @@ Then run the installer:
 
 `sudo weavedinstaller`
 
-If you get a not found error (e.g. if you are running Raspbian Buster), you can do the install manually using these four commands instead of the previous command:
+If you get a not found error (e.g. if you are running Raspbian Buster), you can do the install using apt instead of apt-get:
 
-`curl -LkO https://raw.githubusercontent.com/remoteit/installer/master/scripts/auto-install.sh`
+`sudo apt update`
 
-`chmod +x ./auto-install.sh`
+`sudo apt full−upgrade`
 
-`sudo ./auto-install.sh`
+`sudo apt install connectd`
 
 `sudo connectd_installer`
 
