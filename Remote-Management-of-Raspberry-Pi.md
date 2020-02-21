@@ -12,7 +12,7 @@ If you get a not found error (e.g. if you are running Raspbian Buster), you can 
 
 `sudo apt update`
 
-`sudo apt full−upgrade`
+`sudo apt upgrade`
 
 `sudo apt install connectd`
 
