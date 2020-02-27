@@ -4,11 +4,11 @@ The CubeSat Simulator is a low cost satellite emulator that run on solar panels 
 
 Here you will find documentation about this project and detailed install instructions.
 
-![CubeSat Simulator 1U Frame](https://countingfromzero.net/amsat/AMSAT_CubeSat_Simulator.jpg)  
+Important Note: A new version of the CubeSat Simulator is in the works.  The code and Wiki instructions will be updated by April.
+
+![CubeSat Simulator 1U Frame](https://countingfromzero.net/amsat/NewCubeSatSim.JPG)  
 
 If you don't have the time or money to build a CubeSat Simulator that transmits real telemetry, you can build a [CubeSat Simulator Lite](CubeSat-Simulator-Lite)!
-
-Important Note: A new version of the CubeSat Simulator is in the works.  The code and Wiki instructions will be updated in the next month or so.
 
 Here are the four boards that make up the complete board stack.  Left to right: custom solar panel board, Raspberry Pi Zero W, MoPower UPS V2, and Transmitter Filter Board (TFB).
 
