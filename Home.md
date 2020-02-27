@@ -5,11 +5,17 @@ The CubeSat Simulator is a low cost satellite emulator that run on solar panels 
 Here you will find documentation about this project and detailed install instructions.
 
 Important Note: A new version of the CubeSat Simulator is in the works.  The code and Wiki instructions will be updated by April.
+
 -Redesign by KU2Y, KI6ZUM, and WD6DRI
+
 -FoxTelem telemetry decoding
+
 -#STEM Payload board with STM32F103C8T6 “Blue Pill” Arduino compatible & sensors
+
 -Tape measure monopole or SMA antenna
+
 -Integrated Band Pass Filter
+
 -New frame and solar panels
 
 ![CubeSat Simulator 1U Frame](https://countingfromzero.net/amsat/NewCubeSatSim2.JPG)  
