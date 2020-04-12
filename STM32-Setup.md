@@ -17,10 +17,15 @@ https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Installation
 Run the Arduino IDE.  The settings under Tools should be:
 
 Board: "Generic STM32F103C series" under STM32F1 Boards (STM32duino.com)
+
 Variant: "STM32F103C8 (20k RAM, 64k Flash)"
+
 CPU Speed(MHz): "72MHz (Normal)"
+
 Upload method: "STM32duino bootloader"
+
 Optimize: "Smallest (default)"
+
 Port: Some COM port here or Maple Mini should be listed
 
 Open Examples/A_STM32_Examples/Digital/Blink and edit LED pin from PB1 to PC13 and compile!  Note that when I use my Mac, I have to reset the STM32 after each push to get it to run the new software.
