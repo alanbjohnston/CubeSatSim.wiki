@@ -1,3 +1,38 @@
+These instructions are for configuring the STM32 in the STEM Payload Board so that it can be programmed using the Arduino IDE.  Other programming methods and IDEs can be used as well.
+
+## Bootloader Flashing for USB
+
+This section describes how to flash a USB bootloader into the STM 32.
+
+Follow the instructions https://alselectro.wordpress.com/tag/stm32-usb-upload/  For the Serial adapter, I used https://www.amazon.com/gp/product/B075N82CDL/ Some of the lower cost ones just don't work.
+
+I used this firmware https://github.com/rogerclarkmelbourne/STM32duino-bootloader/raw/master/binaries/generic_boot20_pc13.bin as the LED on my STM32 board is labeled PC13.
+
+## Arduino Programming IDE
+
+To use the Arduino IDE to program the STM32; plug the STM32 into a usb port follow the STM32duino installation instructions here:
+
+https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Installation
+
+Set board and port to Maple Mini
+
+Open Examples/A_STM32_Examples/Digital/Blink and edit LED pin to PC13 and compile!  Note that when I use my Mac, I have to reset the STM32 after each push to get it to run the new software.
+
+## Payload OK Software
+
+Once you have your STM32 blinking, you are ready to program it with the software that will respond to queries from the CubeSatSim Raspberry Pi.
+
+Download the sketch https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/universal/arduino/PayloadOK.ino
+
+Compile it and download to the STM32.
+
+Now, during startup, the CubeSatSim will send a "?" character over the UART and look to get back "OK" from the STM32.  If it receives the "OK" then it marks the payload as ON and sets STEMBoardFailure to 0.  In FoxTelem, the CubeSatSim-FSK telemetry under Experiments will show "STEM Payload Status" as "OK".  If the STEM Payload Board isn't installed or the PayloadOK software not running, it will show as "FAILED".
+
+
+
+
+# Old Instructions (do not use)
+
 Instructions from https://siliconjunction.wordpress.com/2017/03/21/flashing-the-stm32f-board-using-a-raspberry-pi-3/ specifically for the STM32F103C8T6 "blue pill" Mini Maya Arduino compatible board.
 
 First install software on a Raspberry Pi, wire STM32 up to Pi, flash bootloader onto STM32, then unplug from Pi, install software and drivers on PC, then plug micro USB cable into PC and test programming using Blink program.
