@@ -6,6 +6,36 @@ This section describes how to flash a USB bootloader into the STM 32.
 
 Follow the instructions https://alselectro.wordpress.com/tag/stm32-usb-upload/  For the Serial adapter, I used https://www.amazon.com/gp/product/B075N82CDL/ Some of the lower cost ones just don't work.
 
+
+wired up to Moyina set to 3.3V
+
+PA9 Tx   to Rx of USB-TTL
+
+PA10 Rx  to  Tx of USB-TTL
+
+3v3 to 3v3 , GND to GND
+
+Downloaded tool https://www.st.com/en/development-tools/flasher-stm32.html (had to sign up and receive email)
+
+
+Downloaded firmware generic_boot20_pc13.bin https://github.com/rogerclarkmelbourne/STM32duino-bootloader/raw/master/binaries/generic_boot20_pc13.bin
+
+Plugged in to USB
+
+Set jumper Boot 0 to position 1 (closest to edge)
+
+run flash_loader_demo_v2.8.0.exe to install app in Program Files (x86)/STMicroelectronics/Software STMFlashLoader Demo.exe
+
+Select a Port say Next.  Get Target is readable.  Select Next.  
+
+2nd option is Download to device/Download from file.  Click on the box to get the menu.  Change file type to *.bin and select the .bin file
+
+Select Next and it will start and should be green "Download operation completed successfully"
+
+BEFORE YOU UNPLUG ANYTHING, move the jumper back to position 0.
+
+Port is Maple Mini
+
 I used this firmware https://github.com/rogerclarkmelbourne/STM32duino-bootloader/raw/master/binaries/generic_boot20_pc13.bin as the LED on my STM32 board is labeled PC13.
 
 ## Arduino Programming IDE
