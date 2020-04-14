@@ -1,4 +1,8 @@
-This section covers the building of the three board stack for the CubeSat Simulator.  Once you have this together, you can [Install the software](Software-Install).
+This section covers the building of the three board stack for the vB3 version CubeSat Simulator.  
+
+The latest version of the CubeSatSim is [here](Home).
+
+Once you have this together, you can [Install the software](Software-Install).
 
 Or, you can go back to the [CubeSat Simulator](Home) Home Page.
 
