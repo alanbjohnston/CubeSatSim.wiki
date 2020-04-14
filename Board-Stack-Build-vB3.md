@@ -4,7 +4,7 @@ The latest version of the CubeSatSim is [here](Home).
 
 Once you have this together, you can [Install the software](Software-Install).
 
-Or, you can go back to the [CubeSat Simulator](Home vB3) Home Page.
+Or, you can go back to the [CubeSat Simulator](Home-vB3) Home Page.
 
 Here are the [parts you need to build it](Parts-List).  The 2.5mm standoff hardware needed for one side is shown below for reference:
 
