@@ -53,6 +53,6 @@ The Transmitter/Filter Board just plugs into the top of the board stack as shown
 
 ![TFB Install](https://countingfromzero.net/amsat/TFB/TFBThreeBoard.JPG)
 
-You are now ready to [Install the software](Software-Install).
+You are now ready to [Install the software](Software-Install-vB3).
 
 Back to the [CubeSat Simulator](Home-vB3) Home Page.
