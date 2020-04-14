@@ -1,6 +1,6 @@
 ## Parts List
 
-This Parts List is for the CubeSat Simulator  Three Board Stack.  There is a separate parts list for the Solar Power Board.  Here is a complete [Bill of Materials including ordering links](https://cubesatsim.org/bom).
+This Parts List is for the CubeSat Simulator  Three Board Stack.  There is a separate parts list for the Solar Power Board.  Here is a complete [Bill of Materials including ordering links](https://docs.google.com/spreadsheets/d/1XwvQVeYnIxc1_8dDSP7xxjG1a4IMyMkKTVZpAuxFvaA/edit?usp=sharing).
 
 Here are all the parts:
 
