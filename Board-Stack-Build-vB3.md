@@ -2,7 +2,7 @@ This section covers the building of the three board stack for the vB3 version Cu
 
 The latest version of the CubeSatSim is [here](Home).
 
-Once you have this together, you can [Install the software](Software-Install).
+Once you have this together, you can [Install the software](Software-Install-vB3).
 
 Or, you can go back to the [CubeSat Simulator](Home-vB3) Home Page.
 
