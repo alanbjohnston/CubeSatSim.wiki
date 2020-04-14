@@ -32,7 +32,7 @@ Here is the built board stack:
 
 There is a 3D printed frame, including solar panels:
 
-![Frame Built](http://countingfromzero.net/amsat/vb5/frame_panels.JPG)
+![Frame Built](http://countingfromzero.net/amsat/vb5/frame_panels2.JPG)
 
 [Parts List to build the Three Board stack for the CubeSat Simulator](Parts-List). 
 
