@@ -24,21 +24,13 @@ If you don't have the time or money to build a CubeSat Simulator that transmits 
 
 Here are the four boards that make up the complete board stack.  Left to right: Raspberry Pi Zero WH, Main Board, Battery Board, and STEM Payload Board.
 
-![4 Boards of CubeSatSim](http://countingfromzero.net/amsat/vb5/boards.JPG)
+![4 Boards of CubeSatSim](http://countingfromzero.net/amsat/vb5/boards2.JPG)
 
 Here is the built board stack:
 
-![CubeSat Simulator Board Stack](http://countingfromzero.net/amsat/vb5/built_boards.JPG)
+![CubeSat Simulator Board Stack](http://countingfromzero.net/amsat/vb5/built_boards2.JPG)
 
-The build has two main parts. First, a Three Board Stack made up of two off-the-shelf boards (Raspberry Pi Zero W CPU and MoPower UPS V2) and the Transmitter/Filter Board (TFB), then the software install.  This is pictured here:
-
-![Three Board Stack](https://countingfromzero.net/amsat/TFB/TFBThreeBoard.JPG)
-
-Second, building the custom Solar Power Board, pictured here:
-
-![Solar Power Board vB2 Built](https://countingfromzero.net/amsat/solar-power-board_vB2.jpg)
-
-Third, there is a 3D printed frame, including solar panels:
+There is a 3D printed frame, including solar panels:
 
 ![Frame Built](http://countingfromzero.net/amsat/vb5/frame_panels.JPG)
 
