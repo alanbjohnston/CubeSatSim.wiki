@@ -1,12 +1,14 @@
 This section covers the parts, hardware, and testing needed to add the Solar Power Board to the CubeSat Simulator board stack.
 
-If you haven't built and tested a CubeSat Simulator [Three Board Stack](Board-Stack-Build), then you should do that first.
+This is not the latest version of the CubeSatSim.  You can find it .[here](Home)
+
+If you haven't built and tested a CubeSat Simulator [Three Board Stack](Board-Stack-Build-vB3), then you should do that first.
 
 ## Solar Power Board
 
 This board adds solar power and telemetry to the CubeSat Simulator.
 
-Back to the [CubeSat Simulator](Home) Home Page.
+Back to the [CubeSat Simulator](Home-vB3) Home Page.
 
 ### Schematic:
 
@@ -34,5 +36,5 @@ Here is the built board without the current and voltage sensor boards plugged in
 
 * ### [Testing Instructions for Solar Power Board](Solar-Power-Board-Testing-Instructions).
 
-Back to the [CubeSat Simulator Wiki Home](Home).
+Back to the [CubeSat Simulator Wiki Home](Home-vB3).
 
