@@ -275,4 +275,4 @@ You should see `Active: active (running)`.  Also the PID will be displayed, whic
 
 If you want to make changes to the auto boot script, edit the demo.sh script.
 
-Back to the [CubeSat Simulator](Home) Home Page.
+Back to the [CubeSat Simulator](Home-vB3) Home Page.
