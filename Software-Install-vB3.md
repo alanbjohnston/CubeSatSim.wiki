@@ -4,7 +4,7 @@ This is not the latest version of the CubeSatSim.  You can find it [here](Home).
 
 here is separate software for each board, so the installation steps are broken down by board.
 
-NOTE: This is for three board stacks built with the Transmitter/Filter Board (TFB) using [these instructions](Board-Stack-Build).  For the  Raspberry Pi Digital Transceiver Board three board stack, use [these instructions](Software-Install-Old). 
+NOTE: This is for three board stacks built with the Transmitter/Filter Board (TFB) using [these instructions](Board-Stack-Build-vB3).  For the  Raspberry Pi Digital Transceiver Board three board stack, use [these instructions](Software-Install-Old). 
 
 Or, you can go back to the [CubeSat Simulator](Home-vB3) Home Page.
 
