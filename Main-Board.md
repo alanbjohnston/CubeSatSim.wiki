@@ -18,17 +18,11 @@ The first step is the solder the resistors onto the top of the PCB, as shown her
 
 ![Step 4](https://countingfromzero.net/amsat/new/4.JPG)
 
-Note that R5, R7, and R9 should be left unconnected.  Next, the micro USB connector, RBF switch, pushbutton switch, and three LEDs should be soldered on the bottom of the PCB.  The micro USB board is first soldered to the 1x5 pin header that came with the board.  One way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here:
+Note that R5, R7, and R9 should be left unconnected.  Next, the micro USB connector, RBF switch, pushbutton switch, and three LEDs should be soldered on the bottom of the PCB.  The micro USB board is first soldered to the 1x5 pin header that came with the board.  One way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered:
 
-![Step 5](https://countingfromzero.net/amsat/new/5.JPG)
-
-Solder the 1x5 pin header as shown:
-
-![Step 6](https://countingfromzero.net/amsat/new/6.JPG)
+![Step 6](http://countingfromzero.net/amsat/vb5/6b.JPG)
 
 Next, trim the excess length of the 1x5 pin headers
-
-![Step 7](https://countingfromzero.net/amsat/new/7.JPG)
 
 Then, solder the RBF switch (3.5mm audio jack), push button switch, micro USB header, and the three LEDs.  The longer leg on the LED is usually the '+' and should be away from the edge of the PCB:
 
@@ -40,7 +34,7 @@ Next, solder the stacking GPIO header.  The female side of the connector should 
 
 Next, solder the 1x6 pin headers on four of the INA219 boards, using the same approach as for the micro USB board:
 
-![Step 10](https://countingfromzero.net/amsat/new/10.JPG)
+![Step 10](https://countingfromzero.net/amsat/new/10b.JPG)
 
 Trim the excess pin header leads.  Then, set the I2C addresses to all four combinations of solder bridges on the A0 and A1 bridge pads.  This will give four I2C addresses: 0x40 (no bridges), 0x41 (A0 bridge only), 0x44 (A1 bridge only), and 0x45 (A0 and A1 bridges) as shown:
 
