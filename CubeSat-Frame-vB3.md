@@ -1,4 +1,8 @@
-The 1U frame for the CubeSat Simulator is 3D printed. You will also need to mount the antenna on the top and the push button switch on the top as well.
+The 1U frame for the CubeSat Simulator is 3D printed. 
+
+This is not the latest version of the CubeSatSim.  You can find it [here](Home).
+
+You will also need to mount the antenna on the top and the push button switch on the top as well.
 
 Here is a [link to the STL files](https://www.thingiverse.com/thing:3613014) that you can use to print your frame.  Or, if you don't have access to a 3D printer, you can follow the "Order This Printed" link to have one printed and mailed to you.
 
