@@ -6,7 +6,7 @@ Once you have this together, you can [Install the software](Software-Install).
 
 Or, you can go back to the [CubeSat Simulator](Home-vB3) Home Page.
 
-Here are the [parts you need to build it](Parts-List).  The 2.5mm standoff hardware needed for one side is shown below for reference:
+Here are the [parts you need to build it](Parts-List-vB3).  The 2.5mm standoff hardware needed for one side is shown below for reference:
 
 ![Pi Zero W with Standoffs](https://countingfromzero.net/amsat/standoff.jpg)
 
