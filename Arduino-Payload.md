@@ -1,80 +1,76 @@
-An Arduino can act as a payload for the CubeSat Simulator.  It can communicate with the Command and Data Handling (C&DH), i.e. the Raspberry Pi CPU, using the I2C bus 0. This bus and 5 V power and Ground are available on the expansion connector J6.
+The STEM Payload Board uses a STM32F103C8T6 microcontroller, also known as a "blue pill" due to the shape and color.
 
-Many different sensors can be interfaced with the Arduino.
+These instructions are for configuring the STM32 in the STEM Payload Board so that it can be programmed using the Arduino IDE.  Other programming methods and IDEs can be used as well.
+Before you can program the STM32, you need to flash a bootloader in it so you can push code using the micro USB interface.
 
-First install the Arduino IDE software by following these instructions:
+## Bootloader Flashing for USB
 
-[https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
+This section describes how to flash a USB bootloader into the STM 32.
 
-Next, test your Arduino and your software install by doing the Blink tutorial (use the built in LED so you don't need to wire anything):
-
-[https://www.arduino.cc/en/tutorial/blink](https://www.arduino.cc/en/tutorial/blink)
-
-If you have two Arduinos, you can test the I2C interface software by configuring one Arduino as the I2C Bus Master and the other as the I2C Bus Slave.  The one Arduino emulates the C&DH (the Raspberry Pi) and the other Arduino is the Payload Subsystem. Here is a tutorial that shows you how to test this:
-
-[https://www.arduino.cc/en/Tutorial/MasterReader](https://www.arduino.cc/en/Tutorial/MasterReader)
+Follow the instructions https://alselectro.wordpress.com/tag/stm32-usb-upload/  For the Serial adapter, I used https://www.amazon.com/gp/product/B075N82CDL/ Some of the lower cost ones just don't work.
 
 
-Here is some simple code to show I2C register reading by a master from a slave.  Using the Serial Monitor in the Arduino IDE over the USB cable, you can monitor the data transmitted over the I2C bus.
+wired up to Moyina set to 3.3V
 
-https://github.com/alanbjohnston/CubeSatSim/tree/master/arduino
+PA9 Tx   to Rx of USB-TTL
 
-Here is the back-to-back Arduino setup, showing the connections between A4 (data SDA), A5 (clock SCL), GND, and 5V between the two boards.
+PA10 Rx  to  Tx of USB-TTL
 
-![Arduino back to back](https://countingfromzero.net/amsat/arduino-back-to-back.jpg)
+3v3 to 3v3 , GND to GND
 
-Your payload software should continually update the sensor information data in the loop() part of the Arduino code.
-
-Here is how to connect the Arduino to the CubeSat Simulator using the Expansion Interface J6 connector:
-
-![Arduino and CubeSat Simulator](https://countingfromzero.net/amsat/arduino-payload.jpg)
-
-The Simulator code will read from the Arduino on I2C bus 0 address 0x4b and if it gets a reply, it will read four registers from the Arduino and append the values to the end of the telemetry string in hex format.  When the Arduino is connected and has suitable slave software, you will see a `4b` when you run the command `i2cdetect -y 0` command on the Pi to get:
-
-`. . 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f`
-
-`00: . . . . -- -- -- -- -- -- -- -- -- -- -- -- --`
-
-`10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-
-`20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-
-`30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-
-`40: 40 41 -- -- -- -- -- -- -- -- -- 4b -- -- -- --`
-
-`50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-
-`60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-
-`70: -- -- -- -- -- -- -- --`
-
-If the sensor is also an I2C device, it can be connected in parallel with the Arduino on the same SCL and SDA pins (don't forget to connect ground and possibly 3.3V or 5V power, too) as long as the address is not 0x40, 0x41, or 0x4b.  For example, if the sensor is 0x4c, then when you run the command `i2cdetect -y 0` command you will see both the Arduino and the sensor:
-
-`. . 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f`
-
-`00: . . . . -- -- -- -- -- -- -- -- -- -- -- -- --`
-
-`10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-
-`20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-
-`30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-
-`40: 40 41 -- -- -- -- -- -- -- -- -- 4b 4c -- -- --`
-
-`50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-
-`60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-
-`70: -- -- -- -- -- -- -- --`
-
-The code https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/i2c_slave_with_sensor_reading.ino sketch has placeholders for reading the sensor.
+Downloaded tool https://www.st.com/en/development-tools/flasher-stm32.html (had to sign up and receive email)
 
 
+Downloaded firmware generic_boot20_pc13.bin https://github.com/rogerclarkmelbourne/STM32duino-bootloader/raw/master/binaries/generic_boot20_pc13.bin
 
+Plugged in to USB
 
+Set jumper Boot 0 to position 1 (closest to edge)
 
+run flash_loader_demo_v2.8.0.exe to install app in Program Files (x86)/STMicroelectronics/Software STMFlashLoader Demo.exe
 
+Select a Port say Next.  Get Target is readable.  Select Next.  
+
+2nd option is Download to device/Download from file.  Click on the box to get the menu.  Change file type to *.bin and select the .bin file
+
+Select Next and it will start and should be green "Download operation completed successfully"
+
+BEFORE YOU UNPLUG ANYTHING, move the jumper back to position 0.
+
+Port is Maple Mini
+
+I used this firmware https://github.com/rogerclarkmelbourne/STM32duino-bootloader/raw/master/binaries/generic_boot20_pc13.bin as the LED on my STM32 board is labeled PC13.
+
+## Arduino Programming IDE
+
+To use the Arduino IDE to program the STM32; plug the STM32 into a usb port follow the STM32duino installation instructions here:
+
+https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Installation
+
+Run the Arduino IDE.  The settings under Tools should be:
+
+Board: "Generic STM32F103C series" under STM32F1 Boards (STM32duino.com)
+
+Variant: "STM32F103C8 (20k RAM, 64k Flash)"
+
+CPU Speed(MHz): "72MHz (Normal)"
+
+Upload method: "STM32duino bootloader"
+
+Optimize: "Smallest (default)"
+
+Port: Some COM port here or Maple Mini should be listed
+
+Open Examples/A_STM32_Examples/Digital/Blink and edit LED pin from PB1 to PC13 and compile!  Note that when I use my Mac, I have to reset the STM32 after each push to get it to run the new software.
+
+## Payload OK Software
+
+Once you have your STM32 blinking, you are ready to program it with the software that will respond to queries from the CubeSatSim Raspberry Pi.
+
+Download the sketch https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/universal/arduino/PayloadOK.ino
+
+Compile it and download to the STM32.
+
+Now, during startup, the CubeSatSim will send a "?" character over the UART and look to get back "OK" from the STM32.  If it receives the "OK" then it marks the payload as ON and sets STEMBoardFailure to 0.  In FoxTelem, the CubeSatSim-FSK telemetry under Experiments will show "STEM Payload Status" as "OK".  If the STEM Payload Board isn't installed or the PayloadOK software not running, it will show as "FAILED".
 
 
