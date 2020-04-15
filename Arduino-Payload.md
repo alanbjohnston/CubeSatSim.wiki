@@ -7,10 +7,10 @@ Before you can program the STM32, you need to flash a bootloader in it so you ca
 
 This section describes how to flash a USB bootloader into the STM 32.
 
-Follow the instructions https://alselectro.wordpress.com/tag/stm32-usb-upload/  For the Serial adapter, I used https://www.amazon.com/gp/product/B075N82CDL/ Some of the lower cost ones just don't work.
+Follow the instructions https://alselectro.wordpress.com/tag/stm32-usb-upload/  For the Serial USB-TTL adapter, I used the Moyina adapter https://www.amazon.com/gp/product/B075N82CDL/ Some of the lower cost ones just don't work.
 
 
-wired up to Moyina set to 3.3V
+Wired up the STM32 to the USB-TTL adapter set to 3.3V
 
 PA9 Tx   to Rx of USB-TTL
 
@@ -18,32 +18,37 @@ PA10 Rx  to  Tx of USB-TTL
 
 3v3 to 3v3 , GND to GND
 
-Downloaded tool https://www.st.com/en/development-tools/flasher-stm32.html (had to sign up and receive email)
+This is shown here:
 
+![Programming STM32](http://countingfromzero.net/amsat/vb5/program_stm32.JPG)
 
-Downloaded firmware generic_boot20_pc13.bin https://github.com/rogerclarkmelbourne/STM32duino-bootloader/raw/master/binaries/generic_boot20_pc13.bin
+Download the programming tool https://www.st.com/en/development-tools/flasher-stm32.html You will need to sign up and receive email before you get a link to download.  Download and install.
 
-Plugged in to USB
+Download the firmware generic_boot20_pc13.bin https://github.com/rogerclarkmelbourne/STM32duino-bootloader/raw/master/binaries/generic_boot20_pc13.bin  I used this version since the LED on my STM32 board is labeled PC13.
 
-Set jumper Boot 0 to position 1 (closest to edge)
+Plug USB-TTL in to USB of computer.
 
-run flash_loader_demo_v2.8.0.exe to install app in Program Files (x86)/STMicroelectronics/Software STMFlashLoader Demo.exe
+Set jumper Boot 0 to position 1 (closest to edge).
 
-Select a Port say Next.  Get Target is readable.  Select Next.  
+Run flash_loader_demo_v2.8.0.exe to install app in Program Files (x86)/STMicroelectronics/Software STMFlashLoader Demo.exe
 
-2nd option is Download to device/Download from file.  Click on the box to get the menu.  Change file type to *.bin and select the .bin file
+Select a Port say Next.  Get Target is readable message.  Select Next.  
 
-Select Next and it will start and should be green "Download operation completed successfully"
+2nd option is Download to device/Download from file.  Click on the box to get the menu.  Change file type to *.bin and select the .bin file downloaded earlier.
+
+Select Next and it will start and you should see a green "Download operation completed successfully" message.
 
 BEFORE YOU UNPLUG ANYTHING, move the jumper back to position 0.
 
-Port is Maple Mini
-
-I used this firmware https://github.com/rogerclarkmelbourne/STM32duino-bootloader/raw/master/binaries/generic_boot20_pc13.bin as the LED on my STM32 board is labeled PC13.
+Now, when you plug in the STM32 using the micro USB connector, it will show up as "Maple Mini".
 
 ## Arduino Programming IDE
 
-To use the Arduino IDE to program the STM32; plug the STM32 into a usb port follow the STM32duino installation instructions here:
+To use the Arduino IDE to program the STM32; plug the STM32 to your computer using a right angle micro USB cable:
+
+![STM 32 USB cable](http://countingfromzero.net/amsat/vb5/stm32_usb_frame.JPG)
+
+Follow the STM32duino installation instructions here:
 
 https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Installation
 
@@ -59,15 +64,15 @@ Upload method: "STM32duino bootloader"
 
 Optimize: "Smallest (default)"
 
-Port: Some COM port here or Maple Mini should be listed
+Port: Some COM port here, labeled Maple Mini should be listed
 
-Open Examples/A_STM32_Examples/Digital/Blink and edit LED pin from PB1 to PC13 and compile!  Note that when I use my Mac, I have to reset the STM32 after each push to get it to run the new software.
+Open Examples/A_STM32_Examples/Digital/Blink and edit LED pin from PB1 to PC13 and compile.  You should see blinking!  Note that when I use my Mac, I have to reset the STM32 after each push to get it to run the new software.
 
 ## Payload OK Software
 
 Once you have your STM32 blinking, you are ready to program it with the software that will respond to queries from the CubeSatSim Raspberry Pi.
 
-Download the sketch https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/universal/arduino/PayloadOK.ino
+Download the sketch arduino/PayloadOK.ino
 
 Compile it and download to the STM32.
 
