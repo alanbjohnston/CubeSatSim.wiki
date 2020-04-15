@@ -1,14 +1,14 @@
-The 1U frame for the CubeSat Simulator is 3D printed. You will also need to mount the antenna on the top and the push button switch on the top as well.
+The 1U frame for the CubeSat Simulator is 3D printed. 
 
-Here is a [link to the STL files](https://www.thingiverse.com/thing:3613014) that you can use to print your frame.  Or, if you don't have access to a 3D printer, you can follow the "Order This Printed" link to have one printed and mailed to you.
+Here is a [link to the STL files](https://www.thingiverse.com/thing:4096437) that you can use to print your frame.  Or, if you don't have access to a 3D printer, you can follow the "Order This Printed" link to have one printed and mailed to you.
 
-EDIT: The "Order This Printed" button seems to have disappeared.  Instead, download the CubeSat+Simulator.zip file from Thingiverse, then upload it to https://print.all3dp.com/.  Select "See Materials and Prices" and select PLA, and you can then get it printed and shipped to you! 
+EDIT: The "Order This Printed" button seems to have disappeared.  Instead, download the Universal+1U+Cubesat+.zip file from Thingiverse, then upload it to https://print.all3dp.com/.  Select "See Materials and Prices" and select PLA, and you can then get it printed and shipped to you! 
 
 Here are the 3D printed parts:
 
-![3D printed parts](https://countingfromzero.net/amsat/3D_parts.JPG)
+![3D printed parts](http://countingfromzero.net/amsat/vb5/frame_parts.JPG).
 
-You will likely need to clean out some of the holes and notches with a knife or file before assembly.  
+It will hold together by itself, but if you want a sturdy frame you can use four M3 x 10mm screws and nuts.
 
 Here are the steps for the a particular printer (Lulzbot TAZ 6) - the steps for your printer will be similar.
 
@@ -30,19 +30,25 @@ Here are the steps for the a particular printer (Lulzbot TAZ 6) - the steps for 
 
 9. Watch it start printing at least two layers to confirm that it is sticking to the bed properly before leaving.  Come back in x hours and y minutes (noted from Cura or from the gcode filename) and remove the print and take off the spool.
 
-Carefully identify the parts.  The bottom has the + shaped opening, and the top is identified by a "T".  The side with the "T" must face the side panel with the hole for the RBF switch in it.  The sides snap into the post pieces after the bottom has been put in place.  Once the four sides have been snapped in place, test fit the top, but do not finally snap it in place.
+Solder the female JST RCY connectors onto each of the solar cells, red to +, black to - side. Connect the JST RCY connector to the JST 2.0mm wires.
 
-Solder the female JST RCY connectors onto each of the solar cells, red to +, black to - side.  Hot glue the wire insulation to the solar panel - this will provide strain relief so the wires don't pull out.  It should look like this when you look down into the frame:
+![Solar Panel and Wires](http://countingfromzero.net/amsat/vb5/solar_panel_wiring.JPG)
+
+ Hot glue the wire insulation to the solar panel - this will provide strain relief so the wires don't pull out.  It should look like this when you look down into the frame:
 
 ![3D printed parts](https://countingfromzero.net/amsat/solar_panel_glue.jpg)
 
-You might want to test the solar cells before soldering and mounting them.  Cut four small 3mm square pieces of the mounting square for each cell and stick on the back of the four corners.  Remove the paper and stick them onto the panel.  The panels can be centered, except for the +X panel (with the hole for the RBF) which will need to be raised slightly or the holes will be covered.  Also make sure the holes and slots on the top are not covered.  The JST RCY connector wires should feed inside the frame.
+You might want to test the solar cells before soldering and mounting them.  Cut four small 3mm square pieces of the Velcro for each cell and stick on the back of the four corners.  Remove the paper and stick them onto the panel.  The panels can be centered, except for the +X panel (with the hole for the RBF) which will need to be raised slightly or the holes will be covered.  Also make sure the holes and slots on the top are not covered.  The JST RCY connector wires should feed inside the frame.
 
-Attach the SMA male to female coax and the right angle SMA adapter to the Digital Transceiver Board. 
+![Velcro Mount](http://countingfromzero.net/amsat/vb5/velcro_mount.JPG)
 
-Solder the momentary push button switch to a female JST RCY connector, ready to plug into the MoPower board.  The complete frame should look like:
+The view inside the frame should look like this:
 
-![3D printed parts](https://countingfromzero.net/amsat/finished_frame.JPG)
+![Inside Frame](http://countingfromzero.net/amsat/vb5/inside_frame.JPG)
+
+The complete frame should look like:
+
+![3D printed parts](http://countingfromzero.net/amsat/vb5/frame_panels2.JPG)
 
 Make sure the nut is not present on the RBF switch - it is not used.
 
