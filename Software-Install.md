@@ -6,7 +6,7 @@ The CubeSatSim software requires Raspbian Stretch or Buster, full desktop or Lit
 - Direwolf
 - rpitx
 
-Setup your Pi using [these instructions](aspberry-Pi-Configuration)
+Setup your Pi using [these instructions](Raspberry-Pi-Configuration)
 
 To begin, log into the Pi using SSH and type:
 
