@@ -22,7 +22,7 @@ Here's the board with the SMD components soldered in:
 
 ![Step 3](https://countingfromzero.net/amsat/new/3.JPG)
 
-The first step is the solder the resistors onto the top of the PCB, as shown here.
+The first step is the solder the resistors R1 - R4, R6, and R8 onto the top of the PCB, as shown here.
 
 ![Step 4](https://countingfromzero.net/amsat/new/4.JPG)
 
@@ -32,7 +32,7 @@ Note that R5, R7, and R9 should be left unconnected.  Next, the micro USB connec
 
 Next, trim the excess length of the 1x5 pin headers
 
-Then, solder the RBF switch (3.5mm audio jack), push button switch, micro USB header, and the three LEDs.  The longer leg on the LED is usually the '+' and should be away from the edge of the PCB:
+Then, solder the RBF switch (3.5mm audio jack), push button switch, micro USB header, and the three LED.  If you are using clear lens LEDs, be careful not to mix up the colors!  The longer leg on the LED is usually the '+' and should be away from the edge of the PCB:
 
 ![Step 8](https://countingfromzero.net/amsat/new/8.JPG)
 
@@ -42,13 +42,13 @@ Next, solder the stacking GPIO header.  The female side of the connector should 
 
 Next, solder the 1x6 pin headers on four of the INA219 boards, using the same approach as for the micro USB board:
 
-![Step 10](https://countingfromzero.net/amsat/new/10b.JPG)
+![Step 10](http://countingfromzero.net/amsat/vb5/10b.JPG)
 
 Trim the excess pin header leads.  Then, set the I2C addresses to all four combinations of solder bridges on the A0 and A1 bridge pads.  This will give four I2C addresses: 0x40 (no bridges), 0x41 (A0 bridge only), 0x44 (A1 bridge only), and 0x45 (A0 and A1 bridges) as shown:
 
 ![Step 11](https://countingfromzero.net/amsat/new/11.JPG)
 
-The four INA219 boards should be soldered onto the bottom of the PCB - the correct address for each one is labeled on the PCB, which are, clockwise from the top right, 0x45, 0x40, 0x41, and 0x44.
+The four INA219 boards should be soldered onto the bottom of the PCB - the correct address for each one is labeled on the PCB:
 
 ![Step 12](https://countingfromzero.net/amsat/new/12.JPG)
 
@@ -64,11 +64,11 @@ With all the diodes soldered in:
 
 ![Step 15](https://countingfromzero.net/amsat/new/15.JPG)
 
-Next, solder the 8 JST 2.0 connectors, the PTC, and the zener diode, as shown:
+Next, solder the 8 JST 2.0 connectors, the PTC F1, and the zener diode D2, as shown:
 
 ![Step 16](https://countingfromzero.net/amsat/new/16.JPG)
 
-Then, prepare four more INA219s, setting the four possible addresses as before.  Solder them in, paying attention to the labels on the PCB, which is from top right going clockwise: 0x45, 0x44, 0x41, and 0x40:
+Then, prepare four more INA219s, setting the four possible addresses as before.  Solder them in, paying attention to the labels on the PCB:
 
 ![Step 17](https://countingfromzero.net/amsat/new/17.JPG)
 
