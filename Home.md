@@ -4,11 +4,15 @@ The CubeSatSim is a low cost satellite emulator that run on solar panels and bat
 
 Here you will find documentation about this project and detailed install instructions.
 
-This is the new version of the CubeSat Simulator is in the works.  If you have an older version, you might be looking for [these instructions](Home-vB3).
+This is the new version of the CubeSatSim.  If you have an older version of the CubeSat Simulator, you might be looking for [these instructions](Home-vB3).
 
 The CubeSatSim has the following features:
 
-- FoxTelem telemetry decoding
+- Working solar panels and rechargeable batteries
+
+- Multi-channel voltage, current, and temperature telemetry transmitted in the Amateur Radio UHF band
+
+- Telemetry decoding using [FoxTelem software](https://www.amsat.org/foxtelem-software-for-windows-mac-linux/) or APRS software
 
 - STEM Payload board with STM32F103C8T6 “Blue Pill” Arduino compatible & sensors
 
@@ -16,7 +20,7 @@ The CubeSatSim has the following features:
 
 - Integrated Band Pass Filter
 
-- New frame and solar panels
+- New 3D printed frame and solar panels
 
 ![CubeSat Simulator 1U Frame](https://countingfromzero.net/amsat/NewCubeSatSim2.JPG)  
 
