@@ -10,7 +10,15 @@ This is the bottom of the PCB.
 
 The silkscreen markings indicating which side to mount the parts.    The exception is the three LEDs which are marked on the top side but should be mounted on the bottom side.
 
-Before any components are soldered onto the board, the Surface Mound Device (SMD) components for the Band Pass Filter (BPF) must be soldered, if they aren't already soldered on. Here's the board with the SMD components:
+Before any components are soldered onto the board, the Surface Mount Device (SMD) components for the Band Pass Filter (BPF) must be soldered, if they aren't already soldered on. Here is a closeup of the SMD components after they have been mounted:
+
+![Bandpass SMD](http://countingfromzero.net/amsat/vb5/bandpass_smd.JPG)
+
+If you don't have the ability to do SMD soldering, you can instead use an external Band Pass Filter with SMA connectors.  You will need to use a wire to bypass the SMD components:
+
+![External BPF](http://countingfromzero.net/amsat/vb5/external_bpf.JPG)
+
+Here's the board with the SMD components soldered in:
 
 ![Step 3](https://countingfromzero.net/amsat/new/3.JPG)
 
