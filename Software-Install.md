@@ -1,11 +1,12 @@
-Requires:
-- Raspbian Stretch or Buster, full desktop or Lite 
+The CubeSatSim software requires Raspbian Stretch or Buster, full desktop or Lite and the following packages:
 - wiringpi
 - git
 - libasound2-dev
 - pi-power-button
 - Direwolf
 - rpitx
+
+Setup your Pi using [these instructions](aspberry-Pi-Configuration)
 
 To begin, log into the Pi using SSH and type:
 
