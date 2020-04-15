@@ -1,8 +1,8 @@
-This section covers the building of the three board stack for the CubeSat Simulator.  Once you have this together, you can [Install the software](Software-Install).
+This section covers the building of the three board stack for the CubeSat Simulator.  Once you have this together, you can [Install the software](Software-Install-vB3).
 
-Or, you can go back to the [CubeSat Simulator](Home) Home Page.
+This is not the latest version of the CubeSat Sim. You can find it [here](Home).
 
-Here are the [parts you need to build it](Parts-List).  The 2.5mm standoff hardware needed for one side is shown below for reference:
+Here are the [parts you need to build it](Parts-List-vB3).  The 2.5mm standoff hardware needed for one side is shown below for reference:
 
 ![Pi Zero W with Standoffs](https://countingfromzero.net/amsat/standoff.jpg)
 
@@ -51,6 +51,6 @@ Install the four screws into the board to secure it.  Don't over tighten the scr
 
 ![MoPower Board Vin2 Wiring](https://countingfromzero.net/amsat/pi_added.jpg)
 
-You are now ready to [Install the software](Software-Install).
+You are now ready to [Install the software](Software-Install-vB3).
 
-Back to the [CubeSat Simulator](Home) Home Page.
+Back to the [CubeSat Simulator](Home-vB3) Home Page.
