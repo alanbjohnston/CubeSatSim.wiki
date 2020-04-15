@@ -7,7 +7,7 @@ Requires:
 - Direwolf
 - rpitx
 
-See the Wiki Software Install page for more details: https://github.com/alanbjohnston/CubeSatSim/wiki/Software-Install. To build and run the software on a Raspberry Pi 3B, 3B+, or Pi Zero W (Does NOT work on a Pi 4 since rpitx does not work on it yet):
+To begin, log into the Pi using SSH and type:
 
 `sudo apt-get install -y wiringpi git libasound2-dev i2c-tools`
 
