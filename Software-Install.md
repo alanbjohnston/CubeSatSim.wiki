@@ -68,8 +68,6 @@ Then type:
 
 `cd CubeSatSim`
 
-Where <branch> is the name of this branch of the software, type:
-
 `git checkout universal`
 
 Create a sim.cfg configuration file with your amateur radio callsign by typing:
