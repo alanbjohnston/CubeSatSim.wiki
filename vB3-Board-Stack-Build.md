@@ -1,6 +1,8 @@
-This section covers the building of the three board stack for the CubeSat Simulator.  Once you have this together, you can [Install the software](Software-Install).
+This section covers the building of the three board stack for the CubeSat Simulator.  Once you have this together, you can [Install the software](vB3-Software-Install).
 
-Or, you can go back to the [CubeSat Simulator](Home) Home Page.
+Note that this not the latest version of the CubeSatSim - you can find it [here](Home).
+
+Or, you can go back to the [CubeSat Simulator](vB3-Home) Home Page.
 
 Here are the [parts you need to build it](Parts-List).  The 2.5mm standoff hardware needed for one side is shown below for reference:
 
