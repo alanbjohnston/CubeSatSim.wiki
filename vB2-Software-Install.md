@@ -199,9 +199,9 @@ Now get the CubeSatSim code from the repository:
 
 `cd CubeSatSim`
 
-`git pull origin`
+`git checkout aprs-digitaltxrx`
 
-It should say `Already up-to-date`.  Edit the file afsk/main.c to include your ham radio callsign.  For example, using the nano editor, type:
+Edit the file afsk/main.c to include your ham radio callsign.  For example, using the nano editor, type:
 
 `nano afsk/main.c`
 
