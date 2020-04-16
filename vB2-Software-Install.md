@@ -1,4 +1,8 @@
-This section covers the installation of the software for the CubeSat Simulator.  There is separate software for each board, so the installation steps are broken down by board.  
+This section covers the installation of the software for the CubeSat Simulator.  
+
+This is not the latest version for the CubeSatSim - you can find it [here](Home).
+
+There is separate software for each board, so the installation steps are broken down by board.  
 
 NOTE: This is for three board stacks built with the Raspberry Pi Digital Transceiver Board using [these instructions](vB2-Board-Stack-Build).  For the Transmitter/Filter Board (TFB) three board stack, use [these instructions](vB3-Software-Install). 
 
