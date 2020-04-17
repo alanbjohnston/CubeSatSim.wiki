@@ -22,6 +22,12 @@ You might want to test the solar cells before soldering and mounting them.  Cut 
 
 ![Velcro Mount](http://countingfromzero.net/amsat/vb5/velcro_mount.JPG)
 
+The boards attach via four screws through the bottom of the frame as shown here:
+
+![Underside of Frame](http://countingfromzero.net/amsat/vb5/underside.JPG)
+
+Note that the mounting hole which is a single hole is used for the post closest to the antenna on the board.
+
 The view inside the frame should look like this:
 
 ![Inside Frame](http://countingfromzero.net/amsat/vb5/inside_frame.JPG)
