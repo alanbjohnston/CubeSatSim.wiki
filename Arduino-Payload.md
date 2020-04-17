@@ -3,7 +3,7 @@ The STEM Payload Board uses a STM32F103C8T6 microcontroller, also known as a "bl
 These instructions are for configuring the STM32 in the STEM Payload Board so that it can be programmed using the Arduino IDE.  Other programming methods and IDEs can be used as well.
 Before you can program the STM32, you need to flash a bootloader in it so you can push code using the micro USB interface.
 
-## Bootloader Flashing for USB
+## Flashing the USB Bootloader
 
 This section describes how to flash a USB bootloader into the STM 32.
 
