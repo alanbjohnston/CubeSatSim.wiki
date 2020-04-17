@@ -78,4 +78,18 @@ Compile it and download to the STM32.
 
 Now, during startup, the CubeSatSim will send a "?" character over the UART and look to get back "OK" from the STM32.  If it receives the "OK" then it marks the payload as ON and sets STEMBoardFailure to 0.  In FoxTelem, the CubeSatSim-FSK telemetry under Experiments will show "STEM Payload Status" as "OK".  If the STEM Payload Board isn't installed or the PayloadOK software not running, it will show as "FAILED".
 
+## Testing the Sensors
+
+Here is some code that tests out the two sensors on the STEM Payload Board
+
+The BME-280 Temperature Humidity Barometric Pressure Sensor (small purple board):
+
+https://lastminuteengineers.com/bme280-arduino-tutorial/
+
+The MPU-6050 (GY-521) 3-Axis Accelerometer and Gyro (larger blue board with green LED):
+
+https://howtomechatronics.com/tutorials/arduino/arduino-and-mpu6050-accelerometer-and-gyroscope-tutorial/
+
+
+
 
