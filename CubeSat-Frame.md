@@ -14,19 +14,11 @@ Solder the female JST RCY connectors onto each of the solar cells, red to +, bla
 
 ![Solar Panel and Wires](http://countingfromzero.net/amsat/vb5/solar_panel_wiring.JPG)
 
-Hot glue the wire insulation to the solar panel - this will provide strain relief so the wires don't pull out.  It should look like this when you look down into the frame:
-
-![Inside Frame](http://countingfromzero.net/amsat/vb5/inside_frame.JPG)
+Hot glue the wire insulation to the solar panel - this will provide strain relief so the wires don't pull out. 
 
 You might want to test the solar cells before soldering and mounting them.  Cut four small 3mm square pieces of the Velcro for each cell and stick on the back of the four corners. Remove the paper and stick them onto the panel.  The panels can be centered, except for the +X panel (with the hole for the RBF) which will need to be raised slightly or the holes will be covered.  Also make sure the holes and slots on the top are not covered.  Don't stick any of the side solar panels to the top frame or you won't be able to remove the top and remove the board stack without removing all the solar panels. The JST RCY connector wires should feed inside the frame.
 
 ![Velcro Mount](http://countingfromzero.net/amsat/vb5/velcro_mount.JPG)
-
-The boards attach via four screws through the bottom of the frame as shown here:
-
-![Underside of Frame](http://countingfromzero.net/amsat/vb5/underside.JPG)
-
-Note that the mounting hole which is a single hole is used for the post closest to the antenna on the board.
 
 The view inside the frame should look like this:
 
@@ -36,7 +28,11 @@ The complete frame should look like:
 
 ![3D printed parts](http://countingfromzero.net/amsat/vb5/frame_panels2.JPG)
 
-Make sure the nut is not present on the RBF switch - it is not used.
+With the top off, you can lower the board stack into the frame.  The board stack attaches to the frame via four screws through the bottom of the frame as shown here:
+
+![Underside of Frame](http://countingfromzero.net/amsat/vb5/underside.JPG)
+
+Note that the mounting hole which is a single hole is used for the post closest to the antenna on the board.
 
 Follow the [Assembly Instructions](CubeSat-Assembly-and-Disassembly-Instructions)
 
