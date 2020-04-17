@@ -16,7 +16,7 @@ Solder the female JST RCY connectors onto each of the solar cells, red to +, bla
 
 Hot glue the wire insulation to the solar panel - this will provide strain relief so the wires don't pull out.  It should look like this when you look down into the frame:
 
-![3D printed parts](https://countingfromzero.net/amsat/solar_panel_glue.jpg)
+![Inside Frame](http://countingfromzero.net/amsat/vb5/inside_frame.JPG)
 
 You might want to test the solar cells before soldering and mounting them.  Cut four small 3mm square pieces of the Velcro for each cell and stick on the back of the four corners. Remove the paper and stick them onto the panel.  The panels can be centered, except for the +X panel (with the hole for the RBF) which will need to be raised slightly or the holes will be covered.  Also make sure the holes and slots on the top are not covered.  Don't stick any of the side solar panels to the top frame or you won't be able to remove the top and remove the board stack without removing all the solar panels. The JST RCY connector wires should feed inside the frame.
 
