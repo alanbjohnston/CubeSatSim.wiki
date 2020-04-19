@@ -10,7 +10,7 @@ To run the experimental Fox Emulation mode software,  SSH into your Pi and type:
 
 `sudo apt-get install libcurl4-openssl-dev`
 
-`git checkout fox`
+`git checkout master`
 
 `make`
 
