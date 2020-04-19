@@ -80,7 +80,7 @@ Now, during startup, the CubeSatSim will send a "?" character over the UART and 
 
 ## Testing the Sensors
 
-Here is some code that tests out the two sensors on the STEM Payload Board
+Here is some code that tests out the two sensors on the STEM Payload Board.  Note that we have heard that there are some issues with the latest versions of some of the Adafruit libraries.  Some have reported good results with these earlier versions <Adafruit BME280 Library> 1.1.0 and <Adafruit Unified Sensor> 1.0.3.
 
 The BME-280 Temperature Humidity Barometric Pressure Sensor (small purple board):
 
