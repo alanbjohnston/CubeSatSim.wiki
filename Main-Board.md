@@ -1,4 +1,4 @@
-# Main Board and Battery Board Instructions
+# Main Board Instructions
 
 The PCB has components on both sides. This is the top of the PCB, with the AMSAT logo.
 
@@ -94,6 +94,15 @@ And the top should look like this:
 
 The main PCB is now complete!
 
+## Battery Board Instructions
+
+The Battery Board stacks on top of the main board. Two stacking headers are used to give sufficient spacing for the batteries.
+
+Either AAA or AA batteries can be used.  I'd recommend AAA batteries for demonstrations.  The CubeSatSim will discharge in about an hour, and recharge in about the same time.  When doing demos, you can see changes in battery voltage over a minute or two.  I would recommend AA batteries if very long demos are planned, such as continuous ones at events. The CubeSatSim will take over 3 hours to discharge and about the same time to recharge.
+
+There is no connection on the GPIO header pins.  If you just solder two pins on either side, that will anchor it in place.  Soldering all 40 pins doesn't do anything useful.
+
+Be extremely careful of the battery polarity.  There is no standard for the red/black polarity of the JST 2.0mm connectors.  Some suppliers will ship different polarities at different times.  Some 3 cell battery holders come with a JST 2.0mm connector on them.  Again, double check the polarity to be sure it is correct.  When testing the polarity with a digital voltmeter, be very careful not to short the pins together, as this could damage the battery or cause a hot spot.
 
 
 
