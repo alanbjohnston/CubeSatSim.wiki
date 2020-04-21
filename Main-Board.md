@@ -1,3 +1,11 @@
+To assemble the boards, you will need these tools:
+
+- Soldering iron and solder 
+- Hot glue gun (helpful)
+- HDMI monitor, USB keyboard and mouse (to config WiFi and turn in SSH)
+- Small Philips screwdriver
+- WiFi access point so you can access the Pi once SSH is enabled.
+
 # Main Board Instructions
 
 The PCB has components on both sides. This is the top of the PCB, with the AMSAT logo.
