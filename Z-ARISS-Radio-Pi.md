@@ -110,7 +110,7 @@ Then, the Chromium browser will open displaying the Web SDR:
 
 On other computers or phones, you can use the Chrome, Firefox, or Safari browsers.  On a phone, you may have to turn on the ringer to hear the audio.  With an outside antenna, you may get signals such as this:
 
-![Web SDR with Antenna(http://countingfromzero.net/amsat/ariss/ariss-radio-antenna.png)
+![Web SDR with Antenna](http://countingfromzero.net/amsat/ariss/ariss-radio-antenna.png)
 
 Signals from the CubeSatSim look like this:
 
