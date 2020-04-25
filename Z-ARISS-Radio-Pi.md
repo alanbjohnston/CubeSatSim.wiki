@@ -16,9 +16,9 @@ This will take a few minutes, and then the card will be ready to put in your Pi.
 
 When the ARISS Radio Pi is running, you will have a number of ways of using the Pi:
 
-1. You can plug an HDMI monitor, USB keyboard and mouse into the Pi. You may need an HDMI or USB adapter depending on your model of Raspberry Pi. You will then use the graphica user interface.
+1. You can plug an HDMI monitor, USB keyboard and mouse into the Pi. You may need an HDMI or USB adapter depending on your model of Raspberry Pi. You will then use the graphical user interface without needing another computer.
 
-2. If you can connect your Pi to your network, you can run VNC on a computer and connect to the Pi to get a graphical user interface. I recommend Real VNC Viewer https://www.realvnc.com/en/connect/download/viewer/ which runs on many platforms including iPhone and Andriod phones.  See below for connecting the Pi to your network.
+2. If you can connect your Pi to your network, you can run a VNC client application on a computer and connect to the Pi to get a graphical user interface. I recommend Real VNC Viewer https://www.realvnc.com/en/connect/download/viewer/ which runs on many platforms including iPhone and Andriod phones.  See below for connecting the Pi to your network.
 
 3. If you can connect your Pi to your network, you can run an SSH client on a computer and connect using a command line interface.  You can use the built-in ssh client in Mac or Linux, or the PuTTY client for Windows https://www.putty.org/. See below for connecting the Pi to your network.
 
@@ -28,11 +28,11 @@ There are multiple ways to connect your Pi to your network.
 
 1. If you have a router with an Ethernet port, you can connect your Pi using an Ethernet cable.
 
-2. The Pi is pre-configured for the CubeSatSim WiFi network with a network name SSID of CubeSatSim and a password of amsatao7  If you have this network, or can configure an existing network for this SSID and password, then you will automatically connect.
+2. The Pi is pre-configured for the CubeSatSim WiFi network with a network name SSID of CubeSatSim and a password of amsatao7 (Note that the second to last character is o for OSCAR, as in AMSAT AO-7, the best satellite ever!). If you have this network, or can configure an existing network for this SSID and password, then your Pi will automatically connect. 
 
-3. If you have an HDMI monitor, USB keyboard and mouse, you can use them to bring up the graphical user interface.  Click on the WiFi icon in the top left of the screen and select your WiFi network and enter the password.
+3. If you have an HDMI monitor, USB keyboard and mouse, you can use them to bring up the graphical user interface.  Click on the WiFi icon in the top right of the screen and select your WiFi network and enter the password.
 
-4. If you know the default private IP address of your Pi, then you can connect your Pi to your PC via an Ethernet cable.  The private IP address will begin with 169 such as 169.254.159.107 (your IP address will be different). You can find this IP address by plugging the Ethernet cable into your computer then mousing over the WiFi icon in the top right corner of the Pi graphical user interface, as shown here:
+4. If you know the default private IP address of your Pi, then you can connect your Pi to your PC via an Ethernet cable.  The private IP address will begin with 169 such as 169.254.159.107 (your IP address will be different). You can find this IP address by plugging the Ethernet cable into your computer then mousing over the WiFi icon in the top right corner of the Pi graphical user interface, as shown here (the private IP address is the eth0 address, ignore the numbers after the /):
 
 ![Pi Private IP Address](http://countingfromzero.net/amsat/ariss/ariss-radio-private-ip.PNG)
 
@@ -40,15 +40,15 @@ You can then connect to it over the Ethernet cable using this IP address.
 
 ## VNC Connection 
 
-To connect to the Pi using VNC, your computer or phone needs to be on the same network as the Pi.  Then, you just enter the hostname (ariss-radio) or IP address (you can get by mousing over the WiFi icon in the top right of the Pi graphical user interface) - the port (5900) and all other parameters can be the default.  For example, to connect using Real VNC Viewer on Windows:
+To connect to the Pi using VNC, your computer or phone needs to be on the same network as the Pi and have a VNC client installed.  Then, you just enter into your VNC client the hostname (ariss-radio) or IP address (you can get this by mousing over the WiFi icon in the top right of the Pi graphical user interface, labeled wlan0) - the port (5900) and all other parameters can be the default.  For example, to connect using Real VNC Viewer on Windows, you only have to put in the hostname or IP address in the VNC Server field and click OK:
 
 ![Real VNC Viewer](http://countingfromzero.net/amsat/ariss/ariss-radio-vnc.png)
 
-You will be prompted for the username, pi, and the password, default raspberry.
+When you try to connect, you will be prompted for the username, pi, and the password, raspberry is the default until you change it.
 
 ## SSH Connection
 
-To connect to the Pi using SSH, your computer or phone needs to be on the same network as the Pi.  Then, you just enter the hostname (ariss-radio) or IP address (you can get by mousing over the WiFi icon in the top right of the Pi graphical user interface).  You can leave the port the default (22).  You might have to enter the username pi and the the password, default raspberry.
+To connect to the Pi using SSH, your computer or phone needs to be on the same network as the Pi and you need an SSH client.  Then, you just enter the hostname (ariss-radio) or IP address (you can get by mousing over the WiFi icon in the top right of the Pi graphical user interface under wlan0).  You can leave the port the default (22).  You might have to enter the username pi and the the password, raspberry is the default until you change it.
 
 ## Changing the Password
 
@@ -56,7 +56,7 @@ The first time you login you will get a warning about the default password.
 
 ![Pi Change Password](http://countingfromzero.net/amsat/ariss/ariss-radio-1.png)
 
-You should do is change the password to something unique.  To do this, run the Raspberry Pi Configuration tool by clicking on the Raspberry icon in the top left, then selecting Preferences then Raspberry Pi Configuration
+You should change the password to something unique.  To do this, run the Raspberry Pi Configuration tool by clicking on the Raspberry icon in the top left, then selecting Preferences then Raspberry Pi Configuration
 
 ![Pi Change Password](http://countingfromzero.net/amsat/ariss/ariss-radio-2.png)
 
@@ -66,7 +66,7 @@ Select the Change Password option and put in your new password:
 
 ## Using your ARISS Radio Pi
 
-You are now ready to use your ARISS Radio Pi!  Plug in your RTL-SDR into any of the USB ports on your Pi.  You will also need an antenna. A simple dipole or vertical or "rubber duck" will allow you to pick up strong signals, such as FM radio even indoors.  For other more interesting signals, you will need an outdoor antenna.
+You are now ready to use your ARISS Radio Pi!  Plug in your RTL-SDR into any of the USB ports on your Pi.  You will also need an antenna. A simple dipole or vertical or "rubber duck" will allow you to pick up strong signals, such as FM radio even indoors.  For other more interesting signals, you will need an outdoor antenna or one next to or sticking out a window.
 
 The following sections are examples of things you can do.
 
@@ -74,7 +74,7 @@ The following sections are examples of things you can do.
 
 With your RTL-SDR and antenna plugged into your Pi, you can run RTL-TCP software on the Pi which allows you to access that RTL-SDR over your network. You can then run software such as SDR# on Windows, SDR Receiver on iOS, SDR Touch on Android, or GQSDR on Linux.  See the instructions for your application on how to configure it to use RTL-TCP.
 
-Here's how to run RTL-TCP on your Pi
+Here's how to run RTL-TCP on your Pi.
 
 You can run RTL-SDR by either clicking on the RTL-TCP desktop icon or clicking on the Raspberry icon in the top left, the selecting the RTL-TCP menu option:
 
@@ -96,7 +96,7 @@ Note that only one SDR at a time can connect.  If your connection drops, you may
 
 In order for multiple users to share the RTL-SDR, you need to use the Web SDR as described in the next section.
 
-## Web SDR - Accessing the RTL-SDR over a Web Browser
+## Web SDR - Accessing the RTL-SDR using just a Web Browser
 
 The ARISS Radio Pi has an openwebrx software application which acts as a Web SDR.  It allows any browser, including the Chromium browser on the Pi to access the RTL-SDR radio for one specific radio band.  A number of users can connect at the same time, depending on which Pi you are using. 
 
@@ -108,7 +108,7 @@ Then, the Chromium browser will open displaying the Web SDR:
 
 ![Web SDR Chromium](http://countingfromzero.net/amsat/ariss/ariss-radio-6.png)
 
-On other computers or phones, you can use the Chrome, Firefox, or Safari browsers.  On a phone, you may have to turn on the ringer to hear the audio.  With an outside antenna, you may get signals such as this:
+On other computers or phones that are on the same network as your Pi, you can use the Chrome, Firefox, or Safari browsers.  On a phone, you may have to turn on the ringer to hear the audio.  With an outside antenna, you may get signals such as this, and you might hear them by clicking to move the yellow tuning indicator:
 
 ![Web SDR with Antenna](http://countingfromzero.net/amsat/ariss/ariss-radio-antenna.png)
 
@@ -116,11 +116,11 @@ Signals from the CubeSatSim look like this:
 
 ![Web SDR Chromium](http://countingfromzero.net/amsat/ariss/ariss-radio-cubesatsim.png)
 
-The software limit of connected browsers is 20, but on a Pi you will not get that many before the Server CPU goes to 100% and everyone's response becomes choppy.  Only one additional browser, besides the Pi browser is possible using a Pi 3B, while up to two additional browsers are possible on a Pi 4B.  Closing the Chromium browser on the Pi saves a lot of CPU processing and allows up to about 5 additional browsers.
+The software limit of connected browsers is 20, but on a Pi you will not get that many before the Server CPU utilization goes to 100% and everyone's response becomes choppy.  Only one additional browser, besides the Pi browser is possible using a Pi 3B, while up to two additional browsers are possible on a Pi 4B.  Closing the Chromium browser on the Pi saves a lot of CPU processing and allows up to about 5 additional browsers (the Web SDR will continue to run as long as the other window isn't closed).
 
-## FoxTelem - AMSAT's Telemetry Analysis Software
+## FoxTelem - Satellite Telemetry Analysis Software
 
-FoxTelem is AMSAT's telemetry analysis software that is used for the Fox-1 series of CubeSats, as well as HuskySat-1 and also the CubeSatSim, the AMSAT CubeSat Simulator.  You can run FoxTelem by clicking on the Foxtelem desktop icon or selecting the FoxTelem menu item. FoxTelem can receive radio from the RTL-SDR and decode and graph it in real-time.  This is what you will get if you have a signal from a Fox CubeSat or the CubeSatSim:
+FoxTelem is AMSAT's telemetry analysis software that is used for the Fox-1 series of CubeSat satellites, as well as HuskySat-1 and also CubeSatSim, the AMSAT CubeSat Simulator. http://cubesatsim.org  You can run FoxTelem by clicking on the Foxtelem desktop icon or selecting the FoxTelem menu item. FoxTelem can receive radio from the RTL-SDR and decode and graph it in real-time.  This is what you will get after clicking Start if you have a signal from a Fox CubeSat or a CubeSatSim:
 
 ![FoxTelem](http://countingfromzero.net/amsat/ariss/ariss-radio-15.png)
 
@@ -131,6 +131,8 @@ You should always safely shutdown your Pi, rather than disconnecting power, whic
 ![Safe Pi Shutdown](http://countingfromzero.net/amsat/ariss/ariss-radio-shutdown.png)
 
 After a few moments, it is safe to unplug the power on your Pi.
+
+From an SSH window, type sudo shutdown now to safely shutdown.
 
 When you reconnect power, your Pi will start up again.
 
