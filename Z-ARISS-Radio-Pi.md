@@ -24,5 +24,45 @@ When the Pi is running, you will have a number of ways of using the Pi:
 
 ## Connecting to Your Network
 
+There are multiple ways to connect your Pi to your network. 
+
+1. If you have a router with an Ethernet port, you can connect your Pi using an Ethernet cable.
+
+2. The Pi is pre-configured for the CubeSatSim WiFi network with a network name SSID of CubeSatSim and a password of amsatao7  If you have this network, or can configure an existing network for this SSID and password, then you will automatically connect.
+
+3. If you have an HDMI monitor, USB keyboard and mouse, you can use them to bring up the graphical user interface.  Click on the WiFi icon in the top left of the screen and select your WiFi network and enter the password.
+
+4. If you know the default private IP address of your Pi, then you can connect your Pi to your PC via an Ethernet cable.  The private IP address will begin with 169 such as 169.254.159.107  You can find this IP address by plugging the Ethernet cable into your computer then mousing over the WiFi icon in the top right corner of the Pi graphical user interface, as shown here:
+
+![Pi Private IP Address](http://countingfromzero.net/amsat/ariss/ariss-radio-private-ip.PNG)
+
+You can then connect to it over the Ethernet cable using this IP address.
+
 ## VNC Connection 
+
+To connect to the Pi using VNC, your computer or phone needs to be on the same network as the Pi.  Then, you just enter the hostname (ariss-radio) or IP address (you can get by mousing over the WiFi icon in the top right of the Pi graphical user interface) - the port (5900) and all other parameters can be the default.  For example, to connect using Real VNC Viewer on Windows:
+
+![Real VNC Viewer](http://countingfromzero.net/amsat/ariss/ariss-radio-vnc.png)
+
+You will be prompted for the username, pi, and the password, default raspberry.
+
+## SSH Connection
+
+To connect to the Pi using SSH, your computer or phone needs to be on the same network as the Pi.  Then, you just enter the hostname (ariss-radio) or IP address (you can get by mousing over the WiFi icon in the top right of the Pi graphical user interface).  You can leave the port the default (22).  You might have to enter the username pi and the the password, default raspberry.
+
+## Changing the Password
+
+The first time you login you will get a warning about the default password. 
+
+![Pi Change Password](http://countingfromzero.net/amsat/ariss/ariss-radio-1.png)
+
+You should do is change the password to something unique.  To do this, run the Raspberry Pi Configuration tool by clicking on the Pi in the top left, then selecting Preferences then Raspberry Pi Configuration
+
+![Pi Change Password](http://countingfromzero.net/amsat/ariss/ariss-radio-2.png)
+
+Select the Change Password option and put in your new password:
+
+![Pi Change Password](http://countingfromzero.net/amsat/ariss/ariss-radio-3.png)
+
+
 
