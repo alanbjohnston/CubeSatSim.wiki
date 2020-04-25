@@ -92,6 +92,38 @@ Note that only one SDR at a time can connect.  If your connection drops, you may
 
 In order for multiple users to share the RTL-SDR, you need to use the Web SDR as described in the next section.
 
+## Web SDR - Accessing the RTL-SDR over a Web Browser
+
+The ARISS Radio Pi has an openwebrx software application which acts as a Web SDR.  It allows any browser, including the Chromium browser on the Pi to access the RTL-SDR radio for one specific radio band.  A number of users can connect at the same time, depending on which Pi you are using. 
+
+To run the WebSDR, just click on the SDR icon on the desktop or select the SDR menu item under the Raspberry icon in the top left of the screen. A window will initially pop up like this:
+
+![Web SDR Loading](http://countingfromzero.net/amsat/ariss/ariss-radio-5.png)
+
+Then, the Chromium browser will open displaying the Web SDR:
+
+![Web SDR Chromium](http://countingfromzero.net/amsat/ariss/ariss-radio-6.png)
+
+On other computers or phones, you can use the Chrome, Firefox, or Safari browsers.  On a phone, you may have to turn on the ringer to hear the audio.  
+
+The software limit of connected browsers is 20, but on a Pi you will not get that many before the Server CPU goes to 100% and everyone's response becomes choppy.  Only one additional browser, besides the Pi browser is possible using a Pi 3B, while up to two additional browsers are possible on a Pi 4B.  Closing the Chromium browser on the Pi saves a lot of CPU processing and allows up to about 5 additional browsers.
+
+## FoxTelem - AMSAT's Telemetry Analysis Software
+
+FoxTelem is AMSAT's telemetry analysis software that is used for the Fox-1 series of CubeSats, as well as HuskySat-1 and also the CubeSatSim, the AMSAT CubeSat Simulator.  You can run FoxTelem by clicking on the Foxtelem desktop icon or selecting the FoxTelem menu item. FoxTelem can receive radio from the RTL-SDR and decode and graph it in real-time.  This is what you will get if you have a signal from a Fox CubeSat or the CubeSatSim:
+
+![FoxTelem](http://countingfromzero.net/amsat/ariss/ariss-radio-8.png)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
