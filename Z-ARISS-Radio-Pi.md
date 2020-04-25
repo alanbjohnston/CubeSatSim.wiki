@@ -78,11 +78,11 @@ Here's how to run RTL-TCP on your Pi
 
 You can run RTL-SDR by either clicking on the RTL-TCP desktop icon or clicking on the Raspberry icon in the top left, the selecting the RTL-TCP menu option:
 
-[Pi Menu](http://countingfromzero.net/amsat/ariss/ariss-radio-menu.png) 
+![Pi Menu](http://countingfromzero.net/amsat/ariss/ariss-radio-menu.png) 
 
 You may be asked if you want to "Execute" or "Execute in Terminal" - click on either option.  If you have your RTL-SDR plugged in, you will see a window open:
 
-[RTL-TCP on Pi](http://countingfromzero.net/amsat/ariss/ariss-radio-4.png)
+![RTL-TCP on Pi](http://countingfromzero.net/amsat/ariss/ariss-radio-4.png)
 
 This window gives you the IP address to use in your SDR application, in this case 192.168.8.179 (your IP address will be different).  You may also be able to enter the hostname of ariss-radio instead of the IP address.  You can use the default port of 1234.  If your RTL-SDR is not plugged in, the window will open briefly then close.  If this happens, check to make sure your RTL-SDR is plugged in and try again.
 
