@@ -12,9 +12,9 @@ In Etcher, you will need to select the image (the .img.gz file you downloaded), 
 
 ![balena Etcher flashing Pi image](http://countingfromzero.net/amsat/ariss/ariss-radio-14.png)
 
-This will take a few minutes, and then the card will be ready to put in your Pi.  Make sure power is off to your Pi before you insert the card.
+This will take a few minutes, and then the card will be ready to put in your Pi.  Make sure power is off to your Pi before you insert the card. As soon as you connect power to your Pi, it will turn on and boot up.
 
-When the Pi is running, you will have a number of ways of using the Pi:
+When the ARISS Radio Pi is running, you will have a number of ways of using the Pi:
 
 1. You can plug an HDMI monitor, USB keyboard and mouse into the Pi. You may need an HDMI or USB adapter depending on your model of Raspberry Pi. You will then use the graphica user interface.
 
@@ -117,6 +117,16 @@ The software limit of connected browsers is 20, but on a Pi you will not get tha
 FoxTelem is AMSAT's telemetry analysis software that is used for the Fox-1 series of CubeSats, as well as HuskySat-1 and also the CubeSatSim, the AMSAT CubeSat Simulator.  You can run FoxTelem by clicking on the Foxtelem desktop icon or selecting the FoxTelem menu item. FoxTelem can receive radio from the RTL-SDR and decode and graph it in real-time.  This is what you will get if you have a signal from a Fox CubeSat or the CubeSatSim:
 
 ![FoxTelem](http://countingfromzero.net/amsat/ariss/ariss-radio-15.png)
+
+## Safely Shutting Down the Pi
+
+You should always safely shutdown your Pi, rather than disconnecting power, which can cause the SD card to fail.  In the graphical user interface, open the main menu by clicking on the Raspberry icon in the top left, then select the Shutdown option.  You will get this menu, and you would then select Shutdown:
+
+![Safe Pi Shutdown](http://countingfromzero.net/amsat/ariss/ariss-radio-shutdown.png)
+
+After a few moments, it is safe to unplug the power on your Pi.
+
+When you reconnect power, your Pi will start up again.
 
 
 
