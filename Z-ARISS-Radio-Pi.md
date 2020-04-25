@@ -86,6 +86,10 @@ You may be asked if you want to "Execute" or "Execute in Terminal" - click on ei
 
 This window gives you the IP address to use in your SDR application, in this case 192.168.8.179 (your IP address will be different).  You may also be able to enter the hostname of ariss-radio instead of the IP address.  You can use the default port of 1234.  If your RTL-SDR is not plugged in, the window will open briefly then close.  If this happens, check to make sure your RTL-SDR is plugged in and try again.
 
+You can also start RTL-SDR using the SSH command line.  You would log into the Pi using SSH then type ./rtl-tcp.sh to run the RTL-TCP Server:
+
+![RTL-TCP using SSH](http://countingfromzero.net/amsat/ariss/ariss-radio-10.png)
+
 Note that RTL-TCP takes a lot of bandwidth on your network, so you will most likely want to set the bandwidth to a minimum value, such as 0.25 MB/s or 1.024 MB/s or you will have dropouts and interruptions in your audio.
 
 Note that only one SDR at a time can connect.  If your connection drops, you may need to restart the RTL-SDR server on your Pi.  You can just click on the RTL-SDR icon or menu option again and it will close the existing one and start a new one.
@@ -112,7 +116,7 @@ The software limit of connected browsers is 20, but on a Pi you will not get tha
 
 FoxTelem is AMSAT's telemetry analysis software that is used for the Fox-1 series of CubeSats, as well as HuskySat-1 and also the CubeSatSim, the AMSAT CubeSat Simulator.  You can run FoxTelem by clicking on the Foxtelem desktop icon or selecting the FoxTelem menu item. FoxTelem can receive radio from the RTL-SDR and decode and graph it in real-time.  This is what you will get if you have a signal from a Fox CubeSat or the CubeSatSim:
 
-![FoxTelem](http://countingfromzero.net/amsat/ariss/ariss-radio-8.png)
+![FoxTelem](http://countingfromzero.net/amsat/ariss/ariss-radio-15.png)
 
 
 
