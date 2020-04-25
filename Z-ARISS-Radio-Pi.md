@@ -8,7 +8,7 @@ First, download the .img.gz file using the URL you have been given. The file is 
 
 Next, download belana Etcher software here https://www.balena.io/etcher/  It runs on Windows, Mac, and Linux.  You can also use the Linux command line or on Windows Win32DiskImager.
 
-In Etcher, you will need to select the image (the .img.gz file you downloaded), the drive (containing the 8GB or larger micro SD card that you will write the image to), then select Flash:
+In Etcher, you will need to select the image (the .img.gz file you downloaded), the drive (containing the 8GB or larger micro SD card that you will write the image to - yours will be named something different, but it should match the size of the SD card, in this case 16 GB), then select Flash:
 
 ![balena Etcher flashing Pi image](http://countingfromzero.net/amsat/ariss/ariss-radio-14.png)
 
