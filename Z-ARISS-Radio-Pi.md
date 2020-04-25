@@ -108,7 +108,13 @@ Then, the Chromium browser will open displaying the Web SDR:
 
 ![Web SDR Chromium](http://countingfromzero.net/amsat/ariss/ariss-radio-6.png)
 
-On other computers or phones, you can use the Chrome, Firefox, or Safari browsers.  On a phone, you may have to turn on the ringer to hear the audio.  
+On other computers or phones, you can use the Chrome, Firefox, or Safari browsers.  On a phone, you may have to turn on the ringer to hear the audio.  With an outside antenna, you may get signals such as this:
+
+![Web SDR with Antenna(http://countingfromzero.net/amsat/ariss/ariss-radio-antenna.png)
+
+Signals from the CubeSatSim look like this:
+
+![Web SDR Chromium](http://countingfromzero.net/amsat/ariss/ariss-radio-cubesatsim.png)
 
 The software limit of connected browsers is 20, but on a Pi you will not get that many before the Server CPU goes to 100% and everyone's response becomes choppy.  Only one additional browser, besides the Pi browser is possible using a Pi 3B, while up to two additional browsers are possible on a Pi 4B.  Closing the Chromium browser on the Pi saves a lot of CPU processing and allows up to about 5 additional browsers.
 
