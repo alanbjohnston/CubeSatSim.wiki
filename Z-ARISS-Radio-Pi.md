@@ -32,7 +32,7 @@ There are multiple ways to connect your Pi to your network.
 
 3. If you have an HDMI monitor, USB keyboard and mouse, you can use them to bring up the graphical user interface.  Click on the WiFi icon in the top left of the screen and select your WiFi network and enter the password.
 
-4. If you know the default private IP address of your Pi, then you can connect your Pi to your PC via an Ethernet cable.  The private IP address will begin with 169 such as 169.254.159.107  You can find this IP address by plugging the Ethernet cable into your computer then mousing over the WiFi icon in the top right corner of the Pi graphical user interface, as shown here:
+4. If you know the default private IP address of your Pi, then you can connect your Pi to your PC via an Ethernet cable.  The private IP address will begin with 169 such as 169.254.159.107 (your IP address will be different). You can find this IP address by plugging the Ethernet cable into your computer then mousing over the WiFi icon in the top right corner of the Pi graphical user interface, as shown here:
 
 ![Pi Private IP Address](http://countingfromzero.net/amsat/ariss/ariss-radio-private-ip.PNG)
 
@@ -56,13 +56,46 @@ The first time you login you will get a warning about the default password.
 
 ![Pi Change Password](http://countingfromzero.net/amsat/ariss/ariss-radio-1.png)
 
-You should do is change the password to something unique.  To do this, run the Raspberry Pi Configuration tool by clicking on the Pi in the top left, then selecting Preferences then Raspberry Pi Configuration
+You should do is change the password to something unique.  To do this, run the Raspberry Pi Configuration tool by clicking on the Raspberry icon in the top left, then selecting Preferences then Raspberry Pi Configuration
 
 ![Pi Change Password](http://countingfromzero.net/amsat/ariss/ariss-radio-2.png)
 
 Select the Change Password option and put in your new password:
 
 ![Pi Change Password](http://countingfromzero.net/amsat/ariss/ariss-radio-3.png)
+
+## Using your ARISS Radio Pi
+
+You are now ready to use your ARISS Radio Pi!  Plug in your RTL-SDR into any of the USB ports on your Pi.  You will also need an antenna. A simple dipole or vertical or "rubber duck" will allow you to pick up strong signals, such as FM radio even indoors.  For other more interesting signals, you will need an outdoor antenna.
+
+The following sections are examples of things you can do.
+
+## Using RTL-TCP with an SDR
+
+With your RTL-SDR and antenna plugged into your Pi, you can run RTL-TCP software on the Pi which allows you to access that RTL-SDR over your network. You can then run software such as SDR# on Windows, SDR Receiver on iOS, SDR Touch on Android, or GQSDR on Linux.  See the instructions for your application on how to configure it to use RTL-TCP.
+
+Here's how to run RTL-TCP on your Pi
+
+You can run RTL-SDR by either clicking on the RTL-TCP desktop icon or clicking on the Raspberry icon in the top left, the selecting the RTL-TCP menu option:
+
+[Pi Menu](http://countingfromzero.net/amsat/ariss/ariss-radio-menu.png) 
+
+You may be asked if you want to "Execute" or "Execute in Terminal" - click on either option.  If you have your RTL-SDR plugged in, you will see a window open:
+
+[RTL-TCP on Pi](http://countingfromzero.net/amsat/ariss/ariss-radio-4.png)
+
+This window gives you the IP address to use in your SDR application, in this case 192.168.8.179 (your IP address will be different).  You may also be able to enter the hostname of ariss-radio instead of the IP address.  You can use the default port of 1234.  If your RTL-SDR is not plugged in, the window will open briefly then close.  If this happens, check to make sure your RTL-SDR is plugged in and try again.
+
+Note that RTL-TCP takes a lot of bandwidth on your network, so you will most likely want to set the bandwidth to a minimum value, such as 0.25 MB/s or 1.024 MB/s or you will have dropouts and interruptions in your audio.
+
+Note that only one SDR at a time can connect.  If your connection drops, you may need to restart the RTL-SDR server on your Pi.  You can just click on the RTL-SDR icon or menu option again and it will close the existing one and start a new one.
+
+In order for multiple users to share the RTL-SDR, you need to use the Web SDR as described in the next section.
+
+
+
+
+
 
 
 
