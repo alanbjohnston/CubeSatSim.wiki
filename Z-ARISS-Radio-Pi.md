@@ -66,7 +66,7 @@ Select the Change Password option and put in your new password:
 
 ## Using your ARISS Radio Pi
 
-You are now ready to use your ARISS Radio Pi!  Plug in your RTL-SDR into any of the USB ports on your Pi.  You will also need an antenna. A simple dipole or vertical or "rubber duck" will allow you to pick up strong signals, such as FM radio even indoors.  For other more interesting signals, you will need an outdoor antenna or one next to or sticking out a window.
+You are now ready to use your ARISS Radio Pi!  Plug in your RTL-SDR into any of the USB ports on your Pi.  You will also need an antenna. A simple dipole or vertical or "rubber duck" will allow you to pick up strong signals, such as FM radio even indoors.  For other more interesting signals, you will need an outdoor antenna or one next to or sticking out a window. A USB extension cable can be used to run you antenna out a window. Or, a USB power pack can be used to run your Pi outside, as long as it still has WiFi connectivity.
 
 The following sections are examples of things you can do.
 
