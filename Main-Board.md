@@ -2,9 +2,7 @@ To assemble the boards, you will need these tools:
 
 - Soldering iron and solder 
 - Hot glue gun (helpful)
-- HDMI monitor, USB keyboard and mouse (to config WiFi and turn in SSH)
 - Small Philips screwdriver
-- WiFi access point so you can access the Pi once SSH is enabled.
 
 # Main Board Instructions
 
@@ -110,7 +108,17 @@ Either AAA or AA batteries can be used.  I'd recommend AAA batteries for demonst
 
 There is no connection on the GPIO header pins.  If you just solder two pins on either side, that will anchor it in place.  Soldering all 40 pins doesn't do anything useful.
 
+Attach the 3 cell battery holder to the board and solder the red and black leads to the '+' and '-' connections.  Make up a JST 2.0 cable, 4-6 inches long.
+
+Here is a battery board with AA batteries:
+
+![Battery Board](https://countingfromzero.net/amsat/vb5/cubesatsim-battery.JPG)
+
 Be extremely careful of the battery polarity.  There is no standard for the red/black polarity of the JST 2.0mm connectors.  Some suppliers will ship different polarities at different times.  Some 3 cell battery holders come with a JST 2.0mm connector on them.  Again, double check the polarity to be sure it is correct.  When testing the polarity with a digital voltmeter, be very careful not to short the pins together, as this could damage the battery or cause a hot spot.
+
+Next, build the[STEM Payload Board](Arduino).
+
+Now you are ready to put all the boards together.
 
 
 
