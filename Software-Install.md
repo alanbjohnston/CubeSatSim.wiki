@@ -6,9 +6,19 @@ The CubeSatSim software requires Raspbian Stretch or Buster, full desktop or Lit
 - Direwolf
 - rpitx
 
-Setup your Pi using [these instructions](Raspberry-Pi-Configuration)
+ You will need the following:
 
-To begin, log into the Pi using SSH and type:
+- Pi Zero W with 2x20 male pin header soldered in, or Pi Zero WH (Note the software will will work on any Pi except the Pi 4B will work - rpitx does not yet work on the Pi 4B)
+- Pi Power supply ( or micro USB cable and wall plug)
+- micro SD card 8GB or larger
+- HDMI monitor, USB keyboard and mouse (to config WiFi and turn in SSH)
+- WiFi access point so you can access the Pi once SSH is enabled.
+
+Perform these steps with just the Pi - don't plug in the Main Board and the other boards until you have completed these steps.
+
+Setup your Pi using [these instructions](Raspberry-Pi-Configuration) 
+
+Once you have imaged your micro SD card, insert it into the Pi Zero W and connect your power supply.  Once it has connected to the network, log into the Pi using SSH and type:
 
 `sudo apt-get install -y wiringpi git libasound2-dev i2c-tools`
 
