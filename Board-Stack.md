@@ -56,7 +56,7 @@ Connect the -Z solar panel to the right JST JCY connector:
 
 Attach the -Z solar panel:
 
-![Pi](https://countingfromzero.net/amsat/stack/stack14.JPG)
+![Pi](https://countingfromzero.net/amsat/stack/stack14a.JPG)
 
 Flip the Frame and Board Stack right side up:
 
