@@ -118,7 +118,7 @@ Be extremely careful of the battery polarity.  There is no standard for the red/
 
 Next, build the[STEM Payload Board](Arduino).
 
-Now you are ready to put all the boards together.
+Now you are ready to put the [Board Stack](Board-Stack) together.
 
 
 
