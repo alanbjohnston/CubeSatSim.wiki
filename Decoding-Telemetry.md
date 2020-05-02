@@ -1,48 +1,20 @@
-This page shows you how to configure your PC to decode the telemetry received from a CubeSat Simulator.
+This page shows you how to configure your PC to decode the telemetry received from the CubeSatSim.
 
-This assumes that you have installed and configured a [PC SDR ground station](SDR-Ground-Station-Configuration).  You should be hearing the telemetry packets as they arrive when you have SDR# tuned in like this:
+For the latest CubeSatSim, the recommended approach is to use the FoxTelem software, which works with the RTL-SDR or FunCube dongles and automatically demodulates and decodes the DUV FSK or BPSK telemetry.  The instructions for this are [here](Ground-Station).
+
+If you have an older CubeSat Simulator or wish to manually demodulate the signal in your computer or take audio from a radio into your computer, then you can use these instructions.
+
+These instructions assume that you have installed and configured a [PC SDR ground station](SDR-Ground-Station-Configuration).  For example, for AFSK telemetry, SDR# should be tuned like this:
 
 ![SDR# Receiving](https://countingfromzero.net/amsat/2SDRSharpReceiving.PNG)
 
-In order to connect (or "pipe") the audio from SDR# to the AFSK decoding software, we need to install VBCable software. Download it at:
+In order to connect (or "pipe") the audio from SDR# to the your decoding software, we need to use [VBCable Audio Piping](VBCable-Audio-Piping) on Windows, or Soundflower on Mac  https://rogueamoeba.com/freebies/soundflower.
 
-[https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack43.zip](https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack43.zip)
+Once you have the audio as in input, you can now configure your telemetry decoding software.
 
-Extract all files and run installer VBCABLE_Setup_x64.exe as Administrator (Right click then choose "Run as administrator" - you may need to enter a password).
+In FoxTelem, your Source input should be either the Primary Sound Driver or VBCable Cable Out.  Make sure the AF box is checked for Audio Frequency.  Select Start and if your SDR is tuned correctly, you should decode packets.  Note that for DUV FSK telemetry in SDR#, you need to uncheck the Filter Audio button or the low frequency telemetry will be filtered out.  Note that some Web SDRs also filter out the low frequencies. 
 
-Next, you need to configure VBCable by running the Windows Sound Control Panel.  Note that your Speaker device may have a different name, and you may have additional devices if you have headphones plugged in or additional sound cards.
-
-![VBCable Configuration](https://countingfromzero.net/amsat/3SoundBefore.PNG)  
-
-Under Playback, right click Cable Input VBCable and select "Enable" or "Set as Default Device".
-
-![VBCable Configuration](https://countingfromzero.net/amsat/4VBCableEnabled.PNG)  
-
-With your Playback configured correctly, the Cable Input should show green when a packet arrives, but you will not hear it anymore.  Adjust the volume on SDR# to maximum, and also set the volume on your PC to maximum as well.
-
-![VBCable Playback Configuration](https://countingfromzero.net/amsat/5VBCableWorking.PNG)
-
-Under Recording, right click Cable Output VBCable and select "Enable". 
-
-![VBCable Configuration](https://countingfromzero.net/amsat/6CableOutputEnable.PNG)  
-
-Right click Cable Output again and select Properties (or double click). Click on the Advanced tab, and make sure the Default Format is set to "2 channel, 16 bit, 48000 Hz (DVD Quality)"
-
-![VBCable Configuration](https://countingfromzero.net/amsat/8CableOutputAdvanced.PNG)
-
-Each telemetry packet will will cause the green bar to show in the Cable Output device in the Recording tab.  
-
-![VBCable Recording Configuration](https://countingfromzero.net/amsat/7CableOutputWorking.PNG)
-
-If you see the green bar in the Cable Input in Playback but not in the Cable Output in Recording, you might have your microphone muted.  To fix this, double click on the Cable Output device in Recording, then click on the Levels tab.  If you see a red circle with a slash on the speaker icon like this:
-
-![Microphone Muted](https://countingfromzero.net/amsat/MicrophoneMuted.PNG)
-
-then your microphone is muted.  Click on it to Unmute it:
-
-![Microphone Unmuted](https://countingfromzero.net/amsat/MicrophoneUnMuted.PNG)
-
-Now, download AFSK 1200 Decoder software:
+To decode AFSK 1200 APRS telemetry in Windows, you will need to download AFSK 1200 Decoder software:
 
 [https://sourceforge.net/projects/qtmm/](https://sourceforge.net/projects/qtmm/)
 
