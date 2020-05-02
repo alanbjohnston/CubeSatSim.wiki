@@ -46,7 +46,7 @@ Instructions to [Build the Solar Power Board](Solar-Power-Board).
 
 Instructions for [Testing and Using the Solar Power Board](Solar-Power-Board-Testing-Instructions).
 
-You will need to [3D Print a Frame](vB3-CubeSat-Frame) and setup a [Ground Station](Ground-Station).
+You will need to [3D Print a Frame](vB3-CubeSat-Frame) and setup a [Ground Station](vB3-Ground-Station).
 
 
 
