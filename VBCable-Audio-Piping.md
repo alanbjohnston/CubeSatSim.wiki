@@ -18,7 +18,7 @@ Under Playback, right click Cable Input VBCable and select "Enable" or "Set as D
 
 ![VBCable Configuration](https://countingfromzero.net/amsat/4VBCableEnabled.PNG)  
 
-With your Playback configured correctly, the Cable Input should show green when a packet arrives, but you will not hear it anymore.  Adjust the volume on SDR# to maximum, and also set the volume on your PC to maximum as well.
+With your Playback configured correctly, the Cable Input should show green when a signal is present, but you will not hear it anymore.  Adjust the volume on SDR# to maximum, and also set the volume on your PC to maximum as well.
 
 ![VBCable Playback Configuration](https://countingfromzero.net/amsat/5VBCableWorking.PNG)
 
@@ -41,3 +41,9 @@ If you see the green bar in the Cable Input in Playback but not in the Cable Out
 then your microphone is muted.  Click on it to Unmute it:
 
 ![Microphone Unmuted](https://countingfromzero.net/amsat/MicrophoneUnMuted.PNG)
+
+In your decoding application, you need to select the audio input/sound device source as Cable Output.  You will not hear the output from your SDR, but your decoding software should receive the audio.  
+
+Some decoding software will allow you to monitor the input.  If you do this, be careful that this output is routed only to the speaker or headphones and not the Default output or the Cable Input - if this happens, there will be feedback and your telemetry decoding will fail.
+
+
