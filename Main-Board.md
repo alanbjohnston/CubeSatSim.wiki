@@ -24,6 +24,8 @@ If you don't have the ability to do SMD soldering, you can instead use an extern
 
 ![External BPF](http://countingfromzero.net/amsat/vb5/external_bpf.JPG)
 
+The instructions for the tape measure monopole or dipole are in the [Board-Stack](Board Stack) instructions.
+
 Here's the board with the SMD components soldered in:
 
 ![Step 3](https://countingfromzero.net/amsat/new/3.JPG)
