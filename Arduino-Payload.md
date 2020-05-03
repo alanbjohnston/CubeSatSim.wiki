@@ -1,14 +1,34 @@
 The STEM Payload Board uses a STM32F103C8T6 microcontroller, also known as a "blue pill" due to the shape and color.
 
-These instructions are for configuring the STM32 in the STEM Payload Board so that it can be programmed using the Arduino IDE.  Other programming methods and IDEs can be used as well.
-Before you can program the STM32, you need to flash a bootloader in it so you can push code using the micro USB interface.
+These instructions cover building the board and flashing and programming the STM32.
+
+## Building the STEM Payload Board
+
+This is the STEM Payload PCB Board:
+
+![http://countingfromzero.net/amsat/vb5/STEMBoard.JPG](STEM Payload PCB)
+
+A minimal build of the STEM Payload Board is shown here:
+
+![STEM Payload Board](http://countingfromzero.net/amsat/vb5/STEMPayloadBoard.jpeg)
+
+The minimal components are:
+- STM32F103C8T6 microcontroller mounted with two breakaway headers (included in the STM32 package usually).  Note that the micro USB connector should not face the edge of the board.
+- Diodes D3 and D5 to supply power to the STM32
+- JP24 and JP25 jumpers made with two 1x3 male pin headers and two jumpers.  The jumpers should be set closest to the STM32 to allow the STM32 to read the sensors.  To allow the Pi to read the sensors, set the jumpers in the other position.
+- 4.7k Resistors R5 and R7 as pullups for the I2C bus
+- BME-280 Temperature Humidity Barometric Pressure Sensor
+- MPU-6050 (GY-521) 3-Axis Accelerometer and Gyro
+
+The additional components can also be added to the board to provide additional sensors.
 
 ## Flashing the USB Bootloader
+
+These instructions are for configuring the STM32 in the STEM Payload Board so that it can be programmed using the Arduino IDE.  Other programming methods and IDEs can be used as well. Before you can program the STM32, you need to flash a bootloader in it so you can push code using the micro USB interface.
 
 This section describes how to flash a USB bootloader into the STM 32.
 
 Follow the instructions https://alselectro.wordpress.com/tag/stm32-usb-upload/  For the Serial USB-TTL adapter, I used the Moyina adapter https://www.amazon.com/gp/product/B075N82CDL/ Some of the lower cost ones just don't work.
-
 
 Wired up the STM32 to the USB-TTL adapter set to 3.3V
 
@@ -72,7 +92,7 @@ Open Examples/A_STM32_Examples/Digital/Blink and edit LED pin from PB1 to PC13 a
 
 Once you have your STM32 blinking, you are ready to program it with the software that will respond to queries from the CubeSatSim Raspberry Pi.
 
-Download the sketch arduino/PayloadOK.ino
+Download the sketch (code) [https://github.com/alanbjohnston/CubeSatSim/tree/master/arduino](PayloadOK.ino)
 
 Compile it and download to the STM32.
 
