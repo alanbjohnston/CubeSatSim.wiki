@@ -14,7 +14,9 @@ The CubeSatSim software requires Raspbian Stretch or Buster, full desktop or Lit
 - HDMI monitor, USB keyboard and mouse (to config WiFi and turn in SSH)
 - WiFi access point so you can access the Pi once SSH is enabled.
 
-Perform these steps with just the Pi - don't plug in the Main Board and the other boards until you have completed these steps.
+Perform these steps with just the Pi - don't plug in the Main Board and the other boards until you have completed these steps. You will just need your Pi with the micro SD card and a micro USB power supply, as shown here:
+
+![Pi and Power Supply](http://countingfromzero.net/amsat/vb5/PiZeroPS.JPG)
 
 Setup your Pi using [these instructions](Raspberry-Pi-Configuration) 
 
