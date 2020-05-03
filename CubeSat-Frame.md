@@ -4,6 +4,8 @@ Here is a [link to the STL files](https://www.thingiverse.com/thing:4333605) tha
 
 EDIT: The "Order This Printed" button seems to have disappeared.  Instead, download the Universal+1U+CubeSat+for+CubeSatSim.zip file from Thingiverse, then upload it to https://print.all3dp.com/.  Select "See Materials and Prices" and select PLA, and you can then get it printed and shipped to you! 
 
+I also like this 3D printed 3.5mm plug for the RBF switch. https://www.thingiverse.com/thing:10295 It is useful for shipping or other situations where you want to ensure the CubeSatSim is powered off but don't want the RBF tag attached.
+
 Here are the 3D printed parts:
 
 ![3D printed parts](http://countingfromzero.net/amsat/vb5/frame_parts.JPG).
