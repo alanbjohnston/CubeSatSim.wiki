@@ -137,7 +137,9 @@ Now reboot for all the changes to take effect:
 
 `sudo reboot now`
 
-After rebooting, tune your radio or SDR to 434.9 MHz FM, and you should receive telemetry from the CubeSatSim!
+After rebooting, tune your radio or SDR to 434.9 MHz FM, and you should receive a signal.  If you are testing with only the Pi, you will just hear Morse Code (CW) of your callsign once.  If you have build the [Main Board](Main-Board) and plugged it in or have build the [TFB](TFB) and plugged it into your Pi, you will hear telemetry as well.
+
+The demo.sh script always starts with the Morse Code callsign, then either sends telemetry in DUV FSK continuously, or it alternates between AFSK 1200 bps telemetry, DUV FSK telemetry, and BPSK telemetry.  On the next reboot of the Pi, the demo.sh script will do the other function.
 
 You can stop the service: 
 
