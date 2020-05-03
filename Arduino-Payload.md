@@ -6,7 +6,7 @@ These instructions cover building the board and flashing and programming the STM
 
 This is the STEM Payload PCB Board:
 
-![http://countingfromzero.net/amsat/vb5/STEMBoard.JPG](STEM Payload PCB)
+![STEM Payload PCB](http://countingfromzero.net/amsat/vb5/STEMBoard.JPG)
 
 A minimal build of the STEM Payload Board is shown here:
 
