@@ -34,5 +34,5 @@ With the top off, you can lower the board stack into the frame.  The board stack
 
 Note that the mounting hole which is a single hole is used for the post closest to the antenna on the board.
 
-Follow the [Assembly Instructions](CubeSat-Assembly-and-Disassembly-Instructions)
+Follow the [Assembly Instructions for the Board Stack](Board-Stack)
 
