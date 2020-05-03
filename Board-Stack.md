@@ -22,7 +22,7 @@ To continue your build, add four spacers on top of the Main Board.  Note that an
 
 ![Pi](https://countingfromzero.net/amsat/stack/stack4.JPG)
 
-Make sure the Remove Before Flight (RBF) pin and the Pi power supply is not connected directly to the Pi. This will ensure that the Pi will not power up before you are ready.  Test the polarity of the Battery Board before plugging it in:
+Make sure the Remove Before Flight (RBF) pin is inserted and the Pi power supply is not connected directly to the Pi. This will ensure that the Pi will not power up before you are ready.  Test the polarity of the Battery Board before plugging it in:
 
 ![Pi](https://countingfromzero.net/amsat/stack/stack5.JPG)
 
