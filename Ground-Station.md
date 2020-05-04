@@ -4,7 +4,7 @@ For the CubeSat Simulator Lite, older versions of the CubeSatSim (vB3 and older)
 
 ## Fox-1 Emulation Telemetry Decoding
 
-You will need a test version of FoxTelem.  Go to https://www.g0kla.com/foxtelem/downloads/test/ and download that version number for your OS (Windows, Mac, or Linux).  Follow the install instructions and run that version of FoxTelem.  You may have to update your version of Java – follow the prompts to do so. A box saying “Welcome to the Amsat Fox Telemetry Analysis Tool” will pop up. Select Continue to choose the default location for your directory. Select Yes a number of times to install the spacecraft files. Since this is test software, you may get some error messages.  Just select OK to the error message. In a minute, the FoxTelem application will load.
+You will need a test version of FoxTelem.  Go to https://www.g0kla.com/foxtelem/downloads/test/ and download the highest version number for your OS (Windows, Mac, or Linux).  Follow the install instructions and run that version of FoxTelem.  You may have to update your version of Java – follow the prompts to do so. A box saying “Welcome to the Amsat Fox Telemetry Analysis Tool” will pop up. Select Continue to choose the default location for your directory. Select Yes a number of times to install the spacecraft files. Since this is test software, you may get some error messages.  Just select OK to the error message. In a minute, the FoxTelem application will load.
 
 You should see a CubeSatSim-FSK tab and a CubeSatSim-BPSK tab - this is because we use different Fox ids for the two different telemetry modes.  The FSK mode emulates Fox-1A, 1B, 1C, and 1D, while the BPSK mode emulates Fox-1E and HuskySat-1.
 
