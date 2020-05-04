@@ -4,19 +4,13 @@ For the CubeSat Simulator Lite, older versions of the CubeSatSim (vB3 and older)
 
 ## Fox-1 Emulation Telemetry Decoding
 
-You will need a particular version of FoxTelem.  Go to the directory https://github.com/alanbjohnston/CubeSatSim/tree/master/spacecraft and note the highest version number in the directory.  Then go to https://www.g0kla.com/foxtelem/downloads/test/ and download that version number for your OS (Windows, Mac, or Linux).  Follow the install instructions and run that version of FoxTelem.  You may have to update your version of Java – follow the prompts to do so. A box saying “Welcome to the Amsat Fox Telemetry Analysis Tool” will pop up. Select Continue to choose the default location for your directory. Select Yes a number of times to install the spacecraft files. Since this is test software, you may get some error messages.  Just select OK to the error message. In a minute, the FoxTelem application will load.
+You will need a test version of FoxTelem.  Go to https://www.g0kla.com/foxtelem/downloads/test/ and download that version number for your OS (Windows, Mac, or Linux).  Follow the install instructions and run that version of FoxTelem.  You may have to update your version of Java – follow the prompts to do so. A box saying “Welcome to the Amsat Fox Telemetry Analysis Tool” will pop up. Select Continue to choose the default location for your directory. Select Yes a number of times to install the spacecraft files. Since this is test software, you may get some error messages.  Just select OK to the error message. In a minute, the FoxTelem application will load.
 
-
-
-Now, download all the CubeSat Simulator spacecraft files from the Github Directory https://github.com/alanbjohnston/CubeSatSim/tree/fox/spacecraft  that correspond to the version of FoxTelem that you are running.  You can do this by opening the particular file, then right click on the Raw button and select Save Link As... and save them in the spacecraft folder of your FoxTelem software folder. Make sure you don't change the filenames or add a .txt to the end of any of them - that will generate errors in FoxTelem.  
-
-In FoxTelem, select the menu Spacecraft/Add then select the CubeSat Simulator .MASTER files that you downloaded.  You should then see a CubeSatSim-FSK tab and a CubeSatSim-BPSK tab - this is because we use different Fox ids for the two different telemetry modes.  The FSK mode emulates Fox-1A, 1B, 1C, and 1D, while the BPSK mode emulates Fox-1E and HuskySat-1.
+You should see a CubeSatSim-FSK tab and a CubeSatSim-BPSK tab - this is because we use different Fox ids for the two different telemetry modes.  The FSK mode emulates Fox-1A, 1B, 1C, and 1D, while the BPSK mode emulates Fox-1E and HuskySat-1.
 
 In the Input tab, select RTL SDR with FSK DUV selected and IQ button (you will need to have your RTL-SDR plugged into a USB port). 
 
-Set the Center Frequency as 434900 and then click Start.
-
-Drag the bottom of the FoxTelem window down and the FFT spectrum plot window will appear.  You should see a telemetry signal from your CubeSat Simulator.
+Set the Center Frequency as 434900 and then click Start.  Drag the bottom of the FoxTelem window down and the FFT spectrum plot window will appear.  You should see a telemetry signal from your CubeSat Simulator.
 
 Watch for Frames and Payloads counts to increment in bottom right corner of window.
 
