@@ -26,7 +26,7 @@ When the ARISS Radio Pi is running, you will have a number of ways of using the 
 
 There are multiple ways to connect your Pi to your network. 
 
-1. If you have a router with an Ethernet port, you can connect your Pi using an Ethernet cable.
+1. If you have a router with an Ethernet port, you can connect your Pi using an Ethernet cable to a LAN port on your router.
 
 2. The Pi is pre-configured for the CubeSatSim WiFi network with a network name SSID of CubeSatSim and a password of amsatao7 (Note that the second to last character is o for OSCAR, as in AMSAT AO-7, the best satellite ever!). If you have this network, or can configure an existing network for this SSID and password, then your Pi will automatically connect. 
 
