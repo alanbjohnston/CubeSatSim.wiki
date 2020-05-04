@@ -12,7 +12,7 @@ In the Input tab, select RTL SDR with FSK DUV selected and IQ button (you will n
 
 Set the Center Frequency as 434900 and then click Start.  Drag the bottom of the FoxTelem window down and the FFT spectrum plot window will appear.  You should see a telemetry signal from your CubeSat Simulator.
 
-Watch for Frames and Payloads counts to increment in bottom right corner of window.
+If the CubeSatSim is alternating modes, you will see the signal change and sometimes disappear.  Or, it may be in the continuous FSK mode, in which case the signal will be steady.  Click on each signal as it appears until you see the Frames and Payloads counts increment in the bottom right corner of window.
 
 Click on the CubeSatSim-FSK tab.  
 
@@ -25,6 +25,8 @@ The time axis shows the Uptime, the time in seconds since the Raspberry Pi was l
 In the Input tab, click Stop.  Click yes to the popup asking if you want to Stop decoding while pass in progress.
 
 Select BPSK then click Start.
+
+To decode BPSK frames, the CubeSatSim will need to be in the alternating mode.  If it is in the continuous FSK mode, press and release the pushbutton to reboot.  When the CubeSatSim comes back after 30 seconds, it should be in the alternating mode.
 
 Watch for Frames and Payloads counts to increase in bottom left corner of window.
 
