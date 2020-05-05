@@ -114,7 +114,7 @@ Here is a battery board with AA batteries:
 
 Be extremely careful of the battery polarity.  There is no standard for the red/black polarity of the JST 2.0mm connectors.  Some suppliers will ship different polarities at different times.  Some 3 cell battery holders come with a JST 2.0mm connector on them.  Again, double check the polarity to be sure it is correct.  When testing the polarity with a digital voltmeter, be very careful not to short the pins together, as this could damage the battery or cause a hot spot.
 
-Next, build the[STEM Payload Board](Arduino).
+Next, build the[STEM Payload Board](Arduino-Payload).
 
 Now you are ready to put the [Board Stack](Board-Stack) together.
 
