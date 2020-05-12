@@ -8,9 +8,15 @@ You will need a test version of FoxTelem.  Go to https://www.g0kla.com/foxtelem/
 
 When FoxTelem runs for the first time, a box saying “Welcome to the Amsat Fox Telemetry Analysis Tool” will pop up. Select Continue to choose the default location for your directory. Select Yes a number of times to install the spacecraft files. Since this is test software, you may get some error messages.  Just select OK to the error message. In a minute, the FoxTelem application will load.
 
-You should see a CubeSatSim-FSK tab and a CubeSatSim-BPSK tab - this is because we use different Fox ids for the two different telemetry modes.  The FSK mode emulates Fox-1A, 1B, 1C, and 1D, while the BPSK mode emulates Fox-1E and HuskySat-1.
+You should see a CubeSatSim-FSK tab and a CubeSatSim-BPSK tab - this is because we use different Fox ids for the two different telemetry modes.  The FSK mode emulates Fox-1A, 1B, 1C, and 1D telemetry, while the BPSK mode emulates Fox-1E and HuskySat-1 telemetry.
 
-In the Input tab, select RTL SDR with FSK DUV selected and IQ button (you will need to have your RTL-SDR plugged into a USB port). 
+In the Input tab, select the FSK DUV radio button and the .  To test FoxTelem, download this WAV file and save.
+
+https://drive.google.com/open?id=1U5Poyz5y52u4I8FJMaPQtNq4imd6Fr-h
+
+In the Input tab, under FSK select the DUV option.  On the audio source, select the IQ option. Next, click on the “Select audio source here the press start” drop down menu and select "Load Wav File". A file menu will open and you should select the WAV file you downloaded earlier, then click on the Start button.
+
+If you have an RTL-SDR USB dongle plugged in, you can receive live telemetry from your CubeSatSim.  In the Input tab, select RTL SDR with FSK DUV and IQ still selected. 
 
 Set the Center Frequency as 434900 and then click Start.  Drag the bottom of the FoxTelem window down and the FFT spectrum plot window will appear.  You should see a telemetry signal from your CubeSat Simulator.
 
