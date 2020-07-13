@@ -12,11 +12,11 @@ You should see a CubeSatSim-FSK tab and a CubeSatSim-BPSK tab - this is because 
 
 In the Input tab, select the FSK DUV radio button and the .  To test FoxTelem, download this WAV file and save.
 
-https://drive.google.com/open?id=1U5Poyz5y52u4I8FJMaPQtNq4imd6Fr-h
+https:cubesatsim.org/wav
 
-In the Input tab, under FSK select the DUV option.  On the audio source, select the IQ option. Next, click on the “Select audio source here the press start” drop down menu and select "Load Wav File". A file menu will open and you should select the WAV file you downloaded earlier, then click on the Start button.
+In the Input tab, under FSK select the DUV option.  On the audio source, select the AF option. Next, click on the “Select audio source here the press start” drop down menu and select "Load Wav File". A file menu will open and you should select the WAV file you downloaded earlier, then click on the Start button.
 
-If you have an RTL-SDR USB dongle plugged in, you can receive live telemetry from your CubeSatSim.  In the Input tab, select RTL SDR with FSK DUV and IQ still selected. 
+If you have an RTL-SDR USB dongle plugged in, you can receive live telemetry from your CubeSatSim.  In the Input tab, select RTL SDR with FSK DUV and IQ selected. 
 
 Set the Center Frequency as 434900 and then click Start.  Drag the bottom of the FoxTelem window down and the FFT spectrum plot window will appear.  You should see a telemetry signal from your CubeSat Simulator.
 
