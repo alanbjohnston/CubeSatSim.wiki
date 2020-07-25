@@ -14,11 +14,17 @@ Step 1 Build.  Before any tests can be done, you at least need to have completed
 
 - BPF installed
 
+Here is an example Step 1 Build board
+
+![PCB](http://countingfromzero.net/amsat/testing/step1.JPG)
+
 In addition, these tests require the software to be installed.
 
 Green LED Test 
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run and turn on the green LED.  If the LED doesn't illuminate, it might mean there is a problem with the LED circuit or that the software isn't running.
+
+![PCB](http://countingfromzero.net/amsat/testing/step1_green_led.JPG)
 
 Pushbutton Test 
 
@@ -28,6 +34,8 @@ Blue LED Test
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run. When the CubeSatSim is transmitting, the blue LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
 
+![PCB](http://countingfromzero.net/amsat/testing/step1_blue_led.JPG)
+
 Transmit Test 
 
 If the blue LED is illuminated, you can tune your radio or SDR to 434.9 MHz to see if you see a signal. If your blue LED is illuminated but you don't see a signal, check your antenna on the CubeSatSim, antenna on your radio or SDR, and the gain and frequency on your SDR or radio. If your pushbutton is working, you can try the three different modes: AFSK, FSK, and BPSK - you can see and hear the difference on your radio.  If you have your FoxTelem ground station working, you can try to decode frames in FSK and BPSK modes.  
@@ -35,6 +43,8 @@ If the blue LED is illuminated, you can tune your radio or SDR to 434.9 MHz to s
 Red LED Test
 
 You don't need the Pi plugged in or powered up for this test, but you do need to micro USB connector installed and a charging cable plugged into a computer or a power outlet.  When the charging cable is plugged in, the red LED will illuminate. If it doesn't, check the red LED circuit, micro USB connector, or your power cable.
+
+![PCB](http://countingfromzero.net/amsat/testing/step1_red_led.JPG)
 
 Step 2 Build.  Step 2 build has Step 1 build complete plus these elements
 
@@ -48,6 +58,9 @@ Step 2 Build.  Step 2 build has Step 1 build complete plus these elements
 
 - 4.7k resistors installed as R4 and R6
 
+Here is an example Step 2 Build board
+
+![PCB](http://countingfromzero.net/amsat/testing/step2.JPG)
 
 Solar Power Test
 
@@ -61,6 +74,7 @@ With the Pi plugged into the main board and powered directly on the micro USB po
 
 Battery Sensor Test
 
+![PCB](http://countingfromzero.net/amsat/testing/step2_battery.JPG)
 
 Bus Sensor Test
 
