@@ -88,6 +88,10 @@ Create a sim.cfg configuration file with your amateur radio callsign (in all cap
      
 `echo "callsign" >> sim.cfg`
 
+`echo "ARG1=f" >> .mode`
+
+This will set the telemetry mode to FSK. To set it to AFSK telemetry or BPSK telemetry, change it to `ARG1=a` or `ARG1=b` 
+
 Compile the code:
 
 `make rebuild`
@@ -132,6 +136,10 @@ To make the demo.sh script run automatically on boot:
 `sudo cp ~/CubeSatSim/systemd/cubesatsim.service /etc/systemd/system/cubesatsim.service`
 
 `sudo systemctl enable cubesatsim`
+
+`sudo cp ~/CubeSatSim/systemd/rpitx.service /etc/systemd/system/rpitx.service`
+
+`sudo systemctl enable rpitx`
 
 Now reboot for all the changes to take effect:
 
