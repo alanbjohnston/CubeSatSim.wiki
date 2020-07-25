@@ -78,14 +78,38 @@ and you should see a non-zero voltage for each I/V Sensor that is installed.  If
 
 ![PCB](http://countingfromzero.net/amsat/testing/telem%20test2.PNG)
 
+And this time with stronger illumination:
 
-
-
+![PCB](http://countingfromzero.net/amsat/testing/telem%20test3.PNG)
 
 
 Battery Sensor Test
 
+If your Battery Board is built, you can test the Battery I/V sensor with the battery plugged in:
+
 ![PCB](http://countingfromzero.net/amsat/testing/step2_battery.JPG)
+
+First power up the Pi without it plugged into the Main Board.  In the terminal window type:
+
+`sudo systemctl disable cubesatsim`
+
+This will stop the CubeSatSim software so that the Pi will not be shutdown if your battery voltage is low.  Next, shut down the Pi by typing:
+
+`sudo shutdown now`
+
+Once the Pi is shutdown, plug it into the Main board and plug and press the pushbutton to start it up.  The green and blue LEDs will not illuminate since the CubeSat software isn't running. Open a terminal window in the Pi and type
+
+`CubeSatSim/telem`
+
+and you should see a non-zero voltage for each I/V Sensor that is installed.
+
+For example, this shows all I/V Sensors installed and a battery plugged in.
+
+![PCB](http://countingfromzero.net/amsat/testing/telem%20test4.PNG)
+
+
+
+
 
 Bus Sensor Test
 
