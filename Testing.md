@@ -48,7 +48,9 @@ You don't need the Pi plugged in or powered up for this test, but you do need to
 
 ![PCB](http://countingfromzero.net/amsat/testing/step1_red_led.JPG)
 
-## Step 2 Build.  Step 2 build has Step 1 build complete plus these elements
+## Step 2 Build.  
+
+Step 2 build has Step 1 build complete plus these elements
 
 - At least one I/V Sensor board installed. e.g the +X board (could also be the -X, +Y, -Y, +Z, or -Z I/V Sensor)
 
