@@ -2,7 +2,9 @@ Testing your CubeSatSim can be done once your build is complete, or you can test
 
 The tests are labeled for reference.
 
-Step 1 Build.  Before any tests can be done, you at least need to have completed these build steps, which we will call Step 1:
+## Step 1 Build.  
+
+Before any tests can be done, you at least need to have completed these build steps, which we will call Step 1:
 
 - GPIO installed
 
@@ -20,33 +22,33 @@ Here is an example Step 1 Build board
 
 In addition, these tests require the software to be installed.
 
-Green LED Test 
+### Green LED Test 
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run and turn on the green LED.  If the LED doesn't illuminate, it might mean there is a problem with the LED circuit or that the software isn't running.
 
 ![PCB](http://countingfromzero.net/amsat/testing/step1_green_led.JPG)
 
-Pushbutton Test 
+### Pushbutton Test 
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  When the pushbutton is pressed and held, the green LED should blink.  When pressed and immediately released, the Pi should reboot.  When pressed and held until the green LED flashes slowly, the Pi should shutdown (the tiny green LED on the Pi will flash then go out)
 
-Blue LED Test
+### Blue LED Test
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run. When the CubeSatSim is transmitting, the blue LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
 
 ![PCB](http://countingfromzero.net/amsat/testing/step1_blue_led.JPG)
 
-Transmit Test 
+### Transmit Test 
 
 If the blue LED is illuminated, you can tune your radio or SDR to 434.9 MHz to see if you see a signal. If your blue LED is illuminated but you don't see a signal, check your antenna on the CubeSatSim, antenna on your radio or SDR, and the gain and frequency on your SDR or radio. If your pushbutton is working, you can try the three different modes: AFSK, FSK, and BPSK - you can see and hear the difference on your radio.  If you have your FoxTelem ground station working, you can try to decode frames in FSK and BPSK modes.  
 
-Red LED Test
+### Red LED Test
 
 You don't need the Pi plugged in or powered up for this test, but you do need to micro USB connector installed and a charging cable plugged into a computer or a power outlet.  When the charging cable is plugged in, the red LED will illuminate. If it doesn't, check the red LED circuit, micro USB connector, or your power cable.
 
 ![PCB](http://countingfromzero.net/amsat/testing/step1_red_led.JPG)
 
-Step 2 Build.  Step 2 build has Step 1 build complete plus these elements
+## Step 2 Build.  Step 2 build has Step 1 build complete plus these elements
 
 - At least one I/V Sensor board installed. e.g the +X board (could also be the -X, +Y, -Y, +Z, or -Z I/V Sensor)
 
@@ -62,11 +64,11 @@ Here is an example Step 2 Build board
 
 ![PCB](http://countingfromzero.net/amsat/testing/step2.JPG)
 
-Solar Power Test
+### Solar Power Test
 
 You don't need the Pi plugged in or powered up for this test, but you do need the solar panel plugged into the JST connector and illuminated with light.  The red LED will illuminate.  
 
-I/V Sensor Test
+### I/V Sensor Test
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  If you have installed the Battery I/V Sensor, you will need to first do the Battery Sensor Test below as the CubeSatSim might shutdown as soon as it starts up due to sensing a low battery voltage. 
 
@@ -83,7 +85,7 @@ And this time with stronger illumination:
 ![PCB](http://countingfromzero.net/amsat/testing/telem%20test3.PNG)
 
 
-Battery Sensor Test
+### Battery Sensor Test
 
 If your Battery Board is built, you can test the Battery I/V sensor with the battery plugged in:
 
@@ -111,7 +113,7 @@ The current will read zero since you are powering the Pi directly, not through t
 
 The software sill start the next time the Pi turns on.
 
-5V Bus Sensor Test
+### 5V Bus Sensor Test
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  If you have installed the 5V Bus I/V Sensor, you can test it by opening a terminal window and typing:
 
@@ -119,7 +121,7 @@ With the Pi plugged into the main board and powered directly on the micro USB po
 
 You should see a voltage close to 5V for the Bus as shown above.  The current will read zero since you are powering the Pi directly, not through the Main Board.
 
-Step 3 Build.  This a complete build with the components in Step 1 and Step 2 plus:
+## Step 3 Build.  This a complete build with the components in Step 1 and Step 2 plus:
 
 - Battery Charging board installed
 
@@ -131,7 +133,7 @@ Step 3 Build.  This a complete build with the components in Step 1 and Step 2 pl
 
 For these tests, use an arrangement known as a "flat sat" where the various CubeSat boards are connected side by side instead of stacked so you can get access to everything:
 
-Running Test
+### Running Test
 
 When you unplug the RBF pin, you will see a small red LED on the 5V Boost Converter board and the Pi will turn on (the small green LED on the Pi will blink).  The green LED will turn on and the blue LED will occasionally blink if the CubeSatSim software is running.  If you illuminate a Solar Panel, the red LED will illuminate.
 
@@ -139,22 +141,13 @@ When you unplug the RBF pin, you will see a small red LED on the 5V Boost Conver
 
 If you have the FoxTelem Ground Station running, you can verify the Battery Voltage and Current, and the PSU Voltage and Current in the CubeSatSim FSK Health Tab.
 
-Charging Test
+### Charging Test
 
 When you plug in the micro USB cable connected to an outlet, the red LED will illuminate and a small red LED will illuminate on the Battery Charging Board.
 
 ![PCB](http://countingfromzero.net/amsat/testing/step3_charging.JPG)
 
 In FoxTelem, the Battery Voltage will jump up and the Battery current will be negative, indicating the current is flowing into the battery to charge it.  If the battery is discharged, this could be around 300 mA, or less than 100 mA for a fully charged battery.
-
-
-
-
-
-
-Battery Charging Test
-
-When you plug 
 
 
 
