@@ -1,0 +1,70 @@
+Testing your CubeSatSim can be done once your build is complete, or you can test at intermediate points.  Testing as you go along can be good in that it will give you confidence in your work, and also can save you time in troubleshooting since some functions have tested OK and can be eliminated as possibilities.
+
+The tests are labeled for reference.
+
+Step 1 Build.  Before any tests can be done, you at least need to have completed these build steps, which we will call Step 1:
+
+- GPIO installed
+
+- LEDs installed
+
+- Pushbutton installed
+
+- 1k R8 installed
+
+- BPF installed
+
+In addition, these tests require the software to be installed.
+
+Green LED Test 
+
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run and turn on the green LED.  If the LED doesn't illuminate, it might mean there is a problem with the LED circuit or that the software isn't running.
+
+Pushbutton Test 
+
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  When the pushbutton is pressed and held, the green LED should blink.  When pressed and immediately released, the Pi should reboot.  When pressed and held until the green LED flashes slowly, the Pi should shutdown (the tiny green LED on the Pi will flash then go out)
+
+Blue LED Test
+
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run. When the CubeSatSim is transmitting, the blue LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
+
+Transmit Test 
+
+If the blue LED is illuminated, you can tune your radio or SDR to 434.9 MHz to see if you see a signal. If your blue LED is illuminated but you don't see a signal, check your antenna on the CubeSatSim, antenna on your radio or SDR, and the gain and frequency on your SDR or radio. If your pushbutton is working, you can try the three different modes: AFSK, FSK, and BPSK - you can see and hear the difference on your radio.  If you have your FoxTelem ground station working, you can try to decode frames in FSK and BPSK modes.  
+
+Red LED Test
+
+You don't need the Pi plugged in or powered up for this test, but you do need to micro USB connector installed and a charging cable plugged into a computer or a power outlet.  When the charging cable is plugged in, the red LED will illuminate. If it doesn't, check the red LED circuit, micro USB connector, or your power cable.
+
+Step 2 Build.  Step 2 build has Step 1 build complete plus these elements
+
+- At least one I/V Sensor board installed. e.g the +X board (could also be the -X, +Y, -Y, +Z, or -Z I/V Sensor)
+
+- At least one solar panel and cable built
+
+- At least one diode associated with the I/V Sensor board that is installed. e.g. D9 for the +X I/V Sensor board.
+
+- At least one JST connector installed for the I/V Sensor board e.g +X Solar connector.
+
+- 4.7k resistors installed as R4 and R6
+
+
+Solar Power Test
+
+You don't need the Pi plugged in or powered up for this test, but you do need the solar panel plugged into the JST connector and illuminated with light.  The red LED will illuminate.  
+
+I2C Sensor Test
+
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  If you have installed the Battery INA, you will need to first do the Battery Sensor Test below as the CubeSatSim might shutdown as soon as it starts up due to sensing a low battery voltage. 
+
+
+
+Battery Sensor Test
+
+
+Bus Sensor Test
+
+
+ 
+
+
