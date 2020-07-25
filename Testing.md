@@ -101,19 +101,35 @@ Once the Pi is shutdown, plug it into the Main board and plug and press the push
 
 `CubeSatSim/telem`
 
-and you should see a non-zero voltage for each I/V Sensor that is installed.
-
-For example, this shows all I/V Sensors installed and a battery plugged in.
+and you should see a non-zero voltage for each I/V Sensor that is installed and a voltage for the Battery between 3V and 4.5V. For example, this shows all six I/V Sensors installed and a battery plugged in.
 
 ![PCB](http://countingfromzero.net/amsat/testing/telem%20test4.PNG)
 
+The current will read zero since you are powering the Pi directly, not through the Main Board. When you are done testing, restart the CubeSatSim software by typing:
 
+`sudo systemctl enable cubesatsim`
 
+The software sill start the next time the Pi turns on.
 
+5V Bus Sensor Test
 
-Bus Sensor Test
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  If you have installed the 5V Bus I/V Sensor, you can test it by opening a terminal window and typing:
 
+`CubeSatSim/telem`
 
- 
+You should see a voltage close to 5V for the Bus as shown above.  The current will read zero since you are powering the Pi directly, not through the Main Board.
+
+Step 3 Build.  This a complete build with the components in Step 1 and Step 2 plus:
+
+- Battery Charging board installed
+
+- 5V Boost Regulator board installed
+
+![PCB](http://countingfromzero.net/amsat/testing/step3.JPG)
+
+Battery Charging Test
+
+When you plug 
+
 
 
