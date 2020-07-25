@@ -125,7 +125,32 @@ Step 3 Build.  This a complete build with the components in Step 1 and Step 2 pl
 
 - 5V Boost Regulator board installed
 
+- RBF switch and plug installed
+
 ![PCB](http://countingfromzero.net/amsat/testing/step3.JPG)
+
+For these tests, use an arrangement known as a "flat sat" where the various CubeSat boards are connected side by side instead of stacked so you can get access to everything:
+
+Running Test
+
+When you unplug the RBF pin, you will see a small red LED on the 5V Boost Converter board and the Pi will turn on (the small green LED on the Pi will blink).  The green LED will turn on and the blue LED will occasionally blink if the CubeSatSim software is running.  If you illuminate a Solar Panel, the red LED will illuminate.
+
+![PCB](http://countingfromzero.net/amsat/testing/step3_running.JPG)
+
+If you have the FoxTelem Ground Station running, you can verify the Battery Voltage and Current, and the PSU Voltage and Current in the CubeSatSim FSK Health Tab.
+
+Charging Test
+
+When you plug in the micro USB cable connected to an outlet, the red LED will illuminate and a small red LED will illuminate on the Battery Charging Board.
+
+![PCB](http://countingfromzero.net/amsat/testing/step3_charging.JPG)
+
+In FoxTelem, the Battery Voltage will jump up and the Battery current will be negative, indicating the current is flowing into the battery to charge it.  If the battery is discharged, this could be around 300 mA, or less than 100 mA for a fully charged battery.
+
+
+
+
+
 
 Battery Charging Test
 
