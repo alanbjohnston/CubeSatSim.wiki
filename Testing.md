@@ -66,9 +66,20 @@ Solar Power Test
 
 You don't need the Pi plugged in or powered up for this test, but you do need the solar panel plugged into the JST connector and illuminated with light.  The red LED will illuminate.  
 
-I2C Sensor Test
+I/V Sensor Test
 
-With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  If you have installed the Battery INA, you will need to first do the Battery Sensor Test below as the CubeSatSim might shutdown as soon as it starts up due to sensing a low battery voltage. 
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  If you have installed the Battery I/V Sensor, you will need to first do the Battery Sensor Test below as the CubeSatSim might shutdown as soon as it starts up due to sensing a low battery voltage. 
+
+Open a terminal window in the Pi and type
+
+`CubeSatSim/telem`
+
+and you should see a non-zero voltage for each I/V Sensor that is installed.  If you have a Solar Panel plugged into an I/V sensor and it is illuminated, you should see a voltage greater than 2V.  For example, this shows only the +X I/V Sensor installed and a Solar Panel plugged into it:
+
+![PCB](http://countingfromzero.net/amsat/testing/telem%20test2.PNG)
+
+
+
 
 
 
