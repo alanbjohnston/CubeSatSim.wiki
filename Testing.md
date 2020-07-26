@@ -30,11 +30,19 @@ In addition, these tests require the software to be installed.
 
 With the Pi plugged into the Step 1 Build and powered directly via the Pi USB port, the Pi will turn on and the tiny green LED on the Pi will be in or blinking. 
 
+IMPORTANT NOTE: If your CubeSatSim is built beyond Step 2, DO NOT plug the USB power directly into the Pi - this could damage it. Instead, to do this test just use battery power as shown here
+
+![PCB](http://countingfromzero.net/amsat/testing/green-led-complete.JPG)
+
 If the Pi does not turn on, make sure your USB cable and power plug are functioning and plugged directly into the Pi (i.e. not plugged into the CubeSatSim board). Make sure the Pi has a micro SD card with the Raspbian operating system installed. Otherwise, check the installation of the GPIO header for short circuits.
 
 ### Green LED Test 
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run and turn on the green LED.  
+
+IMPORTANT NOTE: If your CubeSatSim is built beyond Step 2, DO NOT plug the USB power directly into the Pi - this could damage it. Instead, plug the USB power cord into the Main board as shown here
+
+![PCB](http://countingfromzero.net/amsat/testing/red-led-complete.JPG)
 
 If the LED doesn't illuminate, it might mean there is a problem with the LED circuit or that the software isn't running.
 
@@ -49,6 +57,10 @@ If the green LED doesn’t blink, there might be a problem with the push button 
 ### Blue LED Test
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run. When the CubeSatSim is transmitting, the blue LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
+
+IMPORTANT NOTE: If your CubeSatSim is built beyond Step 2, DO NOT plug the USB power directly into the Pi - this could damage it. Instead, to do this test just use battery power or the USB power cable plugged into the Main board as shown here
+
+![PCB](http://countingfromzero.net/amsat/testing/green-blue-complete.JPG)
 
 If the blue LED doesn’t illuminate, it might mean there is a problem with the blue LED install or the software.
 
