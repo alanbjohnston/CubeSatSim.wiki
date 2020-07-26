@@ -22,6 +22,12 @@ Here is an example Step 1 Build board
 
 In addition, these tests require the software to be installed.
 
+### Pi Test
+
+With the Pi plugged into the Step 1 Build and powered directly via the Pi USB port, the Pi will turn on and the tiny green LED on the Pi will be in or blinking. 
+
+If the Pi does not turn on, make sure your USB cable and power plug are functioning and plugged directly into the Pi (i.e. not plugged into the CubeSatSim board). Make sure the Pi has a micro SD card with the Raspbian operating system installed. Otherwise, check the installation of the GPIO header for short circuits.
+
 ### Green LED Test 
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run and turn on the green LED.  
