@@ -28,7 +28,7 @@ In addition, these tests require the software to be installed.
 
 ### Pi Test
 
-With the Pi plugged into the Step 1 Build and powered directly via the Pi USB port, the Pi will turn on and the tiny green LED on the Pi will be in or blinking. 
+With the Pi plugged into the Step 1 Build and powered directly via the Pi USB port, the Pi will turn on and the tiny green LED on the Pi will be on or blinking. 
 
 ![PCB](http://countingfromzero.net/amsat/testing/pi-test-step1.JPG)
 
@@ -108,7 +108,7 @@ If the LED doesn’t illuminate for the solar panel but it does illuminate for t
 
 ### Solar Panel Voltage Sensor Test
 
-With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  If you have installed the Battery I/V Sensor, you will need to first do the Battery Sensor Test below as the CubeSatSim might shutdown as soon as it starts up due to sensing a low battery voltage. 
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run.  If you have installed the Battery I/V Sensor, you will need to first do the Battery Sensor Test below as the CubeSatSim might shutdown as soon as it starts up due to sensing a low battery voltage. 
 
 Open a terminal window in the Pi and type
 
@@ -150,7 +150,7 @@ The current will read zero since you are powering the Pi directly, not through t
 
 `sudo systemctl enable cubesatsim`
 
-The software sill start the next time the Pi turns on.
+The software will start the next time the Pi turns on.
 
 If you don’t get a voltage, there might be a problem with the Battery I/V Sensor such as the wrong address setting. Or, there might be a problem with your Battery Board such as an incorrect wiring or polarity, or a battery cell popped out or reversed.
 
