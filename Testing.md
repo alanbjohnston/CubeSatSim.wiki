@@ -60,13 +60,13 @@ If the green LED doesn’t blink, there might be a problem with the push button 
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run. When the CubeSatSim is transmitting, the blue LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
 
+![PCB](http://countingfromzero.net/amsat/testing/step1_blue_led.JPG)
+
 IMPORTANT NOTE: If your CubeSatSim is built beyond Step 2, DO NOT plug the USB power directly into the Pi - this could damage it. Instead, to do this test just use battery power or the USB power cable plugged into the Main board as shown here
 
 ![PCB](http://countingfromzero.net/amsat/testing/blue-led-complete.JPG)
 
 If the blue LED doesn’t illuminate, it might mean there is a problem with the blue LED install or the software.
-
-![PCB](http://countingfromzero.net/amsat/testing/step1_blue_led.JPG)
 
 ### Transmit Test 
 
