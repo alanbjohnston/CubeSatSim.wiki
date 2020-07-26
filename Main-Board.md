@@ -3,6 +3,8 @@ To assemble the boards, you will need these tools:
 - Soldering iron and solder 
 - Hot glue gun (helpful)
 - Small Philips screwdriver
+- Needle nose pliers
+- wire strippers or a blade
 
 # Main Board Instructions
 
@@ -47,6 +49,10 @@ Then, solder the RBF switch (3.5mm audio jack), push button switch, micro USB he
 Next, solder the stacking GPIO header.  The female side of the connector should be on the bottom of the PCB.  The pins are soldered on the top PCB:
 
 ![Step 9](https://countingfromzero.net/amsat/new/9.JPG)
+
+At this point in the build, you could do the following tests:
+- [Green LED Test](Testing#green-led-test)
+
 
 Next, solder the 1x6 pin headers on four of the INA219 boards, using the same approach as for the micro USB board:
 
