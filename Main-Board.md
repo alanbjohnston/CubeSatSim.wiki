@@ -120,7 +120,7 @@ You can now complete the testing with these test cases:
 
 - [Running Test](Testing#running-test)
 - [Charging Test](Testing#charging-test)
-- [Solar Panel Current Sensor Test](Testing#solar-panel current-sensor-test)
+- [Solar Panel Current Sensor Test](Testing#solar-panel-current-sensor-test)
 
 ## Battery Board Instructions
 
