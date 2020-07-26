@@ -4,17 +4,21 @@ The tests are labeled for reference.
 
 ## Step 1 Build
 
-Before any tests can be done, you at least need to have completed these build steps, which we will call Step 1:
+Before any tests can be done, you at least need to have these components installed, which we will call Step 1:
 
-- GPIO header installed
+- GPIO header
 
-- LEDs installed
+- Red, Green, and Blue LEDS
 
-- Push button installed
+- Push Button
 
-- 1k Ohm resistor R8 installed
+- 1k Ohm resistor R8
 
-- BPF installed
+- BPF
+
+- micro USB connector
+
+- Protection diode D9  
 
 Here is an example Step 1 Build board
 
@@ -66,17 +70,17 @@ If it doesn't illuminate, check the red LED circuit, micro USB connector, or you
 
 ## Step 2 Build
 
-The Step 2 Build has Step 1 build complete plus these elements:
+The Step 2 Build has Step 1 build complete plus these components:
 
-- At least one I/V Sensor board installed. e.g the +X board (could also be the -X, +Y, -Y, +Z, or -Z I/V Sensor)
+- At least one I/V Sensor board, e.g the +X board (could also be the -X, +Y, -Y, +Z, or -Z I/V Sensor)
 
 - At least one solar panel and cable built
 
-- At least one diode associated with the I/V Sensor board that is installed if it is for a Solar Panel (the Battery and 5V Bus I/V Sensors do not need a diode to function). e.g. D9 for the +X I/V Sensor board.
+- At least one diode associated with the I/V Sensor board if it is for a Solar Panel (the Battery and 5V Bus I/V Sensors do not need a diode to function). e.g. D9 for the +X I/V Sensor board.
 
-- At least one JST connector installed for the I/V Sensor board e.g +X Solar connector.
+- At least one JST connector for the I/V Sensor board e.g +X Solar connector.
 
-- Two 4.7k Ohm resistors installed as R4 and R6
+- Two 4.7k Ohm resistors as R4 and R6
 
 Here is an example Step 2 Build board
 
@@ -148,15 +152,15 @@ If you don’t get a voltage, there might be a problem with the 5V Bus I/V Senso
 
 ## Step 3 Build
 
-This a complete build with the components in Step 1 and Step 2 plus:
+This a complete build with the components in Step 1 and Step 2 plus these components installed:
 
-- Battery Charging board installed
+- Battery Charging board
 
-- 5V Boost Converter and Regulator board installed
+- 5V Boost Converter and Regulator board
 
-- RBF switch and plug installed
+- RBF switch and plug
 
-- PTC resettable fuse and Zener protection diode installed
+- PTC resettable fuse and Zener protection diode
 
 ![PCB](http://countingfromzero.net/amsat/testing/step3.JPG)
 
