@@ -2,17 +2,17 @@ Testing your CubeSatSim can be done once your build is complete, or you can test
 
 The tests are labeled for reference.
 
-## Step 1 Build.  
+## Step 1 Build
 
 Before any tests can be done, you at least need to have completed these build steps, which we will call Step 1:
 
-- GPIO installed
+- GPIO header installed
 
 - LEDs installed
 
-- Pushbutton installed
+- Push button installed
 
-- 1k R8 installed
+- 1k Ohm resistor R8 installed
 
 - BPF installed
 
@@ -36,15 +36,15 @@ If the LED doesn't illuminate, it might mean there is a problem with the LED cir
 
 ![PCB](http://countingfromzero.net/amsat/testing/step1_green_led.JPG)
 
-### Pushbutton Test 
+### Push Button Test 
 
-With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  When the pushbutton is pressed and held, the green LED should blink.  When pressed and immediately released, the Pi should reboot.  When pressed and held until the green LED flashes slowly, the Pi should shutdown (the tiny green LED on the Pi will flash then go out).
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  When the push button is pressed and held, the green LED should blink.  When pressed and immediately released, the Pi should reboot.  When pressed and held until the green LED flashes slowly, the Pi should shutdown (the tiny green LED on the Pi will flash then go out).
 
 If the green LED doesn’t blink, there might be a problem with the push button install or with the pi-power-button software.
 
 ### Blue LED Test
 
-With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run. When the CubeSatSim is transmitting, the blue LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run. When the CubeSatSim is transmitting, the blue LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
 
 If the blue LED doesn’t illuminate, it might mean there is a problem with the blue LED install or the software.
 
@@ -54,20 +54,19 @@ If the blue LED doesn’t illuminate, it might mean there is a problem with the 
 
 If the blue LED is illuminated, you can tune your radio or SDR to 434.9 MHz to see if you see a signal. If your pushbutton is working, you can try the three different modes: AFSK, FSK, and BPSK - you can see and hear the difference on your radio.  If you have your FoxTelem ground station working, you can try to decode frames in FSK and BPSK modes. 
 
-
 If your blue LED is illuminated but you don't see a signal, check your antenna on the CubeSatSim, antenna on your radio or SDR, and the gain and frequency on your SDR or radio. Or there may be a problem with the rpitx transmit software.
 
 ### Red LED Test
 
-You don't need the Pi plugged in or powered up for this test, but you do need to micro USB connector installed and a charging cable plugged into a computer or a power outlet.  When the charging cable is plugged in, the red LED will illuminate. 
+You don't need the Pi plugged in or powered up for this test, but you do need the micro USB connector installed and a charging cable plugged into a computer or a power outlet.  When the charging cable is plugged in, the red LED will illuminate. 
 
 If it doesn't illuminate, check the red LED circuit, micro USB connector, or your power cable.
 
 ![PCB](http://countingfromzero.net/amsat/testing/step1_red_led.JPG)
 
-## Step 2 Build.  
+## Step 2 Build
 
-Step 2 build has Step 1 build complete plus these elements:
+The Step 2 Build has Step 1 build complete plus these elements:
 
 - At least one I/V Sensor board installed. e.g the +X board (could also be the -X, +Y, -Y, +Z, or -Z I/V Sensor)
 
@@ -77,19 +76,19 @@ Step 2 build has Step 1 build complete plus these elements:
 
 - At least one JST connector installed for the I/V Sensor board e.g +X Solar connector.
 
-- 4.7k resistors installed as R4 and R6
+- Two 4.7k Ohm resistors installed as R4 and R6
 
 Here is an example Step 2 Build board
 
 ![PCB](http://countingfromzero.net/amsat/testing/step2.JPG)
 
-### Solar Power Test
+### Solar Panel Test
 
 You don't need the Pi plugged in or powered up for this test, but you do need the solar panel plugged into the JST connector and illuminated with light.  The red LED will illuminate.
 
 If the LED doesn’t illuminate for the solar panel but it does illuminate for the USB cable, check the Solar Panel wiring and connector for continuity and correct polarity.  
 
-### I/V Sensor Test
+### Solar Panel Voltage Sensor Test
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  If you have installed the Battery I/V Sensor, you will need to first do the Battery Sensor Test below as the CubeSatSim might shutdown as soon as it starts up due to sensing a low battery voltage. 
 
@@ -107,7 +106,7 @@ And this time with stronger illumination:
 
 If you see an error displayed, the I2C configuration on the Pi might be incorrect. If you don’t get a voltage, there might be a problem with the I/V Sensor such as the wrong address setting.
 
-### Battery Sensor Test
+### Battery Voltage Sensor Test
 
 If your Battery Board is built, you can test the Battery I/V sensor with the battery plugged in:
 
@@ -137,7 +136,7 @@ The software sill start the next time the Pi turns on.
 
 If you don’t get a voltage, there might be a problem with the Battery I/V Sensor such as the wrong address setting. Or, there might be a problem with your Battery Board such as an incorrect wiring or polarity, or a battery cell popped out or reversed.
 
-### 5V Bus Sensor Test
+### 5V Bus Voltage Sensor Test
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  If you have installed the 5V Bus I/V Sensor, you can test it by opening a terminal window and typing:
 
@@ -147,7 +146,9 @@ You should see a voltage close to 5V for the Bus as shown above.  The current wi
 
 If you don’t get a voltage, there might be a problem with the 5V Bus I/V Sensor such as the wrong address setting.
 
-## Step 3 Build.  This a complete build with the components in Step 1 and Step 2 plus:
+## Step 3 Build
+
+This a complete build with the components in Step 1 and Step 2 plus:
 
 - Battery Charging board installed
 
@@ -161,7 +162,7 @@ For these tests, use an arrangement known as a "flat sat" where the various Cube
 
 ### Running Test
 
-When you unplug the RBF pin, you will see a small red LED on the 5V Boost Converter board and the Pi will turn on (the small green LED on the Pi will blink).  The green LED will turn on and the blue LED will occasionally blink if the CubeSatSim software is running.  If you illuminate a Solar Panel, the red LED will illuminate.
+When you unplug the RBF pin, you will see a small red LED on the 5V Boost Converter and Regulator board and the Pi will turn on (the small green LED on the Pi will blink).  The green LED will turn on and the blue LED will occasionally blink if the CubeSatSim software is running.  If you illuminate a Solar Panel, the red LED will illuminate.
 
 ![PCB](http://countingfromzero.net/amsat/testing/step3_running.JPG)
 
@@ -196,6 +197,8 @@ If you don’t see OK, verify that FoxTelem is decoding live packets. Make sure 
 Verify that when shutdown, removing the RBF pin makes the CubeSatSim turn on.  Also when shutdown, verify that pressing the push button does not start the CubeSatSim when the RBF pin is in.
 
 If removing the RBF pin does not start the CubeSatSim, make sure the battery is connected and not fully discharged. Make sure the Pi is plugged in and has a programmed micro SD card. If the RBF inserted does not prevent the CubeSatSim from starting, check the installation of the RBF switch.
+
+## Results
 
 If your CubeSatSim has passed all these tests, congratulations, the status of your CubeSatSim is “nominal” :-)
 
