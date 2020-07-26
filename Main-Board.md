@@ -87,6 +87,16 @@ Then, prepare four more INA219s, setting the four possible addresses as before. 
 
 ![Step 17](https://countingfromzero.net/amsat/new/17.JPG)
 
+You are now ready to perform these tests if you have made at least one solar panel:
+
+- [Solar Panel Test](Testing#solar-panel-test)
+
+- [Solar Panel Voltage Sensor Test](Testing#solar-panel-voltage-test)
+
+- [Battery Voltage Sensor Test](Testing#battery-voltage-sensor-test)
+
+- [5V Bus Voltage Sensor Test](Testing#5v-bus-voltage-sensor-test)
+
 Cut 8 individual pin headers, and insert in the board (do not solder yet) for the 5V boost converter board and NiMH charger board as shown:
 
 ![Step 18](https://countingfromzero.net/amsat/new/18.JPG)
