@@ -186,7 +186,7 @@ In FoxTelem, the Battery Voltage will jump up and the Battery current will be ne
 
 If you don’t get charging or the charging LED doesn’t illuminate, there might be a problem with the Charging Board or your USB charging cable or outlet. If the RBF pin is not inserted, charging will always happen, even if the battery is fully charged. Only if the RBF pin is inserted and the battery is fully charged will charging stop.
 
-## Solar Panel Current Test
+## Solar Panel Current Sensor Test
 
 In FoxTelem or using telem command line, verify that each Solar Panel (+X, -X, etc) generates current under sunlight or halogen illumination.
 
