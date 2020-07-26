@@ -44,7 +44,7 @@ With the Pi plugged into the main board and powered directly on the micro USB po
 
 ![PCB](http://countingfromzero.net/amsat/testing/step1_green_led.JPG)
 
-IMPORTANT NOTE: If your CubeSatSim is built beyond Step 2, DO NOT plug the USB power directly into the Pi - this could damage it. Instead, plug the USB power cord into the Main board as shown here
+IMPORTANT NOTE: If your CubeSatSim is built beyond Step 2, DO NOT plug the USB power directly into the Pi - this could damage it. Instead, plug the USB power cord into the Main board or run on battery as shown here
 
 ![PCB](http://countingfromzero.net/amsat/testing/green-led-complete.JPG)
 
