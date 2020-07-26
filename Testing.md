@@ -98,7 +98,7 @@ The Step 2 Build has Step 1 build complete plus these components:
 
 Here is an example Step 2 Build board
 
-![PCB](http://countingfromzero.net/amsat/testing/step2.JPG)
+![PCB](http://countingfromzero.net/amsat/testing/step2a.JPG)
 
 ### Solar Panel Test
 
@@ -128,7 +128,7 @@ If you see an error displayed, the I2C configuration on the Pi might be incorrec
 
 If your Battery Board is built, you can test the Battery I/V sensor with the battery plugged in:
 
-![PCB](http://countingfromzero.net/amsat/testing/step2_battery.JPG)
+![PCB](http://countingfromzero.net/amsat/testing/step2_batterya.JPG)
 
 First power up the Pi without it plugged into the Main Board.  In the terminal window type:
 
@@ -184,7 +184,7 @@ For these tests, use an arrangement known as a "flat sat" where the various Cube
 
 When you unplug the RBF pin, you will see a small red LED on the 5V Boost Converter and Regulator board and the Pi will turn on (the small green LED on the Pi will blink).  The green LED will turn on and the blue LED will occasionally blink if the CubeSatSim software is running.  If you illuminate a Solar Panel, the red LED will illuminate.
 
-![PCB](http://countingfromzero.net/amsat/testing/step3_running.JPG)
+![PCB](http://countingfromzero.net/amsat/testing/step3_runninga.JPG)
 
 If you have the FoxTelem Ground Station running, you can verify the Battery Voltage and Current, and the PSU Voltage and Current in the CubeSatSim FSK Health Tab.
 
@@ -194,7 +194,7 @@ If the CubeSatSim doesn’t power up, make sure your battery is plugged in corre
 
 When you plug in the micro USB cable connected to an outlet, the red LED will illuminate and a small red LED will illuminate on the Battery Charging Board.
 
-![PCB](http://countingfromzero.net/amsat/testing/step3_charging.JPG)
+![PCB](http://countingfromzero.net/amsat/testing/step3_charginga.JPG)
 
 In FoxTelem, the Battery Voltage will jump up and the Battery current will be negative, indicating the current is flowing into the battery to charge it.  If the battery is discharged, this could be around 300 mA, or less than 100 mA for a fully charged battery.
 
