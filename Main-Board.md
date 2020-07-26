@@ -50,8 +50,17 @@ Next, solder the stacking GPIO header.  The female side of the connector should 
 
 ![Step 9](https://countingfromzero.net/amsat/new/9.JPG)
 
-At this point in the build, you could do the following tests:
+At this point in the build, you could do the following tests if you have completed the [Software install](Software):
+
+- [Pi Test](Testing#pi-test)
+
 - [Green LED Test](Testing#green-led-test)
+
+- [Red LED Test](Testing#red-led-test)
+
+- [Blue LED Test](Testing#blue-led-test)
+
+- [Transmit Test](Testing#transmit-test)
 
 
 Next, solder the 1x6 pin headers on four of the INA219 boards, using the same approach as for the micro USB board:
