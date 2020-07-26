@@ -24,39 +24,50 @@ In addition, these tests require the software to be installed.
 
 ### Green LED Test 
 
-With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run and turn on the green LED.  If the LED doesn't illuminate, it might mean there is a problem with the LED circuit or that the software isn't running.
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run and turn on the green LED.  
+
+If the LED doesn't illuminate, it might mean there is a problem with the LED circuit or that the software isn't running.
 
 ![PCB](http://countingfromzero.net/amsat/testing/step1_green_led.JPG)
 
 ### Pushbutton Test 
 
-With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  When the pushbutton is pressed and held, the green LED should blink.  When pressed and immediately released, the Pi should reboot.  When pressed and held until the green LED flashes slowly, the Pi should shutdown (the tiny green LED on the Pi will flash then go out)
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  When the pushbutton is pressed and held, the green LED should blink.  When pressed and immediately released, the Pi should reboot.  When pressed and held until the green LED flashes slowly, the Pi should shutdown (the tiny green LED on the Pi will flash then go out).
+
+If the green LED doesn’t blink, there might be a problem with the push button install or with the pi-power-button software.
 
 ### Blue LED Test
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run. When the CubeSatSim is transmitting, the blue LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
 
+If the blue LED doesn’t illuminate, it might mean there is a problem with the blue LED install or the software.
+
 ![PCB](http://countingfromzero.net/amsat/testing/step1_blue_led.JPG)
 
 ### Transmit Test 
 
-If the blue LED is illuminated, you can tune your radio or SDR to 434.9 MHz to see if you see a signal. If your blue LED is illuminated but you don't see a signal, check your antenna on the CubeSatSim, antenna on your radio or SDR, and the gain and frequency on your SDR or radio. If your pushbutton is working, you can try the three different modes: AFSK, FSK, and BPSK - you can see and hear the difference on your radio.  If you have your FoxTelem ground station working, you can try to decode frames in FSK and BPSK modes.  
+If the blue LED is illuminated, you can tune your radio or SDR to 434.9 MHz to see if you see a signal. If your pushbutton is working, you can try the three different modes: AFSK, FSK, and BPSK - you can see and hear the difference on your radio.  If you have your FoxTelem ground station working, you can try to decode frames in FSK and BPSK modes. 
+
+
+If your blue LED is illuminated but you don't see a signal, check your antenna on the CubeSatSim, antenna on your radio or SDR, and the gain and frequency on your SDR or radio. Or there may be a problem with the rpitx transmit software.
 
 ### Red LED Test
 
-You don't need the Pi plugged in or powered up for this test, but you do need to micro USB connector installed and a charging cable plugged into a computer or a power outlet.  When the charging cable is plugged in, the red LED will illuminate. If it doesn't, check the red LED circuit, micro USB connector, or your power cable.
+You don't need the Pi plugged in or powered up for this test, but you do need to micro USB connector installed and a charging cable plugged into a computer or a power outlet.  When the charging cable is plugged in, the red LED will illuminate. 
+
+If it doesn't illuminate, check the red LED circuit, micro USB connector, or your power cable.
 
 ![PCB](http://countingfromzero.net/amsat/testing/step1_red_led.JPG)
 
 ## Step 2 Build.  
 
-Step 2 build has Step 1 build complete plus these elements
+Step 2 build has Step 1 build complete plus these elements:
 
 - At least one I/V Sensor board installed. e.g the +X board (could also be the -X, +Y, -Y, +Z, or -Z I/V Sensor)
 
 - At least one solar panel and cable built
 
-- At least one diode associated with the I/V Sensor board that is installed. e.g. D9 for the +X I/V Sensor board.
+- At least one diode associated with the I/V Sensor board that is installed if it is for a Solar Panel (the Battery and 5V Bus I/V Sensors do not need a diode to function). e.g. D9 for the +X I/V Sensor board.
 
 - At least one JST connector installed for the I/V Sensor board e.g +X Solar connector.
 
@@ -68,7 +79,9 @@ Here is an example Step 2 Build board
 
 ### Solar Power Test
 
-You don't need the Pi plugged in or powered up for this test, but you do need the solar panel plugged into the JST connector and illuminated with light.  The red LED will illuminate.  
+You don't need the Pi plugged in or powered up for this test, but you do need the solar panel plugged into the JST connector and illuminated with light.  The red LED will illuminate.
+
+If the LED doesn’t illuminate for the solar panel but it does illuminate for the USB cable, check the Solar Panel wiring and connector for continuity and correct polarity.  
 
 ### I/V Sensor Test
 
@@ -86,6 +99,7 @@ And this time with stronger illumination:
 
 ![PCB](http://countingfromzero.net/amsat/testing/telem%20test3.PNG)
 
+If you see an error displayed, the I2C configuration on the Pi might be incorrect. If you don’t get a voltage, there might be a problem with the I/V Sensor such as the wrong address setting.
 
 ### Battery Sensor Test
 
@@ -115,6 +129,8 @@ The current will read zero since you are powering the Pi directly, not through t
 
 The software sill start the next time the Pi turns on.
 
+If you don’t get a voltage, there might be a problem with the Battery I/V Sensor such as the wrong address setting. Or, there might be a problem with your Battery Board such as an incorrect wiring or polarity, or a battery cell popped out or reversed.
+
 ### 5V Bus Sensor Test
 
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  If you have installed the 5V Bus I/V Sensor, you can test it by opening a terminal window and typing:
@@ -123,17 +139,19 @@ With the Pi plugged into the main board and powered directly on the micro USB po
 
 You should see a voltage close to 5V for the Bus as shown above.  The current will read zero since you are powering the Pi directly, not through the Main Board.
 
+If you don’t get a voltage, there might be a problem with the 5V Bus I/V Sensor such as the wrong address setting.
+
 ## Step 3 Build.  This a complete build with the components in Step 1 and Step 2 plus:
 
 - Battery Charging board installed
 
-- 5V Boost Regulator board installed
+- 5V Boost Converter and Regulator board installed
 
 - RBF switch and plug installed
 
 ![PCB](http://countingfromzero.net/amsat/testing/step3.JPG)
 
-For these tests, use an arrangement known as a "flat sat" where the various CubeSat boards are connected side by side instead of stacked so you can get access to everything:
+For these tests, use an arrangement known as a "flat sat" where the various CubeSat boards are connected side by side instead of stacked so you can get access to everything.
 
 ### Running Test
 
@@ -143,6 +161,8 @@ When you unplug the RBF pin, you will see a small red LED on the 5V Boost Conver
 
 If you have the FoxTelem Ground Station running, you can verify the Battery Voltage and Current, and the PSU Voltage and Current in the CubeSatSim FSK Health Tab.
 
+If the CubeSatSim doesn’t power up, make sure your battery is plugged in correctly and is at least 3.2 V (the CubeSatSim will not turn on if no battery is connected). Make sure nothing is getting hot or overheated including the Pi.
+
 ### Charging Test
 
 When you plug in the micro USB cable connected to an outlet, the red LED will illuminate and a small red LED will illuminate on the Battery Charging Board.
@@ -151,18 +171,28 @@ When you plug in the micro USB cable connected to an outlet, the red LED will il
 
 In FoxTelem, the Battery Voltage will jump up and the Battery current will be negative, indicating the current is flowing into the battery to charge it.  If the battery is discharged, this could be around 300 mA, or less than 100 mA for a fully charged battery.
 
+If you don’t get charging or the charging LED doesn’t illuminate, there might be a problem with the Charging Board or your USB charging cable or outlet. If the RBF pin is not inserted, charging will always happen, even if the battery is fully charged. Only if the RBF pin is inserted and the battery is fully charged will charging stop.
+
 ## Solar Panel Current Test
 
-In FoxTelem or using telem command line, verify that each Solar Panel (+X, -X, etc) generates current under sunlight or halogen illumination. Getting a voltage from each panel does not guarantee that current will flow. 
+In FoxTelem or using telem command line, verify that each Solar Panel (+X, -X, etc) generates current under sunlight or halogen illumination.
+
+If no current flows, make sure the Solar Panel is getting good illumination from the sun or halogen lamp.  Only the most powerful LED lamp (greater than 9W) will generate a current.  Getting a voltage from each panel does not guarantee that current will flow. 
 
 ## STEM Payload Communication Test
 
 With the STEM Payload programs with the PayloadOK sketch, the Pi will communicate with the STM32 at startup. If communication is successful, a flag is sent over the telemetry so that FoxTelem in FSK mode will show under Experiments that STEM Payload is OK.
 
+If you don’t see OK, verify that FoxTelem is decoding live packets. Make sure the STEM Payload board is plugged in and the power LED illuminated. Make sure the PayloadOK sketch is programmed.
+
 ### RBF Switch Test
 
 Verify that when shutdown, removing the RBF pin makes the CubeSatSim turn on.  Also when shutdown, verify that pressing the push button does not start the CubeSatSim when the RBF pin is in.
 
+If removing the RBF pin does not start the CubeSatSim, make sure the battery is connected and not fully discharged. Make sure the Pi is plugged in and has a programmed micro SD card. If the RBF inserted does not prevent the CubeSatSim from starting, check the installation of the RBF switch.
 
+If your CubeSatSim has passed all these tests, congratulations, the status of your CubeSatSim is “nominal” :-)
+
+Note: For a spacecraft, “nominal” means fully functioning with no anomalies or problems.
 
 
