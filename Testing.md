@@ -156,6 +156,8 @@ This a complete build with the components in Step 1 and Step 2 plus:
 
 - RBF switch and plug installed
 
+- PTC resettable fuse and Zener protection diode installed
+
 ![PCB](http://countingfromzero.net/amsat/testing/step3.JPG)
 
 For these tests, use an arrangement known as a "flat sat" where the various CubeSat boards are connected side by side instead of stacked so you can get access to everything.
