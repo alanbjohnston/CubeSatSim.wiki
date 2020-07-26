@@ -116,6 +116,12 @@ And the top should look like this:
 
 The main PCB is now complete!
 
+You can now complete the testing with these test cases:
+
+- [Running Test](Testing#running-test)
+- [Charging Test](Testing#charging-test)
+- [Solar Panel Current Sensor Test](Testing#solar-panel current-sensor-test)
+
 ## Battery Board Instructions
 
 The Battery Board stacks on top of the main board. Two stacking headers are used to give sufficient spacing for the batteries.
