@@ -40,15 +40,15 @@ If the Pi does not turn on, make sure your USB cable and power plug are function
 
 ### Green LED Test 
 
-With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run and turn on the green LED.  
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run and turn on the green LED.  
+
+![PCB](http://countingfromzero.net/amsat/testing/step1_green_led.JPG)
 
 IMPORTANT NOTE: If your CubeSatSim is built beyond Step 2, DO NOT plug the USB power directly into the Pi - this could damage it. Instead, plug the USB power cord into the Main board as shown here
 
 ![PCB](http://countingfromzero.net/amsat/testing/green-led-complete.JPG)
 
 If the LED doesn't illuminate, it might mean there is a problem with the LED circuit or that the software isn't running.
-
-![PCB](http://countingfromzero.net/amsat/testing/step1_green_led.JPG)
 
 ### Push Button Test 
 
