@@ -28,8 +28,11 @@ Adding the following components provides additional functionality to the CubeSat
 With these components, you can perform these tests:
 
 [Green LED Test](Testing#green-led-test)
+
 [Push Button Test](Testing#push-button-test)
+
 [Blue LED Test](Testing#blue-led-test)
+
 [Transmit Test](Testing#transmit-test)
 
 A CubeSatSim Lite board with this functionality is shown here:
