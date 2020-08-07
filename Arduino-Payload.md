@@ -72,7 +72,7 @@ PA10 Rx  to  Tx of USB-TTL
 
 This is shown here:
 
-![Programming STM32](http://countingfromzero.net/amsat/vb5/program_stm32.JPG)
+![Programming STM32](https://countingfromzero.net/amsat/STM32_flashing.jpg)
 
 Download the programming tool https://www.st.com/en/development-tools/flasher-stm32.html You will need to sign up and receive email before you get a link to download.  Download and install.
 
