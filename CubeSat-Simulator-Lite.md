@@ -15,7 +15,7 @@ Normally, the CubeSatSim Lite board will be provided with the Band Pass Filter (
 - SMA female connector for Antenna
 - SMA 433 MHz antenna 
 
-With just these components added, install the CubeSatSim software, plug in the Raspberry Pi Zero W or Pi Zero and perform these tests: 
+With just these components added, [install the CubeSatSim software](Software-Install), plug in the Raspberry Pi Zero W or Pi Zero and perform this test:
 
 [Pi Test](Testing#pi-test)
 
@@ -24,6 +24,13 @@ Adding the following components provides additional functionality to the CubeSat
 - Green and Blue LEDs D6 and D7, and 470 Ohm resistors R1 and R2 - this provides the Power and Transmit lights
 - push button S1 - this allows you to start up and shutdown the CubeSatSim Lite, and also change telemetry modes using the Green LED
 - RBF switch, USB connector, diode D9, and USB to micro USB cable - this allows you to use an RBF pin to start up the CubeSatSim by powering the Pi through the Lite board
+
+With these components, you can perform these tests:
+
+[Green LED Test](Testing#green-led-test)
+[Push Button Test](Testing#push-button-test)
+[Blue LED Test](Testing#blue-led-test)
+[Transmit Test](Testing#transmit-test)
 
 A CubeSatSim Lite board with this functionality is shown here:
 
