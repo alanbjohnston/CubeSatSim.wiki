@@ -21,8 +21,7 @@ Perform these steps with just the Pi - don't plug in the Main Board and the othe
 
 ![Pi and Power Supply](http://countingfromzero.net/amsat/vb5/PiZeroPS.JPG)
 
-
-  Once it has connected to the network, log into the Pi using SSH and type:
+Once it has connected to the network, log into the Pi using SSH and type:
 
 `sudo apt-get install -y wiringpi git libasound2-dev i2c-tools`
 
@@ -141,16 +140,20 @@ To make the demo.sh script run automatically on boot:
 
 `sudo systemctl enable rpitx`
 
+### Optional Increasing the Swap Space
+
 If you plan to only run your CubeSatSim for short periods of time, you can skip the two steps below.  However, if you plan to do extended demos of more than 30 minutes of continuous transmission, then you should follow the steps below to increase the disk swap space.  These instructions are based on https://arcanesciencelab.wordpress.com/2019/08/03/increasing-swapfile-space-on-the-raspberry-pi-4/  Increasing the swap size on a file system on an SD card is, in general, not a good idea.  However, I have found that the rpitx library stops transmitting within an hour (with no error messages) unless the swap size is increased. This swap increase may shorten the life of your SD card, since an SD card has a limited number of write cycles, and excessive swapping will increase the number of writes.  However, I have so far had no issues.  If you suffer SD card failures that you think are related to this, I would appreciate you letting me know.
 
-To increase the swap size, you need to edit the file /etc/dphys-swapfile and make two changes:
+To increase the swap size, you need to edit the file /etc/dphys-swapfile using any editor (for example, to use nano type `sudo nano /etc/dphys-swapfile`) and make two changes:
 
 1. On the line beginning `CONF_SWAPSIZE=` remove any value listed here.  This will let linux set the value.
 2. Uncomment the line `CONF_SWAPFACTOR=2` by deleting the `#` character at the start of the line.
 
-Then save the file.  On my Pi Zero, after reboot, this increased the swap size from 100M to 883M and allows the rpitx library to run for multiple hours without interruption.  You can check the swap size before and after by using the command `free -h ` You can use any editor, such as nano:
+Then save the file (if using the nano editor, press Ctrl-X then type `y` then hit Enter to save the file and exit the editor).  
 
-`sudo nano /etc/dphys-swapfile`
+On my Pi Zero, after reboot, this increased the swap size from 100M to 883M and allows the rpitx library to run for multiple hours without interruption.  You can check the swap size before and after by using the command `free -h ` You can use any editor, such as nano:
+
+### Completing the Installation
 
 Now reboot for all the changes to take effect:
 
