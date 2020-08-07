@@ -21,8 +21,8 @@ With just these components added, [install the CubeSatSim software](Software-Ins
 
 Adding the following components provides additional functionality to the CubeSatSim Lite:
 
-- Green and Blue LEDs D6 and D7, and 470 Ohm resistors R1 and R2 - this provides the Power and Transmit lights
-- push button S1 - this allows you to start up and shutdown the CubeSatSim Lite, and also change telemetry modes using the Green LED
+- Green (Power) and Blue (Transmit) LEDs D6 and D7, and 470 Ohm resistors R1 and R2 - this provides the Power and Transmit lights
+- Push button S1 - this allows you to start up and shutdown the CubeSatSim Lite, and also change telemetry modes using the Green LED
 - RBF switch, USB connector, diode D9, and USB to micro USB cable - this allows you to use an RBF pin to start up the CubeSatSim by powering the Pi through the Lite board
 
 With these components, you can perform these tests:
