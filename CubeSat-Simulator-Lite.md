@@ -12,8 +12,12 @@ Normally, the CubeSatSim Lite board will be provided with the Band Pass Filter (
 
 - GPIO connector, 2x20 pin female, JP 13 on schematic
 - 1k Ohm resistor, R8 on schematic
-- SMA female connector
+- SMA female connector for Antenna
 - SMA 433 MHz antenna 
+
+With just these components added, install the CubeSatSim software, plug in the Raspberry Pi Zero W or Pi Zero and perform these tests: 
+
+[Pi Test](Testing#pi-test)
 
 Adding the following components provides additional functionality to the CubeSatSim Lite:
 
