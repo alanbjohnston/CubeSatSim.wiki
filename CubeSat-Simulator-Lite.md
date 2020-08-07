@@ -1,3 +1,38 @@
+See below for the instructions for the original CubeSat Simulator Lite.  It transmits pre-recorded telemetry on the FM broadcast band.
+
+Coming soon is the new CubeSatSim Lite - an all new board that provides the functionality of the CubeSatSim but without the cost and complexity of batteries and solar panels.
+
+# CubeSatSim Lite
+
+The circuit board for the CubeSatSim Lite is shown here
+
+![CubeSatSim Lite](https://countingfromzero.net/amsat/lite_board.jpg)
+
+Normally, the CubeSatSim Lite board will be provided with the Band Pass Filter (BPF), inductor L1, and micro USB connector pre-soldered.  With just these components soldered in, you can install the CubeSatSim software, plug in a Raspberry Pi Zero or Pi Zero W and start getting telemetry:
+
+- GPIO connector, 2x20 pin female, JP 13 on schematic
+- 1k Ohm resistor, R8 on schematic
+- SMA female connector
+- SMA 433 MHz antenna 
+
+Adding the following components provides additional functionality to the CubeSatSim Lite:
+
+- Green and Blue LEDs D6 and D7, and 470 Ohm resistors R1 and R2 - this provides the Power and Transmit lights
+- push button S1 - this allows you to start up and shutdown the CubeSatSim Lite, and also change telemetry modes using the Green LED
+- RBF switch, USB connector, diode D9, and USB to micro USB cable - this allows you to use an RBF pin to start up the CubeSatSim by powering the Pi through the Lite board
+
+A CubeSatSim Lite board with this functionality is shown here:
+
+![CubeSatSim Lite](https://countingfromzero.net/amsat/lite_complete.jpg)
+
+There is one additional component that will provide future functionality: a UART FT231 IC which provides a serial port connection to a computer plugged into the micro USB port.  In the future, this will provide interesting capabilities for the CubeSatSim Lite to interact with software running on a computer.
+
+Here is the schematic for the CubeSatSim Lite Board
+
+https://countingfromzero.net/amsat/cubesat-sim-lite-0.1_schematic.pdf
+
+# Original CubeSat Simulator Lite
+
 If you don't have the time or the money to build a CubeSat Simulator with real telemetry, you could build a CubeSat Simulator Lite.
 
 Actually, if you have a Raspberry Pi (any model), there's nothing to build - you just need to download some software and install an antenna on one of the GPIO pins and you can receive simulated telemetry on any FM radio.
