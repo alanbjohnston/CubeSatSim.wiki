@@ -1,16 +1,20 @@
-The STEM Payload Board uses a STM32F103C8T6 microcontroller, also known as a "blue pill" due to the shape and color.
+The STEM Payload Board uses a STM32F103C8T6 microcontroller, also known as a "blue pill" due to the shape and color.  The next version of the STEM Payload Board will also support the Sparkfun Pro Micro board as well.  The Sparkfun Pro Micro board is Arduino compatible and does not need to be flashed, making it a simpler alternative to the "blue pill".  The "black pill" board will also be supported in the future.
 
 These instructions cover building the board and flashing and programming the STM32.
 
 ## Building the STEM Payload Board
 
-This is the STEM Payload PCB Board:
+This is the STEM Payload PCB Board along with the STM32 "blue pill" and the SparkFun Pro Micro board (the original red board and blue clone is shown).
 
-![STEM Payload PCB](http://countingfromzero.net/amsat/vb5/STEMBoard.JPG)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stem_board_arduiono.jpg)
 
-A minimal build of the STEM Payload Board is shown here:
+I strongly recommend testing and programming your STM32 or Pro Micro BEFORE building the board.  Otherwise, if you have problems, you won't know if it is a hardware or software issue.
 
-![STEM Payload Board](http://countingfromzero.net/amsat/vb5/STEMPayloadBoard.jpeg)
+Test your STM32 or Pro Micro using the Blink.ino sketch to verify that you can program your board.  When you have completed that, you can start building the board.
+
+I recommend using female headers so that you can plug and unplug your STM32 or Pro Micro.  If you don't plan on using both the STM32 and Pro Micro, then you don't need to install both female headers as shown here with a Pro Micro plugged in:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stem_board_partial.jpg)
 
 The minimal components are:
 - STM32F103C8T6 microcontroller mounted with two breakaway headers (included in the STM32 package usually).  Note that the micro USB connector should not face the edge of the board.
@@ -21,6 +25,12 @@ The minimal components are:
 - MPU-6050 (GY-521) 3-Axis Accelerometer and Gyro
 
 The additional components can also be added to the board to provide additional sensors.
+
+Before continuing the build, you should verify that the BME-280 and MPU-6050 sensors work using the test sketches.
+
+Then, you can complete the build, as shown here:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stem_board_complete.jpg)
 
 ## Flashing the USB Bootloader
 
