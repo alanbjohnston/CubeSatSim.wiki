@@ -34,7 +34,7 @@ If you have the I2C jumpers in the other position, the sensors will be visible t
 
      `0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f`
 
-`00:  .  .  . -- -- -- -- -- -- -- -- -- -- -- -- -- `
+`00:          -- -- -- -- -- -- -- -- -- -- -- -- -- `
 
 `10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
 
