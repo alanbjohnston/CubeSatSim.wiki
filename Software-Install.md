@@ -157,7 +157,7 @@ Then save the file (if using the nano editor, press Ctrl-X then type `y` then hi
 
 On my Pi Zero, after reboot, this increased the swap size from 100M to 883M and allows the rpitx library to run for multiple hours without interruption.  You can check the swap size before and after by using the command `free -h ` You can use any editor, such as nano:
 
-### Completing the Installation
+### Using the CubeSatSim
 
 Now reboot for all the changes to take effect:
 
@@ -165,7 +165,27 @@ Now reboot for all the changes to take effect:
 
 After rebooting, tune your radio or SDR to 434.9 MHz FM, and you should receive a signal.  If you are testing with only the Pi, you will just hear Morse Code (CW) of your callsign once.  If you have build the [Main Board](Main-Board) and plugged it in or have build the [TFB](TFB) and plugged it into your Pi, you will hear telemetry as well.
 
-The demo.sh script always starts with the Morse Code callsign, then either sends telemetry in DUV FSK continuously, or it alternates between AFSK 1200 bps telemetry, DUV FSK telemetry, and BPSK telemetry.  On the next reboot of the Pi, the demo.sh script will do the other function.
+On the Main Board, the green LED will be on when the CubeSatSim software is running. The red LED when charging is occurring either through the micro USB or through the solar panels. The blue LED will illuminate when the CubeSatSim is transmitting.
+
+The push button with the pi-power-button software will cause the Pi to reboot, change telemetry mode, or shutdown. Pressing and holding the pushbutton will make the green power LED blink first once, then two times, then three times, then blinks slowly. Depending on when you release the button, different things will happen. Here's what happens if you:
+
+Press and release (don't hold button in at all): reboots CubeSatSim. The green LED will go out, and after 30 seconds, the CubeSatSim will be transmitting again.
+
+Press and release after one blink of green LED: switches to AFSK telemetry mode. After about 5 seconds, the telemetry mode will switch to AFSK.
+
+Press and release after two blinks of green LED: switches to FSK mode. After about 5 seconds, the telemetry mode will switch to FSK.
+
+Press and release after three blinks of green LED: switches to BPSK mode. After about 5 seconds, the telemetry mode will switch to BPSK.
+
+Press and release after green LED begins slow blinking: shuts down CubeSatSim.
+
+Once the CubeSatSim shuts down, the RBF pin can then be safely inserted. Removing the RBF pin or pressing the push button will cause the CubeSatSim to start up again. It will use the same mode it was running when it was shutdown.
+
+You can also change the telemetry mode using the command line. Edit the `CubeSatSim/.mode` file and change the value to change the mode. A value of `ARG1=a` will give you AFSK, `ARG1=f` will give you FSK, and `ARG2=b` gives BPSK. After saving the .mode file, restart the cubesatsim service to switch the mode by typing:
+
+`sudo systemctl restart cubesatsim`
+
+Note that to get FoxTelem to decode BPSK, you need to be in BPSK Fox/Husky mode (depending on which version of FoxTelem). Also, you usually need to click on the center of the FFT. For the first 30 seconds, it is just a carrier, so there will be no lock. After that, it should lock and the Phasor will show a line that jumps around, and the Frame count should start increasing at the bottom of the FoxTelem window.
 
 You can stop the service: 
 
