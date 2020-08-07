@@ -21,6 +21,8 @@ Perform these steps with just the Pi - don't plug in the Main Board and the othe
 
 ![Pi and Power Supply](http://countingfromzero.net/amsat/vb5/PiZeroPS.JPG)
 
+### Configuring Raspbian Operating System
+
 Once it has connected to the network, log into the Pi using SSH and type:
 
 `sudo apt-get install -y wiringpi git libasound2-dev i2c-tools`
@@ -63,7 +65,9 @@ Reboot by typing:
 
 `sudo reboot now`
 
-after logging back into the Pi, type:
+### Installing Software
+
+After logging back into the Pi, type:
 
 `ls -a /dev/i2c*`
 
@@ -83,13 +87,13 @@ Then type:
 
 `git checkout master`
 
-Create a sim.cfg configuration file with your amateur radio callsign (in all caps, no lower case letters!) by typing:
+Create a sim.cfg configuration file with your amateur radio callsign (in place of CALLSIGN in the command below, in all caps, no lower case letters!) by typing:
      
-`echo "callsign" >> sim.cfg`
+`echo "CALLSIGN" >> sim.cfg`
 
 `echo "ARG1=f" >> .mode`
 
-This will set the telemetry mode to FSK. To set it to AFSK telemetry or BPSK telemetry, change it to `ARG1=a` or `ARG1=b` 
+This will set the telemetry mode to FSK. To set it to AFSK telemetry or BPSK telemetry, change it to `ARG1=a` or `ARG1=b`.  For SSTV mode, change it to `ARG1=s`
 
 Compile the code:
 
