@@ -57,7 +57,6 @@ At this point in the build, you could do the following tests if you have complet
 - [Green LED Test](Testing#green-led-test)
 - [Blue LED Test](Testing#blue-led-test)
 - [Transmit Test](Testing#transmit-test)
-- [Red LED Test](Testing#red-led-test)
 
 Next, solder the 1x6 pin headers on four of the INA219 boards, using the same approach as for the micro USB board:
 
@@ -78,6 +77,10 @@ This completes the bottom of the PCB.  The top of the PCB will look like this:
 Next, solder the 7 1N517 diodes.  Pay attention to the polarity of the diodes, and particularly the placement of D5, D12, and D13 so they do not get in the way of the -Y INA219 board.  With all the diodes soldered in, the board looks like:
 
 ![Step 15](https://countingfromzero.net/amsat/new/15.JPG)
+
+At this point, the following test can be performed:
+
+- [Red LED Test](Testing#red-led-test)
 
 Next, solder the 8 JST 2.0 connectors, the PTC F1, and the zener diode D2, as shown:
 
