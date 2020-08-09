@@ -129,6 +129,10 @@ You can now complete the testing with these test cases:
 
 The Battery Board stacks on top of the main board. Two stacking headers are used to give sufficient spacing for the batteries.
 
+Before using any of your JST connectors, make sure they have the correct polarity. There is no standard in the industry for red and black, unfortunately, and some suppliers will supply different polarities in different orders.  Verify your polarity against this image, and swap if they are reversed:
+
+![JST Polarity](http://countingfromzero.net/amsat/jst_polarity.jpg)
+
 Either AAA or AA batteries can be used.  I'd recommend AAA batteries for demonstrations.  The CubeSatSim will discharge in about an hour, and recharge in about the same time.  When doing demos, you can see changes in battery voltage over a minute or two.  I would recommend AA batteries if very long demos are planned, such as continuous ones at events. The CubeSatSim will take over 3 hours to discharge and about the same time to recharge.
 
 There is no connection on the GPIO header pins.  If you just solder two pins on either side, that will anchor it in place.  Soldering all 40 pins doesn't do anything useful.
