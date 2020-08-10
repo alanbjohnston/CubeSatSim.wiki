@@ -25,6 +25,8 @@ Perform these steps with just the Pi - don't plug in the Main Board and the othe
 
 Once it has connected to the network, log into the Pi using SSH and type:
 
+`sudo apt-get update && sudo apt-get dist-upgrade -y`
+
 `sudo apt-get install -y wiringpi git libasound2-dev i2c-tools`
 
 Run raspi-config and enable the I2C bus by selecting Option 5 Interfacing Options and then Option 5 I2C and selecting Y to enable the ARM I2C bus:
@@ -41,7 +43,7 @@ Use the down arrow key to go down in the file until you find this line:
 
 `# Additional overlays and parameters are documented /boot/overlays/README `
 
-Add the following two lines under it: (NOTE: there seems to be an issue with the i2c-gpio.dtbo file in the latest kernal.  I'm investigating this temporary fix: https://github.com/raspberrypi/firmware/issues/1401.  If adding dtoverlay=i2c-gpio in this step causes your Pi not to boot, then you are encountering this issue)
+Add the following two lines under it: (NOTE: if you started with the May 2020 Raspbian image and didn't update using the apt-get command earlier in these instructions, when you add i2c-gpio overlay, your Pi may fail to boot, stopping at the rainbow screen.  If this happens, you will need to power off your Pi and insert the SD card into a computer and revert your config.txt using a command such as `sudo cp /boot/config.txt.0 /boot/config.txt` When your Pi boots, perform the update and then you should be able to enable to ei2c-gpio overlay.  If you can't update for some reason, the temporary fix described here seems to work: https://github.com/raspberrypi/firmware/issues/1401.)
 
 `dtoverlay=i2c-gpio`
 
