@@ -45,7 +45,7 @@ Use the down arrow key to go down in the file until you find this line:
 
 Add the following two lines under it: (NOTE: if you started with the May 2020 Raspbian image and didn't update using the apt-get command earlier in these instructions, when you add i2c-gpio overlay, your Pi may fail to boot, stopping at the rainbow screen.  If this happens, you will need to power off your Pi and insert the SD card into a computer and revert your config.txt using a command such as `sudo cp /boot/config.txt.0 /boot/config.txt` When your Pi boots, perform the update and then you should be able to enable to ei2c-gpio overlay.  If you can't update for some reason, the temporary fix described here seems to work: https://github.com/raspberrypi/firmware/issues/1401.)
 
-`dtoverlay=i2c-gpio`
+`dtoverlay=i2c-gpio,bus=3,i2c_gpio_delay_us=1,i2c_gpio_sda=23,i2c_gpio_scl=24`
 
 `dtoverlay=pi3-miniuart-bt`
 
