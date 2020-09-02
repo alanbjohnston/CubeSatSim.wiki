@@ -2,11 +2,11 @@ By setting up an account on https://remote.it and installing client software on 
 
 First, create an account on remote.it.  Next, SSH into your Pi and install the client software:
 
-`sudo apt-get install weavedconnectd`
+`sudo apt-get install connectd`
 
 Then run the installer:
 
-`sudo weavedinstaller`
+`sudo connectd_installer`
 
 If you get a not found error (e.g. if you are running Raspbian Buster), you can do the install using apt instead of apt-get:
 
