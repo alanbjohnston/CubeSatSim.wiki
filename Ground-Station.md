@@ -12,7 +12,7 @@ You should see a CubeSatSim-FSK tab and a CubeSatSim-BPSK tab - this is because 
 
 In the Input tab, select the FSK DUV radio button and the .  To test FoxTelem, download this WAV file and save.
 
-     https:cubesatsim.org/wav
+https://cubesatsim.org/wav
 
 In the Input tab, under FSK select the DUV option.  On the audio source, select the AF option. Next, click on the “Select audio source here the press start” drop down menu and select "Load Wav File". A file menu will open and you should select the WAV file you downloaded earlier, then click on the Start button.
 
