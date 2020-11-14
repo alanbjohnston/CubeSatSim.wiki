@@ -1,7 +1,7 @@
 # User Guide for the CubeSatSim Loaner
 This User Guide describes how to setup and use your CubeSatSim Loaner.  Note that the current loaner hardware is the original CubeSatSim vB3 with the TFB running the latest software.  This looks like this:
 
-![AMSAT CubeSat Simulator](https://countingfromzero.net/amsat/AMSAT_CubeSat_Simulator.jpg)
+![AMSAT CubeSat Simulator](http://countingfromzero.net/amsat/loaner/cubesatsim_loaner_case.JPG)
 
 Here is a video showing how to unpack and set it up: https://cubesatsim.org/loaner 
 
@@ -17,7 +17,7 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 * RTL-SDR Dongle with Antenna for PC Ground Station
 * Packing list and return shipping instructions  
 
-![CubeSat Simulator Kit](https://countingfromzero.net/amsat/CubeSatSim%20Kit.JPG)
+![CubeSat Simulator Kit](http://countingfromzero.net/amsat/loaner/cubesatsim_loaner_sq.JPG)
 
 ## Getting Ready to Launch:
 
@@ -47,7 +47,7 @@ A tutorial on using FoxTelem with the CubeSatSim is in this AMSAT Journal Articl
 
 7. Place the turntable in front of the lamp.  You are now ready for launch!
 
-![Ready to Launch](https://countingfromzero.net/amsat/ready_for_launch.jpg)
+![Ready to Launch](http://countingfromzero.net/amsat/loaner/cubesatsim_charging.JPG)
 
 ## To Launch:
 
@@ -59,11 +59,11 @@ A tutorial on using FoxTelem with the CubeSatSim is in this AMSAT Journal Articl
 
 4. Launch by turning on turntable to simulate spin. Start with the low speed (L).
 
-![Launch Eclipse](https://countingfromzero.net/amsat/launch_eclipse.JPG)
+![Launch Eclipse](http://countingfromzero.net/amsat/loaner/cubesatsim_setup.JPG)
 
 5. With the lamp off, the Simulator is in eclipse (no sunlight).  To come out of eclipse, turn the lamp using the switch.  
 
-![Launch Illumination](https://countingfromzero.net/amsat/launch_illumination.JPG)
+![Launch Illumination](http://countingfromzero.net/amsat/loaner/cubesatsim_led.JPG)
 
 6. The speed switch on the turntable can be used to change the spin rate (H or L speed).  Tilting the Simulator on the turntable simulates off-axis spins.
 
