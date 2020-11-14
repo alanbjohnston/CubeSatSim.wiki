@@ -42,75 +42,8 @@ Click on the CubeSatSim-BPSK tab.  If it isn't already checked at the bottom, cl
 
 Click on the value to see a real-time graph.
 
-# Web SDR Ground Station using OpenWebRX
+# Raspberry Pi Ground Station
 
-You can also use a Web SDR Ground Station so that others can connect to your SDR using just a web browser and can monitor and decode the telemetry as if the ground station was running on their PC.  Note that this works well for AFSK telemetry, works OK for BPSK telemetry, but currently does not work at all for decoding DUV FSK telemetry (probably due to low pass filtering of the audio output).
-
-Here are the steps:
-
-Boot up an Ubuntu PC.  For example, if you have windows and a USB memory stick, you can create a bootable device to run or install Ubuntu https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows
-
-Open a Terminal Window.  (At bottom left corner, click on Show Applications button then type terminal in search box at the top.
-
-You will need to type `y` to confirm install of packages.
-
-You may be prompted for the password.
-
-Copy and paste these commands into the terminal window:
-
-`sudo apt install python`
-
-`sudo apt-get install build-essential git libfftw3-dev cmake libusb-1.0-0-dev`
-
-`sudo apt install git`
-
-`git clone git://git.osmocom.org/rtl-sdr.git`
-
-`sudo apt-get install libusb-1.0-0-dev`
-
-`cd rtl-sdr/`
-
-`mkdir build`
-
-`cd build`
-
-`cmake ../ -DINSTALL_UDEV_RULES=ON`
-
-`make`
-
-`sudo make install`
-
-`sudo ldconfig`
-
-`cd ../..`
-
-`sudo bash -c 'echo -e "\n# for RTL-SDR:\nblacklist dvb_usb_rtl28xxu\n" >> /etc/modprobe.d/blacklist.conf'`
-
-`sudo update-initramfs -u` 
-
-`sudo rmmod dvb_usb_rtl28xxu `
-
-`git clone https://github.com/simonyiszk/openwebrx.git`
-
-`git clone https://github.com/simonyiszk/csdr.git`
-
-`cd csdr`
-
-`sudo apt-get install  libfftw3-dev`
-
-`sudo apt-get install g++`
-
-`make`
-
-`sudo make install`
-
-`cd  ../openwebrx`
-
-`cp ../CubeSatSim/groundstation/config_webrx.py .`
-
-`sudo ./openwebrx.py`
-
-
-These steps are from [OpenWebRX https://sdr.hu/openwebrx](https://sdr.hu/openwebrx) .
+You can use the [ARISS Radio Pi](Radio-Pi) as a CubeSatSim Ground Station.  It has FoxTelem to decode FSK and BPSK telemetry, and also QSSTV to decode SSTV.  The Web SDR using OpenWebRX Web will decode the AFSK telemetry by selecting Digital/Packet demodulation.
 
 Back to the [CubeSat Simulator Wiki Home](Home)
