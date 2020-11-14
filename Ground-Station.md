@@ -1,3 +1,5 @@
+The Ground Station for the CubeSatSim is used to receive the radio transmissions so you can listen to them and decode telemetry.
+
 The Ground Station for the CubeSatSim utilizes FoxTelem, the open source AMSAT telemetry decoding software by Chris Thompson, G0KLA/AC2CZ.
 
 For the CubeSat Simulator Lite, older versions of the CubeSatSim (vB3 and older) or the current version running in AFSK 1200 bps APRS telemetry mode, these are the [Ground Station instructions](vB3-Ground-Station).
