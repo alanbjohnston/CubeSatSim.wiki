@@ -1,3 +1,5 @@
+This archived page describes hos to build the Transmitter Filter Board (TFB) as a replacement for the Raspberry Pi Digital Transceiver board used in the original vB3 CubeSatSim.  The latest [CubeSatSim hardware](Main-Board) does not need this board.
+
 This section has the steps for the experimental rpitx transmitter/filter board.
 
 ## Building the Hardware:
