@@ -3,7 +3,7 @@ This User Guide describes how to setup and use your CubeSatSim Loaner.  Note tha
 
 ![AMSAT CubeSat Simulator](http://countingfromzero.net/amsat/loaner/cubesatsim_loaner_sq.JPG)
 
-Here is a video showing how to unpack and set it up: https://cubesatsim.org/loaner 
+Here is a video showing how to unpack and set it up: https://cubesatsim.org/loaner ![Video Introduction](http://countingfromzero.net/amsat/loaner/video.png)
 
 ## Unpacking
 If you received an AMSAT CubeSat Simulator kit, this section describes how to unpack it.  Kit contents (your kit may vary slightly, check enclosed packing list):
