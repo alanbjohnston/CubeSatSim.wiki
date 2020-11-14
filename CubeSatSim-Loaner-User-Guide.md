@@ -43,6 +43,8 @@ SSTV (Slow Scan TeleVision) - This mode transmits a single image in PD120 format
 
 Practice switching telemetry modes by pressing and releasing the button and identifying the mode by the sound and look of the signal.  The best mode for receiving and decoding telemetry is the FSK mode, so I'd recommend leaving the CubeSatSim in that mode.
 
+This directory has audio recordings and waterfall images of each telemetry mode to help you identify which is which: http://countingfromzero.net/amsat/audio
+
 A tutorial on using FoxTelem with the CubeSatSim is in this AMSAT Journal Article: http://cubesatsim.org/content/CubeSatSimPaper6.pdf
 
 7. Place the turntable in front of the lamp.  You are now ready for launch!
