@@ -6,7 +6,7 @@ This User Guide describes how to setup and use your CubeSatSim Loaner.  Note tha
 Here is a video showing how to unpack and set it up: https://cubesatsim.org/loaner ![Video Introduction](http://countingfromzero.net/amsat/loaner/video.png)
 
 ## Unpacking
-If you received an AMSAT CubeSat Simulator kit, this section describes how to unpack it.  Kit contents (your kit may vary slightly, check enclosed packing list):
+If you received an AMSAT CubeSat Simulator loaner, this section describes how to unpack it.  The loaner contents (your loaner may vary slightly, check enclosed packing list):
 
 * CubeSatSim 
 * Remove Before Flight pin
@@ -17,7 +17,7 @@ If you received an AMSAT CubeSat Simulator kit, this section describes how to un
 * RTL-SDR Dongle with Antenna for PC Ground Station
 * Packing list and return shipping instructions  
 
-![CubeSat Simulator Kit](http://countingfromzero.net/amsat/loaner/cubesatsim_loaner_case.JPG)
+![CubeSat Simulator Loaner](http://countingfromzero.net/amsat/loaner/cubesatsim_loaner_case.JPG)
 
 ## Getting Ready to Launch:
 
