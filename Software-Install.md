@@ -8,7 +8,7 @@ The CubeSatSim software requires Raspbian Stretch or Buster, full desktop or Lit
 
  You will need the following:
 
-- Pi Zero W with 2x20 male pin header soldered in, or Pi Zero WH (Note the software will will work on any Pi except the Pi 4B will work - rpitx does not yet work on the Pi 4B)
+- Pi Zero W with 2x20 male pin header soldered in, or Pi Zero WH (Note the software will will work on any Pi including the 4B, but the CubeSatSim hardware only works the Pi Zero or Pi Zero W)
 - Pi Power supply ( or micro USB cable and wall plug)
 - micro SD card 8GB or larger
 - HDMI monitor, USB keyboard and mouse (to config WiFi and turn in SSH)
@@ -28,6 +28,13 @@ Once it has connected to the network, log into the Pi using SSH and type:
 `sudo apt-get update && sudo apt-get dist-upgrade -y`
 
 `sudo apt-get install -y wiringpi git libasound2-dev i2c-tools`
+
+If you are installing on a Pi 4B, you will need to install the 2.52 version of wiring pi by following these steps (you can skip these steps for any other Pi version):
+
+`cd /tmp`
+`wget https://project-downloads.drogon.net/wiringpi-latest.deb`
+`sudo dpkg -i wiringpi-latest.deb`
+`cd`
 
 Run raspi-config and enable the I2C bus by selecting Option 5 Interfacing Options and then Option 5 I2C and selecting Y to enable the ARM I2C bus:
 
