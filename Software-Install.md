@@ -93,7 +93,7 @@ After logging back into the Pi, type:
 
 you should see two I2C buses:
 
-`i2c-1  i2c-3`
+`/dev/i2c-1  /dev/i2c-3`
 
 Continue the install by typing:
 
