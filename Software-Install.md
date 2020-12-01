@@ -32,8 +32,11 @@ Once it has connected to the network, log into the Pi using SSH and type:
 If you are installing on a Pi 4B, you will need to install the 2.52 version of wiring pi by following these steps (you can skip these steps for any other Pi version):
 
 `cd /tmp`
+
 `wget https://project-downloads.drogon.net/wiringpi-latest.deb`
+
 `sudo dpkg -i wiringpi-latest.deb`
+
 `cd`
 
 Run raspi-config and enable the I2C bus by selecting Option 5 Interfacing Options and then Option 5 I2C and selecting Y to enable the ARM I2C bus:
