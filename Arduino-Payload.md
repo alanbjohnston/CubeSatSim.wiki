@@ -92,7 +92,15 @@ Select Next and it will start and you should see a green "Download operation com
 
 BEFORE YOU UNPLUG ANYTHING, move the jumper back to position 0.
 
-Now, when you plug in the STM32 using the micro USB connector, it will show up as "Maple Mini".
+Now, when you plug in the STM32 using the micro USB connector, it will show up as "Maple Mini".  If you run the Arduino IDE, select the right port for the STM32 and open the Serial Monitor set to 9600 baud, you will see this message displayed:
+
+`Congratulations, you have installed the STM32duino bootloader`
+`See https://github.com/rogerclarkmelbourne/STM32duino-bootloader`
+
+
+`For more information about Arduino on STM32`
+`and http://www.stm32duino.com`
+
 
 ## Arduino Programming IDE
 
