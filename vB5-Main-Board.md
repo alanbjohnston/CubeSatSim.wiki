@@ -1,4 +1,4 @@
-These instructions are for the vB5 version of the CubeSatSim.  Information on the [Home](latest version is here).
+These instructions are for the vB5 version of the CubeSatSim.  Information on the [latest version is here](Home).
 
 To assemble the boards, you will need these tools:
 
