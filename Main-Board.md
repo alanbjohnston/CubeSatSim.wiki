@@ -143,9 +143,11 @@ Next, solder the 7 1N517 diodes.  Pay attention to the polarity of the diodes, a
 
 ![Step 15](https://countingfromzero.net/amsat/vb7/14.JPG)
 
-At this point, the following test can be performed:
+Here is a closeup showing the correct polarity:
 
-- [Red LED Test](Testing#red-led-test)
+![Step 15](https://countingfromzero.net/amsat/vb7/15a.JPG)
+![Step 15](https://countingfromzero.net/amsat/vb7/15b.JPG)
+![Step 15](https://countingfromzero.net/amsat/vb7/15c.JPG)
 
 Next, solder the 8 JST 2.0 connectors, the PTC F1, and the zener diode D2, as shown:
 
