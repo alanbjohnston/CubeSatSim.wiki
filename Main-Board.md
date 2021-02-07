@@ -11,7 +11,7 @@ To assemble the boards, you will need these tools:
 
 The PCB has components on both sides. This is the top of the PCB, with the AMSAT logo.
 
-![Step 1](https://countingfromzero.net/amsat/new/1.JPG)
+![Step 1](https://countingfromzero.net/amsat/vb7/1.JPG)
 
 This is the bottom of the PCB.
 
