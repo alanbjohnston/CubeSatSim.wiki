@@ -149,13 +149,13 @@ Here is a closeup showing the correct polarity:
 ![Step 15](https://countingfromzero.net/amsat/vb7/15b.JPG)
 ![Step 15](https://countingfromzero.net/amsat/vb7/15c.JPG)
 
-Next, solder the 8 JST 2.0 connectors, the PTC F1, and the zener diode D2, as shown:
+Next, solder the 8 JST 2.0 connectors, and the zener diode D2, as shown:
 
-![Step 16](https://countingfromzero.net/amsat/new/16.JPG)
+![Step 16](https://countingfromzero.net/amsat/vb7/16.JPG)
 
 Then, prepare four more INA219s, setting the four possible addresses as before.  Solder them in, paying attention to the labels on the PCB:
 
-![Step 17](https://countingfromzero.net/amsat/new/17.JPG)
+![Step 17](https://countingfromzero.net/amsat/vb7/17.JPG)
 
 You are now ready to perform these tests if you have made at least one solar panel:
 
@@ -164,7 +164,7 @@ You are now ready to perform these tests if you have made at least one solar pan
 - [Battery Voltage Sensor Test](Testing#battery-voltage-sensor-test)
 - [5V Bus Voltage Sensor Test](Testing#5v-bus-voltage-sensor-test)
 
-Cut 8 individual pin headers, and insert in the board (do not solder yet) for the 5V boost converter board and NiMH charger board as shown:
+Cut 4 individual pin headers and two 1x2 pin headers, and insert in the board (do not solder yet) for the 5V boost converter board and NiMH charger board as shown:
 
 ![Step 18](https://countingfromzero.net/amsat/new/18.JPG)
 
