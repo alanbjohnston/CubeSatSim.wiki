@@ -57,11 +57,11 @@ Next, trim the excess length of the 1x5 pin headers
 
 Then, solder the RBF switch (3.5mm audio jack), push button switch, micro USB header, the three LEDs, and resistors R1, R2, and R3.  If you are using clear lens LEDs, be careful not to mix up the colors!  The longer leg on the LED is usually the '+' and should be away from the edge of the PCB:
 
-![Step 8](https://countingfromzero.net/amsat/new/8.JPG)
+![Step 8](https://countingfromzero.net/amsat/vb7/8.JPG)
 
 Next, solder the stacking GPIO header.  The female side of the connector should be on the bottom of the PCB.  The pins are soldered on the top PCB:
 
-![Step 9](https://countingfromzero.net/amsat/new/9.JPG)
+![Step 9](https://countingfromzero.net/amsat/vb7/9.JPG)
 
 We can now start doing some intermediate tests on the board, starting with the Pi test.
 
