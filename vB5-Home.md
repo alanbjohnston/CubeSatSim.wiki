@@ -42,9 +42,9 @@ There is a 3D printed frame, including solar panels:
 
 Parts List to build the Three Board stack for the CubeSatSim is available here http://cubesatsim.org/bom
 
-Instructions to [Build the Main Board and Battery Board](Main-Board).
+Instructions to [Build the Main Board and Battery Board](vB5-Main-Board).
 
-[Software Install](Software-Install) Instructions to build and install the software for the CubeSatSim.
+[Software Install](vB5-Software-Install) Instructions to build and install the software for the CubeSatSim.
 
 You will need to [3D Print a Frame](CubeSat-Frame) and setup a [Ground Station](Ground-Station).
 
