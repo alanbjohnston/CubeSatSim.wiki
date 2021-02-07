@@ -139,9 +139,9 @@ This completes the bottom of the PCB.  The top of the PCB will look like this:
 
 ![Step 13](https://countingfromzero.net/amsat/vb7/13.JPG)
 
-Next, solder the 7 1N517 diodes.  Pay attention to the polarity of the diodes, and particularly the placement of D5, D12, and D13 so they do not get in the way of the -Y INA219 board.  With all the diodes soldered in, the board looks like:
+Next, solder the 7 1N517 diodes D1, D3, D4, D5, D9, D12, and D13.  Pay attention to the polarity of the diodes, and particularly the placement of D5, D12, and D13 so they do not get in the way of the -Y INA219 board.  DO NOT install a diode in D2. With all 7 diodes soldered in, the board looks like:
 
-![Step 15](https://countingfromzero.net/amsat/vb7/14.JPG)
+![Step 15](https://countingfromzero.net/amsat/vb7/15.JPG)
 
 Here is a closeup showing the correct polarity:
 
