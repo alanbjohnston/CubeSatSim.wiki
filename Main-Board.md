@@ -257,47 +257,83 @@ If you see an error displayed, the I2C configuration on the Pi might be incorrec
 
 If you have your Ground Station running, you can restart your CubeSatSim by pressing and releasing the pushbutton. When you start the DUV telemetry decoding in FoxTelem, you can see the individual solar panel voltages in the Health tab.
 
-## Continuing Build - Battery charging
-
-You are now ready to perform these tests if you have made at least one solar panel:
-
-- [Solar Panel Test](Testing#solar-panel-test)
-- [Solar Panel Voltage Sensor Test](Testing#solar-panel-voltage-sensor-test)
-- [Battery Voltage Sensor Test](Testing#battery-voltage-sensor-test)
-- [5V Bus Voltage Sensor Test](Testing#5v-bus-voltage-sensor-test)
+## Continuing Build - Battery charging circuit
 
 Cut 4 individual pin headers and two 1x2 pin headers, and insert in the board (do not solder yet) for the 5V boost converter board and NiMH charger board as shown:
 
-![Step 18](https://countingfromzero.net/amsat/new/18.JPG)
+![Step 18](https://countingfromzero.net/amsat/vb7/18.JPG)
 
 Then, place the 5V boost converter board and NiMH charger board on the pins:
 
-![Step 19](https://countingfromzero.net/amsat/new/19.JPG)
+![Step 19](https://countingfromzero.net/amsat/vb7/19.JPG)
 
 Solder the top of the pins:
 
-![Step 20](https://countingfromzero.net/amsat/new/20.JPG)
+![Step 20](https://countingfromzero.net/amsat/vb7/20.JPG)
 
-Then solder the bottom of the pins.  The bottom of the PCB should look like this:
+Then solder the bottom of the pins.  Solder in the PTC resettable fuse F1:
 
-![Step 21](https://countingfromzero.net/amsat/new/21.JPG)
+![Step 20](https://countingfromzero.net/amsat/vb7/21.JPG)
+
+The bottom of the PCB should look like this:
+
+![Step 21](https://countingfromzero.net/amsat/vb7/21.JPG)
 
 And the top should look like this:
 
-![Step 22](https://countingfromzero.net/amsat/new/22.JPG)
+![Step 22](https://countingfromzero.net/amsat/vb7/22.JPG)
 
 The main PCB is now complete!
 
-You can now complete the testing with these test cases:
+For these tests, use an arrangement known as a "flat sat" where the various CubeSat boards are connected side by side instead of stacked so you can get access to everything.
 
-- [Running Test](Testing#running-test)
-- [Charging Test](Testing#charging-test)
-- [Solar Panel Current Sensor Test](Testing#solar-panel-current-sensor-test)
+### Running Test
 
+When you unplug the RBF pin, you will see a small red LED on the 5V Boost Converter and Regulator board and the Pi will turn on (the small green LED on the Pi will blink).  The green LED will turn on and the blue LED will occasionally blink if the CubeSatSim software is running.  If you illuminate a Solar Panel, the red LED will illuminate.
 
-Next, build the[STEM Payload Board](Arduino-Payload).
+![PCB](http://countingfromzero.net/amsat/testing/step3_runninga.JPG)
 
-Now you are ready to put the [Board Stack](Board-Stack) together.
+If you have the FoxTelem Ground Station running, you can verify the Battery Voltage and Current, and the PSU Voltage and Current in the CubeSatSim FSK Health Tab.
+
+If the CubeSatSim doesn’t power up, make sure your battery is plugged in correctly and is at least 3.2 V (the CubeSatSim will not turn on if no battery is connected). Make sure nothing is getting hot or overheated including the Pi.
+
+### Charging Test
+
+When you plug in the micro USB cable connected to an outlet, the red LED will illuminate and a small red LED will illuminate on the Battery Charging Board.
+
+![PCB](http://countingfromzero.net/amsat/testing/step3_charginga.JPG)
+
+In FoxTelem, the Battery Voltage will jump up and the Battery current will be negative, indicating the current is flowing into the battery to charge it.  If the battery is discharged, this could be around 300 mA, or less than 100 mA for a fully charged battery.
+
+If you don’t get charging or the charging LED doesn’t illuminate, there might be a problem with the Charging Board or your USB charging cable or outlet. If the RBF pin is not inserted, charging will always happen, even if the battery is fully charged. Only if the RBF pin is inserted and the battery is fully charged will charging stop.
+
+## Solar Panel Current Sensor Test
+
+In FoxTelem or using telem command line, verify that each Solar Panel (+X, -X, etc) generates current under sunlight or halogen illumination.
+
+If no current flows, make sure the Solar Panel is getting good illumination from the sun or halogen lamp.  Only the most powerful LED lamp (greater than 9W) will generate a current.  Getting a voltage from each panel does not guarantee that current will flow. 
+
+## STEM Payload Communication Test
+
+With the STEM Payload programs with the PayloadOK sketch, the Pi will communicate with the STM32 at startup. If communication is successful, a flag is sent over the telemetry so that FoxTelem in FSK mode will show under Experiments that STEM Payload is OK.
+
+If you don’t see OK, verify that FoxTelem is decoding live packets. Make sure the STEM Payload board is plugged in and the power LED illuminated. Make sure the PayloadOK sketch is programmed.
+
+### RBF Switch Test
+
+Verify that when shutdown, removing the RBF pin makes the CubeSatSim turn on.  Also when shutdown, verify that pressing the push button does not start the CubeSatSim when the RBF pin is in.
+
+If removing the RBF pin does not start the CubeSatSim, make sure the battery is connected and not fully discharged. Make sure the Pi is plugged in and has a programmed micro SD card. If the RBF inserted does not prevent the CubeSatSim from starting, check the installation of the RBF switch.
+
+## Results
+
+If your CubeSatSim has passed all these tests, congratulations, the status of your CubeSatSim is “nominal” :-)
+
+Note: For a spacecraft, “nominal” means fully functioning with no anomalies or problems.
+
+Next, build the [STEM Payload Board](Arduino-Payload).
+
+Then you are ready to put the [Board Stack](Board-Stack) together.
 
 
 
