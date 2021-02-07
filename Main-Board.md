@@ -35,9 +35,13 @@ Here's the board with the SMD components soldered in:
 
 The first step is the solder the resistors R1 - R4, R6, and R8 onto the top of the PCB, as shown here.
 
-![Step 4](https://countingfromzero.net/amsat/vb7/4.JPG)
+![Step 4](https://countingfromzero.net/amsat/vb7/4a.JPG)
 
-![Bandpass SMD](https://countingfromzero.net/amsat/vb7/5a.JPG)
+Note that if SMD resistor R11 is installed, R8 should not be installed.  Here is R11 installed on the board:
+
+![R11 SMD Installed](https://countingfromzero.net/amsat/vb7/5a.JPG)
+
+![Step 4](https://countingfromzero.net/amsat/vb7/4.JPG)
 
 Note that R5, R7, and R9 should be left unconnected.  Next, the micro USB connector, RBF switch, pushbutton switch, and three LEDs should be soldered on the bottom of the PCB.  The micro USB board is first soldered to the 1x5 pin header that came with the board.  One way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered:
 
