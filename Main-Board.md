@@ -21,7 +21,7 @@ The silkscreen markings indicating which side to mount the parts.    The excepti
 
 Before any components are soldered onto the board, the Surface Mount Device (SMD) components for the Band Pass Filter (BPF) must be soldered, if they aren't already soldered on. Here is a closeup of the SMD components after they have been mounted:
 
-![Bandpass SMD](https://countingfromzero.net/amsat/vb7/5a.JPG)
+![Bandpass SMD](https://countingfromzero.net/amsat/vb7/3.JPG)
 
 If you don't have the ability to do SMD soldering, you can instead use an external Band Pass Filter with SMA connectors.  You will need to use a wire to bypass the SMD components:
 
@@ -36,6 +36,8 @@ Here's the board with the SMD components soldered in:
 The first step is the solder the resistors R1 - R4, R6, and R8 onto the top of the PCB, as shown here.
 
 ![Step 4](https://countingfromzero.net/amsat/vb7/4.JPG)
+
+![Bandpass SMD](https://countingfromzero.net/amsat/vb7/5a.JPG)
 
 Note that R5, R7, and R9 should be left unconnected.  Next, the micro USB connector, RBF switch, pushbutton switch, and three LEDs should be soldered on the bottom of the PCB.  The micro USB board is first soldered to the 1x5 pin header that came with the board.  One way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered:
 
