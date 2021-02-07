@@ -54,11 +54,11 @@ Next, solder the stacking GPIO header.  The female side of the connector should 
 
 At this point in the build, you could do the following tests if you have completed the [Software install](Software-Install):
 
-- [Pi Test](Testing#pi-test)
-- [Push Button Test](Testing#push-button-test)
-- [Green LED Test](Testing#green-led-test)
-- [Blue LED Test](Testing#blue-led-test)
-- [Transmit Test](Testing#transmit-test)
+- [Pi Test](vB5-Testing#pi-test)
+- [Push Button Test](vB5-Testing#push-button-test)
+- [Green LED Test](vB5-Testing#green-led-test)
+- [Blue LED Test](vB5-Testing#blue-led-test)
+- [Transmit Test](vB5-Testing#transmit-test)
 
 Next, solder the 1x6 pin headers on four of the INA219 boards, using the same approach as for the micro USB board:
 
@@ -82,7 +82,7 @@ Next, solder the 7 1N517 diodes.  Pay attention to the polarity of the diodes, a
 
 At this point, the following test can be performed:
 
-- [Red LED Test](Testing#red-led-test)
+- [Red LED Test](vB5-Testing#red-led-test)
 
 Next, solder the 8 JST 2.0 connectors, the PTC F1, and the zener diode D2, as shown:
 
@@ -94,10 +94,10 @@ Then, prepare four more INA219s, setting the four possible addresses as before. 
 
 You are now ready to perform these tests if you have made at least one solar panel:
 
-- [Solar Panel Test](Testing#solar-panel-test)
-- [Solar Panel Voltage Sensor Test](Testing#solar-panel-voltage-sensor-test)
-- [Battery Voltage Sensor Test](Testing#battery-voltage-sensor-test)
-- [5V Bus Voltage Sensor Test](Testing#5v-bus-voltage-sensor-test)
+- [Solar Panel Test](vB5-Testing#solar-panel-test)
+- [Solar Panel Voltage Sensor Test](vB5-Testing#solar-panel-voltage-sensor-test)
+- [Battery Voltage Sensor Test](vB5-Testing#battery-voltage-sensor-test)
+- [5V Bus Voltage Sensor Test](vB5-Testing#5v-bus-voltage-sensor-test)
 
 Cut 8 individual pin headers, and insert in the board (do not solder yet) for the 5V boost converter board and NiMH charger board as shown:
 
@@ -123,9 +123,9 @@ The main PCB is now complete!
 
 You can now complete the testing with these test cases:
 
-- [Running Test](Testing#running-test)
-- [Charging Test](Testing#charging-test)
-- [Solar Panel Current Sensor Test](Testing#solar-panel-current-sensor-test)
+- [Running Test](vB5-Testing#running-test)
+- [Charging Test](vB5-Testing#charging-test)
+- [Solar Panel Current Sensor Test](vB5-Testing#solar-panel-current-sensor-test)
 
 ## Battery Board Instructions
 
