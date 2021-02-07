@@ -119,27 +119,29 @@ With the Pi plugged into the main board and powered directly on the micro USB po
 
 If the green LED doesn’t blink, there might be a problem with the push button install or with the pi-power-button software.
 
+### Continuing the Build
 
+If all your test results are "nominal" (expected results), you can continue your build after shutting down the Pi (by holding the push button until the green LED flashes slowly then releasing) and unplugging the Pi from the board.
 
-Next, solder the 1x6 pin headers on four of the INA219 boards, using the same approach as for the micro USB board:
+Next, solder the 1x6 pin headers on four of the purple INA219 boards, using the same approach as for the micro USB board:
 
-![Step 10](http://countingfromzero.net/amsat/vb5/10b.JPG)
+![Step 10](http://countingfromzero.net/amsat/vb7/10.JPG)
 
-Trim the excess pin header leads.  Then, set the I2C addresses to all four combinations of solder bridges on the A0 and A1 bridge pads.  This will give four I2C addresses: 0x40 (no bridges), 0x41 (A0 bridge only), 0x44 (A1 bridge only), and 0x45 (A0 and A1 bridges) as shown:
+Trim the excess pin header leads.  Then, set the I2C addresses to all four combinations of solder bridges on the A0 and A1 bridge pads.  This will give four I2C addresses: 0x40 (no bridges), 0x41 (A0 bridged only), 0x44 (A1 bridged only), and 0x45 (A0 and A1 bridged) as shown:
 
-![Step 11](https://countingfromzero.net/amsat/new/11.JPG)
+![Step 11](https://countingfromzero.net/amsat/vb7/11.JPG)
 
 The four INA219 boards should be soldered onto the bottom of the PCB - the correct address for each one is labeled on the PCB:
 
-![Step 12](https://countingfromzero.net/amsat/new/12.JPG)
+![Step 12](https://countingfromzero.net/amsat/vb7/12.JPG)
 
 This completes the bottom of the PCB.  The top of the PCB will look like this:
 
-![Step 13](https://countingfromzero.net/amsat/new/13.JPG)
+![Step 13](https://countingfromzero.net/amsat/vb7/13.JPG)
 
 Next, solder the 7 1N517 diodes.  Pay attention to the polarity of the diodes, and particularly the placement of D5, D12, and D13 so they do not get in the way of the -Y INA219 board.  With all the diodes soldered in, the board looks like:
 
-![Step 15](https://countingfromzero.net/amsat/new/15.JPG)
+![Step 15](https://countingfromzero.net/amsat/vb7/14.JPG)
 
 At this point, the following test can be performed:
 
