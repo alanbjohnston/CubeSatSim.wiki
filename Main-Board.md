@@ -149,13 +149,105 @@ Here is a closeup showing the correct polarity:
 ![Step 15](https://countingfromzero.net/amsat/vb7/15b.JPG)
 ![Step 15](https://countingfromzero.net/amsat/vb7/15c.JPG)
 
-Next, solder the 8 JST 2.0 connectors, and the zener diode D2, as shown:
+Next, solder the 8 JST 2.0 connectors, and the zener diode D2 (do not confuse it with the 1N4148 diode for the STEM Payload Board), as shown:
 
 ![Step 16](https://countingfromzero.net/amsat/vb7/16.JPG)
 
 Then, prepare four more INA219s, setting the four possible addresses as before.  Solder them in, paying attention to the labels on the PCB:
 
 ![Step 17](https://countingfromzero.net/amsat/vb7/17.JPG)
+
+Next, you should build your Battery Board.
+
+## Battery Board Instructions
+
+The Battery Board stacks on top of the main board. Two stacking headers are used to give sufficient spacing for the batteries.
+
+Before using any of your JST connectors, make sure they have the correct polarity. There is no standard in the industry for red and black, unfortunately, and some suppliers will supply different polarities in different orders.  Verify your polarity against this image, and swap if they are reversed:
+
+![JST Polarity](http://countingfromzero.net/amsat/jst_polarity.jpg)
+
+Either AAA or AA batteries can be used.  I'd recommend AAA batteries for demonstrations.  The CubeSatSim will discharge in about an hour, and recharge in about the same time.  When doing demos, you can see changes in battery voltage over a minute or two.  I would recommend AA batteries if very long demos are planned, such as continuous ones at events. The CubeSatSim will take over 3 hours to discharge and about the same time to recharge.
+
+There is no connection on the GPIO header pins.  If you just solder two pins on either side, that will anchor it in place.  Soldering all 40 pins doesn't do anything useful.
+
+Attach the 3 cell battery holder to the board and solder the red and black leads to the '+' and '-' connections.  Make up a JST 2.0 cable, 4-6 inches long.
+
+Here is a battery board with AA batteries:
+
+![Battery Board](https://countingfromzero.net/amsat/vb5/cubesatsim-battery.JPG)
+
+Be extremely careful of the battery polarity.  There is no standard for the red/black polarity of the JST 2.0mm connectors.  Some suppliers will ship different polarities at different times.  Some 3 cell battery holders come with a JST 2.0mm connector on them.  Again, double check the polarity to be sure it is correct.  When testing the polarity with a digital voltmeter, be very careful not to short the pins together, as this could damage the battery or cause a hot spot.
+
+### 5V Bus Voltage Sensor Test
+
+You can now test the INA219 sensors.  You will need to type commands into the command line on your Pi.  If you have an HDMI monitor connected via a mini-HDMI to HDMI adapter, and a keyboard connected via a micro USB to USB adapter (OTG cable), you can type the commands on the keyboard.  If your Pi is on your WiFi network, you can SSH into the Pi and login.  If you have a Pi Zero, you can SSH via the USB cable.
+
+Plug the Pi into the main board and connect power to the micro USB port. After booting, the CubeSatSim software will run.  If you have installed the 5V Bus I/V Sensor, you can test it after logging in and opening a terminal window and typing:
+
+`CubeSatSim/telem`
+
+You should see a voltage close to 5V for the Bus as shown above.  The current will read zero since you are powering the Pi directly, not through the Main Board. 
+
+If you don’t get a voltage, there might be a problem with the 5V Bus I/V Sensor such as the wrong address setting.  If you get any errors displayed, there might be a problem with the I2C bus.  Check the resistors R4 and R6.  Also, check the addresses of your INA219 boards.  The 5V board is on the bottom of the PCB on the top right side, which should have the address 0x45.
+
+### Battery Voltage Sensor Test
+
+If your Battery Board is built, you can test the Battery I/V sensor.  In the terminal window type:
+
+`sudo systemctl disable cubesatsim`
+
+This will stop the CubeSatSim software so that the Pi will not be automatically shutdown if your battery voltage is low.  Next, shut down the Pi by typing:
+
+`sudo shutdown now`
+
+Once the Pi is shutdown, plug the battery connector into the Main board and press the pushbutton to start it up.  
+
+![PCB](http://countingfromzero.net/amsat/vb7/17b.JPG)
+
+The green and blue LEDs will not illuminate since the CubeSat software isn't running. You will have to log back into the Pi again.  Open a terminal window in the Pi and type:
+
+`CubeSatSim/telem`
+
+and you should see a non-zero voltage for each I/V Sensor that is installed and a voltage for the Battery between 3V and 4.5V. For example, this shows all six I/V Sensors installed and a battery plugged in.
+
+![PCB](http://countingfromzero.net/amsat/testing/telem%20test4.PNG)
+
+The current will read zero since you are powering the Pi directly, not through the Main Board. When you are done testing, restart the CubeSatSim software by typing:
+
+`sudo systemctl enable cubesatsim`
+
+The software will start the next time the Pi turns on.
+
+If you don’t get a voltage, there might be a problem with the Battery I/V Sensor which is on the bottom of the board on the top left with address 0x44. Or, there might be a problem with your Battery Board such as an incorrect wiring or polarity, or a battery cell popped out or reversed.
+
+### Solar Panel Voltage Sensor Test
+
+To test the solar panels, you need to have at least one solar panel and cable soldered up.  Here's what you need: 
+
+![Step 17](https://countingfromzero.net/amsat/vb7/solar_test_parts.JPG)
+
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run.  If you have built your Battery Board, have it connected.. 
+
+![Step 17](https://countingfromzero.net/amsat/vb7/17a.JPG)
+
+Open a terminal window in the Pi and type:
+
+`CubeSatSim/telem`
+
+and you should see a non-zero voltage for each I/V Sensor that is installed.  If you have a Solar Panel plugged into an I/V sensor and it is illuminated, you should see a voltage greater than 2V.  For example, this shows only the +X I/V Sensor installed and a Solar Panel plugged into it:
+
+![PCB](http://countingfromzero.net/amsat/testing/telem%20test2.PNG)
+
+And this time with stronger illumination:
+
+![PCB](http://countingfromzero.net/amsat/testing/telem%20test3.PNG)
+
+If you see an error displayed, the I2C configuration on the Pi might be incorrect. If you don’t get a voltage, there might be a problem with the I/V Sensor such as the wrong address setting.
+
+If you have your Ground Station running, you can restart your CubeSatSim by pressing and releasing the pushbutton. When you start the DUV telemetry decoding in FoxTelem, you can see the individual solar panel voltages in the Health tab.
+
+## Continuing Build - Battery charging
 
 You are now ready to perform these tests if you have made at least one solar panel:
 
@@ -192,25 +284,6 @@ You can now complete the testing with these test cases:
 - [Charging Test](Testing#charging-test)
 - [Solar Panel Current Sensor Test](Testing#solar-panel-current-sensor-test)
 
-## Battery Board Instructions
-
-The Battery Board stacks on top of the main board. Two stacking headers are used to give sufficient spacing for the batteries.
-
-Before using any of your JST connectors, make sure they have the correct polarity. There is no standard in the industry for red and black, unfortunately, and some suppliers will supply different polarities in different orders.  Verify your polarity against this image, and swap if they are reversed:
-
-![JST Polarity](http://countingfromzero.net/amsat/jst_polarity.jpg)
-
-Either AAA or AA batteries can be used.  I'd recommend AAA batteries for demonstrations.  The CubeSatSim will discharge in about an hour, and recharge in about the same time.  When doing demos, you can see changes in battery voltage over a minute or two.  I would recommend AA batteries if very long demos are planned, such as continuous ones at events. The CubeSatSim will take over 3 hours to discharge and about the same time to recharge.
-
-There is no connection on the GPIO header pins.  If you just solder two pins on either side, that will anchor it in place.  Soldering all 40 pins doesn't do anything useful.
-
-Attach the 3 cell battery holder to the board and solder the red and black leads to the '+' and '-' connections.  Make up a JST 2.0 cable, 4-6 inches long.
-
-Here is a battery board with AA batteries:
-
-![Battery Board](https://countingfromzero.net/amsat/vb5/cubesatsim-battery.JPG)
-
-Be extremely careful of the battery polarity.  There is no standard for the red/black polarity of the JST 2.0mm connectors.  Some suppliers will ship different polarities at different times.  Some 3 cell battery holders come with a JST 2.0mm connector on them.  Again, double check the polarity to be sure it is correct.  When testing the polarity with a digital voltmeter, be very careful not to short the pins together, as this could damage the battery or cause a hot spot.
 
 Next, build the[STEM Payload Board](Arduino-Payload).
 
