@@ -87,13 +87,39 @@ With the Pi plugged into the board and powered directly via the Pi USB port, the
 
 If you don't see this, make sure you have your micro SD card with the CubeSatSim software installed and the micro USB cable providing power.
 
-At this point in the build, you could do the following tests if you have completed the [Software install](Software-Install):
+### Green LED Test 
 
-- [Pi Test](Testing#pi-test)
-- [Push Button Test](Testing#push-button-test)
-- [Green LED Test](Testing#green-led-test)
-- [Blue LED Test](Testing#blue-led-test)
-- [Transmit Test](Testing#transmit-test)
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run and turn on the green LED.  
+
+![PCB](http://countingfromzero.net/amsat/vb7/green_led.JPG)
+
+IMPORTANT NOTE: If your CubeSatSim is built beyond this step, DO NOT plug the USB power directly into the Pi - this could damage it. Instead, plug the USB power cord into the Main board or run on battery.
+
+If the LED doesn't illuminate, it might mean there is a problem with the LED circuit or that the software isn't running.
+
+### Blue LED Test
+
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run. When the CubeSatSim is transmitting, the blue LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
+
+![PCB](http://countingfromzero.net/amsat/vb7/blue_led.JPG)
+
+IMPORTANT NOTE: If your CubeSatSim is built beyond this stage, DO NOT plug the USB power directly into the Pi - this could damage it. Instead, to do this test just use battery power or the USB power cable plugged into the Main board.
+
+If the blue LED doesn’t illuminate, it might mean there is a problem with the blue LED install or the software.  If it only illuminates once, it might mean that the Band Pass Filter is not detected by the presence of resistor R8 or R11 - check this resistor.
+
+### Transmit Test 
+
+If the blue LED is illuminated, you can tune your radio or SDR to 434.9 MHz to see if you see and hear an FM signal. If you have your FoxTelem ground station working, you can try to decode frames in FSK mode. 
+
+If your blue LED is illuminated but you don't see a signal, check your antenna on your radio or SDR, and the gain and frequency on your SDR or radio. Or there may be a problem with the rpitx transmit software.
+
+### Push Button Test 
+
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the cubesatsim software will run.  When the push button is pressed and held, the green LED should blink.  When pressed and immediately released, the Pi should reboot.  When pressed and held until the green LED flashes slowly, the Pi should shutdown (the tiny green LED on the Pi will flash then go out).  After the Pi is shutdown, you can safely disconnect the micro USB power cable and unplug the Pi from the board to continue the build.
+
+If the green LED doesn’t blink, there might be a problem with the push button install or with the pi-power-button software.
+
+
 
 Next, solder the 1x6 pin headers on four of the INA219 boards, using the same approach as for the micro USB board:
 
