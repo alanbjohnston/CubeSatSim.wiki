@@ -11,11 +11,11 @@ To assemble the boards, you will need these tools:
 
 The PCB has components on both sides. This is the top of the PCB, with the AMSAT logo.
 
-![Step 1](https://countingfromzero.net/amsat/vb7/1.JPG)
+![Step 1](https://countingfromzero.net/amsat/vb7/2.JPG)
 
 This is the bottom of the PCB.
 
-![Step 2](https://countingfromzero.net/amsat/new/2.JPG)
+![Step 2](https://countingfromzero.net/amsat/vb7/1.JPG)
 
 The silkscreen markings indicating which side to mount the parts.    The exception is the three LEDs which are marked on the top side but should be mounted on the bottom side.
 
@@ -31,11 +31,11 @@ The instructions for the tape measure monopole or dipole are in the [Board-Stack
 
 Here's the board with the SMD components soldered in:
 
-![Step 3](https://countingfromzero.net/amsat/new/3.JPG)
+![Step 3](https://countingfromzero.net/amsat/vb7/3.JPG)
 
 The first step is the solder the resistors R1 - R4, R6, and R8 onto the top of the PCB, as shown here.
 
-![Step 4](https://countingfromzero.net/amsat/new/4.JPG)
+![Step 4](https://countingfromzero.net/amsat/vb7/4.JPG)
 
 Note that R5, R7, and R9 should be left unconnected.  Next, the micro USB connector, RBF switch, pushbutton switch, and three LEDs should be soldered on the bottom of the PCB.  The micro USB board is first soldered to the 1x5 pin header that came with the board.  One way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered:
 
