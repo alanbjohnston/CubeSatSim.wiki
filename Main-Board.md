@@ -51,7 +51,7 @@ Note that R5 and R7 should be left unconnected.  Next, the micro USB connector, 
 
 The micro USB board is first soldered to the 1x5 pin header that came with the board.  One way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered:
 
-![Step 6](http://countingfromzero.net/amsat/vb5/6.JPG)
+![Step 6](http://countingfromzero.net/amsat/vb7/6.JPG)
 
 Next, trim the excess length of the 1x5 pin headers
 
@@ -71,7 +71,7 @@ For this test, you will need the micro USB charging cable plugged into a compute
 
 If it doesn't illuminate, check the red LED circuit, micro USB connector, or your power cable.
 
-![PCB](http://countingfromzero.net/vb7/red_led.JPG)
+![PCB](http://countingfromzero.net/amsat/vb7/red_led.JPG)
 
 ### Pi Blink Test
 
