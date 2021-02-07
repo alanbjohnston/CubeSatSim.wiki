@@ -21,7 +21,7 @@ The silkscreen markings indicating which side to mount the parts.    The excepti
 
 Before any components are soldered onto the board, the Surface Mount Device (SMD) components for the Band Pass Filter (BPF) must be soldered, if they aren't already soldered on. Here is a closeup of the SMD components after they have been mounted:
 
-![Bandpass SMD](http://countingfromzero.net/amsat/vb5/bandpass_smd.JPG)
+![Bandpass SMD](https://countingfromzero.net/amsat/vb7/5a.JPG)
 
 If you don't have the ability to do SMD soldering, you can instead use an external Band Pass Filter with SMA connectors.  You will need to use a wire to bypass the SMD components:
 
@@ -31,7 +31,7 @@ The instructions for the tape measure monopole or dipole are in the [Board-Stack
 
 Here's the board with the SMD components soldered in:
 
-![Step 3](https://countingfromzero.net/amsat/vb7/3.JPG)
+![Step 3](https://countingfromzero.net/amsat/vb7/5.JPG)
 
 The first step is the solder the resistors R1 - R4, R6, and R8 onto the top of the PCB, as shown here.
 
