@@ -291,7 +291,7 @@ For these tests, use an arrangement known as a "flat sat" where the various Cube
 
 When you plug in the micro USB cable connected to an outlet, the red LED will illuminate and a small red LED will illuminate on the Battery Charging Board.
 
-![PCB](http://countingfromzero.net/amsat/testing/step3_charginga.JPG)
+![PCB](http://countingfromzero.net/amsat/vb7/23.JPG)
 
 In FoxTelem, the Battery Voltage will jump up and the Battery current will be negative, indicating the current is flowing into the battery to charge it.  If the battery is discharged, this could be around 300 mA, or less than 100 mA for a fully charged battery.
 
