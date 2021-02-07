@@ -45,7 +45,7 @@ The green LED on the Main Board will be lit up after booting is complete and the
 
 The pushbutton on the Main Board can now be used to reboot or shutdown the CubeSatSim.  Pressing and releasing the pushbutton will cause the green LED to turn out and the Pi to reboot.  This will cause the demo.sh script to switch to the other mode (i.e switch from alternating telemetry mode and continuous DUV FSK mode).  Pressing and holding the pushbutton for 3 seconds will cause the green LED to flash three times then go out.  This will shutdown the Pi.  Once it has shutdown, it is safe to plug the RBF pin back in.  Pressing the pushbutton with the RBF pin inserted will not turn on the Pi.
 
-If you have built the [STEM Payload Board](Arduino-Payload), then continue your build by adding four spacers on top of the Battery Board. Otherwise, continue to the steps below to insert the board stack into the frame and connect up the solar panels.  Note that an extra stacking GPIO header is used:
+If you have built the [STEM Payload Board](vB5-Arduino-Payload), then continue your build by adding four spacers on top of the Battery Board. Otherwise, continue to the steps below to insert the board stack into the frame and connect up the solar panels.  Note that an extra stacking GPIO header is used:
 
 ![Pi](https://countingfromzero.net/amsat/stack/stack8.JPG)
 
