@@ -63,12 +63,29 @@ Next, solder the stacking GPIO header.  The female side of the connector should 
 
 ![Step 9](https://countingfromzero.net/amsat/vb7/9.JPG)
 
-We can now start doing some intermediate tests on the board, starting with the Pi test.
+We can now start doing some intermediate tests on the board.
 
-### Pi Test
+### Red LED Test
 
-With the Pi plugged into the Step 1 Build and powered directly via the Pi USB port, the Pi will turn on and the tiny green LED on the Pi will be on or blinking. 
+For this test, you will need the micro USB charging cable plugged into a computer or a power outlet.  When the charging cable is plugged into the board, the red LED will illuminate.
 
+If it doesn't illuminate, check the red LED circuit, micro USB connector, or your power cable.
+
+![PCB](http://countingfromzero.net/vb7/red_led.JPG)
+
+### Pi Blink Test
+
+For the rest of these tests, you will need your Raspberry Pi Zero W, the micro SD card with the CubeSatSim software installed, and the micro USB power cable, as shown here:
+
+![Step 9](https://countingfromzero.net/amsat/vb7/7.JPG)
+
+If your Pi Zero W does not have the 2x20 pin header installed, you will need to carefully solder it in.
+
+With the Pi plugged into the board and powered directly via the Pi USB port, the Pi will turn on and the tiny green LED on the Pi will be on or blinking. Note that the LED is on the top of the Pi Zero W board, but you can see it through the lower left mounting hole, as shown here:
+
+![Step 9](https://countingfromzero.net/amsat/vb7/blink.JPG)
+
+If you don't see this, make sure you have your micro SD card with the CubeSatSim software installed and the micro USB cable providing power.
 
 At this point in the build, you could do the following tests if you have completed the [Software install](Software-Install):
 
