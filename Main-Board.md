@@ -33,7 +33,7 @@ Here's the board with the SMD components soldered in:
 
 ![Step 3](https://countingfromzero.net/amsat/vb7/5.JPG)
 
-The first step is the solder the resistors R1 - R4, R6, and R8 onto the top of the PCB, as shown here.
+The first step is the solder the resistors R4, R6, and R8 onto the top of the PCB, as shown here.
 
 ![Step 4](https://countingfromzero.net/amsat/vb7/4a.JPG)
 
@@ -41,21 +41,34 @@ Note that if SMD resistor R11 is installed, R8 should not be installed.  Here is
 
 ![R11 SMD Installed](https://countingfromzero.net/amsat/vb7/5a.JPG)
 
+Here is the board after the three resistors are installed:
+
 ![Step 4](https://countingfromzero.net/amsat/vb7/4.JPG)
 
-Note that R5, R7, and R9 should be left unconnected.  Next, the micro USB connector, RBF switch, pushbutton switch, and three LEDs should be soldered on the bottom of the PCB.  The micro USB board is first soldered to the 1x5 pin header that came with the board.  One way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered:
+Note that R5 and R7 should be left unconnected.  Next, the micro USB connector, RBF switch, pushbutton switch, and three LEDs and R1, R2, and R3 should be soldered on the bottom of the PCB.  
 
-![Step 6](http://countingfromzero.net/amsat/vb5/6b.JPG)
+![Step 4](https://countingfromzero.net/amsat/vb7/5b.JPG)
+
+The micro USB board is first soldered to the 1x5 pin header that came with the board.  One way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered:
+
+![Step 6](http://countingfromzero.net/amsat/vb5/6.JPG)
 
 Next, trim the excess length of the 1x5 pin headers
 
-Then, solder the RBF switch (3.5mm audio jack), push button switch, micro USB header, and the three LED.  If you are using clear lens LEDs, be careful not to mix up the colors!  The longer leg on the LED is usually the '+' and should be away from the edge of the PCB:
+Then, solder the RBF switch (3.5mm audio jack), push button switch, micro USB header, the three LEDs, and resistors R1, R2, and R3.  If you are using clear lens LEDs, be careful not to mix up the colors!  The longer leg on the LED is usually the '+' and should be away from the edge of the PCB:
 
 ![Step 8](https://countingfromzero.net/amsat/new/8.JPG)
 
 Next, solder the stacking GPIO header.  The female side of the connector should be on the bottom of the PCB.  The pins are soldered on the top PCB:
 
 ![Step 9](https://countingfromzero.net/amsat/new/9.JPG)
+
+We can now start doing some intermediate tests on the board, starting with the Pi test.
+
+### Pi Test
+
+With the Pi plugged into the Step 1 Build and powered directly via the Pi USB port, the Pi will turn on and the tiny green LED on the Pi will be on or blinking. 
+
 
 At this point in the build, you could do the following tests if you have completed the [Software install](Software-Install):
 
