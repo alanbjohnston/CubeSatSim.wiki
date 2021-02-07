@@ -46,7 +46,7 @@ Instructions to [Build the Main Board and Battery Board](vB5-Main-Board).
 
 [Software Install](vB5-Software-Install) Instructions to build and install the software for the CubeSatSim.
 
-You will need to [3D Print a Frame](CubeSat-Frame) and setup a [Ground Station](Ground-Station).
+You will need to [3D Print a Frame](vB5-CubeSat-Frame) and setup a [Ground Station](Ground-Station).
 
 
 
