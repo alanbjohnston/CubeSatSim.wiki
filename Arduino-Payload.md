@@ -10,6 +10,8 @@ This is the STEM Payload PCB Board along with the STM32 "blue pill" and the Spar
 
 I strongly recommend testing and programming your STM32 or Pro Micro BEFORE building the board.  Otherwise, if you have problems, you won't know if it is a hardware or software issue.
 
+https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide
+
 Test your STM32 or Pro Micro using the Blink.ino sketch to verify that you can program your board.  When you have completed that, you can start building the board.
 
 I recommend using female headers so that you can plug and unplug your STM32 or Pro Micro.  If you don't plan on using both the STM32 and Pro Micro, then you don't need to install both female headers as shown here with a Pro Micro plugged in:
