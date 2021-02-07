@@ -169,15 +169,25 @@ Before using any of your JST connectors, make sure they have the correct polarit
 
 Either AAA or AA batteries can be used.  I'd recommend AAA batteries for demonstrations.  The CubeSatSim will discharge in about an hour, and recharge in about the same time.  When doing demos, you can see changes in battery voltage over a minute or two.  I would recommend AA batteries if very long demos are planned, such as continuous ones at events. The CubeSatSim will take over 3 hours to discharge and about the same time to recharge.
 
-There is no connection on the GPIO header pins.  If you just solder two pins on either side, that will anchor it in place.  Soldering all 40 pins doesn't do anything useful.
+Here are the parts to make the Battery board:
 
-Attach the 3 cell battery holder to the board and solder the red and black leads to the '+' and '-' connections.  Make up a JST 2.0 cable, 4-6 inches long.
+![JST Polarity](http://countingfromzero.net/amsat/vb7/b1.JPG)
 
-Here is a battery board with AA batteries:
+First make up the micro JST cable (4"-6" long) and mount the battery holder:
 
-![Battery Board](https://countingfromzero.net/amsat/vb5/cubesatsim-battery.JPG)
+![JST Polarity](http://countingfromzero.net/amsat/vb7/b2.JPG)
 
-Be extremely careful of the battery polarity.  There is no standard for the red/black polarity of the JST 2.0mm connectors.  Some suppliers will ship different polarities at different times.  Some 3 cell battery holders come with a JST 2.0mm connector on them.  Again, double check the polarity to be sure it is correct.  When testing the polarity with a digital voltmeter, be very careful not to short the pins together, as this could damage the battery or cause a hot spot.
+Then solder the stacking GPIO header.  Note that there is no connection on the GPIO header pins on this board.  If you just solder two pins on either side, that will anchor it in place.  Soldering all 40 pins doesn't do anything useful.
+
+Here is a completed Battery board with AA batteries:
+
+![Battery Board](https://countingfromzero.net/amsat/vb7/b3.JPG)
+
+It is a good idea to test your battery polarity using a voltmeter.  Use the + and - test points on the board, being very careful not to short them together:
+
+![JST Polarity](http://countingfromzero.net/amsat/vb7/b4.JPG)
+
+If you read a positive voltage in the range 3V - 4.5V, your Battery board is "nominal" and ready to be used.
 
 ### 5V Bus Voltage Sensor Test
 
