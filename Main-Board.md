@@ -4,6 +4,7 @@ To assemble the boards, you will need these tools:
 - Hot glue gun (helpful)
 - Small Philips screwdriver
 - Needle nose pliers
+- side cutters
 - Wire strippers or a blade
 
 # Main Board Instructions
