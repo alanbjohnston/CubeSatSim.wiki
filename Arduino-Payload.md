@@ -15,19 +15,45 @@ Here is the basic instructions for the Pro Micro board: https://learn.sparkfun.c
 Test your Pro Micro or STM32 using the Blink.ino sketch to verify that you can program your board.  When you have completed that, you can start building the board.
 
 The minimal components are:
-- STM32F103C8T6 microcontroller mounted with two breakaway headers (included in the STM32 package usually).  Note that the micro USB connector should not face the edge of the board.
-- Diodes D3 and D5 to supply power to the STM32
-- JP24 and JP25 jumpers made with two 1x3 male pin headers and two jumpers.  The jumpers should be set closest to the STM32 to allow the STM32 to read the sensors.  To allow the Pi to read the sensors, set the jumpers in the other position.
-- 4.7k Resistors R5 and R7 as pullups for the I2C bus
-- BME-280 Temperature Humidity Barometric Pressure Sensor
-- MPU-6050 (GY-521) 3-Axis Accelerometer and Gyro
+- Sparkfun Pro Micro microcontroller with two breakaway pin headers (alternatively a STM32F103C8T6 microcontroller mounted with two breakaway headers).
+- Diodes D3, D5, and D8 to supply power to the Board.
+- JP24 and JP25 jumpers made with two 1x3 male pin headers and two jumpers.  
+- 4.7k Resistors R14 and R15 as pullups for the I2C bus
+- BME-280 Temperature Humidity Barometric Pressure Sensor (small purple board) with 1x4 pin header
+- MPU-6050 (GY-521) 3-Axis Accelerometer and Gyro (larger blue board) with 1x8 pin header
+- GPIO female non-stacking connector
+- GPIO female stacking header
 
-The additional components are:
-- 
+The additional components to complete the board are:
+- 100nF capacitors C3, C7, and C8
+- Diode D4 1N4148 (has "41" and "48" printed on it)
+- Green LED 5mm clear lens
+- Blue LED 5mm clear lens
+- 10k resistors R6, R8, and R9
 
 The complete set of parts is shown here:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/parts.jpg)
+
+Start by mounting the female pin headers for the Pro Micro or STM32. It is important that the spacing of the two headers is correct.  One way to two this is to use the male pin headers that come with the Pro Micro or STM3s to set the distance, as shown here:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/1.jpg)
+
+Once the headers are soldered in, they will look like this:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/2.jpg)
+
+Next, plug the headers for the Pro Micro or STM32 into the headers, then place the Pro Micro or STM32 on top as shown here:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/3.jpg)
+
+The pin headers then can be soldered onto the Pro Micro or STM32 board.  Then, the micro controller can be unplugged while the rest of the components are soldered in.
+
+Next, solder the 1N517 diodes D3, D5, and D8 with this polarity:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/4.jpg)
+
+Next, install the two 1x2 pin headers JP24 and JP25 and resistors R14 and R15.  Then, mount the BME280
 
 The additional components can also be added to the board to provide additional sensors.
 
