@@ -59,7 +59,7 @@ Then, solder the RBF switch (3.5mm audio jack), push button switch, micro USB he
 
 ![Step 2 Board](https://countingfromzero.net/amsat/vb7/8.JPG)
 
-Next, solder the stacking GPIO header.  The female side of the connector should be on the bottom of the PCB.  The pins are soldered on the top PCB:
+Next, insert the stacking GPIO header on the bottom of the PCB and solder the pins on the top of the PCB.  The female side of the connector should be on the bottom of the PCB.
 
 ![Step 2 with GPIO](https://countingfromzero.net/amsat/vb7/9.JPG)
 
@@ -71,7 +71,7 @@ For this test, you will need the micro USB charging cable plugged into a compute
 
 If it doesn't illuminate, check the red LED circuit, micro USB connector, or your power cable.
 
-![Red LED Test](http://countingfromzero.net/amsat/vb7/led_test2.JPG)
+![Red LED Test](http://countingfromzero.net/amsat/vb7/led_test2.jpg)
 
 ### Pi Blink Test
 
