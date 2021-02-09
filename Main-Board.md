@@ -239,11 +239,11 @@ If you don’t get a voltage for your battery, there might be a problem with the
 
 ### Solar Panel Voltage Sensor Test
 
-To test the solar panels, you need to have at least one solar panel and cable soldered up.  Here's what you need: 
+To test the solar panels, you need to have at least one solar panel and cable soldered up.  You will need your Pi with the micro SD card with the CubeSatSim software, your Main board, a Solar Panel and JST cable (a JST 2.0 cable soldered red to red and black to back to a JST RCY cable).  The Battery board can be either plugged in or unplugged.
 
 ![Solar Panel Test Parts](https://countingfromzero.net/amsat/vb7/solar_test_parts.JPG)
 
-With the Pi plugged into the Main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run.  If you have built your Battery Board, have it connected. 
+With the Pi plugged into the Main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run.  Plug the Solar Panel into the JST cable and plug the cable into the Main board into the +X Solar JST connector (left side of PCB):
 
 ![Solar Panel Test](https://countingfromzero.net/amsat/vb7/17a.JPG)
 
@@ -255,19 +255,21 @@ and you should see a non-zero voltage for each I/V Sensor that is installed.  If
 
 ![Solar Panel Test 1](http://countingfromzero.net/amsat/testing/telem%20test2.PNG)
 
-And this time with stronger illumination:
+If you don't see a voltage for the +X Solar Panel, check the wiring on your solar panel and make sure it is plugged into the +X Solar JST connector.
+
+And this time with the solar panel under stronger illumination:
 
 ![Solar Panel Test 2](http://countingfromzero.net/amsat/testing/telem%20test3.PNG)
 
-You can move your solar panel connection around to all the connections to test them.
+You can move your solar panel connection around to all the connections to test them such as -X, +Y, -Y, +Z, and -Z.
 
 If you see an error displayed, the I2C configuration on the Pi might be incorrect. If you don’t get a voltage, there might be a problem with the I/V Sensor such as the wrong address setting.
 
 If you have your Ground Station running, you can restart your CubeSatSim by pressing and releasing the pushbutton. When you start the DUV telemetry decoding in FoxTelem, you can see the individual solar panel voltages in the Health tab.
 
-## Continuing Build - Battery charging circuit
+## Finishing the Main Board - Battery charging circuit
 
-Cut 4 individual pin headers and two 1x2 pin headers, and insert in the board (do not solder yet) for the 5V boost converter board and NiMH charger board as shown:
+Cut four individual pin headers and two 1x2 pin headers, and insert in the board (do not solder yet) for the 5V boost converter board and NiMH charger board as shown:
 
 ![Parts for Charging](https://countingfromzero.net/amsat/vb7/18.JPG)
 
@@ -279,7 +281,7 @@ Solder the top of the pins:
 
 ![Charging 2](https://countingfromzero.net/amsat/vb7/20.JPG)
 
-Then solder the bottom of the pins.  Solder in the PTC resettable fuse F1:
+Then turn the board over and solder the pins to the bottom of the PCB.  Insert and solder in the PTC resettable fuse F1 near the top right of the board:
 
 ![Charging 3](https://countingfromzero.net/amsat/vb7/21.JPG)
 
