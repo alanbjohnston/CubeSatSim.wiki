@@ -71,7 +71,7 @@ For this test, you will need the micro USB charging cable plugged into a compute
 
 If it doesn't illuminate, check the red LED circuit, micro USB connector, or your power cable.
 
-![Red LED Test](http://countingfromzero.net/amsat/vb7/red_led.JPG)
+![Red LED Test](http://countingfromzero.net/amsat/vb7/led_test2.JPG)
 
 ### Pi Blink Test
 
