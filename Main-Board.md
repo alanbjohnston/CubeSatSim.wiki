@@ -65,13 +65,13 @@ Next, insert the stacking GPIO header on the bottom of the PCB and solder the pi
 
 We can now start doing some intermediate tests on the board.
 
-### Red LED Test
+### Charge LED Test
 
-For this test, you will need the micro USB charging cable plugged into a computer or a power outlet to supply power.  When the charging cable is plugged into the micro USB connector on the board, the red LED will illuminate.
-
-If it doesn't illuminate, check the red LED circuit, micro USB connector, or your power cable.
+For this test, you will need the micro USB charging cable plugged into a computer or a power outlet to supply power.  When the charging cable is plugged into the micro USB connector on the board, the red Charge LED will illuminate.
 
 ![Red LED Test](http://countingfromzero.net/amsat/vb7/red_led_test2.jpg)
+
+If it doesn't illuminate, check the red LED D8, resistor R3, micro USB connector, or your power cable.
 
 ### Pi Blink Test
 
@@ -89,9 +89,9 @@ IMPORTANT NOTE: If your CubeSatSim is built beyond this step, DO NOT plug the US
 
 If you don't see this, make sure you have your micro SD card with the CubeSatSim software installed and the micro USB cable providing power.
 
-### Green LED Test 
+### Power LED Test 
 
-With the Pi plugged into the main board and powered directly on the micro USB port, about 30 seconds after booting, the CubeSatSim software will run and turn on the green LED.  
+With the Pi plugged into the main board and powered directly on the micro USB port, about 30 seconds after booting, the CubeSatSim software will run and turn on the green Power LED.  
 
 ![Green LED test](http://countingfromzero.net/amsat/vb7/green_led.JPG)
 
@@ -99,9 +99,9 @@ IMPORTANT NOTE: If your CubeSatSim is built beyond this step, DO NOT plug the US
 
 If the LED doesn't illuminate, it might mean there is a problem with the green LED D6 or resistor R1 or that the CubeSatSim software isn't running.
 
-### Blue LED Test
+### Transmit LED Test
 
-With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run. When the CubeSatSim is transmitting, the blue LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
+With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run. When the CubeSatSim is transmitting, the blue Transmit LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
 
 ![Blue LED Test](http://countingfromzero.net/amsat/vb7/blue_led.JPG)
 
@@ -113,13 +113,13 @@ If the blue LED doesn’t illuminate, it might mean there is a problem with the 
 
 If the blue LED is illuminated on and off, you can tune your radio or SDR to 434.9 MHz to see and hear an FM signal.  Without an antenna, the signal will be weak, but a close by radio will pick it up. If you have your FoxTelem ground station working, you can try to decode frames in FSK mode. 
 
-If your blue LED is illuminated but you don't see a signal, check your antenna on your radio or SDR, and the gain and frequency on your SDR or radio. Or there may be a problem with the CubeSatSim software, in particular the rpitx library.
+If your blue Transmit LED is illuminated but you don't see a signal, check your antenna on your radio or SDR, and the gain and frequency on your SDR or radio. Or there may be a problem with the CubeSatSim software, in particular the rpitx library.
 
 ### Push Button Test 
 
-With the Pi plugged into the main board and powered directly by the micro USB port, after booting, the CubeSatSim software will run.  When the push button is pressed and held, the green LED should blink rapidly then stop blinking when the button released.  When pressed and immediately released, the Pi should reboot after about 30 seconds.  When pressed and held until the green LED flashes slowly, the Pi should shutdown (the tiny green LED on the Pi will flash then go out).  After the Pi is shutdown, you can safely disconnect the micro USB power cable and unplug the Pi from the board to continue the build.
+With the Pi plugged into the main board and powered directly by the micro USB port, after booting, the CubeSatSim software will run.  When the push button is pressed and held, the green LED should blink rapidly then stop blinking when the button released.  When pressed and immediately released, the Pi should reboot after about 30 seconds.  When pressed and held until the green LED flashes slowly, the Pi should shutdown (the green Power and blue Transmit LEDs will go out, then the tiny green LED on the Pi will flash rapidly for about 10 seconds then go out).  After the Pi is shutdown (no LEDs are on or blinking), you can safely disconnect the micro USB power cable and unplug the Pi from the board to continue the build.
 
-If the green LED doesn’t blink, there might be a problem with the push button install S1 or with the pi-power-button software.
+If the green Power LED doesn’t blink, there might be a problem with the push button switch S1 or with the pi-power-button software.
 
 ### Continuing the Build
 
@@ -151,7 +151,7 @@ Here is a closeup showing the correct polarity:
 ![Diode Polarity](https://countingfromzero.net/amsat/vb7/15b.JPG)
 ![Diode Polarity](https://countingfromzero.net/amsat/vb7/15c.JPG)
 
-Next, solder the 8 JST 2.0 connectors (note: JP5 is optional and can be left off), and the zener diode D2 (do not confuse it with the 1N4148 diode for the STEM Payload Board), as shown:
+Next, solder the 8 JST 2.0 connectors (note: JP5 is optional and can be left off), and the zener diode D2.  The zener diode D2 and the diode D4 from the STEM Payload board look similar, but the zener D2 will have "5V1" written on it (since it is a 5.1V zener diode) while the diode D4 from the STEM Payload board will have "41" and "48" written on it (since it is a 1N4148 diode). 
 
 ![PCB with JST and Zener](https://countingfromzero.net/amsat/vb7/16.JPG)
 
@@ -171,17 +171,17 @@ Before using any of your JST connector wires, make sure they have the correct po
 
 Either AAA or AA batteries can be used.    When doing public demos or events, I would recommend using AA batteries. The CubeSatSim will take over 3 hours to discharge and about the same time to recharge.  I'd recommend AAA batteries for classroom demonstrations where you want to see changes in battery voltage right away.  The CubeSatSim will discharge in about an hour, and recharge in about the same time.
 
-Here are the parts to make the Battery board:
+You will need the following parts to make the Battery board: Battery PCB, stacking GPIO header, 3 NiMH cells (either AA or AAA), battery holder (either AA or AAA), two JST 2.0 cables, a JST 2.0 connector, and a piece of heat shrink tube, as shown here:
 
 ![Battery Board parts](http://countingfromzero.net/amsat/vb7/b1.JPG)
 
-First make up the micro JST cable (4"-6" long) and mount the battery holder:
+First make up the micro JST cable (4"-6" long) by soldering the red to red and black to black of the JST 2.0 cables, and covering the connections with the cut in half heat shrink tubing.  Next, insert the battery holder and JST 2.0 connector onto the top of the PCB and solder:
 
 ![Battery Board with JST cable](http://countingfromzero.net/amsat/vb7/b2.JPG)
 
-Then solder the stacking GPIO header.  Note that there is no connection on the GPIO header pins on this board.  If you just solder two pins on either side, that will anchor it in place.  Soldering all 40 pins doesn't do anything useful.
+Then insert the stacking GPIO header on the bottom of the PCB and solder.  Note that there is no connection on any GPIO header pins to this board.  If you just solder two pins on either side (4 pins in total), that will anchor it in place.  Soldering all 40 pins doesn't do anything useful.
 
-Here is a completed Battery board with AA batteries:
+Here is a completed Battery board with AA batteries and the JST cable plugged into the JST connector on the board:
 
 ![Battery Board Complete](https://countingfromzero.net/amsat/vb7/b3.JPG)
 
@@ -193,13 +193,17 @@ If you read a positive voltage in the range 3V - 4.5V, your Battery board is "no
 
 ### 5V Bus Voltage Sensor Test
 
-You can now test the INA219 sensors.  To do this, you will need to type commands into the command line on your Pi.  If you have an HDMI monitor connected via a mini-HDMI to HDMI adapter, and a keyboard connected via a micro USB to USB adapter (OTG cable), you can type the commands on the keyboard.  If your Pi is on your WiFi network, you can SSH into the Pi and login.  If you have a Pi Zero, you can SSH via the USB cable.
+You can now test the INA219 Current and Voltage (I/V) sensors.  To do this, you will need to type commands into the command line on your Pi.  If you have an HDMI monitor connected via a mini-HDMI to HDMI adapter, and a keyboard connected via a micro USB to USB adapter (OTG cable), you can type the commands on the keyboard. If your Pi is on your WiFi network, you can SSH into the Pi and login.  If you have a Pi Zero, you can SSH via the USB cable.  You will see this:
+
+![Pi SSH Login](http://countingfromzero.net/amsat/vb7/pi_ssh_login.JPG)
 
 Plug the Pi into the main board and connect power to the micro USB port. After booting, the CubeSatSim software will run.  If you have installed the 5V Bus I/V Sensor, you can test it after logging in and opening a terminal window and typing:
 
 `CubeSatSim/telem`
 
-You should see a non-zero voltage for each I/V Sensor that is installed and a voltage close to 5V for the Bus as shown above.  The current will read zero since you are powering the Pi directly, not through the Main Board. 
+You should see a non-zero voltage for each I/V Sensor that is installed and a voltage close to 5V for the Bus as shown above.  The current will read zero since you are powering the Pi directly, not through the Main Board:
+
+![5V Test](http://countingfromzero.net/amsat/vb7/pi_telem_5V.jpg)
 
 If you don’t get a voltage, there might be a problem with the 5V Bus I/V Sensor such as the wrong address setting.  If you get any errors displayed, there might be a problem with the I2C bus.  Check the resistors R4 and R6.  Also, check the addresses of your INA219 boards.  The 5V board is on the bottom of the PCB on the top right side, which should have the address 0x45.
 
