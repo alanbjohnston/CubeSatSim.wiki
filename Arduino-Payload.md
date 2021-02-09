@@ -4,19 +4,15 @@ These instructions cover building the board and flashing and programming the STM
 
 ## Building the STEM Payload Board
 
-This is the STEM Payload PCB Board along with the STM32 "blue pill" and the SparkFun Pro Micro board (the original red board and blue clone is shown).
+This is the STEM Payload PCB Board along with the STM32 "blue pill" and the SparkFun Pro Micro board.  I would recommend using the Sparkfun Pro Micro board as it is easier to purchase and you don't need to flash a boot loader program onto it.
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/stem_board_arduiono.jpg)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/both.jpg)
 
-I strongly recommend testing and programming your STM32 or Pro Micro BEFORE building the board.  Otherwise, if you have problems, you won't know if it is a hardware or software issue.
+I strongly recommend using sockets for your Pro Micro or STM32.  This way, you can program and test it unplugged from your board.  This will help you figure out if any problems are a hardware or software issue.
 
-https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide
+Here is the basic instructions for the Pro Micro board: https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide
 
-Test your STM32 or Pro Micro using the Blink.ino sketch to verify that you can program your board.  When you have completed that, you can start building the board.
-
-I recommend using female headers so that you can plug and unplug your STM32 or Pro Micro.  If you don't plan on using both the STM32 and Pro Micro, then you don't need to install both female headers as shown here with a Pro Micro plugged in:
-
-![STEM Payload PCB](https://countingfromzero.net/amsat/stem_board_partial.jpg)
+Test your Pro Micro or STM32 using the Blink.ino sketch to verify that you can program your board.  When you have completed that, you can start building the board.
 
 The minimal components are:
 - STM32F103C8T6 microcontroller mounted with two breakaway headers (included in the STM32 package usually).  Note that the micro USB connector should not face the edge of the board.
@@ -25,6 +21,13 @@ The minimal components are:
 - 4.7k Resistors R5 and R7 as pullups for the I2C bus
 - BME-280 Temperature Humidity Barometric Pressure Sensor
 - MPU-6050 (GY-521) 3-Axis Accelerometer and Gyro
+
+The additional components are:
+- 
+
+The complete set of parts is shown here:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/parts.jpg)
 
 The additional components can also be added to the board to provide additional sensors.
 
