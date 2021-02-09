@@ -289,13 +289,9 @@ The bottom of the PCB should look like this:
 
 ![PCB with Bottom INA219s](https://countingfromzero.net/amsat/vb7/12.JPG)
 
-And the top should look like this:
-
-![Step 22](https://countingfromzero.net/amsat/vb7/22.JPG)
-
 The main PCB is now complete!
 
-For these tests, use an arrangement known as a "flat sat" where the various CubeSat boards are connected side by side instead of stacked so you can get access to everything.
+For these tests, use an arrangement known as a "Flat Sat" where the various CubeSat boards are connected side by side instead of stacked so you can get access to everything.
 
 ### Charging Test
 
