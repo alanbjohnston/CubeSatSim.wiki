@@ -24,20 +24,18 @@ To continue your build, add four spacers on top of the Main Board (4x M2.5 15mm+
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack5.jpg)
 
-Make sure the Remove Before Flight (RBF) pin is inserted and the Pi power supply is not connected directly to the Pi. This will ensure that the Pi will not power up before you are ready.  Test the polarity of the Battery Board before plugging it in:
+Make sure the Remove Before Flight (RBF) pin is inserted and the Pi power supply is not connected directly to the Pi. This will ensure that the Pi will not power up before you are ready.  Plug in the JST 2.0 connector from the Battery Board into the Main Board then plug the Battery board on top.
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack6.jpg)
 
-Plug in the JST 2.0 connector from the Battery Board into the Main Board:
+Now add more standoffs (4x M2.5 15mm+6mm, 4x M2.5 10mm+6mm):
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack7.jpg)
 
-Plug the Battery Board on top of the Main Board:
+Plug the STEM Payload Board on top and secure with four screws (4x M2.5 screws):
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack8.jpg)
 
-Now that the battery is connected, the Pi power supply micro USB connector should only be plugged into the Main Board. 
-It will charge the battery and also power the CubeSatSim. 
 
 You can test the CubeSatSim by removing the RBF pin.  Unless the batteries are fully depleted (NiMH batteries normally come charged up), the green light on the Pi will flicker and the CubeSatSim will boot up and start running.  
 
