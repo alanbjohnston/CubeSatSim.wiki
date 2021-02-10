@@ -57,9 +57,15 @@ Next, install the two 1x2 pin headers JP24 and JP25 and resistors R14 and R15.  
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/5.jpg)
 
+The same needs to be done for the MPU6050 Gyro and Accelerometer board.
+
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/6.jpg)
 
+When both sensor boards are soldered in place, you can make sure they are visible on the I2C bus.
+
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/7.jpg)
+
+Here is the complete board after adding the rest of the components.
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/8.jpg)
 
@@ -73,6 +79,10 @@ Before continuing the build, you should verify that the BME-280 and MPU-6050 sen
 Then, you can complete the build, as shown here:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem_board_complete.jpg)
+
+# STM32 Steps
+
+The following steps are specific to the STM32 - you do not need to do them if you are using the Sparkfun Pro Micro.
 
 ## Flashing the USB Bootloader
 
