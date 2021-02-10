@@ -8,19 +8,21 @@ I also like this 3D printed 3.5mm plug for the RBF switch. https://www.thingiver
 
 Here are the 3D printed parts:
 
-![3D printed parts](http://countingfromzero.net/amsat/vb5/frame_parts.JPG).
+![3D printed parts](http://countingfromzero.net/amsat/vb7/frame1.jpg)
 
-It will hold together by itself, but if you want a sturdy frame you can use four M3 x 10mm screws and nuts.
+It will hold together by itself, but if you want a sturdy frame you can use four M2.5 x 10mm screws and nuts.
 
 Solder the female JST RCY connectors onto each of the solar cells, red to +, black to - side. Connect the JST RCY connector to the JST 2.0mm wires.
 
-![Solar Panel and Wires](http://countingfromzero.net/amsat/vb5/solar_panel_wiring.JPG)
+![3D printed parts](http://countingfromzero.net/amsat/vb7/frame2.jpg)
 
 Hot glue the wire insulation to the solar panel - this will provide strain relief so the wires don't pull out. 
 
+![3D printed parts](http://countingfromzero.net/amsat/vb7/frame3.jpg)
+
 You might want to test the solar cells before soldering and mounting them.  Cut four small 3mm square pieces of the Velcro for each cell and stick on the back of the four corners. Remove the paper and stick them onto the panel.  The panels can be centered, except for the +X panel (with the hole for the RBF) which will need to be raised slightly or the holes will be covered.  Also make sure the holes and slots on the top are not covered.  Don't stick any of the side solar panels to the top frame or you won't be able to remove the top and remove the board stack without removing all the solar panels. The JST RCY connector wires should feed inside the frame.
 
-![Velcro Mount](http://countingfromzero.net/amsat/vb5/velcro_mount.JPG)
+![3D printed parts](http://countingfromzero.net/amsat/vb7/frame4.jpg)
 
 The view inside the frame should look like this:
 
