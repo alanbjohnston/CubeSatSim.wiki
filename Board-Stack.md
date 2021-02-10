@@ -2,11 +2,11 @@ The four boards in the board stack are shown here along with the 2.5mm nylon spa
 
 ![Board Parts](https://countingfromzero.net/amsat/vb7/stack1.jpg)
 
-Start by adding spacers to the bottom of the Pi Zero W board next to the GPIO header:
+Start by adding standoffs to the bottom of the Pi Zero W board next to the GPIO header (2x M2.5 6mm+6mm):
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack2.jpg)
 
-Next, add spacers to the top of the Pi Zero W board next to the GPIO header:
+Next, add spacers to the top of the Pi Zero W board next to the GPIO header (4x M2.5 10mm):
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack3.jpg)
 
