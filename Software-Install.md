@@ -1,4 +1,8 @@
-The CubeSatSim software requires Raspbian Stretch or Buster, full desktop or Lite and the following packages:
+There are two ways to get the CubeSatSim software for your Pi.
+
+One option is to download the disk image file and write it to a 16GB micro SD card or larger.  The image is based on Raspberry Pi OS (Rasbian) Lite, dated December 2020. All software is installed, you just need to login to change your password and set your amateur radio callsign if you have one.  You can run the ./update.sh script to update all packages and update and compile the latest CubeSatSim software.
+
+The other option is to start with any Raspberry Pi OS (Rasbian) image and run the installation script ./install.sh which will install and compile all the related software.  This includes the following packages:
 - wiringpi
 - git
 - libasound2-dev
@@ -6,100 +10,23 @@ The CubeSatSim software requires Raspbian Stretch or Buster, full desktop or Lit
 - Direwolf
 - rpitx
 
- You will need the following:
+## Disk Image Option Steps
 
-- Pi Zero W with 2x20 male pin header soldered in, or Pi Zero WH (Note the software will will work on any Pi including the 4B, but the CubeSatSim hardware only works the Pi Zero or Pi Zero W)
-- Pi Power supply ( or micro USB cable and wall plug)
-- micro SD card 8GB or larger
-- HDMI monitor, USB keyboard and mouse (to config WiFi and turn in SSH)
-- WiFi access point so you can access the Pi once SSH is enabled.
+The disk image is available for download here: https://cubesatsim.org/cubesatsim.iso.gz
 
-Setup your Pi using [these instructions](Raspberry-Pi-Configuration) 
+You will need a micro SD card writer and software such as balenaEtcher https://www.balena.io/etcher/
 
-Once you have imaged your micro SD card, insert it into the Pi Zero W and connect your power supply.
-Perform these steps with just the Pi - don't plug in the Main Board and the other boards until you have completed these steps:
+The username is pi and the password is raspberry (the Raspberry Pi default). The default callsign is AMSAT which is transmitted as CW telemetry on 434.9 MHz every time the CubeSatSim software starts up. You should edit the CubeSatSim/sim.cfg file to set your own callsign if you have one. SSH and VNC are enabled by default.  The default country code is US which can be changed by running sudo rasps-config.  
 
-![Pi and Power Supply](http://countingfromzero.net/amsat/vb5/PiZeroPS.JPG)
+The CubeSatSim software runs as a system service cubesatsim.service. There is also a rpitx.service which runs as well.  See below for operating instructions.
 
-### Configuring Raspbian Operating System
+## Installation Script Option Steps
 
-Once it has connected to the network, log into the Pi using SSH and type:
+Any version of Raspberry Pi OS (Desktop or Lite), although a Pi Zero or Pi Zero W should only run Lite.  Your Pi will need to have internet access to update settings and install packages.
 
-`sudo apt-get update && sudo apt-get dist-upgrade -y`
+To get the software follow these steps:
 
-`sudo apt-get install -y wiringpi git libasound2-dev i2c-tools`
-
-If you are installing on a Pi 4B, you will need to install the 2.52 version of wiring pi by following these steps (you can skip these steps for any other Pi version):
-
-`cd /tmp`
-
-`wget https://project-downloads.drogon.net/wiringpi-latest.deb`
-
-`sudo dpkg -i wiringpi-latest.deb`
-
-`cd`
-
-Run raspi-config and enable the I2C bus by selecting Option 5 Interfacing Options and then Option 5 I2C and selecting Y to enable the ARM I2C bus:
-
-`sudo raspi-config`
-
-Select Finish at the bottom to exit raspi-config. Then type:
-
-`sudo cp /boot/config.txt /boot/config.txt.0`
-
-`sudo nano /boot/config.txt`
-
-Use the down arrow key to go down in the file until you find this line:
-
-`# Additional overlays and parameters are documented /boot/overlays/README `
-
-Add the following two lines under it: (NOTE: if you started with the May 2020 Raspbian image and didn't update using the apt-get command earlier in these instructions, when you add i2c-gpio overlay, your Pi may fail to boot, stopping at the rainbow screen.  If this happens, you will need to power off your Pi and insert the SD card into a computer and revert your config.txt using a command such as `sudo cp /boot/config.txt.0 /boot/config.txt` When your Pi boots, perform the update and then you should be able to enable to ei2c-gpio overlay.  If you can't update for some reason, the temporary fix described here seems to work: https://github.com/raspberrypi/firmware/issues/1401.)
-
-`dtoverlay=i2c-gpio,bus=3,i2c_gpio_delay_us=1,i2c_gpio_sda=23,i2c_gpio_scl=24`
-
-`dtoverlay=pi3-miniuart-bt`
-
-Press Ctrl-X then type `y` then hit Enter to save the file and exit the editor. You should back at the pi@... prompt.
-
-Edit the cmdline.txt file by typing:
-
-`sudo cp /boot/cmdline.txt /boot/cmdline.txt.0`
-
-`sudo nano /boot/cmdline.txt`
-
-Remove the following text in cmdline.txt to prevent a console from running on the serial port:
-
-`console=serial0,115200`
-
-Press Ctrl-X then type `y` then hit Enter to save the file and exit the editor. You should back at the pi@... prompt.
-
-Now install the python packages:
-
-`sudo apt install -y python3-pip python-smbus`
-
-`sudo pip3 install --upgrade setuptools`
-
-`sudo pip3 install adafruit-blinka RPI.GPIO adafruit-extended-bus adafruit-circuitpython-ina219`
-
-Reboot by typing:
-
-`sudo reboot now`
-
-### Installing Software
-
-After logging back into the Pi, type:
-
-`ls -a /dev/i2c*`
-
-you should see two I2C buses:
-
-`/dev/i2c-1  /dev/i2c-3`
-
-Continue the install by typing:
-
-`cd`
-
-Then type:
+`sudo apt-get install -y git`
 
 `git clone http://github.com/alanbjohnston/CubeSatSim.git`
 
@@ -107,62 +34,11 @@ Then type:
 
 `git checkout master`
 
-Create a sim.cfg configuration file with your amateur radio callsign (in place of CALLSIGN in the command below, in all caps, no lower case letters!) by typing:
-     
-`echo "CALLSIGN" >> sim.cfg`
+You are now ready to install the software.  In the following command, CALLSIGN is your amateur radio callsign in all capitals, if you have one.  If you don't you can put some other word which will be transmitted as a CW ID.
 
-`echo "ARG1=f" >> .mode`
+`./install.sh CALLSIGN`
 
-This will set the telemetry mode to FSK. To set it to AFSK telemetry or BPSK telemetry, change it to `ARG1=a` or `ARG1=b`.  For SSTV mode, change it to `ARG1=s`
-
-Compile the code:
-
-`make rebuild`
-
-`cd`
-
-`git clone https://github.com/alanbjohnston/direwolf.git`
-
-`cd direwolf`
-
-`make -j`
-
-(takes a while)
-
-`sudo make install`
-
-`make install-rpi`
-
-Note that this last command may fail if you are using Raspbian Lite since there is no Desktop (you may get an error such as this "ln: failed to create symbolic link '/home/pi/Desktop/direwolf.desktop': No such file or directory
-make: *** [Makefile.linux:727: install-rpi] Error 1"
-
-`cd`
-
-`git clone https://github.com/F5OEO/rpitx.git`
-
-`cd rpitx`
-
-`./install.sh`
-
-(Takes a while).  It will prompt you if you want to modify /boot/config.txt file.  Type a `y` and the script will complete.
-
-`cd`
-
-`git clone https://github.com/alanbjohnston/pi-power-button.git`
-
-`cd pi-power-button`
-
-`./script/install`
-
-To make the demo.sh script run automatically on boot:
-
-`sudo cp ~/CubeSatSim/systemd/cubesatsim.service /etc/systemd/system/cubesatsim.service`
-
-`sudo systemctl enable cubesatsim`
-
-`sudo cp ~/CubeSatSim/systemd/rpitx.service /etc/systemd/system/rpitx.service`
-
-`sudo systemctl enable rpitx`
+The installation script will run for quite a while.  It will prompt you if you want to modify /boot/config.txt file.  Type a `y` and the script will complete.  You will need to reboot.
 
 ### Optional Increasing the Swap Space
 
@@ -183,7 +59,7 @@ Now reboot for all the changes to take effect:
 
 `sudo reboot now`
 
-After rebooting, tune your radio or SDR to 434.9 MHz FM, and you should receive a signal.  If you are testing with only the Pi, you will just hear Morse Code (CW) of your callsign once.  If you have build the [Main Board](Main-Board) and plugged it in or have build the [TFB](TFB) and plugged it into your Pi, you will hear telemetry as well.
+After rebooting, tune your radio or SDR to 434.9 MHz FM, and you should receive a signal.  If you are testing with only the Pi, you will just hear Morse Code (CW) of your callsign once (or the default AMSAT if you didn't supply one to the install script or edit the CubeSatSim/sim.cfg file.  If you have build the [Main Board](Main-Board) and plugged it in or have build the [TFB](TFB) and plugged it into your Pi, you will hear telemetry as well.
 
 On the Main Board, the green LED will be on when the CubeSatSim software is running. The red LED when charging is occurring either through the micro USB or through the solar panels. The blue LED will illuminate when the CubeSatSim is transmitting.
 
