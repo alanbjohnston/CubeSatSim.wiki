@@ -53,33 +53,22 @@ Next, solder the 1N517 diodes D3, D5, and D8 with this polarity:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/4.jpg)
 
-Next, install the two 1x2 pin headers JP24 and JP25 and resistors R14 and R15.  Then, mount the BME280
+Next, install the two 1x2 pin headers JP24 and JP25 and resistors R14 and R15.  Then, mount the BME280 sensor (small purple board) on the pin header:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/5.jpg)
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/6.jpg)
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/7.jpg)
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/8.jpg)
+
+
 
 The additional components can also be added to the board to provide additional sensors.
 
 Before continuing the build, you should verify that the BME-280 and MPU-6050 sensors work using the test sketches.  At a minimum, run the i2cscanner.ino sketch to make sure that the two sensors are visible on the I2C bus. 
 
-If you have the I2C jumpers in the other position, the sensors will be visible to the Raspberry Pi through the Main Board.  You can verify them with this:
-
-`pi@cubesatsim:~ $ i2cdetect -y 1`
-
-     `0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f`
-
-`00:          -- -- -- -- -- -- -- -- -- -- -- -- -- `
-
-`10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
-
-`20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
-
-`30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
-
-`40: 40 41 -- -- 44 45 -- -- -- -- -- -- -- -- -- -- `
-
-`50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- `
-
-`60: -- -- -- -- -- -- -- -- 68 -- -- -- -- -- -- -- `
-
-`70: -- -- -- -- -- -- 76 -- `
 
 Then, you can complete the build, as shown here:
 
