@@ -14,9 +14,9 @@ The other option is to start with any Raspberry Pi OS (Rasbian) image and run th
 
 The disk image is available for download here: https://cubesatsim.org/cubesatsim.iso.gz
 
-You will need a micro SD card writer and software such as balenaEtcher https://www.balena.io/etcher/
+You will need a micro SD card with at least 16GB of capacity and a micro SD card writer and software such as balenaEtcher: https://www.balena.io/etcher/
 
-The username is pi and the password is raspberry (the Raspberry Pi default). The default callsign is AMSAT which is transmitted as CW telemetry on 434.9 MHz every time the CubeSatSim software starts up. You should edit the CubeSatSim/sim.cfg file to set your own callsign if you have one. SSH and VNC are enabled by default.  The default country code is US which can be changed by running sudo rasps-config.  
+The username is pi and the password is raspberry (the Raspberry Pi default). The default callsign is AMSAT which is transmitted as CW telemetry on 434.9 MHz every time the CubeSatSim software starts up. You should edit the `CubeSatSim/sim.cfg` file to set your own callsign if you have one. SSH and VNC are enabled by default.  The default country code is US which can be changed by running `sudo raspi-config`.  
 
 The CubeSatSim software runs as a system service cubesatsim.service. There is also a rpitx.service which runs as well.  See below for operating instructions.
 
