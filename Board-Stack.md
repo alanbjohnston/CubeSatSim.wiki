@@ -1,18 +1,18 @@
 The four boards in the board stack are shown here along with the 2.5mm nylon spacers:
 
-![Board Parts](https://countingfromzero.net/amsat/stack/stack0.JPG)
+![Board Parts](https://countingfromzero.net/amsat/vb7/stack1.jpg)
 
 Start by adding spacers to the bottom of the Pi Zero W board next to the GPIO header:
 
-![Pi](https://countingfromzero.net/amsat/stack/stack1.JPG)
+![Pi](https://countingfromzero.net/amsat/vb7/stack2.jpg)
 
 Next, add spacers to the top of the Pi Zero W board next to the GPIO header:
 
-![Pi](https://countingfromzero.net/amsat/stack/stack2.JPG)
+![Pi](https://countingfromzero.net/amsat/vb7/stack3.jpg)
 
 Now, put the Main Board on top of the Pi Zero W while also adding two spacers under the main board:
 
-![Pi](https://countingfromzero.net/amsat/stack/stack3.JPG)
+![Pi](https://countingfromzero.net/amsat/vb7/stack4.jpg)
 
 At this point, you can still plug a Pi power supply micro USB connector directly into your Pi and run the Pi and the Main Board. If, however, you plug the Pi power supply into the Main Board, the Pi will not boot - the board does not run without the batteries connected.
 
@@ -20,19 +20,19 @@ When the Pi powers up, and you have done the [software installation](Software-In
 
 To continue your build, add four spacers on top of the Main Board.  Note that an extra stacking GPIO header is used:
 
-![Pi](https://countingfromzero.net/amsat/stack/stack4.JPG)
+![Pi](https://countingfromzero.net/amsat/vb7/stack5.jpg)
 
 Make sure the Remove Before Flight (RBF) pin is inserted and the Pi power supply is not connected directly to the Pi. This will ensure that the Pi will not power up before you are ready.  Test the polarity of the Battery Board before plugging it in:
 
-![Pi](https://countingfromzero.net/amsat/stack/stack5.JPG)
+![Pi](https://countingfromzero.net/amsat/vb7/stack6.jpg)
 
 Plug in the JST 2.0 connector from the Battery Board into the Main Board:
 
-![Pi](https://countingfromzero.net/amsat/stack/stack6.JPG)
+![Pi](https://countingfromzero.net/amsat/vb7/stack7.jpg)
 
 Plug the Battery Board on top of the Main Board:
 
-![Pi](https://countingfromzero.net/amsat/stack/stack7.JPG)
+![Pi](https://countingfromzero.net/amsat/vb7/stack8.jpg)
 
 Now that the battery is connected, the Pi power supply micro USB connector should only be plugged into the Main Board. 
 It will charge the battery and also power the CubeSatSim. 
@@ -45,15 +45,15 @@ The pushbutton on the Main Board can now be used to reboot or shutdown the CubeS
 
 If you have built the [STEM Payload Board](Arduino-Payload), then continue your build by adding four spacers on top of the Battery Board. Otherwise, continue to the steps below to insert the board stack into the frame and connect up the solar panels.  Note that an extra stacking GPIO header is used:
 
-![Pi](https://countingfromzero.net/amsat/stack/stack8.JPG)
+![Pi](https://countingfromzero.net/amsat/vb7/stack9.jpg)
 
 Plug the STEM Payload Board on top of the Battery Board:
 
-![Pi](https://countingfromzero.net/amsat/stack/stack9.JPG)
+![Pi](https://countingfromzero.net/amsat/vb7/stack10.jpg)
 
 Secure with four nuts:
 
-![Pi](https://countingfromzero.net/amsat/stack/stack10.JPG)
+![Pi](https://countingfromzero.net/amsat/vb7/stack11.jpg)
 
 The Board Stack is now ready to go into the Frame.  See the Frame page for instructions to build the frame.  Slide the Board Stack into the frame:
 
