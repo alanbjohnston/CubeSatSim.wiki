@@ -65,16 +65,11 @@ When both sensor boards are soldered in place, you can make sure they are visibl
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/7.jpg)
 
-Here is the complete board after adding the rest of the components.
+Connecting the micro USB cable to your PC will power the board:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/8.jpg)
 
-
-
-The additional components can also be added to the board to provide additional sensors.
-
-Before continuing the build, you should verify that the BME-280 and MPU-6050 sensors work using the test sketches.  At a minimum, run the i2cscanner.ino sketch to make sure that the two sensors are visible on the I2C bus. 
-
+You can verify that the BME-280 and MPU-6050 sensors work using the test sketches.  At a minimum, run the i2cscanner.ino sketch to make sure that the two sensors are visible on the I2C bus. 
 
 Then, you can complete the build, as shown here:
 
