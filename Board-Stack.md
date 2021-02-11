@@ -45,27 +45,27 @@ You can test the CubeSatSim by removing the RBF pin.  Unless the batteries are f
 
 The green LED on the Main Board will be lit up after booting is complete and the software is running.  The blue LED on the Main Board will be lit up when the CubeSatSim is transmitting.  The red LED on the Main Board will be lit up when the battery is being charged by either the micro USB power supply or by the solar panels.
 
-The pushbutton on the Main Board can now be used to reboot or shutdown the CubeSatSim.  Pressing and releasing the pushbutton will cause the green LED to turn out and the Pi to reboot.  This will cause the demo.sh script to switch to the other mode (i.e switch from alternating telemetry mode and continuous DUV FSK mode).  Pressing and holding the pushbutton for 3 seconds will cause the green LED to flash three times then go out.  This will shutdown the Pi.  Once it has shutdown, it is safe to plug the RBF pin back in.  Pressing the pushbutton with the RBF pin inserted will not turn on the Pi.
+The pushbutton on the Main Board can now be used to reboot or shutdown the CubeSatSim.  Pressing and releasing the pushbutton will cause the green LED to turn off and the Pi to reboot. Pressing and holding the pushbutton for 3 seconds will cause the green LED to flash three times then go out.  This will shutdown the Pi.  Once it has shutdown, it is safe to plug the RBF pin back in.  Pressing the pushbutton with the RBF pin inserted will not turn on the Pi.
 
-If you have built the [STEM Payload Board](Arduino-Payload), then continue your build by adding four spacers on top of the Battery Board. Otherwise, continue to the steps below to insert the board stack into the frame and connect up the solar panels.  Note that an extra stacking GPIO header is used:
+Make the six JST 2.0 to JST JCY cables that connect the solar panels to the main board as shown here:
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack9.jpg)
 
-Plug the STEM Payload Board on top of the Battery Board:
+Plug them into each of the JST 2.0 connectors for +X, +Y, -X, -Y, +Z, and -Z.  Using a sharpie to label the solar panel identifier on the JST JCY connector is a good idea. Route all the connectors out the -X side of the board stack, as shown here:
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack10.jpg)
 
-Secure with four nuts:
+The Board Stack is now ready to go into the Frame.  See the Frame page for instructions to build the frame.  Slide the Board Stack into the frame.  Connect the SMA coax to the SMA connector on the Main board. Unscrew the thread on the SMA cable and insert it through the circular hole in the frame top: 
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack11.jpg)
 
-The Board Stack is now ready to go into the Frame.  See the Frame page for instructions to build the frame.  Slide the Board Stack into the frame:
-
-![Pi](https://countingfromzero.net/amsat/stack/stack11.JPG)
-
-Secure the bottom of the Board Stack to the Bottom of the frame using four screws:
+The threads on the coax on the top frame allow the antenna to be connected:
 
 ![Pi](https://countingfromzero.net/amsat/stack/stack12.JPG)
+
+The top and solar panel can be connected:
+
+![Pi](https://countingfromzero.net/amsat/stack/stack13.JPG)
 
 Connect the -Z solar panel to the right JST JCY connector:
 
