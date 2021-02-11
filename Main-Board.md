@@ -293,6 +293,14 @@ The main PCB is now complete!
 
 For these tests, use an arrangement known as a "Flat Sat" where the various CubeSat boards are connected side by side instead of stacked so you can get access to everything.
 
+### Running on Battery Test
+
+The CubeSatSim will now run on a charged battery (battery voltage higher than 3.2 V).  Removing the RBF pin will turn on the CubeSatSim.  A single red LED will illuminate on the 5V Regulator board, as shown here:
+
+![Battery Charging Test](http://countingfromzero.net/amsat/vb7/22a.JPG)
+
+If the CubeSatSim does not turn on and the red LED doesn't illuminate on the 5V Regulator board, make sure the PTC F1 is soldered in correctly and the RBF switch is soldered in and the RBF pin is removed.  Also make sure the battery voltage is greater than 3.2V and the battery JST cable is plugged into the Main board and the Battery board.
+
 ### Charging Test
 
 When you plug in the micro USB cable connected to an outlet, the red LED will illuminate and a small red LED will illuminate on the Battery Charging Board.
