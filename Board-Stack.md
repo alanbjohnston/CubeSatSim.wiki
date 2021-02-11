@@ -76,11 +76,11 @@ Connect up the solar panels to the correct JST JCY connector:
 
 The threads on the coax on the top frame allow the antenna to be connected:
 
-![Pi](https://countingfromzero.net/amsat/vb7/stack12.JPG)
+![Pi](https://countingfromzero.net/amsat/vb7/stack12.jpg)
 
 The top and solar panel can be connected:
 
-![Pi](https://countingfromzero.net/amsat/vb7/stack13.JPG)
+![Pi](https://countingfromzero.net/amsat/vb7/stack13.jpg)
 
 Put the top of the Frame on:
 
