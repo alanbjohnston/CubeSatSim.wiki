@@ -201,7 +201,7 @@ Plug the Pi into the main board and connect power to the micro USB port. After b
 
 `CubeSatSim/telem`
 
-You should see a non-zero voltage for each I/V Sensor that is installed and a voltage close to 5V for the Bus as shown above.  The current will read zero since you are powering the Pi directly, not through the Main Board:
+You should see a non-zero voltage for each I/V Sensor that is installed and a voltage close to 5V for the Bus as shown below.  The current will read zero since you are powering the Pi directly, not through the Main Board:
 
 ![5V Test](http://countingfromzero.net/amsat/vb7/pi_telem_5V.jpg)
 
@@ -307,7 +307,7 @@ If you don’t get charging or the red charging LED doesn’t illuminate, there 
 
 In FoxTelem or using telem command line, verify that each Solar Panel (+X, -X, etc) generates current under sunlight or halogen illumination.
 
-If no current flows, make sure the Solar Panel is getting good illumination from the sun or halogen lamp.  Only the most powerful LED lamp (greater than 5W) will generate a current.  Getting a voltage from each panel does not guarantee that current will flow. 
+If no current flows, make sure the Solar Panel is getting good illumination from the sun or a lamp.  An LED lamp will need to be positioned very close to the solar panel to generate a current.  A low solar panel voltage (around 2V) can be generated from ambient light, while a direct lamp illumination is needed for a higher solar panel voltage (around 4V).
 
 ### RBF Switch Test
 
