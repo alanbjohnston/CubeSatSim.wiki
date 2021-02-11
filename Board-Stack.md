@@ -84,6 +84,6 @@ The top and solar panel can be connected:
 
 Put the top of the Frame on:
 
-![Pi](https://countingfromzero.net/amsat/stack/stack17.JPG)
+![Pi](https://countingfromzero.net/amsat/vb7/stack_complete.jpg)
 
 The Board Stack is now complete!
