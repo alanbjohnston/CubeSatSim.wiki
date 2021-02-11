@@ -1,4 +1,4 @@
-To assemble the boards, you will need these tools:
+To assemble the Main board, you will need these tools:
 
 - Soldering iron and solder 
 - Hot glue gun (helpful)
