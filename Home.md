@@ -38,9 +38,12 @@ There is a 3D printed frame, including solar panels:
 
 ![Frame Built](http://countingfromzero.net/amsat/vb5/frame_panels2.JPG)
 
-Parts List to build the Three Board stack for the CubeSatSim is available here http://cubesatsim.org/bom
+Parts List to build the Three Board stack for the CubeSatSim is available here http://cubesatsim.org/bom  
+Here is a photo of a kit of parts:
 
-Instructions to [Build the Main Board and Battery Board](Main-Board).
+![Frame Built](http://countingfromzero.net/amsat/vb7/all_parts.jpg)
+
+Here are the instructions to [Build the Main Board and Battery Board](Main-Board).
 
 [Software Install](Software-Install) Instructions to build and install the software for the CubeSatSim.
 
