@@ -40,7 +40,6 @@ Plug the STEM Payload Board on top and secure with four screws (4x M2.5 screws):
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack8.jpg)
 
-
 You can test the CubeSatSim by removing the RBF pin.  Unless the batteries are fully depleted (NiMH batteries normally come charged up), the green light on the Pi will flicker and the CubeSatSim will boot up and start running.  
 
 The green LED on the Main Board will be lit up after booting is complete and the software is running.  The blue LED on the Main Board will be lit up when the CubeSatSim is transmitting.  The red LED on the Main Board will be lit up when the battery is being charged by either the micro USB power supply or by the solar panels.
@@ -59,15 +58,7 @@ The Board Stack is now ready to go into the Frame.  See the Frame page for instr
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack11.jpg)
 
-The threads on the coax on the top frame allow the antenna to be connected:
-
-![Pi](https://countingfromzero.net/amsat/stack/stack12.JPG)
-
-The top and solar panel can be connected:
-
-![Pi](https://countingfromzero.net/amsat/stack/stack13.JPG)
-
-Connect the -Z solar panel to the right JST JCY connector:
+On the bottom of the frame, use four M2.5 screws to secure the stack to the frame. Then connect the -Z solar panel to the right JST JCY connector:
 
 ![Pi](https://countingfromzero.net/amsat/stack/stack13.JPG)
 
@@ -82,6 +73,14 @@ Flip the Frame and Board Stack right side up:
 Connect up the solar panels to the correct JST JCY connector:
 
 ![Pi](https://countingfromzero.net/amsat/stack/stack16.JPG)
+
+The threads on the coax on the top frame allow the antenna to be connected:
+
+![Pi](https://countingfromzero.net/amsat/vb7/stack12.JPG)
+
+The top and solar panel can be connected:
+
+![Pi](https://countingfromzero.net/amsat/vb7/stack13.JPG)
 
 Put the top of the Frame on:
 
