@@ -1,10 +1,6 @@
-The STEM Payload Board uses a STM32F103C8T6 microcontroller, also known as a "blue pill" due to the shape and color.  The next version of the STEM Payload Board will also support the Sparkfun Pro Micro board as well.  The Sparkfun Pro Micro board is Arduino compatible and does not need to be flashed, making it a simpler alternative to the "blue pill".  The "black pill" board will also be supported in the future.
-
-These instructions cover building the board and flashing and programming the STM32.
-
 ## Building the STEM Payload Board
 
-This is the STEM Payload PCB Board along with the STM32 "blue pill" and the SparkFun Pro Micro board.  I would recommend using the Sparkfun Pro Micro board as it is easier to purchase and you don't need to flash a boot loader program onto it.
+This is the STEM Payload PCB Board along with the STM32 "blue pill" and the SparkFun Pro Micro board. The STEM Payload Board can use either the Sparkfun Pro Micro microcontroller or the STM32F103C8T6 microcontroller, also known as a "blue pill".  I recommend using the Sparkfun Pro Micro board since it is Arduino compatible and does not need to be flashed, making it a simpler alternative to the "blue pill".  The "black pill" STM32 board will also be supported in the future.
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/both.jpg)
 
@@ -35,7 +31,7 @@ The complete set of parts is shown here:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/parts.jpg)
 
-Start by mounting the female pin headers for the Pro Micro or STM32. It is important that the spacing of the two headers is correct.  One way to two this is to use the male pin headers that come with the Pro Micro or STM3s to set the distance, as shown here:
+Start by mounting the female pin headers for the Pro Micro or STM32. It is important that the spacing of the two headers is correct.  One way to do this is to use the male pin headers that come with the Pro Micro or STM3s to set the distance, as shown here:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/1.jpg)
 
@@ -43,7 +39,7 @@ Once the headers are soldered in, they will look like this:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/2.jpg)
 
-Next, plug the headers for the Pro Micro or STM32 into the headers, then place the Pro Micro or STM32 on top as shown here:
+Next, plug the headers for the Pro Micro or STM32 into the sockets, then place the Pro Micro or STM32 on top as shown here:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/3.jpg)
 
