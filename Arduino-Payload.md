@@ -49,11 +49,15 @@ Next, plug the headers for the Pro Micro or STM32 into the headers, then place t
 
 The pin headers then can be soldered onto the Pro Micro or STM32 board.  Then, the micro controller can be unplugged while the rest of the components are soldered in.
 
-Next, solder the 1N517 diodes D3, D5, and D8 with this polarity:
+Next, solder the 1N5817 diodes D3, D5, and D8 and the two 1x2 pin headers JP24 and JP25 and resistors R14 and R15:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/stema.jpg)
+
+Next, solder the 1N5817 diodes D3, D5, and D8 with this polarity:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/4.jpg)
 
-Next, install the two 1x2 pin headers JP24 and JP25 and resistors R14 and R15.  Then, mount the BME280 sensor (small purple board) on the pin header:
+Then, mount the BME280 sensor (small purple board) on the pin header:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/5.jpg)
 
