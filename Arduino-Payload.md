@@ -14,9 +14,9 @@ Before you can program your Pro Micro, you will need to install the board files 
 
 https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json
 
-Click OK to save it an exit the Preferences.  Next under the Tools menu, mouse over the Board menu item and you should see the Boards Manager listed at the top.  Click on it and it will open after a few minutes. At the top, there will be a search bar.  Type in Sparkfun and search and you will see a listing for Sparkfun AVR Boards by Sparkfun Electronics.  Click Install.
+Click OK to save it an exit the Preferences.  Next under the Tools menu, mouse over the Board menu item and you should see the Boards Manager listed at the top.  Click on it and it will open after a few minutes. At the top, there will be a search bar.  Type in Sparkfun and search and you will see a listing for Sparkfun AVR Boards by Sparkfun Electronics.  Click Install.  When it finished the installation, click Close.
 
-Now when you go under the Tools menu and select Board, you can select Sparkfun Pro Micro.  You also need to select the correct version of the board.  We use the 3.3V version of the board - if you look at the bottom of the Pro Micro board, the 3.3V option should be checked.  If you accidentally purchased the more common 5V version of the board, you will need to get the 3.3V version.  Under the Tools Menu, the Processor option should be set to ATmega32U4 (3.3V, 8 MHz).  You will also have to select the Port for the Pro Micro.  Here's what it will look like in the Arduino IDE when you are ready to program your Pro Micro (your COM port will likely have a different number):
+Now when you go under the Tools menu and select Board, you can select Sparkfun Pro Micro, possibly under SparkFun AVR Boards.  You also need to select the correct version of the board.  We use the 3.3V version of the board - if you look at the bottom of the Pro Micro board, the 3.3V option should be checked.  If you accidentally purchased the more common 5V version of the board, you will need to get the 3.3V version.  Under the Tools Menu, the Processor option should be set to ATmega32U4 (3.3V, 8 MHz).  You will also have to select the Port for the Pro Micro.  Here's what it will look like in the Arduino IDE when you are ready to program your Pro Micro (your COM port will likely have a different number):
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Sparkfun-Arduino.JPG)
 
@@ -81,7 +81,7 @@ Here are both sensors installed:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/7.jpg)
 
-Connecting the micro USB cable to your PC will power the board and you should see a power LED on the Pro Micro and a power LED on the MPU6050 gyro:
+Connecting the micro USB cable to your PC will power the board and you should see a power LED on the Pro Micro and a power LED on the MPU6050 gyro (this photo shows a blue Pro Micro clone):
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/8.jpg)
 
@@ -91,21 +91,23 @@ You can now test that the Pro Micro can communicate with the two sensor boards. 
 
 https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/Payload_BME280_MPU6050_XS.ino
 
-This code requires several libraries which you will need to install.  Open Tools/Manage Libraries and the Library Manager will open after a few moments.  In the search box, type bme280 then return and you will see the Adafruit BME280 library.  When you mouse over it, it will give a version pulldown menu and an Install button.  Select version 1.1.0 and click on Install to install it. It should look like this:
+This code requires several libraries which you will need to install.  If you forget to install one or more libraries, you will get error messages saying "No such file or directory".
+
+Open Tools/Manage Libraries and the Library Manager will open after a few moments.  In the search box, type bme280 then return and you will see the Adafruit BME280 library.  When you mouse over it, it will give a version pulldown menu and an Install button.  Select version 1.1.0 and click on Install to install it. It should look like this:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/library-installed.JPG)
 
 Now type adafruit then return in the search box.  A long list of Adafruit libraries will appear.  Scroll down to find the Adafruit Unified Sensor library.  Mouse over and select version 1.0.3 and click Install to install it.  Finally, type tockn then return in the search box and install the MPU6050_tockn library and click Install to install it. 
 
-Click Close to close the Library Manager.  In the sketch window, click on the Verify icon (checkbox) and it should compile without errors.  If you get an error, go back to the Library Manager and make sure you have installed the correct version of all three libraries.  Click on the Upload button (right arrow) and the Pro Micro should be programmed to read the sensors.  
+Click Close to close the Library Manager.  In the sketch window, click on the Verify icon (checkbox) and it should compile without errors.  If you get an error saying "No such file or directory", go back to the Library Manager and make sure you have installed the correct version of all three libraries.  Click on the Upload button (right arrow) and the Pro Micro should be programmed to read the sensors.  
 
-Once it is done uploading (indicated by the Done Uploading) message at the bottom of the window, open the Serial Monitor by clicking on the magnifier icon in the top right of the window.  In the Serial Monitor window, make sure 9600 Baud is set in the lower right.  Click on the text box at the top and type a ? then click on Send.  You should get a response displayed similar to this:
+Once it is done uploading (indicated by the Done Uploading) message at the bottom of the window, open the Serial Monitor by clicking on the magnifier icon in the top right of the window.  In the Serial Monitor window, make sure 9600 baud is set in the lower right.  Click on the text box at the top and type a ? then click on Send.  You should get a response displayed similar to this:
 
-`OK BME280 24.89 1003.96 77.61 51.13 MPU6050 -0.85 -2.48 -1.09 0.19 -0.15 1.02 XS 0 0 0.00`
+`OK BME280 24.89 1003.96 77.61 21.13 MPU6050 -0.85 -2.48 -1.09 0.19 -0.15 1.02 XS 0 0 0.00`
 
 The `OK` is the status response.  The four numbers after the `BME280` are the temperature in Celsius, pressure in millibar, altitude in meters, and humidity in percentage read from the purple BME280 sensor.  The six numbers after the `MPU6050` are the X, Y, and Z axis angular rotation in degrees per second and the X, Y, and Z axis acceleration in g.  If you get a series of zeros after a sensor, it means it was not successfully read by the Pro Micro.  The three numbers after `XS` are extension sensor fields that you can set in the code by setting the Sensor1, Sensor2, and Sensor 3 variables.
 
-If you get all zeros for a sensor, you need to determine if it is a hardware or software problem.  Running the I2C sensor scanner program will tell you if the sensor can be accessed on the I2C bus.  The program is:
+If you get all zeros for a sensor, you need to determine if it is a hardware or software problem.  Running an I2C bus scanner program will tell you if the sensor can be accessed on the I2C bus.  The program is:
 
 https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/i2c_scanner.ino
 
@@ -129,11 +131,19 @@ You will then need to re-upload the Payload OK sketch:
 
 https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/Payload_BME280_MPU6050_XS.ino
 
-When the STEM Payload board is plugged into the the three board stack, the Pi will read the sensor data over the UART and report the data in telemetry.
+When the STEM Payload board is plugged into the the three board stack, the Pi will read the sensor data over the UART and report the data in telemetry.  When the CubeSatSim software is running, you should see the built-in LED on the Pro Micro or STM32 blink every 4 seconds or so as the Pi reads the telemetry data.
 
 In APRS (AFSK 1200) mode, the sensor string will be added to the end of the data.
 
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-aprs.JPG)
+
 In FoxTelem, in DUV/FSK mode, under the CubeSatSim-FSK tab Health tab, Experiment box, you should see Payload OK and numbers for the other fields.  In addition, the rotation and acceleration will also be displayed under the +X, +Y, and +Z boxes.
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-DUV.JPG)
+
+You will see the same thing in BPSK mode under the CubeSatSim-BPSK tab:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-BPSK.JPG)
 
 # STM32 Steps
 
