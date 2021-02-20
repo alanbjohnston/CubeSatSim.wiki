@@ -91,7 +91,7 @@ https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/Payload_BME280_M
 
 This code requires several libraries which you will need to install.  Open Tools/Manage Libraries and the Library Manager will open after a few moments.  In the search box, type bme280 then return and you will see the Adafruit BME280 library.  When you mouse over it, it will give a version pulldown menu and an Install button.  Select version 1.1.0 and click on Install to install it. It should look like this:
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/library-install.JPG)
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/library-installed.JPG)
 
 Now type adafruit then return in the search box.  A long list of Adafruit libraries will appear.  Scroll down to find the Adafruit Unified Sensor library.  Mouse over and select version 1.0.3 and click Install to install it.  Finally, type tockn then return in the search box and install the MPU6050_tockn library and click Install to install it. 
 
