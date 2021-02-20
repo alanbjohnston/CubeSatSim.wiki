@@ -105,7 +105,7 @@ https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/i2c_scanner.ino
 
 Upload this to your Pro Micro (or STM32) and then open the Serial Monitor.  You should see:
 
-The blue MPU6050 should be at address 0x68 while the purple BME280 should be at address 0x76. If a device is missing, it might be because of soldering on the Pro Micro or STM32 pins, soldering on the sensor pins, the resistors R14 and R15 being missing or the wrong value, or due to a bad sensor board.
+The blue MPU6050 should be at address 0x68 while the purple BME280 should be at address 0x76. If neither device is present on the I2C bus, make sure resistors R14 and R15 are soldered in and are 4.7k in value.  Make sure the jumpers JP24 and JP25 are soldered in and a jumper is set to the "STM/Arduino" position (closest to the Pro Micro or STM32). If one sensor shows up but not the other, it might be due to soldering on the sensor pins or due to a bad sensor board.
 
 You can verify that the BME-280 and MPU-6050 sensors work using the test sketches.  At a minimum, run the i2cscanner.ino sketch to make sure that the two sensors are visible on the I2C bus. 
 
