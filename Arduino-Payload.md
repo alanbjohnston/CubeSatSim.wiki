@@ -135,15 +135,15 @@ When the STEM Payload board is plugged into the the three board stack, the Pi wi
 
 In APRS (AFSK 1200) mode, the sensor string will be added to the end of the data.
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-aprs.JPG)
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/payload-aprs.JPG)
 
 In FoxTelem, in DUV/FSK mode, under the CubeSatSim-FSK tab Health tab, Experiment box, you should see Payload OK and numbers for the other fields.  In addition, the rotation and acceleration will also be displayed under the +X, +Y, and +Z boxes.
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-DUV.JPG)
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-DUV.JPG)
 
 You will see the same thing in BPSK mode under the CubeSatSim-BPSK tab:
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-BPSK.JPG)
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-BPSK.JPG)
 
 # STM32 Steps
 
