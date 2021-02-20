@@ -220,19 +220,9 @@ It should look like this (although your port number will likely be different):
 
 Open Examples/A_STM32_Examples/Digital/Blink and edit LED pin from PB1 to PC13 and compile.  You should see blinking!  Note that when I use my Mac, I have to reset the STM32 after each push to get it to run the new software.
 
-## Payload OK Software
+If you have soldered in the other board components, you can [test the STM32 and sensors](Arduino-Payload#payload-sensor-testing).
 
-Once you have your STM32 blinking, you are ready to program it with the software that will respond to queries from the CubeSatSim Raspberry Pi.
-
-Download the sketch (code) [https://github.com/alanbjohnston/CubeSatSim/tree/master/arduino](PayloadOK.ino)
-
-Compile it and download to the STM32.
-
-Now, during startup, the CubeSatSim will send a "?" character over the UART and look to get back "OK" from the STM32.  If it receives the "OK" then it marks the payload as ON and sets STEMBoardFailure to 0.  In FoxTelem, the CubeSatSim-FSK telemetry under Experiments will show "STEM Payload Status" as "OK".  If the STEM Payload Board isn't installed or the PayloadOK software not running, it will show as "FAILED".
-
-## Testing the Sensors
-
-Here is some code that tests out the two sensors on the STEM Payload Board.  Note that we have heard that there are some issues with the latest versions of some of the Adafruit libraries.  Some have reported good results with these earlier versions Adafruit BME280 Library version 1.1.0 and Adafruit Unified Sensor version 1.0.3.
+## Additional Sensor Info
 
 The BME-280 Temperature Humidity Barometric Pressure Sensor (small purple board):
 
