@@ -16,22 +16,18 @@ https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manag
 
 Click OK to save it an exit the Preferences.  Next under the Tools menu, mouse over the Board menu item and you should see the Boards Manager listed at the top.  Click on it and it will open after a few minutes. At the top, there will be a search bar.  Type in Sparkfun and search and you will see a listing for Sparkfun AVR Boards by Sparkfun Electronics.  Click Install.
 
-Now when you go under the Tools menu and select Board, you can select Sparkfun Pro Micro.  You also need to select the correct version of the board.  We use the 3.3V version of the board - if you look at the bottom of the Pro Micro board, the 3.3V option should be checked.  If you accidentally purchased the more common 5V version of the board, you will need to get the 3.3V version.  Under the Tools Menu, the Processor option should be set to ATmega32U4 (3.3V, 8 MHz).  You will also have to select the Port for the Pro Micro.
+Now when you go under the Tools menu and select Board, you can select Sparkfun Pro Micro.  You also need to select the correct version of the board.  We use the 3.3V version of the board - if you look at the bottom of the Pro Micro board, the 3.3V option should be checked.  If you accidentally purchased the more common 5V version of the board, you will need to get the 3.3V version.  Under the Tools Menu, the Processor option should be set to ATmega32U4 (3.3V, 8 MHz).  You will also have to select the Port for the Pro Micro.  Here's what it will look like in the Arduino IDE when you are ready to program your Pro Micro:
+
 
 Now you are ready to program it for the first time.  I'd recommend the Blink program to flash the built-in LED on the board.  Here it is (works for both the Pro Micro and STM32):
 
 https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/Blink.ino
 
-After copying this code and Uploading to your board, the LED should blink.
-
-
-
-
-Test your Pro Micro or STM32 using the Blink.ino sketch to verify that you can program your board.  When you have completed that, you can start building the board.
+After copying this code and Uploading to your board, the LED should blink.  Now you are ready to build your STEM Payload board!
 
 The minimal components are:
-- Sparkfun Pro Micro microcontroller with two breakaway pin headers (alternatively a STM32F103C8T6 microcontroller mounted with two breakaway headers).
-- Diodes D3, D5, and D8 to supply power to the Board.
+- Sparkfun Pro Micro microcontroller (3.3V, 8 MHz version) with two breakaway pin headers (alternatively a STM32F103C8T6 microcontroller mounted with two breakaway headers).
+- 1N5817 diodes D3, D5, and D8 to supply power to the Board.
 - JP24 and JP25 jumpers made with two 1x3 male pin headers and two jumpers.  
 - 4.7k Resistors R14 and R15 as pullups for the I2C bus
 - BME-280 Temperature Humidity Barometric Pressure Sensor (small purple board) with 1x4 pin header
@@ -50,7 +46,7 @@ The complete set of parts is shown here:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/parts.jpg)
 
-Start by mounting the female pin headers for the Pro Micro or STM32. It is important that the spacing of the two headers is correct.  One way to do this is to use the male pin headers that come with the Pro Micro or STM3s to set the distance, as shown here:
+Start by mounting the female pin headers for the Pro Micro or STM32. It is important that the spacing and the alignment of the two headers is correct.  One way to do this is to use the male pin headers that come with the Pro Micro or STM3s to set the distance, as shown here:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/1.jpg)
 
@@ -84,9 +80,15 @@ When both sensor boards are soldered in place, you can make sure they are visibl
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/7.jpg)
 
-Connecting the micro USB cable to your PC will power the board:
+Connecting the micro USB cable to your PC will power the board and you should see a power LED on the Pro Micro and a power LED on the MPU6050 gyro:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/8.jpg)
+
+You can now test that the Pro Micro can communicate with the two sensor boards.  Here is the code that runs on both the Pro Micro and the STM32:
+
+https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/Payload_BME280_MPU6050_XS.ino
+
+This code requires several libraries which you will need to install.  Open Tools/Manage Libraries and the Library Manager will open after a few moments.  In the search box, type bme280 then return and you will the Adafruit BME280 library.  When you mouse over it, it will give a version pulldown menu and an Install button.  Select version 1.1.0 and click on Install to install it. 
 
 You can verify that the BME-280 and MPU-6050 sensors work using the test sketches.  At a minimum, run the i2cscanner.ino sketch to make sure that the two sensors are visible on the I2C bus. 
 
