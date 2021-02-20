@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manag
 
 Click OK to save it an exit the Preferences.  Next under the Tools menu, mouse over the Board menu item and you should see the Boards Manager listed at the top.  Click on it and it will open after a few minutes. At the top, there will be a search bar.  Type in Sparkfun and search and you will see a listing for Sparkfun AVR Boards by Sparkfun Electronics.  Click Install.
 
-Now when you go under the Tools menu and select Board, you can select Sparkfun Pro Micro.  You also need to select the correct version of the board.  We use the 3.3V version of the board - if you look at the bottom of the Pro Micro board, the 3.3V option should be checked.  If you accidentally purchased the more common 5V version of the board, you will need to get the 3.3V version.  Under the Tools Menu, the Processor option should be set to ATmega32U4 (3.3V, 8 MHz).  You will also have to select the Port for the Pro Micro.  Here's what it will look like in the Arduino IDE when you are ready to program your Pro Micro:
+Now when you go under the Tools menu and select Board, you can select Sparkfun Pro Micro.  You also need to select the correct version of the board.  We use the 3.3V version of the board - if you look at the bottom of the Pro Micro board, the 3.3V option should be checked.  If you accidentally purchased the more common 5V version of the board, you will need to get the 3.3V version.  Under the Tools Menu, the Processor option should be set to ATmega32U4 (3.3V, 8 MHz).  You will also have to select the Port for the Pro Micro.  Here's what it will look like in the Arduino IDE when you are ready to program your Pro Micro (your COM port will likely have a different number):
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Sparkfun-Arduino.JPG)
 
@@ -174,7 +174,11 @@ Upload method: "STM32duino bootloader"
 
 Optimize: "Smallest (default)"
 
-Port: Some COM port here, labeled Maple Mini should be listed
+Port: Some COM port here, labeled Maple Mini should be listed.
+
+It should look like this (although your port number will likely be different):
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/STM32-Arduino.JPG)
 
 Open Examples/A_STM32_Examples/Digital/Blink and edit LED pin from PB1 to PC13 and compile.  You should see blinking!  Note that when I use my Mac, I have to reset the STM32 after each push to get it to run the new software.
 
