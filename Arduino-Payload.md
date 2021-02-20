@@ -145,6 +145,8 @@ You will see the same thing in BPSK mode under the CubeSatSim-BPSK tab:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-BPSK.JPG)
 
+On the spinning turntable, you should see 7-10 degrees per second of rotation and the blue LED on the STEM Payload board illuminated.  If the CubeSatSim is accelerated greater than 1.2g, the green LED will illuminate on the STEM Payload board.
+
 # STM32 Steps
 
 The following steps are specific to the STM32 - you do not need to do them if you are using the Sparkfun Pro Micro.
