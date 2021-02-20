@@ -89,7 +89,23 @@ You can now test that the Pro Micro can communicate with the two sensor boards. 
 
 https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/Payload_BME280_MPU6050_XS.ino
 
-This code requires several libraries which you will need to install.  Open Tools/Manage Libraries and the Library Manager will open after a few moments.  In the search box, type bme280 then return and you will the Adafruit BME280 library.  When you mouse over it, it will give a version pulldown menu and an Install button.  Select version 1.1.0 and click on Install to install it. 
+This code requires several libraries which you will need to install.  Open Tools/Manage Libraries and the Library Manager will open after a few moments.  In the search box, type bme280 then return and you will see the Adafruit BME280 library.  When you mouse over it, it will give a version pulldown menu and an Install button.  Select version 1.1.0 and click on Install to install it. Now type adafruit then return in the search box.  A long list of Adafruit libraries will appear.  Scroll down to find the Adafruit Unified Sensor library.  Mouse over and select version 1.0.3 and click Install to install it.  Finally, type tockn then return in the search box and install the MPU6050_tockn library and click Install to install it. 
+
+Click Close to close the Library Manager.  In the sketch window, click on the Verify icon (checkbox) and it should compile without errors.  If you get an error, go back to the Library Manager and make sure you have installed the correct version of all three libraries.  Click on the Upload button (right arrow) and the Pro Micro should be programmed to read the sensors.  
+
+Once it is done uploading (indicated by the Done Uploading) message at the bottom of the window, open the Serial Monitor by clicking on the magnifier icon in the top right of the window.  In the Serial Monitor window, make sure 9600 Baud is set in the lower right.  Click on the text box at the top and type a ? then click on Send.  You should get a response displayed similar to this:
+
+`OK BME280 24.89 1003.96 77.61 51.13 MPU6050 -0.85 -2.48 -1.09 0.19 -0.15 1.02 XS 0 0 0.00`
+
+The `OK` is the status response.  The four numbers after the `BME280` are the temperature in Celsius, pressure in millibar, altitude in meters, and humidity in percentage read from the purple BME280 sensor.  The six numbers after the `MPU6050` are the X, Y, and Z axis angular rotation in degrees per second and the X, Y, and Z axis acceleration in g.  If you get a series of zeros after a sensor, it means it was not successfully read by the Pro Micro.  The three numbers after `XS` are extension sensor fields that you can set in the code by setting the Sensor1, Sensor2, and Sensor 3 variables.
+
+If you get all zeros for a sensor, you need to determine if it is a hardware or software problem.  Running the I2C sensor scanner program will tell you if the sensor can be accessed on the I2C bus.  The program is:
+
+https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/i2c_scanner.ino
+
+Upload this to your Pro Micro (or STM32) and then open the Serial Monitor.  You should see:
+
+The blue MPU6050 should be at address 0x68 while the purple BME280 should be at address 0x76. If a device is missing, it might be because of soldering on the Pro Micro or STM32 pins, soldering on the sensor pins, the resistors R14 and R15 being missing or the wrong value, or due to a bad sensor board.
 
 You can verify that the BME-280 and MPU-6050 sensors work using the test sketches.  At a minimum, run the i2cscanner.ino sketch to make sure that the two sensors are visible on the I2C bus. 
 
