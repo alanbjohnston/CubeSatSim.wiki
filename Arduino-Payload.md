@@ -137,9 +137,9 @@ In APRS (AFSK 1200) mode, the sensor string will be added to the end of the data
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/payload-aprs.JPG)
 
-In FoxTelem, in DUV/FSK mode, under the CubeSatSim-FSK tab Health tab, Experiment box, you should see Payload OK and numbers for the other fields.  In addition, the rotation and acceleration will also be displayed under the +X, +Y, and +Z boxes.
+In FoxTelem, in DUV/FSK mode, under the CubeSatSim-FSK tab Health tab, Experiment box, you should see STEM Payload OK and numbers for the other fields.  In addition, the rotation and acceleration will also be displayed under the +X, +Y, and +Z boxes.
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-DUV.JPG)
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-FSK.JPG)
 
 You will see the same thing in BPSK mode under the CubeSatSim-BPSK tab:
 
