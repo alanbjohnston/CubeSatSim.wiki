@@ -85,6 +85,8 @@ Connecting the micro USB cable to your PC will power the board and you should se
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/8.jpg)
 
+### Payload Sensor Testing
+
 You can now test that the Pro Micro can communicate with the two sensor boards.  Here is the code that runs on both the Pro Micro and the STM32:
 
 https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/Payload_BME280_MPU6050_XS.ino
@@ -118,6 +120,20 @@ If both sensors show up on the I2C bus but you get zeros in the Serial Monitor, 
 Next, you can complete the build, as shown here:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem_board_complete.jpg)
+
+You can verify all the extras work using the Payload Test sketch:
+
+https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/STEM_Payload_Test.ino
+
+You will then need to re-upload the Payload OK sketch:
+
+https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/Payload_BME280_MPU6050_XS.ino
+
+When the STEM Payload board is plugged into the the three board stack, the Pi will read the sensor data over the UART and report the data in telemetry.
+
+In APRS (AFSK 1200) mode, the sensor string will be added to the end of the data.
+
+In FoxTelem, in DUV/FSK mode, under the CubeSatSim-FSK tab Health tab, Experiment box, you should see Payload OK and numbers for the other fields.  In addition, the rotation and acceleration will also be displayed under the +X, +Y, and +Z boxes.
 
 # STM32 Steps
 
