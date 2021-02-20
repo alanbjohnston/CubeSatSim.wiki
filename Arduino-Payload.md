@@ -18,6 +18,7 @@ Click OK to save it an exit the Preferences.  Next under the Tools menu, mouse o
 
 Now when you go under the Tools menu and select Board, you can select Sparkfun Pro Micro.  You also need to select the correct version of the board.  We use the 3.3V version of the board - if you look at the bottom of the Pro Micro board, the 3.3V option should be checked.  If you accidentally purchased the more common 5V version of the board, you will need to get the 3.3V version.  Under the Tools Menu, the Processor option should be set to ATmega32U4 (3.3V, 8 MHz).  You will also have to select the Port for the Pro Micro.  Here's what it will look like in the Arduino IDE when you are ready to program your Pro Micro:
 
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Sparkfun-Arduino.JPG)
 
 Now you are ready to program it for the first time.  I'd recommend the Blink program to flash the built-in LED on the board.  Here it is (works for both the Pro Micro and STM32):
 
