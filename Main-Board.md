@@ -45,7 +45,7 @@ Here is the board after the three resistors are installed:
 
 ![PCB with Resistors](https://countingfromzero.net/amsat/vb7/4.JPG)
 
-Note that R5 and R7 should be left unconnected.  Next, the micro USB connector, RBF switch, pushbutton switch, and three LEDs and R1, R2, and R3 should be soldered on the bottom of the PCB.  
+Note that R5 and R7 should be left unconnected.  Next, the pushbutton switch, RBF switch, resistors R1, R2, and R3, the micro USB connector, and then the three LEDs and should be soldered on the bottom of the PCB.  
 
 ![Step 2 Parts](https://countingfromzero.net/amsat/vb7/5b.JPG)
 
@@ -55,7 +55,7 @@ The micro USB board is first soldered to the 1x5 pin header that came with the b
 
 Next, trim the excess length of the 1x5 pin headers
 
-Then, solder the RBF switch (3.5mm audio jack), push button switch, micro USB header, the three LEDs, and resistors R1, R2, and R3.  If you are using clear lens LEDs, be careful not to mix up the colors!  The longer leg on the LED is the '+' and should be away from the edge of the PCB:
+Then, solder the push button switch, the RBF switch (3.5mm audio jack), resistors R1, R2, and R3, the micro USB header, and the three LEDs.  If you are using clear lens LEDs, be careful not to mix up the colors!  The longer leg on the LED is the '+' and should be away from the edge of the PCB:
 
 ![Step 2 Board](https://countingfromzero.net/amsat/vb7/8.JPG)
 
@@ -75,7 +75,7 @@ If it doesn't illuminate, check the red LED D8, resistor R3, micro USB connector
 
 ### Pi Blink Test
 
-For the rest of these tests, you will need your Raspberry Pi Zero W or Pi Zero, the micro SD card with the CubeSatSim software installed, and the micro USB power cable, as shown here:
+For the rest of these tests, you will need your Raspberry Pi Zero W or Pi Zero, a micro SD card with the CubeSatSim software installed, and the micro USB power cable.
 
 ![Parts for Pi Testing](https://countingfromzero.net/amsat/vb7/7.JPG)
 
