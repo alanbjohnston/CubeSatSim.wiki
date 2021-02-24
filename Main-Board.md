@@ -67,7 +67,7 @@ We can now start doing some intermediate tests on the board.
 
 ### Charge LED Test
 
-For this test, you will need the micro USB charging cable plugged into a computer or a power outlet to supply power.  When the charging cable is plugged into the micro USB connector on the board, the red Charge LED will illuminate.
+For this test, you will need the micro USB charging cable plugged into a computer or a power outlet to supply power.  When the charging cable is plugged into the Board micro USB connector, the red Charge LED will illuminate.
 
 ![Red LED Test](http://countingfromzero.net/amsat/vb7/red_led_test2.jpg)
 
@@ -91,7 +91,7 @@ If you don't see this, make sure you have your micro SD card with the CubeSatSim
 
 ### Power LED Test 
 
-With the Pi plugged into the main board and powered directly on the micro USB port, about 30 seconds after booting, the CubeSatSim software will run and turn on the green Power LED.  
+With the Pi plugged into the main board and the power cable plugged into the Pi micro USB port, about 30 seconds after booting, the CubeSatSim software will run and turn on the green Power LED.  
 
 ![Green LED test](http://countingfromzero.net/amsat/vb7/green_led.JPG)
 
@@ -117,7 +117,7 @@ If your blue Transmit LED is illuminated but you don't see a signal, check your 
 
 ### Push Button Test 
 
-With the Pi plugged into the main board and powered directly by the micro USB port, after booting, the CubeSatSim software will run.  When the push button is pressed and held, the green LED should blink rapidly then stop blinking when the button released.  When pressed and immediately released, the Pi should reboot after about 30 seconds.  When pressed and held until the green LED flashes slowly, the Pi should shutdown (the green Power and blue Transmit LEDs will go out, then the tiny green LED on the Pi will flash rapidly for about 10 seconds then go out).  After the Pi is shutdown (no LEDs are on or blinking), you can safely disconnect the micro USB power cable and unplug the Pi from the board to continue the build.
+With the Pi plugged into the main board and the power cable plugged into the Pi micro USB port, after booting, the CubeSatSim software will run.  When the push button is pressed and held, the green LED should blink rapidly then stop blinking when the button released.  When pressed and immediately released, the Pi should reboot after about 30 seconds.  When pressed and held until the green LED flashes slowly, the Pi should shutdown (the green Power and blue Transmit LEDs will go out, then the tiny green LED on the Pi will flash rapidly for about 10 seconds then go out).  After the Pi is shutdown (no LEDs are on or blinking), you can safely disconnect the micro USB power cable and unplug the Pi from the board to continue the build.
 
 If the green Power LED doesn’t blink, there might be a problem with the push button switch S1 or with the pi-power-button software.
 
@@ -197,7 +197,7 @@ You can now test the INA219 Current and Voltage (I/V) sensors.  To do this, you 
 
 ![Pi SSH Login](http://countingfromzero.net/amsat/vb7/pi_ssh_login.JPG)
 
-Plug the Pi into the main board and connect power to the micro USB port. After booting, the CubeSatSim software will run.  If you have installed the 5V Bus I/V Sensor, you can test it after logging in and opening a terminal window and typing:
+Plug the Pi into the main board and connect the power cable to the Pi micro USB port. After booting, the CubeSatSim software will run.  If you have installed the 5V Bus I/V Sensor, you can test it after logging in and opening a terminal window and typing:
 
 `CubeSatSim/telem`
 
@@ -243,7 +243,7 @@ To test the solar panels, you need to have at least one solar panel and cable so
 
 ![Solar Panel Test Parts](https://countingfromzero.net/amsat/vb7/solar_test_parts.JPG)
 
-With the Pi plugged into the Main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run.  Plug the Solar Panel into the JST cable and plug the cable into the Main board into the +X Solar JST connector (left side of PCB):
+With the Pi plugged into the Main board and the power cable plugged into the Pi micro USB port, after booting, the CubeSatSim software will run.  Plug the Solar Panel into the JST cable and plug the cable into the Main board into the +X Solar JST connector (left side of PCB):
 
 ![Solar Panel Test](https://countingfromzero.net/amsat/vb7/17a.JPG)
 
@@ -303,7 +303,7 @@ If the CubeSatSim does not turn on and the red LED doesn't illuminate on the 5V 
 
 ### Charging Test
 
-When you plug in the micro USB cable connected to an outlet, the red LED will illuminate and a small red LED will illuminate on the Battery Charging Board.
+When you plug in the power cable to the Board micro USB port, the red LED will illuminate and a small red LED will illuminate on the Battery Charging Board.
 
 ![Battery Charging Test](http://countingfromzero.net/amsat/vb7/23.JPG)
 
