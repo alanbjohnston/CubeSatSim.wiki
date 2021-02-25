@@ -6,23 +6,23 @@ For the CubeSat Simulator Lite, older versions of the CubeSatSim (vB3 and older)
 
 ## Fox-1 Emulation Telemetry Decoding
 
-You will need a test version of FoxTelem.  Go to https://www.g0kla.com/foxtelem/downloads/test/ and download the highest version number for your OS (Windows, Mac, or Linux).  Follow the install instructions and run that version of FoxTelem.  You may have to update your version of Java – follow the prompts to do so. 
+You will need to download FoxTelem.  Go to http://amsat.us/FoxTelem/ and download the highest version number for your OS (Windows, Mac, or Linux - for Raspberry Pi).  Follow the install instructions and run that version of FoxTelem.  You may have to update your version of Java – follow the prompts to do so. 
 
-When FoxTelem runs for the first time, a box saying “Welcome to the Amsat Fox Telemetry Analysis Tool” will pop up. Select Continue to choose the default location for your directory. Select Yes a number of times to install the spacecraft files. Since this is test software, you may get some error messages.  Just select OK to the error message. In a minute, the FoxTelem application will load.
+When FoxTelem runs for the first time, a box saying “Welcome to the Amsat Fox Telemetry Analysis Tool” will pop up. Select Continue to choose the default location for your directory. Select Yes a number of times to install the spacecraft files. In a minute, the FoxTelem application will load.
 
 You should see a CubeSatSim-FSK tab and a CubeSatSim-BPSK tab - this is because we use different Fox ids for the two different telemetry modes.  The FSK mode emulates Fox-1A, 1B, 1C, and 1D telemetry, while the BPSK mode emulates Fox-1E and HuskySat-1 telemetry.
 
-In the Input tab, select the FSK DUV radio button and the .  To test FoxTelem, download this WAV file and save.
+To test FoxTelem, download this WAV file and save:
 
 https://cubesatsim.org/wav
 
-In the Input tab, under FSK select the DUV option.  On the audio source, select the AF option. Next, click on the “Select audio source here the press start” drop down menu and select "Load Wav File". A file menu will open and you should select the WAV file you downloaded earlier, then click on the Start button.
+In the Input tab, under FSK select the DUV option.  On the audio source, select the AF option. Next, click on the “Select audio source here the press start” drop down menu and select "Load Wav File". A file menu will open and you should select the WAV file you downloaded earlier, then click on the Start button.  You should get several Frames and Payloads decoded (as shown at the bottom of the window).  Select the CubeSatSim-FSK tab and you should see telemetry data displayed.  You can click on a value to get a graph.
 
-If you have an RTL-SDR USB dongle plugged in, you can receive live telemetry from your CubeSatSim.  In the Input tab, select RTL SDR with FSK DUV and IQ selected. 
+If you have an RTL-SDR USB dongle plugged in, you can receive live telemetry from your CubeSatSim.  In the Input tab, select "RTL SDR" with FSK DUV and IQ selected. 
 
-Set the Center Frequency as 434900 and then click Start.  Drag the bottom of the FoxTelem window down and the FFT spectrum plot window will appear.  You should see a telemetry signal from your CubeSat Simulator.
+Set the Center Frequency as 434900 and then click Start.  Drag the bottom of the FoxTelem window down and the FFT spectrum plot window will appear, or go under the Decoder menu and check the Show FFT option.  You should see a telemetry signal from your CubeSat Simulator in the spectrum at the bottom of the screen.
 
-If the CubeSatSim is alternating modes, you will see the signal change and sometimes disappear.  Or, it may be in the continuous FSK mode, in which case the signal will be steady.  Click on each signal as it appears until you see the Frames and Payloads counts increment in the bottom right corner of window.
+Click on the signal in the FFT window so it is centered, and if your CubeSatSim is transmitting DUV FSK telemetry, you should see the Frames and Payloads counts increment in the bottom right corner of window.
 
 Click on the CubeSatSim-FSK tab.  
 
@@ -34,13 +34,13 @@ The time axis shows the Uptime, the time in seconds since the Raspberry Pi was l
 
 In the Input tab, click Stop.  Click yes to the popup asking if you want to Stop decoding while pass in progress.
 
-Select BPSK then click Start.
+Select BPSK Fox/Husky then click Start.
 
-To decode BPSK frames, the CubeSatSim will need to be in the alternating mode.  If it is in the continuous FSK mode, press and release the pushbutton to reboot.  When the CubeSatSim comes back after 30 seconds, it should be in the alternating mode.
+To decode BPSK frames, the CubeSatSim will need to be in the BPSK mode.  
 
 Watch for Frames and Payloads counts to increase in bottom left corner of window.
 
-Click on the CubeSatSim-BPSK tab.  If it isn't already checked at the bottom, click on the "Display Raw Values" box.  At a minimum, you should see a non-zero value under Computer Temperature (if you divide by 10, you will get the Raspberry Pi CUP temperature in degrees C).
+Click on the CubeSatSim-BPSK tab and you will see telemetry.
 
 Click on the value to see a real-time graph.
 
