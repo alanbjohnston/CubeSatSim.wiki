@@ -6,6 +6,8 @@ For the CubeSat Simulator Lite, older versions of the CubeSatSim (vB3 and older)
 
 ## Fox-1 Emulation Telemetry Decoding
 
+For more detailed instructions and activities, see the AMSAT Journal article http://cubesatsim.org/content/CubeSatSimPaper6.pdf
+
 You will need to download FoxTelem.  Go to http://amsat.us/FoxTelem/ and download the highest version number for your OS (Windows, Mac, or Linux - for Raspberry Pi).  Follow the install instructions and run that version of FoxTelem.  You may have to update your version of Java – follow the prompts to do so. 
 
 When FoxTelem runs for the first time, a box saying “Welcome to the Amsat Fox Telemetry Analysis Tool” will pop up. Select Continue to choose the default location for your directory. Select Yes a number of times to install the spacecraft files. In a minute, the FoxTelem application will load.
