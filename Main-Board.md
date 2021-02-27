@@ -67,7 +67,7 @@ We can now start doing some intermediate tests on the board.
 
 ### Charge LED Test
 
-For this test, you will need the micro USB charging cable plugged into a computer or a power outlet to supply power.  When the charging cable is plugged into the Board micro USB connector, the red Charge LED will illuminate.
+For this test, you will need the micro USB charging cable plugged into a computer or a power outlet to supply power.  When the charging cable is plugged into the Main board micro USB connector, the red Charge LED will illuminate.
 
 ![Red LED Test](http://countingfromzero.net/amsat/vb7/red_led_test2.jpg)
 
@@ -81,7 +81,7 @@ For the rest of these tests, you will need your Raspberry Pi Zero W or Pi Zero, 
 
 If your Pi Zero W does not have the 2x20 pin header installed, you will need to carefully solder it in.
 
-With the Pi plugged into the bottom of the board and powered directly via the Pi USB port, the Pi will turn on and the tiny green LED on the Pi will be on or blinking. Note that the LED is on the top of the Pi Zero W board, but you can see it through the lower left mounting hole, as shown here:
+With the Pi plugged into the bottom of the board and powered directly via the Pi micro USB port, the Pi will turn on and the tiny green LED on the Pi will be on or blinking. Note that the LED is on the top of the Pi Zero W board, but you can see it through the lower left mounting hole, as shown here:
 
 ![Pi Blinking](https://countingfromzero.net/amsat/vb7/blink.JPG)
 
@@ -97,7 +97,7 @@ If the LED doesn't illuminate, it might mean there is a problem with the green L
 
 ### Transmit LED Test
 
-With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run. When the CubeSatSim is transmitting, the blue Transmit LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
+With the Pi plugged into the main board and the power cable plugged into the Pi micro USB port, after booting, the CubeSatSim software will run. When the CubeSatSim is transmitting, the blue Transmit LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
 
 ![Blue LED Test](http://countingfromzero.net/amsat/vb7/blue_led.JPG)
 
