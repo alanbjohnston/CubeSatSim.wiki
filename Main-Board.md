@@ -85,8 +85,6 @@ With the Pi plugged into the bottom of the board and powered directly via the Pi
 
 ![Pi Blinking](https://countingfromzero.net/amsat/vb7/blink.JPG)
 
-IMPORTANT NOTE: If your CubeSatSim is built beyond this step, DO NOT plug the USB power directly into the Pi - this could damage it. Instead, plug the USB power cord into the Main board or run on battery.
-
 If you don't see this, make sure you have your micro SD card with the CubeSatSim software installed and the micro USB cable providing power.
 
 ### Power LED Test 
@@ -95,8 +93,6 @@ With the Pi plugged into the main board and the power cable plugged into the Pi 
 
 ![Green LED test](http://countingfromzero.net/amsat/vb7/green_led.JPG)
 
-IMPORTANT NOTE: If your CubeSatSim is built beyond this step, DO NOT plug the USB power directly into the Pi - this could damage it. Instead, plug the USB power cord into the Main board or run on battery.
-
 If the LED doesn't illuminate, it might mean there is a problem with the green LED D6 or resistor R1 or that the CubeSatSim software isn't running.
 
 ### Transmit LED Test
@@ -104,8 +100,6 @@ If the LED doesn't illuminate, it might mean there is a problem with the green L
 With the Pi plugged into the main board and powered directly on the micro USB port, after booting, the CubeSatSim software will run. When the CubeSatSim is transmitting, the blue Transmit LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
 
 ![Blue LED Test](http://countingfromzero.net/amsat/vb7/blue_led.JPG)
-
-IMPORTANT NOTE: If your CubeSatSim is built beyond this stage, DO NOT plug the USB power directly into the Pi - this could damage it. Instead, to do this test just use battery power or the USB power cable plugged into the Main board.
 
 If the blue LED doesn’t illuminate, it might mean there is a problem with the blue LED D6 or resistor R2 or the CubeSatSim software.  If it only illuminates once, it might mean that the Band Pass Filter is not detected by the presence of resistor R8 or R11 - check this resistor.
 
