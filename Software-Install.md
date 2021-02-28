@@ -42,7 +42,13 @@ On your Pi Zero, connect a micro USB cable to the USB connector - not the one on
 
 `ssh pi@cubesatsim.local`
 
-and you can login using the default password raspberry. 
+and you can login using the default password raspberry.  Alternatively, you can use a free application such as PuTTY on Windows. Download it here https://www.putty.org/ and open it, setting the hostname to cubesatsim.local and then click Open to connect:
+
+![Pi SSH Login](http://countingfromzero.net/amsat/image/PuTTY.JPG)
+
+ Here is how it looks when you login on Windows using PuTTY:
+
+![Pi SSH Login](http://countingfromzero.net/amsat/vb7/pi_ssh_login.JPG)
 
 You should set your amateur radio callsign which is transmitted as CW telemetry on 434.9 MHz every time the CubeSatSim software starts up. You should edit the `CubeSatSim/sim.cfg` file to set your own callsign. You can also change localization settings or configure your local WiFi network by running `sudo raspi-config`.  
 
