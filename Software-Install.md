@@ -1,6 +1,6 @@
 There are two ways to get the CubeSatSim software for your Pi.
 
-One option is to download the disk image file and write it to a 16GB micro SD card or larger.  The image is based on Raspberry Pi OS (Rasbian) Lite, dated December 2020. All software is installed, you just need to login to change your password and set your amateur radio callsign if you have one.  You can run the ./update.sh script to update all packages and update and compile the latest CubeSatSim software.
+One option is to download the disk image file and write it to a 16GB or larger micro SD card.  The image is based on Raspberry Pi OS (Rasbian) Lite, dated November 2020. All the software is installed, you just need to login to change your password and set your amateur radio callsign if you have one.  You can run the ./update.sh script to update all packages and update and compile the latest CubeSatSim software.
 
 The other option is to start with any Raspberry Pi OS (Rasbian) image and run the installation script ./install.sh which will install and compile all the related software.  This includes the following packages:
 - wiringpi
@@ -16,7 +16,7 @@ The other option is to start with any Raspberry Pi OS (Rasbian) image and run th
 
 You can write a pre-built Raspberry Pi disk image to your SD card.  Your Pi then should boot up immediately and run the CubeSatSim software.  You can configure a few settings, but it will run right away.
 
-You will need a micro SD card with at least 16GB of capacity and a micro SD card writer and free software such as balenaEtcher: https://www.balena.io/etcher/ You can get a low-cost USB SD card reader if your computer does not have one built in. You will need to have administrator privileges on your computer in order to do this.
+You will need a micro SD card with at least 16GB of capacity and a micro SD card writer and free software such as balenaEtcher: https://www.balena.io/etcher/ You will need to have administrator privileges on your computer in order to do this.
 
 The image file is larger than 1GB, but with balenaEtcher you can write it from the URL without having to download it first.  When you run balenaEtcher, select the Flash from URL option with this URL: https://cubesatsim.org/cubesatsim.iso.gz  Insert your micro SD card - the card will be erased in the process of writing.  Click on Select Target and select your SD card writer.  The Size shown here should match the size of your micro SD card.
 
@@ -30,7 +30,7 @@ You can then insert the micro SD card in your Pi and it will boot and run the Cu
 
 You can customize your software by logging into the Pi.  If you have an HDMI monitor (and mini HDMI adapter or cable) and a USB keyboard (and micro USB to USB adapter or OTG cable), you can access the console directly.
 
-If not, you can access your Pi from a computer using just a USB cable.  This Ethernet over USB service is known as RNDIS on Windows and Gadget on Linux. 
+If not, you can access your Pi from a computer using just a USB cable.  This Ethernet over USB service is known as RNDIS on Windows and USB Gadget on Linux. 
 
 On Mac or Linux, you don't need to install any software to use this.  On Windows, you need the mDNS discovery program Bonjour.  If you already have iTunes installed, you should have it.  If not, you can download it from Apple here:
 
@@ -38,7 +38,7 @@ https://support.apple.com/kb/dl999?locale=en_US
 
 Note that it is called Bonjour Printer Services, since that is the most common standalone use for the application. Run the installer and reboot.
 
-On your Pi Zero, connect a micro USB cable to the USB connector - not the one on the edge labeled Power.  When you connect the other end of the USB cable to your computer, it will power up the Pi.  After a few moments, you will have network connectivity to your Pi.  For example, in the Terminal Window or Windows Command Prompt, you can type:
+On your Pi Zero, connect a micro USB cable to the USB connector - not the one on the edge labeled Power In.  When you connect the other end of the USB cable to your computer, it will power up the Pi.  After a few moments, you will have network connectivity to your Pi.  For example, in the Terminal Window or Windows Command Prompt, you can type:
 
 `ssh pi@cubesatsim.local`
 
@@ -52,11 +52,11 @@ and you can login using the default password raspberry.  Alternatively, you can 
 
 You should set your amateur radio callsign which is transmitted as CW telemetry on 434.9 MHz every time the CubeSatSim software starts up. You should edit the `CubeSatSim/sim.cfg` file to set your own callsign. You can also change localization settings or configure your local WiFi network by running `sudo raspi-config`.  
 
-The CubeSatSim software runs as a system service cubesatsim.service. There is also a rpitx.service which runs as well.  See below for operating instructions.
+The CubeSatSim software runs as a systemd service called cubesatsim.service. There is also a rpitx.service which runs as well.  See below for operating instructions.
 
 ## Installation Script Option Steps
 
-Any version of Raspberry Pi OS (Desktop or Lite), although a Pi Zero or Pi Zero W should only run Lite.  Your Pi will need to have internet access to update settings and install packages.
+You can start with any version of Raspberry Pi OS (Desktop or Lite), although a Pi Zero or Pi Zero W should only run Lite.  Your Pi will need to have internet access to update settings and install packages.
 
 To get the software follow these steps:
 
