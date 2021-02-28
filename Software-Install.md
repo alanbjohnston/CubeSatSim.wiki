@@ -14,11 +14,37 @@ The other option is to start with any Raspberry Pi OS (Rasbian) image and run th
 
 ## Disk Image Option Steps
 
-The disk image is available for download here: https://cubesatsim.org/cubesatsim.iso.gz
+You can write a pre-built Raspberry Pi disk image to your SD card.  Your Pi then should boot up immediately and run the CubeSatSim software.  You can configure a few settings, but it will run right away.
 
-You will need a micro SD card with at least 16GB of capacity and a micro SD card writer and software such as balenaEtcher: https://www.balena.io/etcher/
+You will need a micro SD card with at least 16GB of capacity and a micro SD card writer and free software such as balenaEtcher: https://www.balena.io/etcher/ You can get a low-cost USB SD card reader if your computer does not have one built in. You will need to have administrator privileges on your computer in order to do this.
 
-The username is pi and the password is raspberry (the Raspberry Pi default). The default callsign is AMSAT which is transmitted as CW telemetry on 434.9 MHz every time the CubeSatSim software starts up. You should edit the `CubeSatSim/sim.cfg` file to set your own callsign if you have one. SSH and VNC are enabled by default.  The default country code is US which can be changed by running `sudo raspi-config`.  
+The image file is larger than 1GB, but with balenaEtcher you can write it from the URL without having to download it first.  When you run balenaEtcher, select the Flash from URL option with this URL: https://cubesatsim.org/cubesatsim.iso.gz  Insert your micro SD card - the card will be erased in the process of writing.  Click on Select Target and select your SD card writer.  The Size shown here should match the size of your micro SD card.
+
+![balenaEtcher](http://countingfromzero.net/amsat/image/balenaetcher.JPG)
+
+Then select Flash to begin writing.  You will need to input your administrator password, then the write will begin.  It will take a while.
+
+Alternatively, you can first download the disk image by opening https://cubesatsim.org/cubesatsim.iso.gz in your web browser, then choose the Flash from File option in balenaEtcher then select the image file you downloaded.
+
+You can then insert the micro SD card in your Pi and it will boot and run the CubeSatSim software.  NOTE: in order to transmit telemetry, you will need to have your Pi plugged into the CubeSatSim Main board or CubeSatSim Lite board.  If you don't, it will only transmit the callsign in CW (Morse Code) once at the start.
+
+You can customize your software by logging into the Pi.  If you have an HDMI monitor (and mini HDMI adapter or cable) and a USB keyboard (and micro USB to USB adapter or OTG cable), you can access the console directly.
+
+If not, you can access your Pi from a computer using just a USB cable.  This Ethernet over USB service is known as RNDIS on Windows and Gadget on Linux. 
+
+On Mac or Linux, you don't need to install any software to use this.  On Windows, you need the mDNS discovery program Bonjour.  If you already have iTunes installed, you should have it.  If not, you can download it from Apple here:
+
+https://support.apple.com/kb/dl999?locale=en_US
+
+Note that it is called Bonjour Printer Services, since that is the most common standalone use for the application. Run the installer and reboot.
+
+On your Pi Zero, connect a micro USB cable to the USB connector - not the one on the edge labeled Power.  When you connect the other end of the USB cable to your computer, it will power up the Pi.  After a few moments, you will have network connectivity to your Pi.  For example, in the Terminal Window or Windows Command Prompt, you can type:
+
+`ssh pi@cubesatsim.local`
+
+and you can login using the default password raspberry. 
+
+You should set your amateur radio callsign which is transmitted as CW telemetry on 434.9 MHz every time the CubeSatSim software starts up. You should edit the `CubeSatSim/sim.cfg` file to set your own callsign. You can also change localization settings or configure your local WiFi network by running `sudo raspi-config`.  
 
 The CubeSatSim software runs as a system service cubesatsim.service. There is also a rpitx.service which runs as well.  See below for operating instructions.
 
