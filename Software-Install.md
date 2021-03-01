@@ -40,7 +40,7 @@ Note that it is called Bonjour Printer Services, since that is the most common s
 
 On your Pi Zero, connect a micro USB cable to the inner micro USB connector which is labeled "USB", not the one on the edge labeled PWR IN (Power In) as shown here:  
 
-![Pi Zero Power](http://countingfromzero.net/amsat/image/board-power.JPG)
+![Pi Zero Power](http://countingfromzero.net/amsat/image/board-power.jpg)
 
 When you connect the other end of the USB cable to your computer, it will power up the Pi.  After a few moments, you will have network connectivity to your Pi.  For example, in the Terminal Window or Windows Command Prompt, you can type:
 
