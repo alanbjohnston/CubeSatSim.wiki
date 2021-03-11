@@ -18,12 +18,6 @@ Now, put the Main Board on top of the Pi Zero W while also adding two spacers un
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack4.jpg)
 
-At this point, you can still plug a Pi power supply micro USB connector directly into your Pi and run the Pi and the Main Board. If, however, you plug the Pi power supply into the Main Board, the Pi will not boot - the board does not run without the batteries connected.
-
-When the Pi powers up, and you have done the [software installation](Software-Install), you will hear your Morse Code (CW) callsign then you will hear telemetry radio signals.  Note that the pushbutton will not function yet to shutdown or reboot the Pi. 
-
-Why?
-
 To continue your build, add four spacers on top of the Main Board (4x M2.5 15mm+6mm, 4x M2.5 10mm+6mm).  Note that an extra stacking GPIO header is used to increase the space between boards:
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack5.jpg)
