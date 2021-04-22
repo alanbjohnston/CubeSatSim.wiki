@@ -33,7 +33,7 @@ Here's the board with the SMD components soldered in:
 
 ![PCB with SMD](https://countingfromzero.net/amsat/vb7/5.JPG)
 
-The first step is the solder the resistors R4, R6, and R8 onto the top of the PCB, as shown here.
+The first step is to solder the resistors R4, R6, and R8 onto the top of the PCB, as shown here.
 
 ![Step 1 Parts](https://countingfromzero.net/amsat/vb7/4a.JPG)
 
