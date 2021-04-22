@@ -111,7 +111,10 @@ If your blue Transmit LED is illuminated but you don't see a signal, check your 
 
 ### Push Button Test 
 
-With the Pi plugged into the main board and the power cable plugged into the Pi micro USB port, after booting, the CubeSatSim software will run.  When the push button is pressed and held, the green LED should blink rapidly then stop blinking when the button released.  When pressed and immediately released, the Pi should reboot after about 30 seconds.  When pressed and held until the green LED flashes slowly, the Pi should shutdown (the green Power and blue Transmit LEDs will go out, then the tiny green LED on the Pi will flash rapidly for about 10 seconds then go out).  After the Pi is shutdown (no LEDs are on or blinking), you can safely disconnect the micro USB power cable and unplug the Pi from the board to continue the build.
+With the Pi plugged into the main board and the power cable plugged into the Pi micro USB port, after booting, the CubeSatSim software will run.  
+* When the push button is pressed and held, the green LED should blink rapidly then stop blinking when the button is released.  
+* When pressed and immediately released, the Pi should reboot after about 30 seconds.  
+* When pressed and held until the green LED flashes slowly, the Pi should shutdown (the green Power and blue Transmit LEDs will go out, then the tiny green LED on the Pi will flash rapidly for about 10 seconds then go out).  After the Pi is shutdown (no LEDs are on or blinking), you can safely disconnect the micro USB power cable and unplug the Pi from the board to continue the build.
 
 If the green Power LED doesn’t blink, there might be a problem with the push button switch S1 or with the pi-power-button software.
 
