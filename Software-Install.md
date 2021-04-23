@@ -64,6 +64,8 @@ You can start with any version of Raspberry Pi OS (Desktop or Lite), although a 
 
 To get the software follow these steps:
 
+`sudo apt-get update && sudo apt-get dist-upgrade -y`
+
 `sudo apt-get install -y git`
 
 `git clone http://github.com/alanbjohnston/CubeSatSim.git`
