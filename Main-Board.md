@@ -126,7 +126,13 @@ Next, solder the 1x6 pin headers on four of the purple INA219 boards, using the 
 
 ![INA219 board pin headers](http://countingfromzero.net/amsat/vb7/10.JPG)
 
-Trim the excess pin header leads.  Then, set the I2C addresses to all four combinations of solder bridges on the A0 and A1 bridge pads.  This will give four I2C addresses: 0x40 (no bridges), 0x41 (A0 bridged only), 0x44 (A1 bridged only), and 0x45 (A0 and A1 bridged) as shown:
+Trim the excess pin header leads.  
+
+Then, set the I2C addresses to all four combinations of solder bridges on the A0 and A1 bridge pads.  This will give four I2C addresses as follows: 
+* 0x40 (no bridges)
+* 0x41 (A0 bridged only)
+* 0x44 (A1 bridged only)
+* 0x45 (A0 and A1 bridged) as shown:
 
 ![INA219 Addresses](https://countingfromzero.net/amsat/vb7/11.JPG)
 
