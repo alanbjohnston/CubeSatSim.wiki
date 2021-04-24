@@ -1,3 +1,5 @@
+This archived page is for building the vB7 main board.  The latest version of the instructions for the v1.0 board is [here](Main-Board).
+
 To assemble the Main board, you will need these tools:
 
 - Soldering iron and solder 
