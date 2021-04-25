@@ -101,7 +101,7 @@ Solder only one pin on each corner of the connector, then double check that it i
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/14.jpg)
 
-![GPIO Install](https://countingfromzero.net/amsat/v1/15a.jpg)
+![GPIO Install](https://countingfromzero.net/amsat/v1/15a.jpeg)
 
 Here's how it should look from the top:
 
