@@ -103,13 +103,13 @@ Solder only one pin on each corner of the connector, then double check that it i
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/15.jpg)
 
-![GPIO Install](https://countingfromzero.net/amsat/v1/16.jpg)
+Here's how it should look from the top:
 
-If it looks good, go ahead and solder the rest of the pins.
+![GPIO Install](https://countingfromzero.net/amsat/v1/16.jpg)
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/17.jpg)
 
-Here's how it looks with one row soldered in:
+If it looks good, go ahead and solder the rest of the pins. Here's how it looks with one row soldered in:
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/18.jpg)
 
@@ -121,10 +121,19 @@ Here's how it looks on the bottom of the PCB, ready to plug the Pi Zero WH in:
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/20.jpg)
 
+Next we install the 4.7k resistors R3 and R4. They are pull-up resistors on the second I2C bus on the Raspberry Pi They are the first components we mount on the top of the PCB, so you will solder the leads on the bottom of the PCB:
 
-Note that if SMD resistor R2 is installed, R8 should not be installed.  Here is R11 installed on the board:
+![4.7k resistors install](https://countingfromzero.net/amsat/v1/21.jpg)
 
-![R11 SMD Installed](https://countingfromzero.net/amsat/vb7/5a.JPG)
+Like all the resistors on the board, they are installed vertically:
+
+![4.7k resistors install](https://countingfromzero.net/amsat/v1/22.jpg)
+
+Note that if your PCB had the SMD Band Pass Filter components installed, there will be a 1k SMD resistor in R2 as shown here:
+
+![4.7k resistors install](https://countingfromzero.net/amsat/v1/23.jpg)
+
+If there is no resistor in R2, you should install a 1k resistor in R1 next to it.  This resistor is connected to GPIO input on the Raspberry Pi and is used to sense if there is a Band Pass Filter installed.  If the filter isn't installed, the software will only transmit the CW callsign and will not send telemetry, as the signal might interfere with other stations.  R1 or R2 are used to indicate the usual UHF Band Pass Filter.  If you installed a VHF Band Pass Filter, you would install a resistor in R6 or R6.
   
 We can now start doing some intermediate tests on the board.
 
