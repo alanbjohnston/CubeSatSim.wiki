@@ -9,11 +9,15 @@ To assemble the Main board, you will need these tools:
 - Wire strippers or a blade
 - Heat gun or hairdryer
 
+Other tools that are helpful:
+- Multimeter to read battery voltage
+- USB power meter to monitor the power draw of your Pi or the charging circuit
+
 # Main Board Instructions
 
 The PCB has components on both sides. This is the top of the PCB, with the AMSAT logo.
 
-![PCB Top](https://countingfromzero.net/amsat/vb7/2.JPG)
+![PCB Top](https://countingfromzero.net/amsat/v1/1.jpg)
 
 This is the bottom of the PCB.
 
@@ -23,29 +27,15 @@ The silkscreen markings indicating which side to mount the parts.
 
 Before any components are soldered onto the board, the Surface Mount Device (SMD) components for the Band Pass Filter (BPF) must be soldered, if they aren't already soldered on. Here is a closeup of the SMD components after they have been mounted:
 
-![Bandpass SMD](https://countingfromzero.net/amsat/vb7/3.JPG)
+![Bandpass SMD](https://countingfromzero.net/amsat/v1/3.jpg)
 
 If you don't have the ability to do SMD soldering, you can instead use an external Band Pass Filter with SMA connectors. For example, this BPF works quite well https://www.amazon.com/gp/product/B07R8Y1PM4/
 
 The instructions for the tape measure monopole or dipole are in the [Board-Stack](Board-Stack) instructions.
 
-Here's the board with the SMD components soldered in:
+Here's the schematic for the board for reference:
 
-![PCB with SMD](https://countingfromzero.net/amsat/vb7/5.JPG)
-
-The first step is to solder the resistors R4, R6, and R8 onto the top of the PCB, as shown here.
-
-![Step 1 Parts](https://countingfromzero.net/amsat/vb7/4a.JPG)
-
-Note that if SMD resistor R11 is installed, R8 should not be installed.  Here is R11 installed on the board:
-
-![R11 SMD Installed](https://countingfromzero.net/amsat/vb7/5a.JPG)
-
-Here is the board after the three resistors are installed:
-
-![PCB with Resistors](https://countingfromzero.net/amsat/vb7/4.JPG)
-
-Note that R5 and R7 should be left unconnected.  Next, the pushbutton switch, RBF switch, resistors R1, R2, and R3, the micro USB connector, and then the three LEDs and should be soldered on the bottom of the PCB.  
+![Main Board Schematic](https://countingfromzero.net/amsat/v1/cubesat-sim-1.0_schematic.pdf)
 
 ![Step 2 Parts](https://countingfromzero.net/amsat/vb7/5b.JPG)
 
@@ -62,6 +52,20 @@ Then, solder the push button switch, the RBF switch (3.5mm audio jack), resistor
 Next, insert the stacking GPIO header on the bottom of the PCB and solder the pins on the top of the PCB.  The female side of the connector should be on the bottom of the PCB.
 
 ![Step 2 with GPIO](https://countingfromzero.net/amsat/vb7/9.JPG)
+
+The first step is to solder the resistors R4, R6, and R8 onto the top of the PCB, as shown here.
+
+![Step 1 Parts](https://countingfromzero.net/amsat/vb7/4a.JPG)
+
+Note that if SMD resistor R11 is installed, R8 should not be installed.  Here is R11 installed on the board:
+
+![R11 SMD Installed](https://countingfromzero.net/amsat/vb7/5a.JPG)
+
+Here is the board after the three resistors are installed:
+
+![PCB with Resistors](https://countingfromzero.net/amsat/vb7/4.JPG)
+
+Note that R5 and R7 should be left unconnected.  Next, the pushbutton switch, RBF switch, resistors R1, R2, and R3, the micro USB connector, and then the three LEDs and should be soldered on the bottom of the PCB.  
 
 We can now start doing some intermediate tests on the board.
 
