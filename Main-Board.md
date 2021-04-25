@@ -38,11 +38,11 @@ Here's the schematic for the board for reference:
 ![Main Board Schematic](https://countingfromzero.net/amsat/v1/schematic.png)
 https://countingfromzero.net/amsat/v1/cubesat-sim-1.0_schematic.pdf
 
-![Step 2 Parts](https://countingfromzero.net/amsat/vb7/5b.JPG)
+![micro USB board pin header](http://countingfromzero.net/amsat/v1/3.jpg)
 
 The micro USB board is first soldered to the 1x5 pin header that came with the board.  One way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered:
 
-![micro USB board pin header](http://countingfromzero.net/amsat/v1/3.jpg)
+![micro USB board pin header](http://countingfromzero.net/amsat/vb7/6.JPG)
 
 Next, trim the excess length of the 1x5 pin headers
 
