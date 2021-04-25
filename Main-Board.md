@@ -1,7 +1,8 @@
 To assemble the Main board, you will need these tools:
 
+- Safety glasses to protect eyes while soldering or trimming leads 
 - Soldering iron and solder 
-- Hot glue gun (helpful)
+- Hot glue gun
 - Small Philips screwdriver
 - Small flathead screwdriver
 - Needle nose pliers
@@ -12,6 +13,7 @@ To assemble the Main board, you will need these tools:
 Other tools that are helpful:
 - Multimeter to read battery voltage
 - USB power meter to monitor the power draw of your Pi or the charging circuit
+- Blue mounting putty to hold components in place while soldering
 
 # Main Board Instructions
 
@@ -38,15 +40,31 @@ Here's the schematic for the board for reference:
 ![Main Board Schematic](https://countingfromzero.net/amsat/v1/schematic.png)
 https://countingfromzero.net/amsat/v1/cubesat-sim-1.0_schematic.pdf
 
+First, we will start soldering the components on the bottom of the PCB.  The printed outlines on the board indicate that a part should be installed on that side, with the pins soldered on the other side. For components with multiple pins, solder just one pin first, then flip the board over and verify that it is flush with the board and straight.  It is a lot easier to fix this with only one pin soldered than with multiple pins.  It is also one last check to make sure you are mounting it on the right side.  For some parts, such as resistors or diodes, mounting on the wrong side won't matter.  For others, such as LEDs and switches and connectors, mounting on the wrong side will make it more difficult to mount the solar panels.  But Other parts, such as a the stacking GPIO headers or the INA219 boards, must be mounted on the correct side, so double check carefully.
+
+This photo shows all the parts to be mounted on the bottom of the PCB and the bottom PCB view:
+
 ![micro USB board pin header](http://countingfromzero.net/amsat/v1/3.jpg)
 
-The micro USB board is first soldered to the 1x5 pin header that came with the board.  One way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered:
+Start with the push button switch S1. This momentary push button switch is used to power up the CubeSatSim when it is off, or to change modes or shutdown when it is running. Note that to allow the button to be pressed when mounted in the frame with solar panels, the switch hangs over the edge.  An extra mounting clip doesn't touch the board and can be removed, as shown here:
+
+![micro USB board pin header](http://countingfromzero.net/amsat/v1/4.jpg)
+
+Next, is the micro USB breakout board, which provides 5V DC to charge the batteries. The breakout board is mounted on a 1x5 pin header that came with the board. You first solder the micro USB board to the 1x5 pin header.  Then on the other side of the PCB, the pin header is soldered to the board.  Using blue mounting putty,  you can hold the board in place, and solder it as shown here:
+
+![micro USB board pin header](http://countingfromzero.net/amsat/v1/5.jpg)
+
+Another way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered to the board:
 
 ![micro USB board pin header](http://countingfromzero.net/amsat/vb7/6.JPG)
 
-Next, trim the excess length of the 1x5 pin headers
+Next, trim the excess length of the 1x5 pin headers with the side cutters. Be sure to wear your safety glasses and watch out for the flying off cuts.
 
-Then, solder the push button switch, the RBF switch (3.5mm audio jack), resistors R1, R2, and R3, the micro USB header, and the three LEDs.  If you are using clear lens LEDs, be careful not to mix up the colors!  The longer leg on the LED is the '+' and should be away from the edge of the PCB:
+Then, solder the 3.5mm audio jack, which we use as our Remove Before Flight (RBF) switch.  This switch disconnects 5V power from the Pi forcing the CubeSatSim into a safe mode for transporting or storage, or, on a real CubeSat, prior to launch.
+
+![micro USB board pin header](http://countingfromzero.net/amsat/v1/6.jpg)
+
+Next we will solder the resistors R1, R2, and R3, and the three LEDs LED1, LED2, and LED3.  If you are using clear lens LEDs, be careful not to mix up the colors! If you are not sure, test them with 3.3V and resistor R1 to see what color it is. The longer leg on the LED is the '+' and should be away from the edge of the PCB:
 
 ![Step 2 Board](https://countingfromzero.net/amsat/vb7/8.JPG)
 
