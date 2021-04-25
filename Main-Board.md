@@ -1,4 +1,4 @@
-# Main Board and Battery Board Assembly
+# Main Board and Battery Board Assembly and Testing
 
 In these steps, you will build and test your main board and battery board:
 
