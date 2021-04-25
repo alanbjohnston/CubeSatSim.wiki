@@ -1,4 +1,10 @@
-To assemble the Main board, you will need these tools:
+# Main Board and Battery Board Assembly
+
+In these steps, you will build and test your main board and battery board:
+
+![Assembly complete and tested](https://countingfromzero.net/amsat/v1/assembly_complete.jpg)
+
+To do this, you will need the parts in the BOM https://cubesatsim.org/bom and these tools:
 
 - Safety glasses to protect eyes while soldering or trimming leads 
 - Soldering iron and solder 
