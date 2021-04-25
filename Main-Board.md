@@ -27,7 +27,7 @@ The silkscreen markings indicating which side to mount the parts.
 
 Before any components are soldered onto the board, the Surface Mount Device (SMD) components for the Band Pass Filter (BPF) must be soldered, if they aren't already soldered on. Here is a closeup of the SMD components after they have been mounted:
 
-![Bandpass SMD](https://countingfromzero.net/amsat/v1/3.jpg)
+![Bandpass SMD](https://countingfromzero.net/amsat/v1/2.jpg)
 
 If you don't have the ability to do SMD soldering, you can instead use an external Band Pass Filter with SMA connectors. For example, this BPF works quite well https://www.amazon.com/gp/product/B07R8Y1PM4/
 
@@ -35,13 +35,14 @@ The instructions for the tape measure monopole or dipole are in the [Board-Stack
 
 Here's the schematic for the board for reference:
 
-![Main Board Schematic](https://countingfromzero.net/amsat/v1/cubesat-sim-1.0_schematic.pdf)
+![Main Board Schematic](https://countingfromzero.net/amsat/v1/schematic.png)
+https://countingfromzero.net/amsat/v1/cubesat-sim-1.0_schematic.pdf
 
 ![Step 2 Parts](https://countingfromzero.net/amsat/vb7/5b.JPG)
 
 The micro USB board is first soldered to the 1x5 pin header that came with the board.  One way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered:
 
-![micro USB board pin header](http://countingfromzero.net/amsat/vb7/6.JPG)
+![micro USB board pin header](http://countingfromzero.net/amsat/v1/3.jpg)
 
 Next, trim the excess length of the 1x5 pin headers
 
