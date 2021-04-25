@@ -68,7 +68,7 @@ Here's how it looks on the top of the PCB with the three components mounted:
 
 ![three components - top view](http://countingfromzero.net/amsat/v1/7.jpg)
 
-Next we will solder the resistors R1, R2, and R3, and the three LEDs LED1, LED2, and LED3.  If you are using clear lens LEDs, be careful not to mix up the colors! If you are not sure, test them with 3.3V and resistor R1 to see what color it is. The longer leg on the LED is the '+' and should be away from the edge of the PCB.  To save space on the PCB, all resistors and diodes are mounted vertically, so you have to bend over one of the leads to get a U-shape, allowing it to be inserted into the two closely-spaced holes.  This photo shows the green Power LED1 and 1k Ohm resistor R11 which are about to be inserted between the RBF switch and the micro USB board.  Note the longer of the LED is on the right here:
+Next we will solder the resistors R1, R2, and R3, and the three LEDs LED1, LED2, and LED3.  If you are using clear lens LEDs, be careful not to mix up the colors! If you are not sure, test them with 3.3V and resistor R1 to see what color it is. The longer leg on the LED is the '+' and should be away from the edge of the PCB.  To save space on the PCB, all resistors and diodes are mounted vertically, so you have to bend over one of the leads to get a U-shape, allowing it to be inserted into the two closely-spaced holes.  This photo shows the green Power LED1 and 1k Ohm resistor R11 which are about to be inserted between the RBF switch and the micro USB board.  Note the longer plus lead of the LED is on the left here:
 
 ![LED and resistor](https://countingfromzero.net/amsat/v1/8.jpg)
 
@@ -82,30 +82,36 @@ Here is the resistor and LED installed:
 
 After you have soldered the resistor and LED, trim the excess leads with your side cutters.
 
-Next, install the red Charge LED2 and 220 Ohm resistor R12, then the blue Transmit LED3 and 100 Ohm resistor R13:
+Next, install the red Charge LED2 and 220 Ohm resistor R13, then the blue Transmit LED3 and 100 Ohm resistor R12:
 
-![Step 2 Board](https://countingfromzero.net/amsat/v1/11.jpg)
+![All LEDs and resistors](https://countingfromzero.net/amsat/v1/11.jpg)
 
 The final step is to install the stacking GPIO header.  We use this as our spacecraft bus, and it connects Pi and the three boards together.
+We will insert the stacking GPIO header on the bottom of the PCB and solder the pins on the top of the PCB. **Do not trim the leads on this stacking header, since the long leads are needed to plug the next board on top!** It is also important that you don't get excess soldering on the top of the GPIO pins.  To make it easier to heat up the PCB pads, the PCB has enlarged pads.  If you place your soldering iron on this pad touching the pin, you should be able to get heat to both the pin and pad to solder it.  Solder only one pin on each corner of the connector, then double check that it is pressed down all the way and straight before going back and soldering the other pins.
 
-Next, insert the stacking GPIO header on the bottom of the PCB and solder the pins on the top of the PCB.  The female side of the connector should be on the bottom of the PCB.
+![GPIO Install](https://countingfromzero.net/amsat/v1/12.jpg)
 
-![Step 2 with GPIO](https://countingfromzero.net/amsat/vb7/9.JPG)
+![GPIO Install](https://countingfromzero.net/amsat/v1/13.jpg)
 
-The first step is to solder the resistors R4, R6, and R8 onto the top of the PCB, as shown here.
+![GPIO Install](https://countingfromzero.net/amsat/v1/14.jpg)
 
-![Step 1 Parts](https://countingfromzero.net/amsat/vb7/4a.JPG)
+![GPIO Install](https://countingfromzero.net/amsat/v1/15.jpg)
 
-Note that if SMD resistor R11 is installed, R8 should not be installed.  Here is R11 installed on the board:
+![GPIO Install](https://countingfromzero.net/amsat/v1/16.jpg)
+
+![GPIO Install](https://countingfromzero.net/amsat/v1/17.jpg)
+
+![GPIO Install](https://countingfromzero.net/amsat/v1/18.jpg)
+
+![GPIO Install](https://countingfromzero.net/amsat/v1/19.jpg)
+
+![GPIO Install](https://countingfromzero.net/amsat/v1/20.jpg)
+
+
+Note that if SMD resistor R2 is installed, R8 should not be installed.  Here is R11 installed on the board:
 
 ![R11 SMD Installed](https://countingfromzero.net/amsat/vb7/5a.JPG)
-
-Here is the board after the three resistors are installed:
-
-![PCB with Resistors](https://countingfromzero.net/amsat/vb7/4.JPG)
-
-Note that R5 and R7 should be left unconnected.  Next, the pushbutton switch, RBF switch, resistors R1, R2, and R3, the micro USB connector, and then the three LEDs and should be soldered on the bottom of the PCB.  
-
+  
 We can now start doing some intermediate tests on the board.
 
 ### Charge LED Test
