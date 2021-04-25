@@ -60,7 +60,7 @@ Another way to easily solder this straight is to use the STEM Payload board alon
 
 Next, trim the excess length of the 1x5 pin headers with the side cutters. Be sure to wear your safety glasses and watch out for the flying off cuts.
 
-Then, solder X1 the 3.5mm audio jack, which we use as our Remove Before Flight (RBF) switch.  This switch disconnects 5V power from the Pi forcing the CubeSatSim into a safe mode for transporting or storage, or, on a real CubeSat, prior to launch.
+Then, solder X1 the 3.5mm audio jack, which we use one of the contact switches (you can see the contacts with the springs if you look through the clear cover) as our Remove Before Flight (RBF) switch.  This switch disconnects 5V power from the Pi forcing the CubeSatSim into a safe mode for transporting or storage, or, on a real CubeSat, prior to launch.
 
 ![three components - bottom view](http://countingfromzero.net/amsat/v1/6.jpg)
 
@@ -68,9 +68,25 @@ Here's how it looks on the top of the PCB with the three components mounted:
 
 ![three components - top view](http://countingfromzero.net/amsat/v1/7.jpg)
 
-Next we will solder the resistors R1, R2, and R3, and the three LEDs LED1, LED2, and LED3.  If you are using clear lens LEDs, be careful not to mix up the colors! If you are not sure, test them with 3.3V and resistor R1 to see what color it is. The longer leg on the LED is the '+' and should be away from the edge of the PCB:
+Next we will solder the resistors R1, R2, and R3, and the three LEDs LED1, LED2, and LED3.  If you are using clear lens LEDs, be careful not to mix up the colors! If you are not sure, test them with 3.3V and resistor R1 to see what color it is. The longer leg on the LED is the '+' and should be away from the edge of the PCB.  To save space on the PCB, all resistors and diodes are mounted vertically, so you have to bend over one of the leads to get a U-shape, allowing it to be inserted into the two closely-spaced holes.  This photo shows the green Power LED1 and 1k Ohm resistor R11 which are about to be inserted between the RBF switch and the micro USB board.  Note the longer of the LED is on the right here:
 
-![Step 2 Board](https://countingfromzero.net/amsat/vb7/8.JPG)
+![LED and resistor](https://countingfromzero.net/amsat/v1/8.jpg)
+
+Here's how the resistor looks when it is installed:
+
+![resistor vertical mount](https://countingfromzero.net/amsat/v1/9.jpg)
+
+Here is the resistor and LED installed:
+
+![LED and resistor installed](https://countingfromzero.net/amsat/v1/10.jpg)
+
+After you have soldered the resistor and LED, trim the excess leads with your side cutters.
+
+Next, install the red Charge LED2 and 220 Ohm resistor R12, then the blue Transmit LED3 and 100 Ohm resistor R13:
+
+![Step 2 Board](https://countingfromzero.net/amsat/v1/11.jpg)
+
+The final step is to install the stacking GPIO header.  We use this as our spacecraft bus, and it connects Pi and the three boards together.
 
 Next, insert the stacking GPIO header on the bottom of the PCB and solder the pins on the top of the PCB.  The female side of the connector should be on the bottom of the PCB.
 
