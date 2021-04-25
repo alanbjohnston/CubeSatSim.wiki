@@ -86,12 +86,18 @@ Next, install the red Charge LED2 and 220 Ohm resistor R13, then the blue Transm
 
 ![All LEDs and resistors](https://countingfromzero.net/amsat/v1/11.jpg)
 
-The final step is to install the stacking GPIO header.  We use this as our spacecraft bus, and it connects Pi and the three boards together.
-We will insert the stacking GPIO header on the bottom of the PCB and solder the pins on the top of the PCB. **Do not trim the leads on this stacking header, since the long leads are needed to plug the next board on top!** It is also important that you don't get excess soldering on the top of the GPIO pins.  To make it easier to heat up the PCB pads, the PCB has enlarged pads.  If you place your soldering iron on this pad touching the pin, you should be able to get heat to both the pin and pad to solder it.  Solder only one pin on each corner of the connector, then double check that it is pressed down all the way and straight before going back and soldering the other pins.
+The final step is to install the stacking GPIO header J1.  We use this as our spacecraft bus, and it connects Pi and the three boards together.
+We will insert the stacking GPIO header on the bottom of the PCB and solder the pins on the top of the PCB. **Do not trim the leads on this stacking header, since the long leads are needed to plug the next board on top!** It is also important that you don't get excess soldering on the top of the GPIO pins.    
+
+Here's how the stacking GPIO header looks on the top of the PCB ready for soldering.  To make it easier to heat up the PCB pads, the PCB has enlarged pads.  
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/12.jpg)
 
+If you place your soldering iron on this pad touching the pin, you should be able to get heat to both the pin and pad to solder it.
+
 ![GPIO Install](https://countingfromzero.net/amsat/v1/13.jpg)
+
+Solder only one pin on each corner of the connector, then double check that it is pressed down all the way and straight before going back and soldering the other pins.
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/14.jpg)
 
@@ -99,11 +105,19 @@ We will insert the stacking GPIO header on the bottom of the PCB and solder the 
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/16.jpg)
 
+If it looks good, go ahead and solder the rest of the pins.
+
 ![GPIO Install](https://countingfromzero.net/amsat/v1/17.jpg)
+
+Here's how it looks with one row soldered in:
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/18.jpg)
 
+Here's how it looks on the top of the PCB after soldering, ready to stack the other boards on top:
+
 ![GPIO Install](https://countingfromzero.net/amsat/v1/19.jpg)
+
+Here's how it looks on the bottom of the PCB, ready to plug the Pi Zero WH in:
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/20.jpg)
 
