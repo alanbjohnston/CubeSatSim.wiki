@@ -60,7 +60,7 @@ Another way to easily solder this straight is to use the STEM Payload board alon
 
 Next, trim the excess length of the 1x5 pin headers with the side cutters. Be sure to wear your safety glasses and watch out for the flying off cuts.
 
-Then, solder the 3.5mm audio jack, which we use as our Remove Before Flight (RBF) switch.  This switch disconnects 5V power from the Pi forcing the CubeSatSim into a safe mode for transporting or storage, or, on a real CubeSat, prior to launch.
+Then, solder X1 the 3.5mm audio jack, which we use as our Remove Before Flight (RBF) switch.  This switch disconnects 5V power from the Pi forcing the CubeSatSim into a safe mode for transporting or storage, or, on a real CubeSat, prior to launch.
 
 ![three components - bottom view](http://countingfromzero.net/amsat/v1/6.jpg)
 
