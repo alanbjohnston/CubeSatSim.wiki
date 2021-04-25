@@ -48,11 +48,11 @@ This photo shows all the parts to be mounted on the bottom of the PCB and the bo
 
 Start with the push button switch S1. This momentary push button switch is used to power up the CubeSatSim when it is off, or to change modes or shutdown when it is running. Note that to allow the button to be pressed when mounted in the frame with solar panels, the switch hangs over the edge.  An extra mounting clip doesn't touch the board and can be removed, as shown here:
 
-![micro USB board pin header](http://countingfromzero.net/amsat/v1/4.jpg)
+![push button switch - top view](http://countingfromzero.net/amsat/v1/4.jpg)
 
 Next, is the micro USB breakout board, which provides 5V DC to charge the batteries. The breakout board is mounted on a 1x5 pin header that came with the board. You first solder the micro USB board to the 1x5 pin header.  Then on the other side of the PCB, the pin header is soldered to the board.  Using blue mounting putty,  you can hold the board in place, and solder it as shown here:
 
-![micro USB board pin header](http://countingfromzero.net/amsat/v1/5.jpg)
+![micro USB board mounting](http://countingfromzero.net/amsat/v1/5.jpg)
 
 Another way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered to the board:
 
@@ -62,7 +62,11 @@ Next, trim the excess length of the 1x5 pin headers with the side cutters. Be su
 
 Then, solder the 3.5mm audio jack, which we use as our Remove Before Flight (RBF) switch.  This switch disconnects 5V power from the Pi forcing the CubeSatSim into a safe mode for transporting or storage, or, on a real CubeSat, prior to launch.
 
-![micro USB board pin header](http://countingfromzero.net/amsat/v1/6.jpg)
+![three components - bottom view](http://countingfromzero.net/amsat/v1/6.jpg)
+
+Here's how it looks on the top of the PCB with the three components mounted:
+
+![three components - top view](http://countingfromzero.net/amsat/v1/7.jpg)
 
 Next we will solder the resistors R1, R2, and R3, and the three LEDs LED1, LED2, and LED3.  If you are using clear lens LEDs, be careful not to mix up the colors! If you are not sure, test them with 3.3V and resistor R1 to see what color it is. The longer leg on the LED is the '+' and should be away from the edge of the PCB:
 
