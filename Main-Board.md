@@ -349,7 +349,7 @@ If you don’t get a voltage, there might be a problem with the 5V Bus I/V Senso
 
 If your Battery Board is built, you can test the Battery I/V sensor by carefully plugging the battery connector into the Main board.  
 
-![Battery Test](http://countingfromzero.net/amsat/vb7/17b.JPG)
+![Testing the battery](http://countingfromzero.net/amsat/v1/58.jpg)
 
 In the terminal window in the Pi, type:
 
@@ -371,7 +371,7 @@ If you don’t get a voltage for your battery, there might be a problem with the
 
 To test the solar panels, you need to have at least one solar panel and cable soldered up.  You will need your Pi with the micro SD card with the CubeSatSim software, your Main board, a Solar Panel and JST cable (a JST 2.0 cable soldered red to red and black to back to a JST RCY cable).  The Battery board can be either plugged in or unplugged.
 
-![Solar Panel Test Parts](https://countingfromzero.net/amsat/vb7/solar_test_parts.JPG)
+![Testing the battery](http://countingfromzero.net/amsat/v1/59.jpg)
 
 With the Pi plugged into the Main board and the power cable plugged into the Pi micro USB port, after booting, the CubeSatSim software will run.  Plug the Solar Panel into the JST cable and plug the cable into the Main board into the +X Solar JST connector (left side of PCB):
 
