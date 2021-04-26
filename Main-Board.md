@@ -200,6 +200,30 @@ If the green Power LED doesn’t blink, there might be a problem with the push b
 
 If all your test results are "nominal" (expected results), you can continue your build after shutting down the Pi as described in the Power Button Test (by holding the push button until the green LED flashes slowly then releasing) and unplugging the Pi from the board.
 
+Next you will install four INA219 purple boards on the bottom of PCB:
+
+![INA219 boards](http://countingfromzero.net/amsat/v1/29.jpg)
+
+![INA219 boards](http://countingfromzero.net/amsat/v1/30.jpg)
+
+![INA219 boards](http://countingfromzero.net/amsat/v1/31.jpg)
+
+![INA219 boards](http://countingfromzero.net/amsat/v1/32.jpg)
+
+![INA219 boards](http://countingfromzero.net/amsat/v1/33.jpg)
+
+![INA219 boards](http://countingfromzero.net/amsat/v1/34.jpg)
+
+![INA219 boards](http://countingfromzero.net/amsat/v1/35.jpg)
+
+![INA219 boards](http://countingfromzero.net/amsat/v1/36.jpg)
+
+![INA219 boards](http://countingfromzero.net/amsat/v1/37.jpg)
+
+![INA219 boards](http://countingfromzero.net/amsat/v1/38.jpg)
+
+![INA219 boards](http://countingfromzero.net/amsat/v1/39.jpg)
+
 Next, solder the 1x6 pin headers on four of the purple INA219 boards, using the same approach as for the micro USB board:
 
 ![INA219 board pin headers](http://countingfromzero.net/amsat/vb7/10.JPG)
