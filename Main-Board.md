@@ -147,7 +147,7 @@ We can now start doing some intermediate tests on the board.
 
 For this test, you will need the micro USB charging cable plugged into a computer or a power outlet to supply power.  When the charging cable is plugged into the Main board micro USB connector, the red Charge LED will illuminate.
 
-![Red LED Test](http://countingfromzero.net/amsat/vb1/24.jpg)
+![Red LED Test](http://countingfromzero.net/amsat/v1/24.jpg)
 
 If it doesn't illuminate, check the red LED LED3 resistor R13, micro USB connector, or your power cable.
 
