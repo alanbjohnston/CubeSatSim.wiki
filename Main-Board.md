@@ -222,15 +222,17 @@ Each sensor needs to have an I2C bus address set by the jumper pads A0 and A1.  
 
 The other three sensors have all the other permutations of jumpers on A0 and A1, as shown here:
 
-The sensor set to 0x44 is first mounted on the top left using blue mounting putty to keep it level.
-
 ![INA219 boards](http://countingfromzero.net/amsat/v1/34.jpg)
 
-When it is soldered, it should look like this:
+The four sensors are arranged like this:
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/35.jpg)
 
+When it is soldered, it should look like this:
+
 ![INA219 boards](http://countingfromzero.net/amsat/v1/36.jpg)
+
+The sensor set to 0x44 is first mounted on the top left using blue mounting putty to keep it level.
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/37.jpg)
 
