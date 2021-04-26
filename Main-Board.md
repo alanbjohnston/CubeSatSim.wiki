@@ -145,7 +145,7 @@ We can now start doing some intermediate tests on the board.
 
 ### Charge LED Test
 
-For this test, you will need the micro USB charging cable plugged into a computer or a power outlet to supply power.  When the charging cable is plugged into the Main board micro USB connector, the red Charge LED will illuminate.
+For this test, you will need the micro USB charging cable plugged into a computer or a power outlet to supply power.  When the charging cable is plugged into the Main board micro USB connector (**NOT plugged into the Pi micro USB!**), the red Charge LED will illuminate.
 
 ![Red LED Test](http://countingfromzero.net/amsat/v1/24.jpg)
 
