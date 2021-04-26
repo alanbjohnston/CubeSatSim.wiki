@@ -214,13 +214,13 @@ Solder one of the pins with the pin header flush against the board and straight.
 
 Check the straightness before soldering the rest of the pins.  Cut off the excess pin length from the top.
 
-Each sensor needs to have an I2C bus address set by the jumper pads A0 and A1.  For this sensor, the address 0x44 is set by having A0 with no jumper and A1 bridged with a small blob of solder (this is written on the PCB for your reference).  In this photo, you can see the A1 has a solder bridge while A0 does not:
-
 ![INA219 boards](http://countingfromzero.net/amsat/v1/32.jpg)
 
-The other three sensors have all the other permutations of jumpers on A0 and A1, as shown here:
+Each sensor needs to have an I2C bus address set by the jumper pads A0 and A1.  For this sensor, the address 0x44 is set by having A0 with no jumper and A1 bridged with a small blob of solder (this is written on the PCB for your reference).  In this photo, you can see the A1 has a solder bridge while A0 does not:
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/33.jpg)
+
+The other three sensors have all the other permutations of jumpers on A0 and A1, as shown here:
 
 The sensor set to 0x44 is first mounted on the top left using blue mounting putty to keep it level.
 
