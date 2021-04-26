@@ -204,15 +204,29 @@ Next you will install four INA219 purple boards on the bottom of PCB:
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/29.jpg)
 
+These boards are current and voltage sensors that are on the Pi I2C bus so that the Pi can query them and read the values and include in the housekeeping telemetry.  On the bottom of the PCB, the sensors are on the battery, 5V bus, -X solar panel, and +Z solar panel.  Consider the one in the top left for the battery.  First insert the 1x6 pin header into the board with the longer side of the pins facing up as shown:
+
 ![INA219 boards](http://countingfromzero.net/amsat/v1/30.jpg)
+
+Solder one of the pins with the pin header flush against the board and straight. 
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/31.jpg)
 
+Check the straightness before soldering the rest of the pins.  Cut off the excess pin length from the top.
+
+Each sensor needs to have an I2C bus address set by the jumper pads A0 and A1.  For this sensor, the address 0x44 is set by having A0 with no jumper and A1 bridged with a small blob of solder (this is written on the PCB for your reference).  In this photo, you can see the A1 has a solder bridge while A0 does not:
+
 ![INA219 boards](http://countingfromzero.net/amsat/v1/32.jpg)
+
+The other three sensors have all the other permutations of jumpers on A0 and A1, as shown here:
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/33.jpg)
 
+The sensor set to 0x44 is first mounted on the top left using blue mounting putty to keep it level.
+
 ![INA219 boards](http://countingfromzero.net/amsat/v1/34.jpg)
+
+When it is soldered, it should look like this:
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/35.jpg)
 
