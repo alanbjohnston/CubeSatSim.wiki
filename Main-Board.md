@@ -289,21 +289,39 @@ Either AAA or AA batteries can be used.    When doing public demos or events, I 
 
 You will need the following parts to make the Battery board: Battery PCB, stacking GPIO header, 3 NiMH cells (either AA or AAA), battery holder (either AA or AAA), two JST 2.0 cables, a JST 2.0 connector, and a piece of heat shrink tube, as shown here:
 
-![Battery Board parts](http://countingfromzero.net/amsat/vb7/b1.JPG)
+![Battery Board parts](http://countingfromzero.net/amsat/v1/48.jpg)
 
-First make up the micro JST cable (4"-6" long) by soldering the red to red and black to black of the JST 2.0 cables, and covering the connections with the cut in half heat shrink tubing.  Next, insert the battery holder and JST 2.0 connector onto the top of the PCB and solder:
+The battery holder can be mounted with screws and nuts, or with a foam square as shown here:
 
-![Battery Board with JST cable](http://countingfromzero.net/amsat/vb7/b2.JPG)
+![Battery Board parts](http://countingfromzero.net/amsat/v1/49.jpg)
 
-Then insert the stacking GPIO header on the bottom of the PCB and solder.  Note that there is no connection on any GPIO header pins to this board.  If you just solder two pins on either side (4 pins in total), that will anchor it in place.  Soldering all 40 pins doesn't do anything useful.
+Then solder the two battery terminals.  Next make up the micro JST cable (4"-6" long) by soldering the red to red and black to black of the JST 2.0 cables, and covering the connections with the cut in half heat shrink tubing.  
 
-Here is a completed Battery board with AA batteries and the JST cable plugged into the JST connector on the board:
+![Battery Board parts](http://countingfromzero.net/amsat/v1/50.jpg)
 
-![Battery Board Complete](https://countingfromzero.net/amsat/vb7/b3.JPG)
+The stacking GPIO header is inserted on the bottom of the PCB as shown here:
+
+![Battery Board parts](http://countingfromzero.net/amsat/v1/51.jpg)
+
+Solder the GPIO header. If you just solder two pins on either side (4 pins in total), that will anchor it in place.  Soldering all 40 pins doesn't do anything useful.
+
+![Battery Board parts](http://countingfromzero.net/amsat/v1/52.jpg)
+
+Next, insert a JST 2.0 connector onto the top of the PCB and solder:
+
+![Battery Board parts](http://countingfromzero.net/amsat/v1/53.jpg)
+
+Plug the JST cable into the JST connector on the board:
+
+![Battery Board parts](http://countingfromzero.net/amsat/v1/54.jpg)
+
+Finally, secure the batteries with two zip ties to ensure they can't pop out:
+
+![Battery Board parts](http://countingfromzero.net/amsat/v1/55.jpg)
 
 It is a good idea to test your battery polarity using a voltmeter.  Use the + and - test points on the board, being very careful not to short them together:
 
-![Testing Battery Board Polarity](http://countingfromzero.net/amsat/vb7/b4.JPG)
+![Testing the battery](http://countingfromzero.net/amsat/v1/56.jpg)
 
 If you read a positive voltage in the range 3V - 4.5V, your Battery board is "nominal" and ready to be used.
 
