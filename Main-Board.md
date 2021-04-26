@@ -373,9 +373,7 @@ To test the solar panels, you need to have at least one solar panel and cable so
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/59.jpg)
 
-With the Pi plugged into the Main board and the power cable plugged into the Pi micro USB port, after booting, the CubeSatSim software will run.  Plug the Solar Panel into the JST cable and plug the cable into the Main board into the +X Solar JST connector (left side of PCB):
-
-![Solar Panel Test](https://countingfromzero.net/amsat/vb7/17a.JPG)
+With the Pi plugged into the Main board and the power cable plugged into the Pi micro USB port, after booting, the CubeSatSim software will run.  Plug the Solar Panel into the JST cable and plug the cable into the Main board into the +X Solar JST connector (left side of PCB).
 
 Open a terminal window in the Pi and type:
 
@@ -401,23 +399,27 @@ If you have your Ground Station running, you can restart your CubeSatSim by pres
 
 Cut four individual pin headers and two 1x2 pin headers, and insert in the board (do not solder yet) for the 5V boost converter board and NiMH charger board as shown:
 
-![Parts for Charging](https://countingfromzero.net/amsat/vb7/18.JPG)
+![Testing the battery](http://countingfromzero.net/amsat/v1/60.jpg)
 
 Then, place the 5V boost converter board and NiMH charger board on the pins:
 
-![Charging 1](https://countingfromzero.net/amsat/vb7/19.JPG)
+![Testing the battery](http://countingfromzero.net/amsat/v1/61.jpg)
 
 Solder the top of the pins:
 
-![Charging 2](https://countingfromzero.net/amsat/vb7/20.JPG)
+![Testing the battery](http://countingfromzero.net/amsat/v1/62.jpg)
 
-Then turn the board over and solder the pins to the bottom of the PCB.  Insert and solder in the PTC resettable fuse F1 near the top right of the board:
+Then turn the board over and solder the pins to the bottom of the PCB.  
 
-![Charging 3](https://countingfromzero.net/amsat/vb7/21.JPG)
+![Testing the battery](http://countingfromzero.net/amsat/v1/63.jpg)
 
-The bottom of the PCB should look like this:
+The final components are the zener diode D8 and the PTC resettable fuse F1.  The zener diode has a clear case and a black stripe on on side for polarity.  The zener protects the charging circuit from a voltage higher than 5.1 Volts.  The PTC resettable fuse protects the circuit from over current, limiting the output to 1.2 Amperes. It looks a little like a capacitor, but it has the lettering "0120 RG" on it.
 
-![PCB with Bottom INA219s](https://countingfromzero.net/amsat/vb7/12.JPG)
+![Testing the battery](http://countingfromzero.net/amsat/v1/64.jpg)
+
+Here is the finished PCB with the zener and fuse installed:
+
+![Testing the battery](http://countingfromzero.net/amsat/v1/65.jpg)
 
 The main PCB is now complete!
 
