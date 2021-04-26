@@ -147,21 +147,21 @@ We can now start doing some intermediate tests on the board.
 
 For this test, you will need the micro USB charging cable plugged into a computer or a power outlet to supply power.  When the charging cable is plugged into the Main board micro USB connector, the red Charge LED will illuminate.
 
-![Red LED Test](http://countingfromzero.net/amsat/vb7/red_led_test2.jpg)
+![Red LED Test](http://countingfromzero.net/amsat/vb1/24.jpg)
 
-If it doesn't illuminate, check the red LED D8, resistor R3, micro USB connector, or your power cable.
+If it doesn't illuminate, check the red LED LED3 resistor R13, micro USB connector, or your power cable.
 
 ### Pi Blink Test
 
 For the rest of these tests, you will need your Raspberry Pi Zero W or Pi Zero, a micro SD card with the CubeSatSim software installed, and the micro USB power cable.
 
-![Parts for Pi Testing](https://countingfromzero.net/amsat/vb7/7.JPG)
+![Parts for Pi Testing](https://countingfromzero.net/amsat/v1/25.jpg)
 
 If your Pi Zero W does not have the 2x20 pin header installed, you will need to carefully solder it in.
 
 With the Pi plugged into the bottom of the board and powered directly via the Pi micro USB port, the Pi will turn on and the tiny green LED on the Pi will be on or blinking. Note that the LED is on the top of the Pi Zero W board, but you can see it through the lower left mounting hole, as shown here:
 
-![Pi Blinking](https://countingfromzero.net/amsat/vb7/blink.JPG)
+![Pi Blinking](https://countingfromzero.net/amsat/v1/26.jpg)
 
 If you don't see this, make sure you have your micro SD card with the CubeSatSim software installed and the micro USB cable providing power.
 
@@ -169,21 +169,21 @@ If you don't see this, make sure you have your micro SD card with the CubeSatSim
 
 With the Pi plugged into the main board and the power cable plugged into the Pi micro USB port, about 30 seconds after booting, the CubeSatSim software will run and turn on the green Power LED.  
 
-![Green LED test](http://countingfromzero.net/amsat/vb7/green_led.JPG)
+![Green LED test](http://countingfromzero.net/amsat/v1/27.jpg)
 
-If the LED doesn't illuminate, it might mean there is a problem with the green LED D6 or resistor R1 or that the CubeSatSim software isn't running.
+If the LED doesn't illuminate, it might mean there is a problem with the green LED LED1 or resistor R11 or that the CubeSatSim software isn't running.
 
 ### Transmit LED Test
 
 With the Pi plugged into the main board and the power cable plugged into the Pi micro USB port, after booting, the CubeSatSim software will run. When the CubeSatSim is transmitting, the blue Transmit LED will be illuminated, occasionally blinking.  This indicates that the CubeSatSim is transmitting. 
 
-![Blue LED Test](http://countingfromzero.net/amsat/vb7/blue_led.JPG)
+![Blue LED Test](http://countingfromzero.net/amsat/v1/28.jpg)
 
-If the blue LED doesn’t illuminate, it might mean there is a problem with the blue LED D6 or resistor R2 or the CubeSatSim software.  If it only illuminates once, it might mean that the Band Pass Filter is not detected by the presence of resistor R8 or R11 - check this resistor.
+If the blue LED doesn’t illuminate, it might mean there is a problem with the blue LED LED2 or resistor R12 or the CubeSatSim software.  If it only illuminates once, it might mean that the Band Pass Filter is not detected by the presence of resistor R8 or R11 - check this resistor.
 
 ### Transmit Test 
 
-If the blue LED is illuminated on and off, you can tune your radio or SDR to 434.9 MHz to see and hear an FM signal.  Without an antenna, the signal will be weak, but a close by radio will pick it up. If you have your FoxTelem ground station working, you can try to decode frames in FSK mode. 
+If the blue LED is illuminated on and off, you can tune your radio or SDR to 434.9 MHz to see and hear an FM signal.  You don't have an antenna yet, but a close by radio will pick it up. If you have your FoxTelem ground station working, you can try to decode frames in FSK mode. 
 
 If your blue Transmit LED is illuminated but you don't see a signal, check your antenna on your radio or SDR, and the gain and frequency on your SDR or radio. Or there may be a problem with the CubeSatSim software, in particular the rpitx library.
 
