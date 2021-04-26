@@ -220,7 +220,11 @@ Each sensor needs to have an I2C bus address set by the jumper pads A0 and A1.  
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/33.jpg)
 
-The other three sensors have all the other permutations of jumpers on A0 and A1, as shown here:
+The other three sensors have all the other permutations of jumpers on A0 and A1.  This will give four I2C addresses as follows: 
+* 0x40 (no bridges)
+* 0x41 (A0 bridged only)
+* 0x44 (A1 bridged only)
+* 0x45 (A0 and A1 bridged) as shown:
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/34.jpg)
 
@@ -228,35 +232,21 @@ The four sensors are arranged like this:
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/35.jpg)
 
-When it is soldered, it should look like this:
+The sensor set to 0x44 is first mounted on the top left using blue mounting putty to keep it level.
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/36.jpg)
 
-The sensor set to 0x44 is first mounted on the top left using blue mounting putty to keep it level.
+When it is soldered, it should look like this:
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/37.jpg)
 
+The other three sensors are then mounted:
+
 ![INA219 boards](http://countingfromzero.net/amsat/v1/38.jpg)
 
+Giving this when they are done:
+
 ![INA219 boards](http://countingfromzero.net/amsat/v1/39.jpg)
-
-Next, solder the 1x6 pin headers on four of the purple INA219 boards, using the same approach as for the micro USB board:
-
-![INA219 board pin headers](http://countingfromzero.net/amsat/vb7/10.JPG)
-
-Trim the excess pin header leads.  
-
-Then, set the I2C addresses to all four combinations of solder bridges on the A0 and A1 bridge pads.  This will give four I2C addresses as follows: 
-* 0x40 (no bridges)
-* 0x41 (A0 bridged only)
-* 0x44 (A1 bridged only)
-* 0x45 (A0 and A1 bridged) as shown:
-
-![INA219 Addresses](https://countingfromzero.net/amsat/vb7/11.JPG)
-
-The four INA219 boards should be soldered onto the bottom of the PCB - the correct address for each one is labeled on the PCB:
-
-![PCB with Bottom INA219s](https://countingfromzero.net/amsat/vb7/12.JPG)
 
 This completes the bottom of the PCB.  The top of the PCB will look like this:
 
