@@ -248,19 +248,20 @@ Giving this when they are done:
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/39.jpg)
 
-This completes the bottom of the PCB.  The top of the PCB will look like this:
+This completes the bottom of the PCB. 
 
-![PCB with Bottom INA219s](https://countingfromzero.net/amsat/vb7/13.JPG)
+Next, we will mount the 7 1N5817 diodes D1, D2, D3, D4, D5, D6, and D7 on the top of the PCB:
 
-Next, solder the 7 1N517 diodes D1, D3, D4, D5, D9, D12, and D13.  Pay attention to the polarity of the diodes, and particularly the placement of D5, D12, and D13 so they do not get in the way of the -Y INA219 board.  DO NOT install a diode in D2. With all 7 diodes soldered in, the board looks like:
+![PCB Top](http://countingfromzero.net/amsat/v1/40.jpg)
 
-![PCB with Diodes](https://countingfromzero.net/amsat/vb7/15.JPG)
+These diodes only allow current to flow from the solar panel to the battery or from the USB charger to the battery and block current from flowing in the other direction. Pay attention to the polarity of the diodes by referring to the photos below.  **DO NOT install a diode in D8 yet as it is a different type of diode!** With all 7 diodes soldered in, the board looks like:
 
-Here is a closeup showing the correct polarity:
+![PCB with diodes](http://countingfromzero.net/amsat/v1/41.jpg)
 
-![Diode Polarity](https://countingfromzero.net/amsat/vb7/15a.JPG)
-![Diode Polarity](https://countingfromzero.net/amsat/vb7/15b.JPG)
-![Diode Polarity](https://countingfromzero.net/amsat/vb7/15c.JPG)
+Here are some closeups showing the correct polarity:
+
+![PCB with diodes](http://countingfromzero.net/amsat/v1/42.jpg)
+![PCB with diodes](http://countingfromzero.net/amsat/v1/43.jpg)
 
 Next, solder the 8 JST 2.0 connectors (note: JP5 is optional and can be left off), and the zener diode D2.  The zener diode D2 and the diode D4 from the STEM Payload board look similar, but the zener D2 will have "5V1" written on it (since it is a 5.1V zener diode) while the diode D4 from the STEM Payload board will have "41" and "48" written on it (since it is a 1N4148 diode). 
 
