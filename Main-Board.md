@@ -287,7 +287,7 @@ Before using any of your JST connector wires, make sure they have the correct po
 
 Either AAA or AA batteries can be used.    When doing public demos or events, I would recommend using AA batteries. The CubeSatSim will take over 3 hours to discharge and about the same time to recharge.  I'd recommend AAA batteries for classroom demonstrations where you want to see changes in battery voltage right away.  The CubeSatSim will discharge in about an hour, and recharge in about the same time.
 
-You will need the following parts to make the Battery board: Battery PCB, stacking GPIO header, 3 NiMH cells (either AA or AAA), battery holder (either AA or AAA), two JST 2.0 cables, a JST 2.0 connector, and a piece of heat shrink tube, as shown here:
+You will need the following parts to make the Battery board: Battery PCB, stacking GPIO header, 3 NiMH cells (either AA or AAA), battery holder (either AA or AAA), two JST 2.0 cables, a JST 2.0 connector, and a piece of heat shrink tube, foam mounting square, and two zip ties, as shown here:
 
 ![Battery Board parts](http://countingfromzero.net/amsat/v1/48.jpg)
 
@@ -327,7 +327,11 @@ If you read a positive voltage in the range 3V - 4.5V, your Battery board is "no
 
 ### 5V Bus Voltage Sensor Test
 
-You can now test the INA219 Current and Voltage (I/V) sensors.  To do this, you will need to type commands into the command line on your Pi.  If you have an HDMI monitor connected via a mini-HDMI to HDMI adapter, and a keyboard connected via a micro USB to USB adapter (OTG cable), you can type the commands on the keyboard. If your Pi is on your WiFi network, you can SSH into the Pi and login.  If you have a Pi Zero, you can SSH via the USB cable.  You will see this:
+You can now test the INA219 Current and Voltage (I/V) sensors.  Plug your Pi Zero into the Main board and connect the micro USB power cable to the Pi Micro USB connector to power it as shown here:
+
+![Testing the battery](http://countingfromzero.net/amsat/v1/57.jpg)
+
+To do this, you will need to type commands into the command line on your Pi.  If you have an HDMI monitor connected via a mini-HDMI to HDMI adapter, and a keyboard connected via a micro USB to USB adapter (OTG cable), you can type the commands on the keyboard. If your Pi is on your WiFi network, you can SSH into the Pi and login.  If you have a Pi Zero, you can SSH via the USB cable.  You will see this:
 
 ![Pi SSH Login](http://countingfromzero.net/amsat/vb7/pi_ssh_login.JPG)
 
@@ -343,19 +347,11 @@ If you don’t get a voltage, there might be a problem with the 5V Bus I/V Senso
 
 ### Battery Voltage Sensor Test
 
-If your Battery Board is built, you can test the Battery I/V sensor.  In the terminal window type:
-
-`sudo systemctl disable cubesatsim`
-
-This will stop the CubeSatSim software so that the Pi will not be automatically shutdown if your battery voltage is low.  Next, shut down the Pi by typing:
-
-`sudo shutdown now`
-
-Once the Pi is shutdown, plug the battery connector into the Main board and press the pushbutton to start it up again.  
+If your Battery Board is built, you can test the Battery I/V sensor by carefully plugging the battery connector into the Main board.  
 
 ![Battery Test](http://countingfromzero.net/amsat/vb7/17b.JPG)
 
-The green and blue LEDs will not illuminate since the CubeSat software isn't running. You will have to log back into the Pi again.  Open a terminal window in the Pi and type:
+In the terminal window in the Pi, type:
 
 `CubeSatSim/telem`
 
