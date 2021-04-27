@@ -194,7 +194,7 @@ With the Pi plugged into the main board and the power cable plugged into the Pi 
 * When pressed and immediately released, the Pi should reboot after about 30 seconds.  
 * When pressed and held until the green LED blink sequence listed above e completes, the green LED will then blink slowly three times, then the Pi will shutdown (the green Power and blue Transmit LEDs will go out, then the tiny green LED on the Pi will flash rapidly for about 10 seconds then go out).  This video shows the button shutting down the Pi: http://countingfromzero.net/amsat/v1/shutdown.MOV
 After the Pi is shutdown (no LEDs are on or blinking), you can safely disconnect the micro USB power cable and unplug the Pi from the board to continue the build.
-* When the Pi is off, pressing and releasing the push button will startup the Pi, as this video shows: http://countingfromzero.net/amsat/v1/start_up.MOV
+* When the Pi is off, pressing and releasing the push button will startup the Pi, as this video shows: http://countingfromzero.net/amsat/v1/power_up.MOV
 
 If the green Power LED doesn’t blink, there might be a problem with the push button switch S1 or with the pi-power-button software.
 
