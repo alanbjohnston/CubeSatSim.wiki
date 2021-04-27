@@ -256,7 +256,11 @@ Next, we will mount the 7 1N5817 diodes D1, D2, D3, D4, D5, D6, and D7 on the to
 
 ![PCB Top](http://countingfromzero.net/amsat/v1/40.jpg)
 
-Note that the diodes have a polarity indicated by a grey band on one side.  These diodes only allow current to flow from the solar panel to the battery or from the USB charger to the battery and block current from flowing in the other direction. Pay attention to the polarity of the diodes by referring to the photos below.  **DO NOT install a diode in D8 yet as it is a different type of diode!** With all 7 diodes soldered in, the board looks like:
+Note that the diodes have a polarity indicated by a grey band on one side.  These diodes only allow current to flow from the solar panel to the battery or from the USB charger to the battery and block current from flowing in the other direction.  This image shows the diode schematic symbol, the PCB printing, and the marking on the 1N5817 diode. 
+
+![Diode Polarity](http://countingfromzero.net/amsat/v1/diode_polarity.jpg)
+
+Pay attention to the polarity of the diodes by referring to the photos below.  **DO NOT install a diode in D8 yet as it is a different type of diode!** With all 7 diodes soldered in, the board looks like:
 
 ![PCB with diodes](http://countingfromzero.net/amsat/v1/41.jpg)
 
