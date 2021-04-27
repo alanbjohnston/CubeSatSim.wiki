@@ -429,7 +429,7 @@ For these tests, use an arrangement known as a "Flat Sat" where the various Cube
 
 The CubeSatSim will now run on a charged battery (battery voltage higher than 3.2 V).  Removing the RBF pin will turn on the CubeSatSim.  A single red LED will illuminate on the 5V Regulator board, as shown here:
 
-![Battery Charging Test](http://countingfromzero.net/amsat/vb7/22a.jpg)
+![Testing the battery](http://countingfromzero.net/amsat/v1/66.jpg)
 
 If the CubeSatSim does not turn on and the red LED doesn't illuminate on the 5V Regulator board, make sure the PTC F1 is soldered in correctly and the RBF switch is soldered in and the RBF pin is removed.  Also make sure the battery voltage is greater than 3.2V and the battery JST cable is plugged into the Main board and the Battery board.
 
@@ -437,7 +437,7 @@ If the CubeSatSim does not turn on and the red LED doesn't illuminate on the 5V 
 
 When you plug in the power cable to the Board micro USB port, the red LED will illuminate and a small red LED will illuminate on the Battery Charging Board.
 
-![Battery Charging Test](http://countingfromzero.net/amsat/vb7/23.JPG)
+![Testing the battery](http://countingfromzero.net/amsat/v1/67.jpg)
 
 In FoxTelem, the Battery Voltage will jump up and the Battery current will be negative, indicating the current is flowing into the battery to charge it.  If the battery is discharged, this could be around 300 mA, or less than 100 mA for a fully charged battery.
 
@@ -447,7 +447,11 @@ If you don’t get charging or the red charging LED doesn’t illuminate, there 
 
 In FoxTelem or using telem command line, verify that each Solar Panel (+X, -X, etc) generates current under sunlight or halogen illumination.
 
-If no current flows, make sure the Solar Panel is getting good illumination from the sun or a lamp.  An LED lamp will need to be positioned very close to the solar panel to generate a current.  A low solar panel voltage (around 2V) can be generated from ambient light, while a direct lamp illumination is needed for a higher solar panel voltage (around 4V).
+If no current flows, make sure the Solar Panel is getting good illumination from the sun or a lamp.  An LED lamp will need to be positioned very close to the solar panel to generate a current, as shown here:
+
+![Testing the battery](http://countingfromzero.net/amsat/v1/68.jpg)
+
+A low solar panel voltage (around 2V) can be generated from ambient light, while a direct lamp illumination is needed for a higher solar panel voltage (around 4V).
 
 ### RBF Switch Test
 
