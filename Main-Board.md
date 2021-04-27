@@ -425,7 +425,29 @@ The main PCB is now complete!
 
 For these tests, use an arrangement known as a "Flat Sat" where the various CubeSat boards are connected side by side instead of stacked so you can get access to everything.
 
+### RBF Switch Test
+
+First, we will test the Remove Before Flight switch or RBF switch.  Any 3.5mm audio plug will work - it doesn't matter if it is mono, stereo, or TRRS, and nothing needs to be wired in the switch.  A 3D printed part in the shape of a 3.5mm plug also works!  If you carefully drill a hole through the 3.5mm plug cover, you can insert the Remove Before Flight keychain tag for the "ready to launch" look.  But you can do this test just with the 3.5mm plug.  If you look closely inside the clear cover of the switch, you can see two mechanical contacts which are closed (connected) with the RBF pin unplugged:
+
+![Testing the battery](http://countingfromzero.net/amsat/v1/71.jpg)
+
+Insert the 3.5mm plug into the RBF switch all the way.  You can see the two contacts are now opened:
+
+![Testing the battery](http://countingfromzero.net/amsat/v1/72.jpg)
+
+From now on, every time you are unplugging boards or wires into the CubeSatSim or storing or shipping it, you should insert the RBF pin to ensure it stays powered down.  But always shut down the Pi using the Push Button before inserting the RBF pin, or the SD card file system could become corrupted and require you to reflash the CubeSatSim image. 
+
+![Testing the battery](http://countingfromzero.net/amsat/v1/69.jpg)
+
+Verify that there are no lights on the board. Verify that pressing the pushbutton does not start the CubeSatSim with the RBF pin inserted.  
+
+Remove the RBF pin and verify that the CubeSatSim starts up in 30 seconds.
+
+If removing the RBF pin does not start the CubeSatSim, make sure the battery is connected and not fully discharged. Make sure the Pi is plugged in and has a programmed micro SD card. If the RBF pin inserted does not prevent the CubeSatSim from starting, check the installation of the RBF switch.
+
 ### Running on Battery Test
+
+Insert the RBF pin into thePlug the Pi Zero W with the micro SD card with the CubeSatSim image installed into the Main board.  Plug the Battery board JST connector into the Main board.
 
 The CubeSatSim will now run on a charged battery (battery voltage higher than 3.2 V).  Removing the RBF pin will turn on the CubeSatSim.  A single red LED will illuminate on the 5V Regulator board, as shown here:
 
@@ -443,6 +465,12 @@ In FoxTelem, the Battery Voltage will jump up and the Battery current will be ne
 
 If you don’t get charging or the red charging LED doesn’t illuminate, there might be a problem with the Charging Board or your USB charging cable or outlet. 
 
+Shut down the CubeSatSim by pressing and holding the Push Button until the green Power LED flashes slowly.  After 30 seconds, plug in the RBF pin. The red Charge LED should stay on and also the small LED on the Battery Charging board.  The 5V Boost Regulator LED should turn off, as shown here:
+
+![Testing the battery](http://countingfromzero.net/amsat/v1/70.jpg)
+
+This means that you can charge your batteries even with the RBF pin inserted.  
+
 ## Solar Panel Current Sensor Test
 
 If you can position a desk lamp very close to the solar panel, you can measure a few milli Amps of current, as shown here:
@@ -455,21 +483,6 @@ In FoxTelem or using telem command line, verify that each Solar Panel (+X, -X, e
 
 If no current flows, make sure the Solar Panel is getting good illumination from the sun or a lamp. 
 
-### RBF Switch Test
-
-Shutdown the CubeSatSim by pressing and holding the pushbutton.  Insert the RBF pin.  
-
-![Testing the battery](http://countingfromzero.net/amsat/v1/69.jpg)
-
-Verify that there are no lights on the board. Verify that pressing the pushbutton does not start the CubeSatSim with the RBF pin inserted.  Now plug in the USB charging cable to the Main board:
-
-![Testing the battery](http://countingfromzero.net/amsat/v1/70.jpg)
-
-The red Charge LED should illuminate and also the small LED on the Battery Charging board.
-
-Remove the RBF pin and verify that the CubeSatSim starts up in 30 seconds.
-
-If removing the RBF pin does not start the CubeSatSim, make sure the battery is connected and not fully discharged. Make sure the Pi is plugged in and has a programmed micro SD card. If the RBF pin inserted does not prevent the CubeSatSim from starting, check the installation of the RBF switch.
 
 ## Results
 
