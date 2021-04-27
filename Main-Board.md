@@ -445,17 +445,29 @@ If you don’t get charging or the red charging LED doesn’t illuminate, there 
 
 ## Solar Panel Current Sensor Test
 
-In FoxTelem or using telem command line, verify that each Solar Panel (+X, -X, etc) generates current under sunlight or halogen illumination.
-
-If no current flows, make sure the Solar Panel is getting good illumination from the sun or a lamp.  An LED lamp will need to be positioned very close to the solar panel to generate a current, as shown here:
+If you can position a desk lamp very close to the solar panel, you can measure a few milli Amps of current, as shown here:
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/68.jpg)
 
-A low solar panel voltage (around 2V) can be generated from ambient light, while a direct lamp illumination is needed for a higher solar panel voltage (around 4V).
+If you can position the solar panel in direct sunlight, you can measure around 100 mA of current.
+
+In FoxTelem or using telem command line, verify that each Solar Panel (+X, -X, etc) generates current under sunlight or lamp illumination.
+
+If no current flows, make sure the Solar Panel is getting good illumination from the sun or a lamp. 
 
 ### RBF Switch Test
 
-Shutdown the CubeSatSim by pressing and holding the pushbutton.  Insert the RBF pin.  Verify that pressing the pushbutton does not start the CubeSatSim with the RBF pin inserted. Verify that removing the RBF pin makes the CubeSatSim turn on. 
+Shutdown the CubeSatSim by pressing and holding the pushbutton.  Insert the RBF pin.  
+
+![Testing the battery](http://countingfromzero.net/amsat/v1/69.jpg)
+
+Verify that there are no lights on the board. Verify that pressing the pushbutton does not start the CubeSatSim with the RBF pin inserted.  Now plug in the USB charging cable to the Main board:
+
+![Testing the battery](http://countingfromzero.net/amsat/v1/70.jpg)
+
+The red Charge LED should illuminate and also the small LED on the Battery Charging board.
+
+Remove the RBF pin and verify that the CubeSatSim starts up in 30 seconds.
 
 If removing the RBF pin does not start the CubeSatSim, make sure the battery is connected and not fully discharged. Make sure the Pi is plugged in and has a programmed micro SD card. If the RBF pin inserted does not prevent the CubeSatSim from starting, check the installation of the RBF switch.
 
