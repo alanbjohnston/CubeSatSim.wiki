@@ -427,7 +427,7 @@ For these tests, use an arrangement known as a "Flat Sat" where the various Cube
 
 ### RBF Switch Test
 
-First, we will test the Remove Before Flight switch or RBF switch.  Any 3.5mm audio plug will work - it doesn't matter if it is mono, stereo, or TRRS, and nothing needs to be wired in the switch.  A 3D printed part in the shape of a 3.5mm plug also works!  If you carefully drill a hole through the 3.5mm plug cover, you can insert the Remove Before Flight keychain tag for the "ready to launch" look.  But you can do this test just with the 3.5mm plug.  If you look closely inside the clear cover of the switch, you can see two mechanical contacts which are closed (connected) with the RBF pin unplugged:
+First, we will test the Remove Before Flight switch or RBF switch.  Any 3.5mm audio plug will work - it doesn't matter if it is mono, stereo, or TRRS, and nothing needs to be wired inside the plug.  A 3D printed part in the shape of a 3.5mm plug also works!  If you carefully drill a hole through the 3.5mm plug cover, you can insert the Remove Before Flight keychain tag for the "ready to launch" look.  But you can do this test just with the 3.5mm plug.  If you look closely inside the clear cover of the switch, you can see two mechanical contacts which are closed (connected) with the RBF pin unplugged:
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/71.jpg)
 
@@ -435,25 +435,25 @@ Insert the 3.5mm plug into the RBF switch all the way.  You can see the two cont
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/72.jpg)
 
-From now on, every time you are unplugging boards or wires into the CubeSatSim or storing or shipping it, you should insert the RBF pin to ensure it stays powered down.  But always shut down the Pi using the Push Button before inserting the RBF pin, or the SD card file system could become corrupted and require you to reflash the CubeSatSim image. 
+From now on, every time you are plugging or unplugging boards or wires into the CubeSatSim or storing or shipping it, you should insert the RBF pin to ensure it stays powered down.  But always shut down the Pi using the Push Button before inserting the RBF pin, or the SD card file system could become corrupted and require you to reflash the CubeSatSim image. With the RBF pin safely inserted, plug the Pi Zero with the micro SD card with the CubeSatSim image installed into the bottom of the Main board.  Plug the Battery board JST connector into the Main board. Plug in a solar Solar Panel.
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/69.jpg)
 
-Verify that there are no lights on the board. Verify that pressing the pushbutton does not start the CubeSatSim with the RBF pin inserted.  
+Verify that there are no lights on the board. Verify that pressing the pushbutton does not start the CubeSatSim with the RBF pin inserted.
 
-Remove the RBF pin and verify that the CubeSatSim starts up in 30 seconds.
+If the RBF pin inserted does not prevent the CubeSatSim from starting, check the installation of the RBF switch.  
 
-If removing the RBF pin does not start the CubeSatSim, make sure the battery is connected and not fully discharged. Make sure the Pi is plugged in and has a programmed micro SD card. If the RBF pin inserted does not prevent the CubeSatSim from starting, check the installation of the RBF switch.
+Remove the RBF pin and verify that the CubeSatSim starts up in about 30 seconds.
+
+If removing the RBF pin does not start the CubeSatSim, make sure the battery is connected and not fully discharged. Make sure the Pi is plugged in and has a programmed micro SD card.  Also, make sure the PTC F1 is soldered in correctly.
 
 ### Running on Battery Test
 
-Insert the RBF pin into thePlug the Pi Zero W with the micro SD card with the CubeSatSim image installed into the Main board.  Plug the Battery board JST connector into the Main board.
+With the Battery connected and the RBF pin removed, the CubeSatSim will now run on a charged battery (battery voltage higher than 3.2 V).  On a fully charged AA battery pack, it will run for hours.  On a fully charged AAA battery pack, it will run for about an hour.  If the battery pack voltage falls below 3.2 V, the CubeSatSim will automatically shut down.  This doesn't hurt the CubeSatSim, and is an example of a "safe mode" to protect the batteries from full discharge.  You should then plug in the RBF pin and plug in the USB charging cable to the Main board.  After a short while, you can remove the RBF pin and the CubeSatSim will restart.
 
-The CubeSatSim will now run on a charged battery (battery voltage higher than 3.2 V).  Removing the RBF pin will turn on the CubeSatSim.  A single red LED will illuminate on the 5V Regulator board, as shown here:
+If the CubeSatSim is shut down, pressing and releasing the Push Button or removing the RBF pin will turn on the CubeSatSim.  When running on battery, a single small red LED will illuminate on the 5V Regulator board, as shown here:
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/66.jpg)
-
-If the CubeSatSim does not turn on and the red LED doesn't illuminate on the 5V Regulator board, make sure the PTC F1 is soldered in correctly and the RBF switch is soldered in and the RBF pin is removed.  Also make sure the battery voltage is greater than 3.2V and the battery JST cable is plugged into the Main board and the Battery board.
 
 ### Charging Test
 
@@ -463,7 +463,7 @@ When you plug in the power cable to the Board micro USB port, the red LED will i
 
 In FoxTelem, the Battery Voltage will jump up and the Battery current will be negative, indicating the current is flowing into the battery to charge it.  If the battery is discharged, this could be around 300 mA, or less than 100 mA for a fully charged battery.
 
-If you don’t get charging or the red charging LED doesn’t illuminate, there might be a problem with the Charging Board or your USB charging cable or outlet. 
+If you don’t get charging or the red charging LED doesn’t illuminate, there might be a problem with the Charging Board or your USB charging cable or power outlet. 
 
 Shut down the CubeSatSim by pressing and holding the Push Button until the green Power LED flashes slowly.  After 30 seconds, plug in the RBF pin. The red Charge LED should stay on and also the small LED on the Battery Charging board.  The 5V Boost Regulator LED should turn off, as shown here:
 
@@ -479,10 +479,9 @@ If you can position a desk lamp very close to the solar panel, you can measure a
 
 If you can position the solar panel in direct sunlight, you can measure around 100 mA of current.
 
-In FoxTelem or using telem command line, verify that each Solar Panel (+X, -X, etc) generates current under sunlight or lamp illumination.
+In FoxTelem or using telem command line, you can verify that each Solar Panel (+X, -X, etc) generates current under sunlight or lamp illumination.
 
 If no current flows, make sure the Solar Panel is getting good illumination from the sun or a lamp. 
-
 
 ## Results
 
