@@ -365,11 +365,7 @@ and you should see a non-zero voltage for each I/V Sensor that is installed and 
 
 ![Telem Test](http://countingfromzero.net/amsat/testing/telem%20test4.PNG)
 
-The current will read zero since you are powering the Pi directly, not through the Main Board. When you are done testing, restart the CubeSatSim software by typing:
-
-`sudo systemctl enable cubesatsim`
-
-The software will start the next time the Pi turns on.
+The current will read zero since you are powering the Pi directly, not through the Main Board. 
 
 If you don’t get a voltage for your battery, there might be a problem with the Battery I/V Sensor which is on the bottom of the board on the top left with address 0x44. Or, there might be a problem with your Battery Board such as an incorrect wiring or polarity, or a battery cell popped out or reversed.
 
