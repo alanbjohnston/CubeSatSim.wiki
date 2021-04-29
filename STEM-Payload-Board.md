@@ -8,7 +8,6 @@ Here is the bottom of the PCB:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/2.jpg)
 
-
 I strongly recommend using sockets for your Pro Micro or STM32.  This way, you can program and test it unplugged from your board.  This will help you figure out if any problems are a hardware or software issue.
 
 You should test your Pro Micro of STM32 before building this board.  Here is the basic instructions for the Pro Micro board, while the steps for the STM32 are in later sections.  In Windows, the drivers should automatically install the first time you plug the Pro Micro board in using a micro USB cable.  If not, there are instructions here https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide to download the driver and update it.  This link also has MacOS and Linux instructions, too.  
@@ -31,7 +30,7 @@ https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/Blink.ino
 
 After copying this code and Uploading to your board, the LED should blink.  Now you are ready to build your STEM Payload board!
 
-The minimal components are:
+The components, as described in the BOM https://cubesatsim.org/bom are:
 - Sparkfun Pro Micro microcontroller (3.3V, 8 MHz version) with two breakaway pin headers (alternatively a STM32F103C8T6 microcontroller mounted with two breakaway headers).
 - 1N5817 diodes D1, D2, and D3 to supply power to the board (black with a grey band on one side)
 - 4.7k Resistors R1 and R2 as pullups for the I2C bus
@@ -44,6 +43,8 @@ The minimal components are:
 - Blue LED 5mm clear lens LED2
 - 470 Ohm resistors R3 and R4
 - 10k resistors R9, R10, and R11
+
+Note that the Transmit and Power LEDs at the top of the board, LED3 and LED4, are duplicates of the Transmit and Power LEDs on the Main board.  You should not install these LEDs if you have installed the LEDs on the Main board.  But, if you want the LEDs to be visible on the top of the board stack, you can leave out the LEDs on the Main board and instead solder them in here.
 
 Here is the schematic
 
@@ -65,21 +66,29 @@ Next, plug the headers for the Pro Micro or STM32 into the sockets,
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/5.jpg)
 
-then place the Pro Micro or STM32 on top as shown here:
+then place the Pro Micro or STM32 on top as shown here and the pin headers then can be soldered onto the Pro Micro or STM32 board. Note that the micro USB port is to the right.
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/6.jpg)
 
-The pin headers then can be soldered onto the Pro Micro or STM32 board.  Then, the micro controller can be unplugged while the rest of the components are soldered in.  Remove the Pro Micro or STM32 board:
+Then, the micro controller can be unplugged while the rest of the components are soldered in:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/7.jpg)
 
-Next, solder the 1N5817 diodes D3, D5, and D8 and the two 1x3 pin headers JP24 and JP25 and the 4.7k resistors R14 and R15:
+Next, solder the 1N5817 diodes D1, D2, and D3. The diodes allow the STEM Payload board to be powered by the Pi over the GPIO bus, but prevents the Pi from being powered accidentally from the microcontroller USB port.  Pay attention to the polarity of the diodes. 
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/8.jpg)
 
 Make sure the polarity of the diodes D3, D5, and D8 is correct:
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/4.jpg)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/9.jpg)
+
+Then mount the two 4.7k resistors R1 and R2:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/10.jpg)
+
+Then install the green LED1 and R3.  The longer lead of the LED is the positive and matches the '+' on the PCB.  This LED and the blue one next to it are turned on and off by the microcontroller.
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/11.jpg)
 
 Then, mount the BME280 sensor (small purple board) on the pin header:
 
