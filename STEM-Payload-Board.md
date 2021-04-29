@@ -1,16 +1,21 @@
 ## Building the STEM Payload Board
 
-This is the STEM Payload PCB Board along with the SparkFun Pro Micro board and the STM32 "blue pill" board. The STEM Payload Board can use either the Sparkfun Pro Micro microcontroller or the STM32F103C8T6 microcontroller, also known as a "blue pill".  I recommend using the Sparkfun Pro Micro board since it is Arduino compatible and does not need to be flashed, making it a simpler alternative to the "blue pill".  The "black pill" STM32 board will also be supported in the future.
+This is the STEM Payload PCB Board along with the SparkFun Pro Micro board and the STM32 "blue pill" board. The STEM Payload Board can use either the Sparkfun Pro Micro microcontroller or the STM32F103C8T6 microcontroller, also known as a "blue pill".  I recommend using the Sparkfun Pro Micro board since it is Arduino compatible and does not need to be flashed, making it a simpler alternative to the "blue pill".  The "black pill" STM32 board can also be used, as described in later sections.
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/1.jpg)
 
+Here is the bottom of the PCB:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/2.jpg)
+
+
 I strongly recommend using sockets for your Pro Micro or STM32.  This way, you can program and test it unplugged from your board.  This will help you figure out if any problems are a hardware or software issue.
 
-Here is the basic instructions for the Pro Micro board:   In Windows, the drivers should automatically install the first time you plug the Pro Micro board in using a micro USB cable.  If not, there are instructions here https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide to download the driver and update it.  This link also has MacOS and Linux instructions, too.  
+You should test your Pro Micro of STM32 before building this board.  Here is the basic instructions for the Pro Micro board, while the steps for the STM32 are in later sections.  In Windows, the drivers should automatically install the first time you plug the Pro Micro board in using a micro USB cable.  If not, there are instructions here https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide to download the driver and update it.  This link also has MacOS and Linux instructions, too.  
 
 I'd recommend using the Arduino Integrated Development Environment (IDE) application to program your Pro Micro or STM32, although you can use other IDEs too.  Download the latest version here: https://www.arduino.cc/en/software
 
-Before you can program your Pro Micro, you will need to install the board files for the Pro Micro.  First open the Preferences under File/Preferences and you will see a "Additional Board Manager URLs" text box near the bottom.  Copy and paste this URL into the box:
+Before you can program your Pro Micro using the Arduino IDE application, you will need to install the board files for the Pro Micro.  First open the Preferences under File/Preferences and you will see a "Additional Board Manager URLs" text box near the bottom.  Copy and paste this URL into the box:
 
 https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json
 
@@ -28,42 +33,49 @@ After copying this code and Uploading to your board, the LED should blink.  Now 
 
 The minimal components are:
 - Sparkfun Pro Micro microcontroller (3.3V, 8 MHz version) with two breakaway pin headers (alternatively a STM32F103C8T6 microcontroller mounted with two breakaway headers).
-- 1N5817 diodes D3, D5, and D8 to supply power to the Board.
-- JP24 and JP25 jumpers made with two 1x3 male pin headers and two jumpers.  
-- 4.7k Resistors R14 and R15 as pullups for the I2C bus
+- 1N5817 diodes D1, D2, and D3 to supply power to the board (black with a grey band on one side)
+- 4.7k Resistors R1 and R2 as pullups for the I2C bus
 - BME-280 Temperature Humidity Barometric Pressure Sensor (small purple board) with 1x4 pin header
 - MPU-6050 (GY-521) 3-Axis Accelerometer and Gyro (larger blue board) with 1x8 pin header
 - GPIO female non-stacking connector
-- GPIO female stacking header
+- 100nF capacitors C1, C2, and C3
+- Diode D4 1N4148 (has "41" and "48" printed on it and a black band on one side)
+- Green LED 5mm clear lens LED1
+- Blue LED 5mm clear lens LED2
+- 470 Ohm resistors R3 and R4
+- 10k resistors R9, R10, and R11
 
-The additional components to complete the board are:
-- 100nF capacitors C3, C7, and C8
-- Diode D4 1N4148 (has "41" and "48" printed on it)
-- Green LED 5mm clear lens
-- Blue LED 5mm clear lens
-- 10k resistors R6, R8, and R9
+Here is the schematic
+
+![STEM Payload schematic](https://countingfromzero.net/amsat/stemv1/stem-schematic.jpg)
 
 The complete set of parts is shown here:
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/parts.jpg)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/parts.jpg)
 
-Start by mounting the female pin headers for the Pro Micro or STM32. It is important that the spacing and the alignment of the two headers is correct.  One way to do this is to use the male pin headers that come with the Pro Micro or STM3s to set the distance, as shown here:
+Start by mounting the female pin headers for the Pro Micro or STM32. It is important that the spacing and the alignment of the two headers is correct or you won't be able to plug in and unplug it.  One way to do this is to use the male pin headers that come with the Pro Micro or STM3s to set the distance, as shown here:
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/1.jpg)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/3.jpg)
 
 Once the headers are soldered in, they will look like this:
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/2.jpg)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/4.jpg)
 
-Next, plug the headers for the Pro Micro or STM32 into the sockets, then place the Pro Micro or STM32 on top as shown here:
+Next, plug the headers for the Pro Micro or STM32 into the sockets, 
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/3.jpg)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/5.jpg)
 
-The pin headers then can be soldered onto the Pro Micro or STM32 board.  Then, the micro controller can be unplugged while the rest of the components are soldered in.
+then place the Pro Micro or STM32 on top as shown here:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/6.jpg)
+
+The pin headers then can be soldered onto the Pro Micro or STM32 board.  Then, the micro controller can be unplugged while the rest of the components are soldered in.  Remove the Pro Micro or STM32 board:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/7.jpg)
 
 Next, solder the 1N5817 diodes D3, D5, and D8 and the two 1x3 pin headers JP24 and JP25 and the 4.7k resistors R14 and R15:
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/stema.jpg)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/8.jpg)
 
 Make sure the polarity of the diodes D3, D5, and D8 is correct:
 
@@ -153,7 +165,7 @@ The following steps are specific to the STM32 - you do not need to do them if yo
 
 ## Flashing the USB Bootloader
 
-These instructions are for configuring the STM32 in the STEM Payload Board so that it can be programmed using the Arduino IDE.  Other programming methods and IDEs can be used as well. Before you can program the STM32, you need to flash a bootloader in it so you can push code using the micro USB interface.
+These instructions are for configuring the STM32F103C8T6 "blue pill" in the STEM Payload Board so that it can be programmed using the Arduino IDE. Other programming methods and IDEs can be used as well.  For the STM32F411CCU6 "black pill", I have successfully followed these instructions: https://www.sgbotic.com/index.php?dispatch=pages.view&page_id=49  Before you can program the STM32, you need to flash a bootloader in it so you can push code using the micro USB interface.
 
 This section describes how to flash a USB bootloader into the STM 32.
 
