@@ -90,13 +90,21 @@ Then install the green LED1 and R3.  The longer lead of the LED is the positive 
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/11.jpg)
 
-Then, mount the BME280 sensor (small purple board) on the pin header:
+Here is the LED and resistor installed:
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/5.jpg)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/12.jpg)
 
-The same needs to be done for the MPU6050 Gyro and Accelerometer board.
+Then install the blue LED2 and R4.  The longer lead of the LED is the positive and matches the '+' on the PCB. 
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/6.jpg)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/13.jpg)
+
+Here is the LED and resistor installed:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/14.jpg)
+
+Then, mount the BME280 sensor (small purple board) and the MPU6050 Gyro and Accelerometer sensor (larger blue board) on the pin header:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/15.jpg)
 
 Here are both sensors installed:
 
