@@ -79,7 +79,7 @@ The same needs to be done for the MPU6050 Gyro and Accelerometer board.
 
 Here are both sensors installed:
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/7.jpg)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/complete.jpeg)
 
 Connecting the micro USB cable to your PC will power the board and you should see a power LED on the Pro Micro and a power LED on the MPU6050 gyro (this photo shows a blue Pro Micro clone):
 
