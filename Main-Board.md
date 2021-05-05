@@ -1,4 +1,4 @@
-# Main Board and Battery Board Assembly and Testing
+# CubeSatSim Main Board and Battery Board Assembly and Testing
 
 In these steps, you will build and test your main board and battery board:
 
@@ -6,20 +6,20 @@ In these steps, you will build and test your main board and battery board:
 
 To do this, you will need the parts in the BOM https://cubesatsim.org/bom and these tools:
 
-- Safety glasses to protect eyes while soldering or trimming leads 
-- Soldering iron and solder 
-- Hot glue gun
+- Safety glasses (to protect eyes while soldering or trimming leads) 
+- Soldering iron and solder (I use lead-free solder, but leaded solder is easier to work with)
+- Hot glue gun (for securing wires to solar panels)
 - Small Philips screwdriver
 - Small flathead screwdriver
-- Needle nose pliers
-- Side cutters
-- Wire strippers or a blade
-- Heat gun or hairdryer
+- Needle nose pliers (to bend leads and hold parts)
+- Side cutters (to trim leads)
+- Wire strippers or a blade (to remove insulation from wires)
+- Heat gun or hairdryer (to secure heat shrink tubing over connector wires)
 
 Other tools that are helpful:
-- Multimeter to read battery voltage
-- USB power meter to monitor the power draw of your Pi or the charging circuit
-- Blue mounting putty to hold components in place while soldering
+- Multimeter (to read battery voltage)
+- USB power meter (to monitor the power draw of your Pi or the charging circuit)
+- Blue mounting putty (to hold components in place while soldering)
 
 # Main Board Instructions
 
@@ -31,9 +31,9 @@ This is the bottom of the PCB.
 
 ![PCB Bottom](https://countingfromzero.net/amsat/vb7/1.JPG)
 
-The silkscreen markings indicating which side to mount the parts.  
+The silkscreen outline markings indicating which side to mount the parts.  
 
-Before any components are soldered onto the board, the Surface Mount Device (SMD) components for the Band Pass Filter (BPF) must be soldered, if they aren't already soldered on. Here is a closeup of the SMD components after they have been mounted:
+Before any components are soldered onto the board, the Surface Mount Device (SMD) components for the Band Pass Filter (BPF) must be installed, if they aren't already soldered on.  The purpose of the BPF is to filter out all the undesirable radio frequency (RF) emissions besides the ones at 434.9 MHz UHF (i.e, harmonics, sub-harmonics, and spurs). Here is a closeup of the SMD components after they have been mounted:
 
 ![Bandpass SMD](https://countingfromzero.net/amsat/v1/2.jpg)
 
@@ -44,9 +44,9 @@ The instructions for the tape measure monopole or dipole are in the [Board-Stack
 Here's the schematic for the board for reference:
 
 ![Main Board Schematic](https://countingfromzero.net/amsat/v1/schematic.png)
-https://countingfromzero.net/amsat/v1/cubesat-sim-1.0_schematic.pdf
+https://github.com/alanbjohnston/CubeSatSim/blob/master/hardware/v1.0/cubesatsim-main-1.0_schematic.pdf
 
-First, we will start soldering the components on the bottom of the PCB.  The printed outlines on the board indicate that a part should be installed on that side, with the pins soldered on the other side. For components with multiple pins, solder just one pin first, then flip the board over and verify that it is flush with the board and straight.  It is a lot easier to fix this with only one pin soldered than with multiple pins.  It is also one last check to make sure you are mounting it on the right side.  For some parts, such as resistors or diodes, mounting on the wrong side won't matter.  For others, such as LEDs and switches and connectors, mounting on the wrong side will make it more difficult to mount the solar panels.  But Other parts, such as a the stacking GPIO headers or the INA219 boards, must be mounted on the correct side, so double check carefully.
+First, we will start soldering the components on the bottom of the PCB.  The printed outlines on the board indicate that a part should be installed on that side, with the pins soldered on the other side. For components with multiple pins, solder just one pin first, then flip the board over and verify that it is flush with the board and straight.  It is a lot easier to fix this with only one pin soldered than with multiple pins.  It is also one last check to make sure you are mounting it on the right side.  For some parts, such as resistors or diodes, mounting on the wrong side won't matter.  For others, such as LEDs and switches and connectors, mounting on the wrong side will make it more difficult to mount the solar panels.  But other parts, such as a the stacking GPIO headers or the INA219 boards, must be mounted on the correct side, so double check carefully.
 
 This photo shows all the parts to be mounted on the bottom of the PCB and the bottom PCB view:
 
@@ -60,13 +60,13 @@ Next, is the micro USB breakout board, which provides 5V DC to charge the batter
 
 ![micro USB board mounting](http://countingfromzero.net/amsat/v1/5.jpg)
 
-Another way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered to the board:
+Another way to easily solder this straight is to use the STEM Payload board along with a 1x6 pin header from one of the INA219 boards as shown here, allowing the 1x5 pin header to be soldered to the breakout board:
 
 ![micro USB board pin header](http://countingfromzero.net/amsat/vb7/6.JPG)
 
-Next, trim the excess length of the 1x5 pin headers with the side cutters. Be sure to wear your safety glasses and watch out for the flying off cuts.
+Next, trim the excess length of the 1x5 pin headers with the side cutters. Be sure to wear your safety glasses and watch out for the flying off-cuts.  However, you can leave them without any problems.  The same is true for the purple INA219 boards later on.
 
-Then, solder X1 the 3.5mm audio jack, which we use one of the contact switches (you can see the contacts with the springs if you look through the clear cover) as our Remove Before Flight (RBF) switch.  This switch disconnects 5V power from the Pi forcing the CubeSatSim into a safe mode for transporting or storage, or, on a real CubeSat, prior to launch.
+Then, solder X1 the 3.5mm audio jack, which has a contact switch (you can see the contacts with the springs if you look through the clear cover) for our Remove Before Flight (RBF) switch.  This switch disconnects 5V power from the Pi forcing the CubeSatSim into a powered down mode for transporting or storage, or, on a real CubeSat, prior to launch.
 
 ![three components - bottom view](http://countingfromzero.net/amsat/v1/6.jpg)
 
@@ -74,7 +74,7 @@ Here's how it looks on the top of the PCB with the three components mounted:
 
 ![three components - top view](http://countingfromzero.net/amsat/v1/7.jpg)
 
-Next we will solder the resistors R1, R2, and R3, and the three LEDs LED1, LED2, and LED3.  If you are using clear lens LEDs, be careful not to mix up the colors! If you are not sure, test them with 3.3V and resistor R1 to see what color it is. The longer leg on the LED is the '+' and should be away from the edge of the PCB.  To save space on the PCB, all resistors and diodes are mounted vertically, so you have to bend over one of the leads to get a U-shape, allowing it to be inserted into the two closely-spaced holes.  This photo shows the green Power LED1 and 1k Ohm resistor R11 which are about to be inserted between the RBF switch and the micro USB board.  Note the longer plus lead of the LED is on the left here:
+Next we will solder the resistors R11, R12, and R13, and the three LEDs LED1, LED2, and LED3.  If you are using clear lens LEDs, be careful not to mix up the colors! If you are not sure, test them with 3.3V and resistor R1 to see what color it is. The longer leg on the LED is the '+' and should be away from the edge of the PCB.  To save space on the PCB, all resistors and diodes are mounted vertically, so you have to bend over one of the leads to get a U-shape, allowing it to be inserted into the two closely-spaced holes.  This photo shows the green Power LED1 and 1k Ohm resistor R11 which are about to be inserted between the RBF switch and the micro USB board.  Note the longer plus lead of the LED is on the left here:
 
 ![LED and resistor](https://countingfromzero.net/amsat/v1/8.jpg)
 
@@ -92,10 +92,11 @@ Next, install the red Charge LED2 and 220 Ohm resistor R13, then the blue Transm
 
 ![All LEDs and resistors](https://countingfromzero.net/amsat/v1/11.jpg)
 
-The final step is to install the stacking GPIO header J1.  We use this as our spacecraft bus, and it connects Pi and the three boards together.
-We will insert the stacking GPIO header on the bottom of the PCB and solder the pins on the top of the PCB. **Do not trim the leads on this stacking header, since the long leads are needed to plug the next board on top!** It is also important that you don't get excess soldering on the top of the GPIO pins.    
+The final step is to install the stacking GPIO header J1.  We use the Raspberry Pi GPIO as our spacecraft bus, and it connects the Pi and the three boards together. We will insert the stacking GPIO header on the bottom of the PCB and solder the pins on the top of the PCB. 
 
-Here's how the stacking GPIO header looks on the top of the PCB ready for soldering.  To make it easier to heat up the PCB pads, the PCB has enlarged pads.  
+**IMPORTANT: Do not trim the leads on this stacking header, since the long leads are needed to plug the next board on top!** It is also important that you don't get excess solder on the top of the GPIO pins or it might be hard to plug then next board in.    
+
+Here's how the stacking GPIO header looks on the top of the PCB ready for soldering.  To make it easier solder, the PCB has enlarged pads making it easier to apply heat.  
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/12.jpg)
 
@@ -109,13 +110,13 @@ Solder only one pin on each corner of the connector, then double check that it i
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/15a.jpeg)
 
-Here's how it should look from the top:
+Here's how it should look on the bottom of the PCB:
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/16.jpg)
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/17.jpg)
 
-If it looks good, go ahead and solder the rest of the pins. Here's how it looks with one row soldered in:
+If it looks good, go ahead and solder the rest of the pins. Here's how it looks on the top of the PCB with one row soldered in:
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/18.jpg)
 
@@ -127,7 +128,7 @@ Here's how it looks on the bottom of the PCB, ready to plug the Pi Zero WH in:
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/20.jpg)
 
-Next we install the 4.7k resistors R3 and R4. They are pull-up resistors on the second I2C bus on the Raspberry Pi They are the first components we mount on the top of the PCB, so you will solder the leads on the bottom of the PCB:
+Next we install the 4.7k resistors R3 and R4. They are pull-up resistors on the second I2C bus (pronounced "I squared C bus" which stands for Inter-Integrated Circuit bus) on the Raspberry Pi. They are the first components we mount on the top of the PCB, so you will solder the leads on the bottom of the PCB:
 
 ![4.7k resistors install](https://countingfromzero.net/amsat/v1/21.jpg)
 
@@ -139,7 +140,7 @@ Note that if your PCB had the SMD Band Pass Filter components installed, there w
 
 ![4.7k resistors install](https://countingfromzero.net/amsat/v1/23.jpg)
 
-If there is no resistor in R2, you should install a 1k resistor in R1 next to it.  This resistor is connected to GPIO input on the Raspberry Pi and is used to sense if there is a Band Pass Filter installed.  If the filter isn't installed, the software will only transmit the CW callsign and will not send telemetry, as the signal might interfere with other stations.  R1 or R2 are used to indicate the usual UHF Band Pass Filter.  If you installed a VHF Band Pass Filter, you would install a resistor in R6 or R6.
+If there is no resistor in R2, you should install a 1k resistor in R1 next to it.  This resistor is connected to GPIO input on the Raspberry Pi and is used to sense if there is a Band Pass Filter installed.  If the filter isn't installed, the software will only transmit the CW callsign and will not send telemetry, as the signal might interfere with other stations.  R1 or R2 are used to indicate the usual UHF Band Pass Filter.  If you installed a VHF Band Pass Filter, you would install a resistor in R5 or R6.
   
 We can now start doing some intermediate tests on the board.
 
@@ -153,17 +154,20 @@ If it doesn't illuminate, check the red LED LED3 resistor R13, micro USB connect
 
 ### Pi Blink Test
 
-For the rest of these tests, you will need your Raspberry Pi Zero W or Pi Zero, a micro SD card with the CubeSatSim software installed, and the micro USB power cable.
+For the rest of these tests, you will need your Raspberry Pi Zero W or Pi Zero, a micro SD card with the CubeSatSim software installed (see the [Software Install instructions](Software-Install)), and the micro USB power cable.
 
 ![Parts for Pi Testing](https://countingfromzero.net/amsat/v1/25.jpg)
 
-If your Pi Zero W does not have the 2x20 pin header installed, you will need to carefully solder it in.
+If your Pi Zero W does not have the 2x20 pin header installed, you will need to carefully solder it in.  The pins should stick up on the side that has the ICs and the SD card holder.
 
-With the Pi plugged into the bottom of the board and powered directly via the Pi micro USB port, the Pi will turn on and the tiny green LED on the Pi will be on or blinking. Note that the LED is on the top of the Pi Zero W board, but you can see it through the lower left mounting hole, as shown here:
+Flip the Pi upside down and plug it into the bottom of the board so that it looks like this:
 
 ![Pi Blinking](https://countingfromzero.net/amsat/v1/26.jpg)
 
-If you don't see this, make sure you have your micro SD card with the CubeSatSim software installed and the micro USB cable providing power.
+
+Plug your USB power cable directly via the Pi micro USB port (NOT the Main board micro USB connector like you did to illuminate the red LED). The Pi will turn on and the tiny green LED on the Pi will be on or blinking. Note that the LED is on the top of the Pi Zero W board, but you can see it through the lower left mounting hole, as shown in the photo above.
+
+If you don't see this, make sure you have your micro SD card with the CubeSatSim software installed and the micro USB cable providing power to the Pi.
 
 ### Power LED Test 
 
@@ -183,7 +187,7 @@ If the blue LED doesn’t illuminate, it might mean there is a problem with the 
 
 ### Transmit Test 
 
-If the blue LED is illuminated on and off, you can tune your radio or SDR to 434.9 MHz to see and hear an FM signal.  You don't have an antenna yet, but a close by radio will pick it up. If you have your FoxTelem ground station working, you can try to decode frames in FSK mode. 
+If the blue LED is illuminated or blinking on and off, you can tune your radio or SDR to 434.9 MHz to see and hear an FM signal.  You don't have an antenna yet, but a close by radio will pick it up. If you have your FoxTelem ground station working (the [Ground Station instructions are here](Ground-Station)), you can try to decode frames in FSK mode. 
 
 If your blue Transmit LED is illuminated but you don't see a signal, check your antenna on your radio or SDR, and the gain and frequency on your SDR or radio. Or there may be a problem with the CubeSatSim software, in particular the rpitx library.
 
@@ -202,11 +206,11 @@ If the green Power LED doesn’t blink, there might be a problem with the push b
 
 If all your test results are "nominal" (expected results), you can continue your build after shutting down the Pi as described in the Power Button Test (by holding the push button until the green LED flashes slowly then releasing) and unplugging the Pi from the board.
 
-Next you will install four INA219 purple boards on the bottom of PCB:
+Next you will install four INA219 purple boards on the bottom of the PCB:
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/29.jpg)
 
-These boards are current and voltage sensors that are on the Pi I2C bus so that the Pi can query them and read the values and include in the housekeeping telemetry.  On the bottom of the PCB, the sensors are on the battery, 5V bus, -X solar panel, and +Z solar panel.  Consider the one in the top left for the battery.  First insert the 1x6 pin header into the board with the longer side of the pins facing up as shown:
+These boards are current and voltage sensors that are on the Pi I2C bus so that the Pi can query them and read the values to include in the housekeeping telemetry decoded in FoxTelem.  On the bottom of the PCB, the sensors are on the battery, 5V bus, -X solar panel, and +Z solar panel.  Consider the one in the top left for the battery.  First insert the 1x6 pin header into the purple board with the longer side of the pins facing up as shown:
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/30.jpg)
 
@@ -218,7 +222,7 @@ Check the straightness before soldering the rest of the pins.  Cut off the exces
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/32.jpg)
 
-Each sensor needs to have an I2C bus address set by the jumper pads A0 and A1.  For this sensor, the address 0x44 is set by having A0 with no jumper and A1 bridged with a small blob of solder (this is written on the PCB for your reference).  In this photo, you can see the A1 has a solder bridge while A0 does not:
+Each sensor needs to have an I2C bus address set by the jumper pads A0 and A1.  For this sensor, the address 0x44 is set by having A0 with no jumper and A1 bridged with a small blob of solder (this is written on the PCB for your reference).  In this photo, you can see A1 has a solder bridge while A0 does not:
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/33.jpg)
 
@@ -238,7 +242,7 @@ The sensor set to 0x44 is first mounted on the top left using blue mounting putt
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/36.jpg)
 
-When it is soldered, it should look like this:
+Flip the board over and solder the pins on the top of the PCB.  When it is soldered, it should look like this on the bottom of the PCB:
 
 ![INA219 boards](http://countingfromzero.net/amsat/v1/37.jpg)
 
@@ -269,23 +273,21 @@ Here are some closeups showing the correct polarity.  Note that D3 needs to be m
 ![PCB with diodes](http://countingfromzero.net/amsat/v1/42.jpg)
 ![PCB with diodes](http://countingfromzero.net/amsat/v1/43.jpg)
 
-Next, solder the 8 JST 2.0 connectors (note: JP5 is optional and can be left off), 
+Next, solder the 8 JST 2.0 connectors (note: JP5 is optional and can be left off). Pay attention to the polarity as indicated by the notch in the outline. 
 
 ![PCB with JST Connectors](http://countingfromzero.net/amsat/v1/44.jpg)
 
-Then, prepare four more INA219s, setting the four possible addresses as before.  Solder them in, paying attention to the labels on the PCB:
+Then, prepare four more INA219s, setting the four possible addresses as before.  Solder them in, paying attention to the jumper A0 and A1 labels on the PCB:
 
 ![PCB with rest of INA219s](http://countingfromzero.net/amsat/v1/45.jpg)
 ![PCB with rest of INA219s](http://countingfromzero.net/amsat/v1/46.jpg)
 ![PCB with rest of INA219s](http://countingfromzero.net/amsat/v1/47.jpg)
 
-and the zener diode D2.  The zener diode D2 and the diode D4 from the STEM Payload board look similar, but the zener D2 will have "5V1" written on it (since it is a 5.1V zener diode) while the diode D4 from the STEM Payload board will have "41" and "48" written on it (since it is a 1N4148 diode). 
-
 Next, you should build your Battery Board.
 
 ## Battery Board Instructions
 
-The Battery Board stacks on top of the main board. Two stacking headers are used to give sufficient spacing for the batteries.
+The Battery Board stacks on top of the main board. 
 
 Before using any of your JST connector wires, make sure they have the correct polarity. There is no standard in the industry for red and black, unfortunately, and some suppliers will supply different polarities in different orders.  Verify your polarity against this image, and swap if they are reversed:
 
@@ -301,7 +303,7 @@ The battery holder can be mounted with screws and nuts, or with a foam square as
 
 ![Battery Board parts](http://countingfromzero.net/amsat/v1/49.jpg)
 
-Then solder the two battery terminals.  Next make up the micro JST cable (4"-6" long) by soldering the red to red and black to black of the JST 2.0 cables, and covering the connections with the cut in half heat shrink tubing.  
+Insert the battery holder on the top of the PCB, then solder the two battery terminals on the bottom of the PCB.  Next make up the micro JST cable (4"-6" long) by soldering the red to red and black to black of the JST 2.0 cables, and covering the connections with the cut in half heat shrink tubing.  
 
 ![Battery Board parts](http://countingfromzero.net/amsat/v1/50.jpg)
 
@@ -313,7 +315,7 @@ Solder the GPIO header. If you just solder two pins on either side (4 pins in to
 
 ![Battery Board parts](http://countingfromzero.net/amsat/v1/52.jpg)
 
-Next, insert a JST 2.0 connector onto the top of the PCB and solder:
+Next, insert a JST 2.0 connector onto the top of the PCB and solder. Pay attention to the polarity as indicated by the notch in the outline. 
 
 ![Battery Board parts](http://countingfromzero.net/amsat/v1/53.jpg)
 
@@ -325,7 +327,7 @@ Finally, secure the batteries with two zip ties to ensure they can't pop out:
 
 ![Battery Board parts](http://countingfromzero.net/amsat/v1/55.jpg)
 
-It is a good idea to test your battery polarity using a voltmeter.  Use the + and - test points on the board, being very careful not to short them together:
+It is a good idea to test your battery polarity using a voltmeter.  Use the BAT+ (J1) and BAT- (J2) test points on the board, being very careful not to short them together:
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/56.jpg)
 
@@ -337,11 +339,11 @@ You can now test the INA219 Current and Voltage (I/V) sensors.  Plug your Pi Zer
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/57.jpg)
 
-To do this, you will need to type commands into the command line on your Pi.  If you have an HDMI monitor connected via a mini-HDMI to HDMI adapter, and a keyboard connected via a micro USB to USB adapter (OTG cable), you can type the commands on the keyboard. If your Pi is on your WiFi network, you can SSH into the Pi and login.  If you have a Pi Zero, you can SSH via the USB cable.  You will see this:
+To do this, you will need to type commands into the command line on your Pi.  If you have an HDMI monitor connected via a mini-HDMI to HDMI adapter, and a keyboard connected via a micro USB to USB adapter (OTG cable), you can type the commands on the keyboard. If your Pi is on your WiFi network, you can SSH into the Pi and login.  If you have a Pi Zero, you can SSH via the USB cable.  You will see this after you are logged in (the default Raspberry Pi username is `pi` and the default password is `raspberry` unless you changed yours:
 
 ![Pi SSH Login](http://countingfromzero.net/amsat/vb7/pi_ssh_login.JPG)
 
-Plug the Pi into the main board and connect the power cable to the Pi micro USB port. After booting, the CubeSatSim software will run.  If you have installed the 5V Bus I/V Sensor, you can test it after logging in and opening a terminal window and typing:
+Type this command into the terminal window then hit Return:
 
 `CubeSatSim/telem`
 
@@ -349,11 +351,11 @@ You should see a non-zero voltage for each I/V Sensor that is installed and a vo
 
 ![5V Test](http://countingfromzero.net/amsat/vb7/pi_telem_5V.jpg)
 
-If you don’t get a voltage, there might be a problem with the 5V Bus I/V Sensor such as the wrong address setting.  If you get any errors displayed, there might be a problem with the I2C bus.  Check the resistors R4 and R6.  Also, check the addresses of your INA219 boards.  The 5V board is on the bottom of the PCB on the top right side, which should have the address 0x45.
+If you don’t get a voltage, there might be a problem with the 5V Bus I/V Sensor such as the wrong address jumper setting on an INA219 board.  If you get any errors displayed, there might be a problem with the I2C bus.  Check the resistors R3 and R4.  Also, check the address jumpers A0 and A1 of your INA219 boards.  The 5V board is on the bottom of the PCB on the top right side, which should have the address 0x45 or both A0 and A1 bridged.
 
 ### Battery Voltage Sensor Test
 
-If your Battery Board is built, you can test the Battery I/V sensor by carefully plugging the battery connector into the Main board.  
+If your Battery Board is built, you can test the Battery I/V sensor by carefully plugging the battery connector into the Main board connector JP10.  
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/58.jpg)
 
@@ -367,7 +369,7 @@ and you should see a non-zero voltage for each I/V Sensor that is installed and 
 
 The current will read zero since you are powering the Pi directly, not through the Main Board. 
 
-If you don’t get a voltage for your battery, there might be a problem with the Battery I/V Sensor which is on the bottom of the board on the top left with address 0x44. Or, there might be a problem with your Battery Board such as an incorrect wiring or polarity, or a battery cell popped out or reversed.
+If you don’t get a voltage for your battery, there might be a problem with the Battery I/V Sensor which is on the bottom of the board on the top left with address 0x44, jumpers A1 bridged and A0 no jumper. Or, there might be a problem with your Battery Board such as an incorrect wiring or polarity, or a battery cell popped out or reversed.
 
 ### Solar Panel Voltage Sensor Test
 
@@ -375,7 +377,7 @@ To test the solar panels, you need to have at least one solar panel and cable so
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/59.jpg)
 
-With the Pi plugged into the Main board and the power cable plugged into the Pi micro USB port, after booting, the CubeSatSim software will run.  Plug the Solar Panel into the JST cable and plug the cable into the Main board into the +X Solar JST connector (left side of PCB).
+With the Pi plugged into the Main board and the power cable plugged into the Pi micro USB port, after booting, the CubeSatSim software will run.  Plug the Solar Panel into the JST cable and plug the cable into the Main board into the +X Solar JST connector (left side of PCB) connector JP1.
 
 Open a terminal window in the Pi and type:
 
@@ -399,25 +401,31 @@ If you have your Ground Station running, you can restart your CubeSatSim by pres
 
 ## Finishing the Main Board - Battery charging circuit
 
-Cut four individual pin headers and two 1x2 pin headers, and insert in the board (do not solder yet) for the 5V boost converter board and NiMH charger board as shown:
+Next, we will install the 5V boost converter board and the NiMH battery charging board.  The 5V boost converter increases the battery voltage from 3 - 4.5V to the 5V that the Raspberry Pi needs.  The NiMH charger board is used to regulate the charging for the three Nickel Metal Hydride batteries from the micro USB cable.  
+
+Cut four individual 1x1 pin headers and two 1x2 pin headers, and insert into the top of the PCB (do not solder yet) for the 5V boost converter board and NiMH charger board as shown here:
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/60.jpg)
 
-Then, place the 5V boost converter board and NiMH charger board on the pins:
+Then, place the 5V boost converter board and NiMH charger board on the pins.  The 5V boost converter can only go one way, but make sure the NiMH charger board is the right way: the pins for GND and VIN should be on the left, and the pins for B- and B+ should be on the right, when the PCB is placed as shown in this photo.
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/61.jpg)
 
-Solder the top of the pins:
+Solder the top of the pins to the boards:
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/62.jpg)
 
-Then turn the board over and solder the pins to the bottom of the PCB.  
+Then turn the PCB over and solder the pins to the bottom of the PCB.  
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/63.jpg)
 
-The final components are the zener diode D8 and the PTC resettable fuse F1.  The zener diode has a clear case and a black stripe on on side for polarity.  The zener protects the charging circuit from a voltage higher than 5.1 Volts.  The PTC resettable fuse protects the circuit from over current, limiting the output to 1.2 Amperes. It looks a little like a capacitor, but it has the lettering "0120 RG" on it.
+The final components are the zener diode D8 and the PTC resettable fuse F1.  The zener diode has a clear case and a black stripe on one side for polarity. (Don't confuse this zener diode D8 with diode D4 from the STEM Payload board. They look similar, but this zener D8 will have "5V1" written on it since it is a 5.1V zener diode while the diode D4 from the STEM Payload board will have "41" and "48" written on it since it is a 1N4148 diode) The zener protects the charging circuit from a voltage higher than 5.1 Volts.  The PTC resettable fuse protects the circuit from over current, limiting the output to 1.2 Amperes. It looks a little like a capacitor, but it has the lettering "0120 RG" on it.  
 
-![Testing the battery](http://countingfromzero.net/amsat/v1/64.jpg)
+![Installign zener and PTC](http://countingfromzero.net/amsat/v1/64.jpg)
+
+The PTC does not have a polarity, but the zener has a polarity on it with a black stripe which should be installed as shown here:
+
+![Zener polarity](http://countingfromzero.net/amsat/v1/64a.jpg)
 
 Here is the finished PCB with the zener and fuse installed:
 
@@ -425,7 +433,7 @@ Here is the finished PCB with the zener and fuse installed:
 
 The main PCB is now complete!
 
-For these tests, use an arrangement known as a "Flat Sat" where the various CubeSat boards are connected side by side instead of stacked so you can get access to everything.
+For the following tests, we use an arrangement known as a "Flat Sat" where the various CubeSat boards are connected side by side instead of stacked so you can get access to everything.
 
 ### RBF Switch Test
 
@@ -437,21 +445,23 @@ Insert the 3.5mm plug into the RBF switch all the way.  You can see the two cont
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/72.jpg)
 
-From now on, every time you are plugging or unplugging boards or wires into the CubeSatSim or storing or shipping it, you should insert the RBF pin to ensure it stays powered down.  But always shut down the Pi using the Push Button before inserting the RBF pin, or the SD card file system could become corrupted and require you to reflash the CubeSatSim image. With the RBF pin safely inserted, plug the Pi Zero with the micro SD card with the CubeSatSim image installed into the bottom of the Main board.  Plug the Battery board JST connector into the Main board. Plug in a solar Solar Panel.
+From now on, every time you are plugging or unplugging boards or wires into the CubeSatSim or storing or shipping it, you should insert the RBF pin to ensure it stays powered down.  But always shut down the Pi using the Push Button before inserting the RBF pin, or the SD card file system could become corrupted and require you to reflash the CubeSatSim image. 
+
+With the RBF pin safely inserted, plug the Pi Zero with the micro SD card with the CubeSatSim image installed into the bottom of the Main board.  Plug the Battery board JST connector into the Main board. Plug in a solar Solar Panel.
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/69.jpg)
 
 Verify that there are no lights on the board. Verify that pressing the pushbutton does not start the CubeSatSim with the RBF pin inserted.
 
-If the RBF pin inserted does not prevent the CubeSatSim from starting, check the installation of the RBF switch.  
-
-Remove the RBF pin and verify that the CubeSatSim starts up in about 30 seconds.
-
-If removing the RBF pin does not start the CubeSatSim, make sure the battery is connected and not fully discharged. Make sure the Pi is plugged in and has a programmed micro SD card.  Also, make sure the PTC F1 is soldered in correctly.
+If the RBF pin inserted does not prevent the CubeSatSim from starting, make sure the 3.5mm plug is inserted all the way, or check the installation of the RBF switch.  
 
 ### Running on Battery Test
 
-With the Battery connected and the RBF pin removed, the CubeSatSim will now run on a charged battery (battery voltage higher than 3.2 V).  On a fully charged AA battery pack, it will run for hours.  On a fully charged AAA battery pack, it will run for about an hour.  If the battery pack voltage falls below 3.2 V, the CubeSatSim will automatically shut down.  This doesn't hurt the CubeSatSim, and is an example of a "safe mode" to protect the batteries from full discharge.  You should then plug in the RBF pin and plug in the USB charging cable to the Main board.  After a short while, you can remove the RBF pin and the CubeSatSim will restart.
+Now unplug the RBF pin and verify that the CubeSatSim starts up in about 30 seconds.
+
+If removing the RBF pin does not start the CubeSatSim, make sure the battery is connected and not fully discharged. Make sure the Pi is plugged in and has a programmed micro SD card.  Also, make sure the PTC F1 is soldered in correctly.
+
+With the Battery connected and the RBF pin removed, the CubeSatSim will now run on a charged battery (battery voltage higher than 3.2 V).  On a fully charged AA battery pack, it will run for about 3 hours.  On a fully charged AAA battery pack, it will run for about an hour.  If the battery pack voltage falls below 3.2 V, the CubeSatSim will automatically shut down.  This doesn't hurt the CubeSatSim, and is an example of it switching to "safe mode" to protect the batteries from full discharge, just like a real spacecraft.  If the CubeSatSim goes into safe mode and shuts down due to low battery voltage, you should then plug in the RBF pin and plug in the USB charging cable to the Main board.  After a short while, you can remove the RBF pin and the CubeSatSim will restart.  Keep the USB charging cable for a while to fully recharge the battery.
 
 If the CubeSatSim is shut down, pressing and releasing the Push Button or removing the RBF pin will turn on the CubeSatSim.  When running on battery, a single small red LED will illuminate on the 5V Regulator board, as shown here:
 
@@ -475,7 +485,7 @@ This means that you can charge your batteries even with the RBF pin inserted.
 
 ## Solar Panel Current Sensor Test
 
-If you can position a desk lamp very close to the solar panel, you can measure a few milli Amps of current, as shown here:
+Weak illumination of a solar panel will generate a voltage you can measure, but no current will be generated.  To generate a current, you need strong illumination. If you can position a desk lamp very close to the solar panel, you can measure a few milli Amps of current, as shown here:
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/68.jpg)
 
