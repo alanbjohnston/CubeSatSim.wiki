@@ -41,7 +41,7 @@ If you don't have the ability to do SMD soldering, you can instead use an extern
 
 The instructions for the tape measure monopole or dipole are in the [Board-Stack](Board-Stack) instructions.
 
-Here's the schematic for the board for reference:
+Here's the schematic for the Main board for reference:
 
 ![Main Board Schematic](https://countingfromzero.net/amsat/v1/schematic.png)
 https://github.com/alanbjohnston/CubeSatSim/blob/master/hardware/v1.0/cubesatsim-main-1.0_schematic.pdf
@@ -104,7 +104,7 @@ If you place your soldering iron on this pad touching the pin, you should be abl
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/13.jpg)
 
-Solder only one pin on each corner of the connector, then double check that it is pressed down all the way and straight before going back and soldering the other pins.
+Solder only one pin on each diagonal corner of the connector, then double check that it is pressed down all the way and straight before going back and soldering the other pins.
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/14.jpg)
 
@@ -419,7 +419,7 @@ Then turn the PCB over and solder the pins to the bottom of the PCB.
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/63.jpg)
 
-The final components are the zener diode D8 and the PTC resettable fuse F1.  The zener diode has a clear case and a black stripe on one side for polarity. (Don't confuse this zener diode D8 with diode D4 from the STEM Payload board. They look similar, but this zener D8 will have "5V1" written on it since it is a 5.1V zener diode while the diode D4 from the STEM Payload board will have "41" and "48" written on it since it is a 1N4148 diode) The zener protects the charging circuit from a voltage higher than 5.1 Volts.  The PTC resettable fuse protects the circuit from over current, limiting the output to 1.2 Amperes. It looks a little like a capacitor, but it has the lettering "0120 RG" on it.  
+The final components are the zener diode D8 and the PTC resettable fuse F1.  The zener diode has a clear case and a black stripe on one lead to indicate polarity. (Don't confuse this zener diode D8 with diode D4 from the STEM Payload board. They look similar, but this zener D8 will have "5V1" written on it since it is a 5.1V zener diode while the diode D4 from the STEM Payload board will have "41" and "48" written on it since it is a 1N4148 diode) The zener protects the charging circuit from a voltage higher than 5.1 Volts.  The PTC resettable fuse protects the circuit from over current, limiting the output to 1.2 Amperes. It looks a little like a capacitor, but it has the lettering "0120 RG" on it.  
 
 ![Installign zener and PTC](http://countingfromzero.net/amsat/v1/64.jpg)
 
