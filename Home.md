@@ -28,7 +28,7 @@ If you don't have the time or money to build a CubeSatSim that transmits real te
 
 Here are the four boards that make up the complete board stack.  Left to right: Raspberry Pi Zero WH, Main Board, Battery Board, and STEM Payload Board.
 
-![4 Boards of CubeSatSim](https://countingfromzero.net/amsat/v1/three_boards1.jpg)
+![4 Boards of CubeSatSim](https://countingfromzero.net/amsat/v1/all_boards1.jpg)
 
 Here is the built board stack:
 
