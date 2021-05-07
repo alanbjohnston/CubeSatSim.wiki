@@ -33,11 +33,11 @@ This is the bottom of the PCB.
 
 The silkscreen outline markings indicating which side to mount the parts.  
 
-Before any components are soldered onto the board, the Surface Mount Device (SMD) components for the Band Pass Filter (BPF) must be installed, if they aren't already soldered on.  The purpose of the BPF is to filter out all the undesirable radio frequency (RF) emissions besides the ones at 434.9 MHz UHF (i.e, harmonics, sub-harmonics, and spurs). Here is a closeup of the SMD components after they have been mounted:
+Before any components are soldered onto the board, the Surface Mount Device (SMD) components for the Band-Pass Filter (BPF) must be installed, if they aren't already soldered on.  The purpose of the BPF is to filter out all the undesirable radio frequency (RF) emissions besides the ones at 434.9 MHz UHF (i.e, harmonics, sub-harmonics, and spurs). Here is a closeup of the SMD components after they have been mounted:
 
 ![Bandpass SMD](https://countingfromzero.net/amsat/v1/2.jpg)
 
-If you don't have the ability to do SMD soldering, you can instead use an external Band Pass Filter with SMA connectors. For example, this BPF works quite well https://www.amazon.com/gp/product/B07R8Y1PM4/
+If you don't have the ability to do SMD soldering, you can instead use an external Band-Pass Filter with SMA connectors. For example, this BPF works quite well https://www.amazon.com/gp/product/B07R8Y1PM4/
 
 The instructions for the tape measure monopole or dipole are in the [Board-Stack](Board-Stack) instructions.
 
@@ -48,7 +48,7 @@ https://github.com/alanbjohnston/CubeSatSim/blob/master/hardware/v1.0/cubesatsim
 
 First, we will start soldering the components on the bottom of the PCB.  The printed outlines on the board indicate that a part should be installed on that side, with the pins soldered on the other side. For components with multiple pins, solder just one pin first, then flip the board over and verify that it is flush with the board and straight.  It is a lot easier to fix this with only one pin soldered than with multiple pins.  It is also one last check to make sure you are mounting it on the right side.  For some parts, such as resistors or diodes, mounting on the wrong side won't matter.  For others, such as LEDs and switches and connectors, mounting on the wrong side will make it more difficult to mount the solar panels.  But other parts, such as a the stacking GPIO headers or the INA219 boards, must be mounted on the correct side, so double check carefully.
 
-This photo shows all the parts to be mounted on the bottom of the PCB and the bottom PCB view:
+This photo shows the initial set of parts to be mounted on the bottom of the PCB and the bottom PCB view:
 
 ![micro USB board pin header](http://countingfromzero.net/amsat/v1/3.jpg)
 
@@ -124,11 +124,13 @@ Here's how it looks on the top of the PCB after soldering, ready to stack the ot
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/19.jpg)
 
-Here's how it looks on the bottom of the PCB, ready to plug the Pi Zero WH in:
+Here's how it looks on the bottom of the PCB, ready to plug the Pi Zero WH into the female connector:
 
 ![GPIO Install](https://countingfromzero.net/amsat/v1/20.jpg)
 
-Next we install the 4.7k resistors R3 and R4. They are pull-up resistors on the second I2C bus (pronounced "I squared C bus" which stands for Inter-Integrated Circuit bus) on the Raspberry Pi. They are the first components we mount on the top of the PCB, so you will solder the leads on the bottom of the PCB:
+Next we install the 4.7k resistors R3 and R4. They are pull-up resistors on the second I2C bus (pronounced "I squared C bus" which stands for Inter-Integrated Circuit bus) on the Raspberry Pi. Two of these buses are used by the Pi to read the INA219 current and voltage sensor boards we will install in the next section.  
+
+R3 and R4 are the first components we mount on the top of the PCB, so you will solder the leads on the bottom of the PCB:
 
 ![4.7k resistors install](https://countingfromzero.net/amsat/v1/21.jpg)
 
@@ -136,11 +138,11 @@ Like all the resistors on the board, they are installed vertically:
 
 ![4.7k resistors install](https://countingfromzero.net/amsat/v1/22.jpg)
 
-Note that if your PCB had the SMD Band Pass Filter components installed, there will be a 1k SMD resistor in R2 as shown here:
+Note that if your PCB had the SMD Band-Pass Filter components installed, there will be a 1k SMD resistor in R2 as shown here:
 
 ![4.7k resistors install](https://countingfromzero.net/amsat/v1/23.jpg)
 
-If there is no resistor in R2, you should install a 1k resistor in R1 next to it.  This resistor is connected to GPIO input on the Raspberry Pi and is used to sense if there is a Band Pass Filter installed.  If the filter isn't installed, the software will only transmit the CW callsign and will not send telemetry, as the signal might interfere with other stations.  R1 or R2 are used to indicate the usual UHF Band Pass Filter.  If you installed a VHF Band Pass Filter, you would install a resistor in R5 or R6.
+If there is no resistor in R2, you should install a 1k resistor in R1 next to it.  This resistor is connected to GPIO input on the Raspberry Pi and is used to sense if there is a Band-Pass Filter installed.  If the filter isn't installed, the software will only transmit the CW callsign and will not send telemetry, as the signal might interfere with other stations.  R1 or R2 are used to indicate the usual UHF Band-Pass Filter.  If you installed a VHF Band-Pass Filter, you would install a resistor in R5 or R6.
   
 We can now start doing some intermediate tests on the board.
 
@@ -150,7 +152,7 @@ For this test, you will need the micro USB charging cable plugged into a compute
 
 ![Red LED Test](http://countingfromzero.net/amsat/v1/24.jpg)
 
-If it doesn't illuminate, check the red LED LED3 resistor R13, micro USB connector, or your power cable.
+If it doesn't illuminate, check the red LED LED3 polarity, resistor R13, micro USB connector, or your USB power cable.
 
 ### Pi Blink Test
 
@@ -183,7 +185,7 @@ With the Pi plugged into the main board and the power cable plugged into the Pi 
 
 ![Blue LED Test](http://countingfromzero.net/amsat/v1/28.jpg)
 
-If the blue LED doesn’t illuminate, it might mean there is a problem with the blue LED LED2 or resistor R12 or the CubeSatSim software.  If it only illuminates once, it might mean that the Band Pass Filter is not detected by the presence of resistor R8 or R11 - check this resistor.
+If the blue LED doesn’t illuminate, it might mean there is a problem with the blue LED LED2 or resistor R12 or the CubeSatSim software.  If it only illuminates once, it might mean that the Band-Pass Filter is not detected by the presence of resistor R8 or R11 - check this resistor.
 
 ### Transmit Test 
 
@@ -194,9 +196,9 @@ If your blue Transmit LED is illuminated but you don't see a signal, check your 
 ### Push Button Test 
 
 With the Pi plugged into the main board and the power cable plugged into the Pi micro USB port, after booting, the CubeSatSim software will run.  
-* When the push button is pressed and held, the green LED should blink rapidly in this sequence:  1 blink, 2 blinks, 3 blinks, 4 blinks. Releasing the button after one of these blink sequences will put the CubeSatSim in that mode, and the green LED will stop blinking. For example, in this video, the push button is released after the 3 blinks, so the CubeSatSim is in Mode 3.  http://countingfromzero.net/amsat/v1/blink.MOV
+* When the push button is pressed and held, the green LED should blink rapidly in this sequence:  1 quick blink, 2 quick blinks, 3 quick blinks, 4 quick blinks, 3 slow blinks. Releasing the button after one of the quick blink sequences will put the CubeSatSim in that mode, and the green LED will stop blinking. For example, in this video, the push button is released after the 3 blinks, so the CubeSatSim is in Mode 3.  http://countingfromzero.net/amsat/v1/blink.MOV  The modes are: 1: APRS, 2: FSK, 3: BPSK, 4: SSTV.
 * When pressed and immediately released, the Pi should reboot after about 30 seconds.  
-* When pressed and held until the green LED blink sequence listed above e completes, the green LED will then blink slowly three times, then the Pi will shutdown (the green Power and blue Transmit LEDs will go out, then the tiny green LED on the Pi will flash rapidly for about 10 seconds then go out).  This video shows the button shutting down the Pi: http://countingfromzero.net/amsat/v1/shutdown.MOV
+* When pressed and held until the green LED starts to blink slowly (see above for the LED blink sequence), the green LED will then blink slowly three times, then the Pi will shutdown (the green Power and blue Transmit LEDs will go out, then the tiny green LED on the Pi will flash rapidly for about 10 seconds then go out).  You can release the button as soon as the LED starts blinking slowly.  This video shows the button shutting down the Pi: http://countingfromzero.net/amsat/v1/shutdown.MOV
 After the Pi is shutdown (no LEDs are on or blinking), you can safely disconnect the micro USB power cable and unplug the Pi from the board to continue the build.
 * When the Pi is off, pressing and releasing the push button will startup the Pi, as this video shows: http://countingfromzero.net/amsat/v1/power_up.MOV
 
@@ -204,7 +206,7 @@ If the green Power LED doesn’t blink, there might be a problem with the push b
 
 ### Continuing the Build
 
-If all your test results are "nominal" (expected results), you can continue your build after shutting down the Pi as described in the Power Button Test (by holding the push button until the green LED flashes slowly then releasing) and unplugging the Pi from the board.
+If all your test results are "nominal" (expected results), you can continue your build after shutting down the Pi as described in the Power Button Test (by holding the push button until the green LED blinks slowly then releasing) and unplugging the Pi from the board.
 
 Next you will install four INA219 purple boards on the bottom of the PCB:
 
@@ -273,7 +275,7 @@ Here are some closeups showing the correct polarity.  Note that D3 needs to be m
 ![PCB with diodes](http://countingfromzero.net/amsat/v1/42.jpg)
 ![PCB with diodes](http://countingfromzero.net/amsat/v1/43.jpg)
 
-Next, solder the 8 JST 2.0 connectors (note: JP5 is optional and can be left off). Pay attention to the polarity as indicated by the notch in the outline. 
+Next, solder the 8 JST 2.0 connectors (note: JP5 is optional and can be left off). Pay attention to the polarity as indicated by the notch in the outline that lines up with the slot in the connector. 
 
 ![PCB with JST Connectors](http://countingfromzero.net/amsat/v1/44.jpg)
 
@@ -293,7 +295,7 @@ Before using any of your JST connector wires, make sure they have the correct po
 
 ![JST Polarity](http://countingfromzero.net/amsat/jst_polarity.jpg)
 
-Either AAA or AA batteries can be used.    When doing public demos or events, I would recommend using AA batteries. The CubeSatSim will take over 3 hours to discharge and about the same time to recharge.  I'd recommend AAA batteries for classroom demonstrations where you want to see changes in battery voltage right away.  The CubeSatSim will discharge in about an hour, and recharge in about the same time.
+Either AAA or AA batteries can be used.    When doing public demos or events, I would recommend using AA batteries. The CubeSatSim will take over 3 hours to discharge and about the same time to recharge.  I'd recommend AAA batteries for classroom demonstrations or videos where you want to see changes in battery voltage right away.  The CubeSatSim will discharge in about an hour, and recharge in about the same time.
 
 You will need the following parts to make the Battery board: Battery PCB, stacking GPIO header, 3 NiMH cells (either AA or AAA), battery holder (either AA or AAA), two JST 2.0 cables, a JST 2.0 connector, and a piece of heat shrink tube, foam mounting square, and two zip ties, as shown here:
 
@@ -303,7 +305,7 @@ The battery holder can be mounted with screws and nuts, or with a foam square as
 
 ![Battery Board parts](http://countingfromzero.net/amsat/v1/49.jpg)
 
-Insert the battery holder on the top of the PCB, then solder the two battery terminals on the bottom of the PCB.  Next make up the micro JST cable (4"-6" long) by soldering the red to red and black to black of the JST 2.0 cables, and covering the connections with the cut in half heat shrink tubing.  
+Insert the battery holder on the top of the PCB, then solder the two battery terminals on the bottom of the PCB.  Next make up the micro JST cable (4"-6" long) by soldering the red to red and black to black of the JST 2.0 cables, and covering the connections with the cut in half heat shrink tubing, which you can shrink using the heat gun or hair dryer.  
 
 ![Battery Board parts](http://countingfromzero.net/amsat/v1/50.jpg)
 
@@ -331,7 +333,7 @@ It is a good idea to test your battery polarity using a voltmeter.  Use the BAT+
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/56.jpg)
 
-If you read a positive voltage in the range 3V - 4.5V, your Battery board is "nominal" and ready to be used.
+If you read a positive voltage in the range 3V - 4.5V, your Battery board is "nominal" and ready to be used.  If you get a negative voltage, check that the red and black test leads are plugged into the positive and common inputs on your meter, or that your batteries aren't inserted backwards.
 
 ### 5V Bus Voltage Sensor Test
 
