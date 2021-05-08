@@ -49,6 +49,7 @@ Note that the Transmit and Power LEDs at the top of the board, LED3 and LED4, ar
 Here is the schematic
 
 ![STEM Payload schematic](https://countingfromzero.net/amsat/stemv1/stem-schematic.jpg)
+https://github.com/alanbjohnston/CubeSatSim/blob/master/hardware/v1.0/cubesatsim-STEM-1.0_schematic.pdf
 
 The complete set of parts is shown here:
 
