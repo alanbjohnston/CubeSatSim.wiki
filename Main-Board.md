@@ -503,7 +503,7 @@ If your CubeSatSim has passed all these tests, congratulations, the status of yo
 
 Note: For a spacecraft, “nominal” means fully functioning with no anomalies or problems.
 
-Next, build the [STEM Payload Board](Arduino-Payload).
+Next, build the [STEM Payload Board](STEM-Payload-Board).
 
 Then you are ready to put the [Board Stack](Board-Stack) together.
 
