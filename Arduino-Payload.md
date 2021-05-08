@@ -34,7 +34,6 @@ The minimal components are:
 - BME-280 Temperature Humidity Barometric Pressure Sensor (small purple board) with 1x4 pin header
 - MPU-6050 (GY-521) 3-Axis Accelerometer and Gyro (larger blue board) with 1x8 pin header
 - GPIO female non-stacking connector
-- GPIO female stacking header
 
 The additional components to complete the board are:
 - 100nF capacitors C3, C7, and C8
@@ -45,7 +44,7 @@ The additional components to complete the board are:
 
 The complete set of parts is shown here:
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/parts.jpg)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/parts.jpg)
 
 Start by mounting the female pin headers for the Pro Micro or STM32. It is important that the spacing and the alignment of the two headers is correct.  One way to do this is to use the male pin headers that come with the Pro Micro or STM3s to set the distance, as shown here:
 
