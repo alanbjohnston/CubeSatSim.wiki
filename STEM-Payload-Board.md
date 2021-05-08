@@ -109,11 +109,11 @@ Then, mount the BME280 sensor (small purple board) and the MPU6050 Gyro and Acce
 
 Here are both sensors installed:
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/stemmv1/19.jpg)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/19.jpg)
 
 Connecting the micro USB cable to your PC will power the board and you should see a power LED on the Pro Micro and a power LED on the MPU6050 gyro (this photo shows a blue Pro Micro clone):
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/22.jpg)
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/24.jpg)
 
 ### Payload Sensor Testing
 
