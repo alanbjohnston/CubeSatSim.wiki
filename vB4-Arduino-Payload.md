@@ -1,5 +1,7 @@
 ## Building the STEM Payload Board
 
+These instructions are the archived instructions for the vB4 STEM Payload board.  For the latest v1.0 STEM Payload board, the [instructions are here](Arduino-Payload).
+
 This is the STEM Payload PCB Board along with the SparkFun Pro Micro board and the STM32 "blue pill" board. The STEM Payload Board can use either the Sparkfun Pro Micro microcontroller or the STM32F103C8T6 microcontroller, also known as a "blue pill".  I recommend using the Sparkfun Pro Micro board since it is Arduino compatible and does not need to be flashed, making it a simpler alternative to the "blue pill".  The "black pill" STM32 board will also be supported in the future.
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/both.jpg)
