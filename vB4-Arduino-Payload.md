@@ -1,14 +1,18 @@
 ## Building the STEM Payload Board
 
-These instructions are the archived instructions for the vB4 STEM Payload board.  For the latest v1.0 STEM Payload board, the [instructions are here](Arduino-Payload).
+This is the archived instructions for building and testing the vB4 STEM Payload board.  The latest [instructions for the v1.0 STEM Payload board are here](STEM-Payload-Board).
 
-This is the STEM Payload PCB Board along with the SparkFun Pro Micro board and the STM32 "blue pill" board. The STEM Payload Board can use either the Sparkfun Pro Micro microcontroller or the STM32F103C8T6 microcontroller, also known as a "blue pill".  I recommend using the Sparkfun Pro Micro board since it is Arduino compatible and does not need to be flashed, making it a simpler alternative to the "blue pill".  The "black pill" STM32 board will also be supported in the future.
+These instructions are to build and test the STEM Payload board.  You can get the STEM Payload board at the [AMSAT Store](https://www.amsat.org/product/amsat-cubesatsim-pcb/).
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/stem-v4/both.jpg)
+This is the STEM Payload PCB Board along with the SparkFun Pro Micro board and the STM32 "blue pill" board. 
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/1.jpg)
+
+The STEM Payload Board can use either the Sparkfun Pro Micro microcontroller or the STM32F103C8T6 microcontroller, also known as a "blue pill".  I recommend using the Sparkfun Pro Micro board since it is Arduino compatible and does not need to be flashed, making it a simpler alternative to the "blue pill". Note that the Sparkfun Pro Micro is usually red in color - this is a clone in blue. The "black pill" STM32 board will also be supported in the future.
 
 I strongly recommend using sockets for your Pro Micro or STM32.  This way, you can program and test it unplugged from your board.  This will help you figure out if any problems are a hardware or software issue.
 
-Here is the basic instructions for the Pro Micro board:   In Windows, the drivers should automatically install the first time you plug the Pro Micro board in using a micro USB cable.  If not, there are instructions here https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide to download the driver and update it.  This link also has MacOS and Linux instructions, too.  
+Here is the basic setup instructions for the Pro Micro board:   In Windows, the drivers should automatically install the first time you plug the Pro Micro board in using a micro USB cable.  If not, there are instructions here https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide which includes links to download the drivers.  This link also has MacOS and Linux instructions, too.  
 
 I'd recommend using the Arduino Integrated Development Environment (IDE) application to program your Pro Micro or STM32, although you can use other IDEs too.  Download the latest version here: https://www.arduino.cc/en/software
 
@@ -28,9 +32,9 @@ https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/Blink.ino
 
 After copying this code and Uploading to your board, the LED should blink.  Now you are ready to build your STEM Payload board!
 
-The minimal components are:
+The components are:
 - Sparkfun Pro Micro microcontroller (3.3V, 8 MHz version) with two breakaway pin headers (alternatively a STM32F103C8T6 microcontroller mounted with two breakaway headers).
-- 1N5817 diodes D3, D5, and D8 to supply power to the Board.
+- 1N5817 diodes D1, D2, and D3 to supply power to the Board.
 - JP24 and JP25 jumpers made with two 1x3 male pin headers and two jumpers.  
 - 4.7k Resistors R14 and R15 as pullups for the I2C bus
 - BME-280 Temperature Humidity Barometric Pressure Sensor (small purple board) with 1x4 pin header
