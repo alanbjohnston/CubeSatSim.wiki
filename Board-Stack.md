@@ -1,6 +1,10 @@
-The four boards in the board stack are shown here along with the 2.5mm nylon spacers:
+The four boards in the board stack are shown here: 
 
-![Board Parts](https://countingfromzero.net/amsat/vb7/stack1.jpg)
+![Board Parts](https://countingfromzero.net/amsat/stack/boards_before_stack.jpg)
+
+In order to stack the boards, we will need a set of 2.5mm nylon spacers and two GPIO stacking headers:
+
+![Pi](https://countingfromzero.net/amsat/stack/standoffs_gpios.jpg)
 
 Standoffs are described by the thread size (M2.5 in this case), length of the standoff (6, 10, and 15mm), and length of the standoff threads if any (+6mm). Also M2.5 screws and nuts are used.  Here are the standoff pieces needed for the three board stack along with their names in their correct order and orientation:
 
@@ -25,8 +29,6 @@ Make two of these standoff stacks with a M2.5 6mm+6mm spacer, a nut, and a M2.5 
 Now, plug the Pi Zero W into the bottom of the Main board. 
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack4.jpg)
-
-These spacers will go on the two holes opposite the Raspberry Pi.
 
 Flip the Main board right side up and put each spacer stack under the other two holes in the Main board:
 
@@ -82,9 +84,9 @@ Here's how the board stack should look from the side:
 
 You can test the CubeSatSim by removing the RBF pin.  Unless the batteries are fully depleted (NiMH batteries normally come charged up), the green light on the Pi will flicker and the CubeSatSim will boot up and start running.  
 
-The green LED on the Main Board will be lit up after booting is complete and the software is running.  The blue LED on the Main Board will be lit up when the CubeSatSim is transmitting.  The red LED on the Main Board will be lit up when the battery is being charged by either the micro USB power supply or by the solar panels.
+The green LED on the Main Board will be lit up after booting is complete and the software is running.  The blue LED on the Main Board will be lit up when the CubeSatSim is transmitting.  The red LED on the Main Board will be lit up when the battery is being charged by either the micro USB power supply.
 
-The pushbutton on the Main Board can now be used to reboot or shutdown the CubeSatSim.  Pressing and releasing the pushbutton will cause the green LED to turn off and the Pi to reboot. Pressing and holding the pushbutton for 3 seconds will cause the green LED to flash three times then go out.  This will shutdown the Pi.  Once it has shutdown, it is safe to plug the RBF pin back in.  Pressing the pushbutton with the RBF pin inserted will not turn on the Pi.
+The pushbutton on the Main Board can be used to reboot or shutdown the CubeSatSim.  Pressing and releasing the pushbutton will cause the green LED to turn off and the Pi to reboot. Pressing and holding the pushbutton until the green LED flashes three times slowly then releasing will shutdown the Pi.  Once it has shutdown, it is safe to plug the RBF pin back in.  Pressing the pushbutton with the RBF pin inserted will not turn on the Pi.
 
 Make the six JST 2.0 to JST JCY cables that connect the solar panels to the main board as shown here:
 
@@ -94,7 +96,13 @@ Plug them into each of the JST 2.0 connectors for +X, +Y, -X, -Y, +Z, and -Z.  U
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack10.jpg)
 
-The Board Stack is now ready to go into the Frame.  See the Frame page for instructions to build the frame.  Slide the Board Stack into the frame.  Connect the SMA coax to the SMA connector on the Main board. Unscrew the thread on the SMA cable and insert it through the circular hole in the frame top: 
+The Board Stack is now ready to go into the Frame.  See the Frame page for instructions to build the frame.  Slide the Board Stack into the frame.  
+
+If you are using the SMA antenna, you will need the SMA cable and the SMA antenna:
+
+![Pi](https://countingfromzero.net/amsat/stack/sma_antenna.jpg)
+
+Connect the SMA coax to the SMA connector on the Main board. Unscrew the thread on the SMA cable and insert it through the circular hole in the frame top: 
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack11.jpg)
 
