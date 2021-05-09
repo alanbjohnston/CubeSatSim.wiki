@@ -16,7 +16,7 @@ Next, add spacers to the top of the Pi Zero W board next to the GPIO header (2x 
 
 Here's how it looks from another angle:
 
-![Pi](https://countingfromzero.net/amsat/vb7/stack3a.jpg)
+![Pi](https://countingfromzero.net/amsat/stack/stack3a.jpg)
 
 Now, put the Main Board on top of the Pi Zero W while also adding two spacers under the main board (2x M2.5 10mm, 2x M2.5 nuts, 2x M2.5 6mm+6mm):
 
