@@ -43,6 +43,11 @@ Here is a photo of a kit of parts:
 
 ![Frame Built](http://countingfromzero.net/amsat/vb7/all_parts.jpg)
 
+Here are the steps to build a CubeSatSim:
+
+[1. Build the Main board and Battery board](1.-Main-Board-and-Battery-Board)
+
+
 Here are the instructions to [Build the Main Board and Battery Board](Main-Board).
 
 [Software Install](Software-Install) Instructions to build and install the software for the CubeSatSim.
