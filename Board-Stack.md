@@ -18,11 +18,19 @@ Here's how it looks from another angle:
 
 ![Pi](https://countingfromzero.net/amsat/stack/stack3a.jpg)
 
-Now, put the Main Board on top of the Pi Zero W while also adding two spacers under the main board (2x M2.5 10mm, 2x M2.5 nuts, 2x M2.5 6mm+6mm):
+Now, plug the Pi Zero W into the bottom of the Main board.  Make two of these standoff stacks with a M2.5 6mm+6mm spacer, a nut, and a M2.5 10mm spacer. 
+
+![Pi](https://countingfromzero.net/amsat/stack/stacka.jpg)
+
+Put them on top of the 
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack4.jpg)
 
-To continue your build, add four spacers on top of the Main Board (4x M2.5 15mm+6mm, 4x M2.5 10mm+6mm).  Note that an extra stacking GPIO header is used to increase the space between boards:
+To continue your build, create four of these spacers using a M2.5 15mm+6mm and a M2.5 10mm+6mm.
+
+![Pi](https://countingfromzero.net/amsat/stack/stackb.jpg)
+
+  Note that an extra stacking GPIO header is used to increase the space between boards:
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack5.jpg)
 
