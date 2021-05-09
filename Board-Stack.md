@@ -18,21 +18,33 @@ Here's how it looks from another angle:
 
 ![Pi](https://countingfromzero.net/amsat/stack/stack3a.jpg)
 
-Now, plug the Pi Zero W into the bottom of the Main board.  Make two of these standoff stacks with a M2.5 6mm+6mm spacer, a nut, and a M2.5 10mm spacer. 
+Make two of these standoff stacks with a M2.5 6mm+6mm spacer, a nut, and a M2.5 10mm spacer in this order: 
 
 ![Pi](https://countingfromzero.net/amsat/stack/stacka.jpg)
 
-Put them on top of the 
+Now, plug the Pi Zero W into the bottom of the Main board. 
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack4.jpg)
 
-To continue your build, create four of these spacers using a M2.5 15mm+6mm and a M2.5 10mm+6mm.
+These spacers will go on the two holes opposite the Raspberry Pi.
+
+Flip the Main board right side up and put each spacer stack under the other two holes in the Main board:
+
+![Pi](https://countingfromzero.net/amsat/stack/stack1s.jpeg)
+
+Create four of these spacer stacks using a M2.5 15mm+6mm and a M2.5 10mm+6mm spacer.
 
 ![Pi](https://countingfromzero.net/amsat/stack/stackb.jpg)
 
-  Note that an extra stacking GPIO header is used to increase the space between boards:
+Insert the threaded end of each spacer stack through one of the holes, screwing it into the spacer underneath.   
 
-![Pi](https://countingfromzero.net/amsat/vb7/stack5.jpg)
+![Pi](https://countingfromzero.net/amsat/stack/stack2s.jpeg)
+
+Plug a stacking GPIO header into the board to give the necessary spacing:
+
+![Pi](https://countingfromzero.net/amsat/stack/stack3s.jpeg)
+
+To continue your build, 
 
 Make sure the Remove Before Flight (RBF) pin is inserted and the Pi power supply is not connected directly to the Pi. This will ensure that the Pi will not power up before you are ready.  Plug in the JST 2.0 connector from the Battery Board into the Main Board then plug the Battery board on top.
 
