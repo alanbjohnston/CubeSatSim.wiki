@@ -2,17 +2,21 @@ The four boards in the board stack are shown here along with the 2.5mm nylon spa
 
 ![Board Parts](https://countingfromzero.net/amsat/vb7/stack1.jpg)
 
-Standoffs are described by the thread size (M2.5 in this case), length of the standoff (6, 10, and 15mm), and length of the standoff threads if any (+6mm). Also M2.5 screws and nuts are used.  Here are the standoff pieces needed for the three board stack along with their names:
+Standoffs are described by the thread size (M2.5 in this case), length of the standoff (6, 10, and 15mm), and length of the standoff threads if any (+6mm). Also M2.5 screws and nuts are used.  Here are the standoff pieces needed for the three board stack along with their names in their correct order and orientation:
 
 ![Board Parts](https://countingfromzero.net/amsat/vb7/standoffs.jpg)
 
-Start by adding standoffs to the bottom of the Pi Zero W board next to the GPIO header (2x M2.5 6mm+6mm):
+Start by adding standoffs to the bottom of the Pi Zero W board next to the GPIO header (2x M2.5 6mm+6mm).  As shown in the previous image, the threads should go through the Pi Zero holes:
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack2.jpg)
 
 Next, add spacers to the top of the Pi Zero W board next to the GPIO header (2x M2.5 10mm):
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack3.jpg)
+
+Here's how it looks from another angle:
+
+![Pi](https://countingfromzero.net/amsat/vb7/stack3a.jpg)
 
 Now, put the Main Board on top of the Pi Zero W while also adding two spacers under the main board (2x M2.5 10mm, 2x M2.5 nuts, 2x M2.5 6mm+6mm):
 
