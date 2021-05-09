@@ -179,7 +179,7 @@ In FoxTelem, in DUV/FSK mode, under the CubeSatSim-FSK tab Health tab, Experimen
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-FSK.JPG)
 
-You will see the same thing in BPSK mode under the CubeSatSim-BPSK tab:
+Using the pushbutton, you can switch the CubeSatSim to BPSK mode by pressing and holding the push button until it blinks rapidly three times.  Then, if you run FoxTelem in BPSK mode, you can look under the CubeSatSim-BPSK tab and see:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-BPSK.JPG)
 
