@@ -34,8 +34,8 @@ The components, as described in the BOM https://cubesatsim.org/bom are:
 - Sparkfun Pro Micro microcontroller (3.3V, 8 MHz version) with two breakaway pin headers (alternatively a STM32F103C8T6 microcontroller mounted with two breakaway headers).
 - 1N5817 diodes D1, D2, and D3 to supply power to the board (black with a grey band on one side)
 - 4.7k Resistors R1 and R2 as pullups for the I2C bus
-- BME-280 Temperature Humidity Barometric Pressure Sensor (small purple board) with 1x4 pin header
-- MPU-6050 (GY-521) 3-Axis Accelerometer and Gyro (larger blue board) with 1x8 pin header
+- BME280 Temperature Humidity Barometric Pressure Sensor (small purple board) with 1x4 pin header
+- MPU6050 (GY-521) 3-Axis Accelerometer and Gyro (larger blue board) with 1x8 pin header
 - GPIO female non-stacking connector
 - 100nF capacitors C1, C2, and C3
 - Diode D4 1N4148 (has "41" and "48" printed on it and a black band on one side)
@@ -75,7 +75,11 @@ Then, the micro controller can be unplugged while the rest of the components are
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/7.jpg)
 
-Next, solder the 1N5817 diodes D1, D2, and D3. The diodes allow the STEM Payload board to be powered by the Pi over the GPIO bus, but prevents the Pi from being powered accidentally from the microcontroller USB port.  Pay attention to the polarity of the diodes. 
+Next, solder the 1N5817 diodes D1, D2, and D3. The diodes allow the STEM Payload board to be powered by the Pi over the GPIO bus, but prevents the Pi from being powered accidentally from the microcontroller USB port. 
+
+Note that diodes have a polarity indicated by a grey band on one side.  These diodes only allow current to flow from the solar panel to the battery or from the USB charger to the battery and block current from flowing in the other direction.  This image (from the Main board) shows the diode schematic symbol, the PCB printing, and the marking on the 1N5817 diode. 
+
+![Diode Polarity](http://countingfromzero.net/amsat/v1/diode_polarity.jpg)
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/8.jpg)
 
