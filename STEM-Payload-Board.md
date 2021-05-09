@@ -57,9 +57,9 @@ Then, the micro controller can be unplugged while the rest of the components are
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/7.jpg)
 
-Next, solder the 1N5817 diodes D1, D2, and D3. The diodes allow the STEM Payload board to be powered by the Pi over the GPIO bus, but prevents the Pi from being powered accidentally from the microcontroller USB port. 
+Next, solder the 1N5817 diodes D1, D2, and D3. The diodes allow the STEM Payload board to be powered by the Pi over the GPIO bus, but prevents the Pi from being powered accidentally from the microcontroller USB port. This allows you to safely plug a micro USB cable into your microcontroller even when the Pi is running.
 
-Note that diodes have a polarity indicated by a grey band on one side.  D1 and D2 allow either the Pi or the microcontroller to power the sensors on the board.  D3 allows the Pi to power the microcontroller, but does not allow the microcontroller to power the Pi.  This allows you to safely plug a micro USB cable into your microcontroller even when the Pi is running. This image from the Main board shows the diode schematic symbol, the PCB printing, and the marking on the 1N5817 diode. 
+Note that diodes have a polarity indicated by a grey band on one side. This image from the Main board shows the diode schematic symbol, the PCB printing, and the marking on the 1N5817 diode. 
 
 ![Diode Polarity](http://countingfromzero.net/amsat/v1/diode_polarity.jpg)
 
