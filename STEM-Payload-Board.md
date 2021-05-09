@@ -103,7 +103,7 @@ Connecting the micro USB cable to your PC will power the board and you should se
 
 # Blink Test
 
-To do the blink test, you need to program your microcontroller. Here is the basic instructions for the Pro Micro board, while the steps for the STM32 are in later sections.  In Windows, the drivers should automatically install the first time you plug the Pro Micro board in using a micro USB cable.  If not, there are instructions here https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide to download the driver and update it.  This link also has MacOS and Linux instructions, too.  
+To do the blink test, you need to program your microcontroller. Here are the basic instructions for the Pro Micro board, while the steps for the STM32 are in later sections.  In Windows, the drivers should automatically install the first time you plug the Pro Micro board in using a micro USB cable.  If not, there are instructions here https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide to download the driver and update it.  This link also has MacOS and Linux instructions, too.  
 
 I'd recommend using the Arduino Integrated Development Environment (IDE) application to program your Pro Micro or STM32, although you can use other IDEs too.  Download the latest version here: https://www.arduino.cc/en/software
 
@@ -135,7 +135,7 @@ Open Tools/Manage Libraries and the Library Manager will open after a few moment
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/library-installed.JPG)
 
-Now type adafruit then return in the search box.  A long list of Adafruit libraries will appear.  Scroll down to find the Adafruit Unified Sensor library.  Mouse over and select version 1.0.3 and click Install to install it.  Finally, type tockn then return in the search box and install the MPU6050_tockn library and click Install to install it. 
+Now type adafruit then return in the search box.  A long list of Adafruit libraries will appear.  Scroll down to find the Adafruit Unified Sensor library.  Mouse over and select version 1.0.3 and click Install to install it.  You will be prompted to install a few other library dependencies as well. Finally, type tockn then return in the search box and install the MPU6050_tockn library and click Install to install it. 
 
 Click Close to close the Library Manager.  In the sketch window, click on the Verify icon (checkbox) and it should compile without errors.  If you get an error saying "No such file or directory", go back to the Library Manager and make sure you have installed the correct version of all three libraries.  Click on the Upload button (right arrow) and the Pro Micro should be programmed to read the sensors.  
 
@@ -143,7 +143,7 @@ Once it is done uploading (indicated by the Done Uploading) message at the botto
 
 `OK BME280 24.89 1003.96 77.61 21.13 MPU6050 -0.85 -2.48 -1.09 0.19 -0.15 1.02 XS 0 0 0.00`
 
-The `OK` is the status response.  The four numbers after the `BME280` are the temperature in Celsius, pressure in millibar, altitude in meters, and humidity in percentage read from the purple BME280 sensor.  The six numbers after the `MPU6050` are the X, Y, and Z axis angular rotation in degrees per second and the X, Y, and Z axis acceleration in g.  If you get a series of zeros after a sensor, it means it was not successfully read by the Pro Micro.  The three numbers after `XS` are extension sensor fields that you can set in the code by setting the Sensor1, Sensor2, and Sensor 3 variables.
+The `OK` is the status response.  The four numbers after the `BME280` are the temperature in Celsius, pressure in hPa, altitude in meters, and humidity in percentage read from the purple BME280 sensor.  The six numbers after the `MPU6050` are the X, Y, and Z axis angular rotation in degrees per second and the X, Y, and Z axis acceleration in g.  If you get a series of zeros after a sensor, it means it was not successfully read by the Pro Micro.  The three numbers after `XS` are extension sensor fields that you can set in the code by setting the Sensor1, Sensor2, and Sensor 3 variables.
 
 If you get all zeros for a sensor, you need to determine if it is a hardware or software problem.  Running an I2C bus scanner program will tell you if the sensor can be accessed on the I2C bus.  The program is:
 
