@@ -47,12 +47,17 @@ Here are the steps to build a CubeSatSim:
 
 [1. Build the Main board and Battery board](1.-Main-Board-and-Battery-Board)
 
+[2. Software Install](2.-Software-Install)
 
-Here are the instructions to [Build the Main Board and Battery Board](Main-Board).
+[3. Build a Ground Station](3.-Ground-Station)
 
-[Software Install](Software-Install) Instructions to build and install the software for the CubeSatSim.
+[4. Build the STEM Payload board](4.-STEM-Payload-Board)
 
-You will need to [3D Print a Frame](CubeSat-Frame) and setup a [Ground Station](Ground-Station).
+[5. Build the CubeSatSim frame](5.-CubeSatSim-Frame)
+
+[6. Making the Board Stack out of all the boards](5.-Board-Stack)
+
+
 
 
 
