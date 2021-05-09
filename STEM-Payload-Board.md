@@ -10,26 +10,6 @@ Here is the bottom of the PCB:
 
 I strongly recommend using sockets for your Pro Micro or STM32.  This way, you can program and test it unplugged from your board.  This will help you figure out if any problems are a hardware or software issue.
 
-You should test your Pro Micro of STM32 before building this board.  Here is the basic instructions for the Pro Micro board, while the steps for the STM32 are in later sections.  In Windows, the drivers should automatically install the first time you plug the Pro Micro board in using a micro USB cable.  If not, there are instructions here https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide to download the driver and update it.  This link also has MacOS and Linux instructions, too.  
-
-I'd recommend using the Arduino Integrated Development Environment (IDE) application to program your Pro Micro or STM32, although you can use other IDEs too.  Download the latest version here: https://www.arduino.cc/en/software
-
-Before you can program your Pro Micro using the Arduino IDE application, you will need to install the board files for the Pro Micro.  First open the Preferences under File/Preferences and you will see a "Additional Board Manager URLs" text box near the bottom.  Copy and paste this URL into the box:
-
-https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json
-
-Click OK to save it an exit the Preferences.  Next under the Tools menu, mouse over the Board menu item and you should see the Boards Manager listed at the top.  Click on it and it will open after a few minutes. At the top, there will be a search bar.  Type in Sparkfun and search and you will see a listing for Sparkfun AVR Boards by Sparkfun Electronics.  Click Install.  When it finished the installation, click Close.
-
-Now when you go under the Tools menu and select Board, you can select Sparkfun Pro Micro, possibly under SparkFun AVR Boards.  You also need to select the correct version of the board.  We use the 3.3V version of the board - if you look at the bottom of the Pro Micro board, the 3.3V option should be checked.  If you accidentally purchased the more common 5V version of the board, you will need to get the 3.3V version.  Under the Tools Menu, the Processor option should be set to ATmega32U4 (3.3V, 8 MHz).  You will also have to select the Port for the Pro Micro.  Here's what it will look like in the Arduino IDE when you are ready to program your Pro Micro (your COM port will likely have a different number):
-
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Sparkfun-Arduino.JPG)
-
-Now you are ready to program it for the first time.  I'd recommend the Blink program to flash the built-in LED on the board.  Here it is (works for both the Pro Micro and STM32):
-
-https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/Blink.ino
-
-After copying this code and Uploading to your board, the LED should blink.  Now you are ready to build your STEM Payload board!
-
 The components, as described in the BOM https://cubesatsim.org/bom are:
 - Sparkfun Pro Micro microcontroller (3.3V, 8 MHz version) with two breakaway pin headers (alternatively a STM32F103C8T6 microcontroller mounted with two breakaway headers).
 - 1N5817 diodes D1, D2, and D3 to supply power to the board (black with a grey band on one side)
@@ -118,6 +98,28 @@ Here are both sensors installed:
 Connecting the micro USB cable to your PC will power the board and you should see a power LED on the Pro Micro and a power LED on the MPU6050 gyro (this photo shows a blue Pro Micro clone):
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/stemv1/24.jpg)
+
+# Blink Test
+
+To do the blink test, you need to program your microcontroller. Here is the basic instructions for the Pro Micro board, while the steps for the STM32 are in later sections.  In Windows, the drivers should automatically install the first time you plug the Pro Micro board in using a micro USB cable.  If not, there are instructions here https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide to download the driver and update it.  This link also has MacOS and Linux instructions, too.  
+
+I'd recommend using the Arduino Integrated Development Environment (IDE) application to program your Pro Micro or STM32, although you can use other IDEs too.  Download the latest version here: https://www.arduino.cc/en/software
+
+Before you can program your Pro Micro using the Arduino IDE application, you will need to install the board files for the Pro Micro.  First open the Preferences under File/Preferences and you will see a "Additional Board Manager URLs" text box near the bottom.  Copy and paste this URL into the box:
+
+https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json
+
+Click OK to save it an exit the Preferences.  Next under the Tools menu, mouse over the Board menu item and you should see the Boards Manager listed at the top.  Click on it and it will open after a few minutes. At the top, there will be a search bar.  Type in Sparkfun and search and you will see a listing for Sparkfun AVR Boards by Sparkfun Electronics.  Click Install.  When it finished the installation, click Close.
+
+Now when you go under the Tools menu and select Board, you can select Sparkfun Pro Micro, possibly under SparkFun AVR Boards.  You also need to select the correct version of the board.  We use the 3.3V version of the board - if you look at the bottom of the Pro Micro board, the 3.3V option should be checked.  If you accidentally purchased the more common 5V version of the board, you will need to get the 3.3V version.  Under the Tools Menu, the Processor option should be set to ATmega32U4 (3.3V, 8 MHz).  You will also have to select the Port for the Pro Micro.  Here's what it will look like in the Arduino IDE when you are ready to program your Pro Micro (your COM port will likely have a different number):
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Sparkfun-Arduino.JPG)
+
+Here is the Blink code (works for both the Pro Micro and STM32):
+
+https://github.com/alanbjohnston/CubeSatSim/blob/master/arduino/Blink.ino
+
+After copying this code and uploading to your board, on the Pro Micro board, the Transmit LED and Receive LEDs will alternatively blink.  For the STM32, the LED should blink.  
 
 ### Payload Sensor Testing
 
