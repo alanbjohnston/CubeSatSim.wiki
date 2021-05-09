@@ -106,7 +106,11 @@ Connect the SMA coax to the SMA connector on the Main board. Unscrew the thread 
 
 ![Pi](https://countingfromzero.net/amsat/vb7/stack11.jpg)
 
-On the bottom of the frame, use four M2.5 screws to secure the stack to the frame. Then connect the -Z solar panel to the right JST JCY connector:
+On the bottom of the frame, use four M2.5 screws to secure the stack to the frame. 
+
+![Underside of Frame](http://countingfromzero.net/amsat/vb5/underside.JPG)
+
+Then connect the -Z solar panel to the right JST JCY connector:
 
 ![Pi](https://countingfromzero.net/amsat/stack/stack13.JPG)
 
