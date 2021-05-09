@@ -403,6 +403,12 @@ If you have your Ground Station running, you can restart your CubeSatSim by pres
 
 ## Finishing the Main Board - Battery charging circuit
 
+Shut down your Pi by typing:
+
+`sudo shutdown now`
+
+Or by pressing and holding the pushbutton until the green LED blinks slowly.  Then, unplug the Pi from the Main board and unplug the Battery board and any solar panels.
+
 Next, we will install the 5V boost converter board and the NiMH battery charging board.  The 5V boost converter increases the battery voltage from 3 - 4.5V to the 5V that the Raspberry Pi needs.  The NiMH charger board is used to regulate the charging for the three Nickel Metal Hydride batteries from the micro USB cable.  
 
 Cut four individual 1x1 pin headers and two 1x2 pin headers, and insert into the top of the PCB (do not solder yet) for the 5V boost converter board and NiMH charger board as shown here:
@@ -471,11 +477,11 @@ If the CubeSatSim is shut down, pressing and releasing the Push Button or removi
 
 ### Charging Test
 
-When you plug in the power cable to the Board micro USB port, the red LED will illuminate and a small red LED will illuminate on the Battery Charging Board.
+From now on, the USB charging cable should only be plugged into the Main board, not plugged directly into the Pi. When you plug in the USB charging cable to the Main board micro USB port, the red Charging LED will illuminate and a small red LED will illuminate on the Battery Charging Board as shown here:
 
 ![Testing the battery](http://countingfromzero.net/amsat/v1/67.jpg)
 
-In FoxTelem, the Battery Voltage will jump up and the Battery current will be negative, indicating the current is flowing into the battery to charge it.  If the battery is discharged, this could be around 300 mA, or less than 100 mA for a fully charged battery.
+In FoxTelem, the Battery Voltage will rise and the Battery current will be negative, indicating the current is flowing into the battery to charge it.  If the battery is discharged, this could be around 300 mA, or less than 100 mA for a fully charged battery.
 
 If you don’t get charging or the red charging LED doesn’t illuminate, there might be a problem with the Charging Board or your USB charging cable or power outlet. 
 
