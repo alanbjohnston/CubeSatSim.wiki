@@ -44,19 +44,41 @@ Plug a stacking GPIO header into the board to give the necessary spacing:
 
 ![Pi](https://countingfromzero.net/amsat/stack/stack3s.jpeg)
 
-To continue your build, 
+Here is how it looks from another angle:
 
-Make sure the Remove Before Flight (RBF) pin is inserted and the Pi power supply is not connected directly to the Pi. This will ensure that the Pi will not power up before you are ready.  Plug in the JST 2.0 connector from the Battery Board into the Main Board then plug the Battery board on top.
+![Pi](https://countingfromzero.net/amsat/stack/stack4s.jpeg)
 
-![Pi](https://countingfromzero.net/amsat/vb7/stack6.jpg)
+Make sure the Remove Before Flight (RBF) pin is inserted. This will ensure that the Pi will not power up before you are ready.  Plug in the JST 2.0 connector from the Battery Board into the Main Board then plug the Battery board on top.
 
-Now add more standoffs (4x M2.5 15mm+6mm, 4x M2.5 10mm+6mm):
+![Pi](https://countingfromzero.net/amsat/stack/stack6s.jpeg)
 
-![Pi](https://countingfromzero.net/amsat/vb7/stack7.jpg)
+Here is how it looks from another angle:
 
-Plug the STEM Payload Board on top and secure with four screws (4x M2.5 screws):
+![Pi](https://countingfromzero.net/amsat/stack/stack5s.jpeg)
 
-![Pi](https://countingfromzero.net/amsat/vb7/stack8.jpg)
+Now create four more of the standoff stacks with the M2.5 15mm+6mm and M2.5 10mm+6mm spacers and insert the threaded end into the holes on the Battery board:
+
+![Pi](https://countingfromzero.net/amsat/stack/stack7s.jpeg)
+
+Plug another stacking GPIO header into the Battery board to give the necessary clearance:
+
+![Pi](https://countingfromzero.net/amsat/stack/stack8s.jpeg)
+
+Here is how it looks from another angle:
+
+![Pi](https://countingfromzero.net/amsat/stack/stack9s.jpeg)
+
+Plug the STEM Payload Board on top:
+
+![Pi](https://countingfromzero.net/amsat/stack/stack10s.jpeg)
+
+Secure with four screws (4x M2.5 screws):
+
+![Pi](https://countingfromzero.net/amsat/stack/stack11s.jpeg)
+
+Here's how the board stack should look from the side:
+
+![Pi](https://countingfromzero.net/amsat/stack/stack12s.jpeg)
 
 You can test the CubeSatSim by removing the RBF pin.  Unless the batteries are fully depleted (NiMH batteries normally come charged up), the green light on the Pi will flicker and the CubeSatSim will boot up and start running.  
 
