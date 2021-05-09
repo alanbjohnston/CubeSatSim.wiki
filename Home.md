@@ -55,7 +55,7 @@ Here are the steps to build a CubeSatSim:
 
 [5. Build the CubeSatSim frame](5.-CubeSatSim-Frame)
 
-[6. Making the Board Stack out of all the boards](5.-Board-Stack)
+[6. Making the Board Stack out of all the boards](6.-Board-Stack)
 
 
 
