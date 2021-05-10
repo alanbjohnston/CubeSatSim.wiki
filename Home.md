@@ -61,7 +61,7 @@ Here are the steps to build a CubeSatSim:
 
 [8. Build the STEM Payload board](8.-STEM-Payload-Board)
 
-[9. Put the Board Stack together and mount in the Frame](9.-Board-Stack)
+[9. Put the Board Stack together and mount in the Frame](9.-Board-Stack-and-Frame)
 
 
 
