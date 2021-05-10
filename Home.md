@@ -46,13 +46,21 @@ Here is a photo of a kit of parts:
 Here are the steps to build a CubeSatSim:
 
 [1. Build the Main board Part 1](1.-Main-Board-1)
+
 [2. Install the Software](2.-Software-Install)
+
 [3. Build a Ground Station](3.-Ground-Station)
+
 [4. Continue Building the Main board Part 2](4.-Main-Board-2)
+
 [5. Build the Battery board](5.-Battery-Board)
+
 [6. Assemble the Solar Panels](6.-Solar-Panels)
+
 [7. Finish the Main board Part 3](7.-Main-Board-3)
+
 [8. Build the STEM Payload board](8.-STEM-Payload-Board)
+
 [9. Put the Board Stack together and mount in the Frame](10.-Board-Stack)
 
 
