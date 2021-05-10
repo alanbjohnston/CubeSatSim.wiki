@@ -16,15 +16,15 @@ The CubeSatSim has the following features:
 
 - Telemetry decoding using [FoxTelem software](https://www.amsat.org/foxtelem-software-for-windows-mac-linux/) or APRS software
 
-- STEM Payload board with STM32F103C8T6 “Blue Pill” Arduino compatible & sensors
+- STEM Payload board with Sparkfun Pro Micro or STM32F103C8T6 “Blue Pill” microcontroller & sensors
 
-- Tape measure monopole or SMA antenna
+- Tape measure monopole, dipole, or SMA antenna
 
 - Integrated Band Pass Filter
 
 - New 3D printed frame and solar panels
 
-If you don't have the time or money to build a CubeSatSim that transmits real telemetry, you can build a [CubeSat Simulator Lite](CubeSat-Simulator-Lite)
+If you don't have the time or money to build a CubeSatSim that transmits real telemetry, you can build a [CubeSat Simulator Lite](CubeSat-Simulator-Lite).
 
 Here are the four boards that make up the complete board stack.  Left to right: Raspberry Pi Zero WH, Main Board, Battery Board, and STEM Payload Board.
 
@@ -38,7 +38,7 @@ There is a 3D printed frame, including solar panels:
 
 ![Frame Built](http://countingfromzero.net/amsat/vb5/frame_panels2.JPG)
 
-Parts List to build the Three Board stack for the CubeSatSim is available here http://cubesatsim.org/bom  
+Parts List to build the CubeSatSim is available here http://cubesatsim.org/bom  
 Here is a photo of a kit of parts:
 
 ![Frame Built](http://countingfromzero.net/amsat/vb7/all_parts.jpg)
@@ -47,7 +47,7 @@ Here are the steps to build a CubeSatSim:
 
 [1. Build the Main board and Battery board](1.-Main-Board-and-Battery-Board)
 
-[2. Software Install](2.-Software-Install)
+[2. Install the Software](2.-Software-Install)
 
 [3. Build a Ground Station](3.-Ground-Station)
 
@@ -55,7 +55,7 @@ Here are the steps to build a CubeSatSim:
 
 [5. Build the CubeSatSim frame](5.-CubeSatSim-Frame)
 
-[6. Making the Board Stack out of all the boards](6.-Board-Stack)
+[6. Put the Board Stack together and mount in the frame](6.-Board-Stack)
 
 
 
