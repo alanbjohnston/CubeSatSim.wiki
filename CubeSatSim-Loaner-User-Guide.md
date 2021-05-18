@@ -12,13 +12,15 @@ If you received an AMSAT CubeSat Simulator loaner, this section describes how to
          433 MHz antenna for CubeSatSim
          Micro USB DC charger cable and plug
          LED Lamp
-         Ground Station - Raspberry Pi 4 mounted on the back of  7” touch screen
-         Power supply for Raspberry Pi, plugged into the Pi
-         Micro HDMI to HDMI adapter, plugged into the Pi
-         USB extender cable plugged into Pi
-         RTL-SDR radio dongle plugged into USB extender cable
-         433 MHz right angle antenna plugged into RTL-SDR
-         Wireless mouse (USB receiver is plugged into the Pi)
+         Turntable
+         Ground Station which has the following parts: 
+            Raspberry Pi 4 mounted on the back of  7” LCD screen
+            Power supply for Raspberry Pi, plugged into the Pi
+            Micro HDMI to HDMI adapter, plugged into the Pi
+            USB extender cable plugged into Pi
+            RTL-SDR radio dongle plugged into USB extender cable
+            433 MHz right angle antenna plugged into RTL-SDR
+            Wireless mouse (USB receiver is plugged into the Pi)
          Return shipping information
          Zip ties for return shipping
 
