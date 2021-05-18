@@ -29,11 +29,17 @@ If you received an AMSAT CubeSat Simulator loaner, this section describes how to
 
 ## Getting Ready to Launch:
 
-1. Place CubeSat Simulator on the Turntable.
+1. Place CubeSat Simulator on the turntable in front of the lamp.  You are now ready for launch!
+
+![Ready to Launch](http://countingfromzero.net/amsat/loaner/loaner_ready2.jpeg)
 
 2. Plug the power supply to the Ground Station in and flip the switch to turn on the Pi.  The screen will flicker a few times, and after 30 seconds or so, you will see FoxTelem running.  If you have used the Ground Station before, you may have to click the Start button to start decoding telemetry.
 
-2. Remove the Remove Before Flight (RBF) pin to turn it on.
+![Pi Ground Station](http://countingfromzero.net/amsat/loaner/loaner4.jpg)
+
+2. Remove the Remove Before Flight (RBF) pin to turn it on. Turn on the turntable to simulate spin. Start with the low speed (L).
+
+![Launch Eclipse](http://countingfromzero.net/amsat/loaner/loaner2.jpg)
 
 3. The Simulator will automatically start transmitting telemetry in about 45 seconds. You should see a signal on FoxTelem.  You may have to click on the signal to tune it. You can also check this using a radio or a PC running SDR software and dongle, such as a Windows PC running SDR# with an RTL-SDR dongle and an antenna.  Tune to 434.9 MHz for the FM signal.  For the detailed instructions see https://github.com/alanbjohnston/CubeSatSim/wiki/SDR-Ground-Station-Configuration 
 
@@ -53,25 +59,15 @@ This directory has audio recordings and waterfall images of each telemetry mode 
 
 A tutorial on using FoxTelem with the CubeSatSim is in this AMSAT Journal Article: http://cubesatsim.org/content/CubeSatSimPaper6.pdf
 
-5. Place the turntable in front of the lamp.  You are now ready for launch!
-
-![Ready to Launch](http://countingfromzero.net/amsat/loaner/loaner_ready2.jpeg)
-
-## To Launch:
-
-1. Launch by turning on turntable to simulate spin. Start with the low speed (L).
-
-![Launch Eclipse](http://countingfromzero.net/amsat/loaner/loaner2.jpg)
-
-2. With the lamp off, the Simulator is in eclipse (no sunlight).  In FoxTelem, you will see solar panel voltages but little or no current.  To come out of eclipse, turn on the lamp using the switch.  
+5. With the lamp off, the Simulator is in eclipse (no sunlight).  In FoxTelem, you will see solar panel voltages but little or no current.  To come out of eclipse, turn on the lamp using the switch.  
 
 ![Launch Illumination](http://countingfromzero.net/amsat/loaner/loaner3.jpg)
 
 Now you will see small currents from the solar panels as they face the lamp.  To get large currents, place the CubeSatSim in sunlight.
 
-3. The speed switch on the turntable can be used to change the spin rate (H or L speed).  You can place the CubeSatSim on its side to simulate a different spin axis.
+6. The speed switch on the turntable can be used to change the spin rate (H or L speed).  You can place the CubeSatSim on its side to simulate a different spin axis.
 
-4. Under most conditions, the Simulator battery will discharge in a few hours.  You can charge the batteries as you use it - just plug in the micro USB charging cable.
+7. Under most conditions, the Simulator battery will discharge in a few hours.  You can charge the batteries as you use it - just plug in the micro USB charging cable.
 
 
 ## To Shutdown
@@ -81,6 +77,8 @@ Now you will see small currents from the solar panels as they face the lamp.  To
 2. Press and hold the pushbutton until the green Power LED flashes slowly.  The Raspberry Pi will shutdown in about 30 seconds, although not all the LEDs will turn off.
 
 2. Insert the RBF pin into the Simulator - now all the LEDs will be out.
+
+3. Use the mouse on the Ground Station to shut down the Pi by clicking on the Raspberry icon (top left) then select Logout at the very bottom then click Shutdown.  The Pi will take about 30 seconds to shutdown.  Flip the switch on the power supply cable to turn it off completely.
 
 3. If you have used the CubeSatSim for a while, its a good idea to recharge the batteries by plugging in the USB charging cable into the micro USB connector.  The red Charging LED will illuminate. Try not to leave the charger plugged in for too long.  A fully discharged CubeSatSim will fully recharge in about 3 hours.
 
