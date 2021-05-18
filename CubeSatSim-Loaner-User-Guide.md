@@ -49,7 +49,7 @@ A tutorial on using FoxTelem with the CubeSatSim is in this AMSAT Journal Articl
 
 7. Place the turntable in front of the lamp.  You are now ready for launch!
 
-![Ready to Launch](http://countingfromzero.net/amsat/loaner/loaner_ready2.jpg)
+![Ready to Launch](http://countingfromzero.net/amsat/loaner/loaner_ready2.jpeg)
 
 ## To Launch:
 
