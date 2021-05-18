@@ -29,7 +29,7 @@ If you received an AMSAT CubeSat Simulator loaner, this section describes how to
 
 ## Getting Ready to Launch:
 
-1. Place CubeSat Simulator on the turntable in front of the lamp.  You are now ready for launch!
+1. Screw the SMA antenna into the CubeSatSim. Place CubeSat Simulator on the turntable in front of the lamp.  You are now ready for launch!
 
 ![Ready to Launch](http://countingfromzero.net/amsat/loaner/loaner_ready2.jpeg)
 
