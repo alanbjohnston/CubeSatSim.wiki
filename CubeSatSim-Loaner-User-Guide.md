@@ -17,7 +17,7 @@ If you received an AMSAT CubeSat Simulator loaner, this section describes how to
 * RTL-SDR Dongle with Antenna for PC Ground Station
 * Packing list and return shipping instructions  
 
-![CubeSat Simulator Loaner](http://countingfromzero.net/amsat/loaner/cubesatsim_loaner_case.JPG)
+![CubeSat Simulator Loaner](http://countingfromzero.net/amsat/loaner/loaner_case.jpg)
 
 ## Getting Ready to Launch:
 
@@ -49,7 +49,7 @@ A tutorial on using FoxTelem with the CubeSatSim is in this AMSAT Journal Articl
 
 7. Place the turntable in front of the lamp.  You are now ready for launch!
 
-![Ready to Launch](http://countingfromzero.net/amsat/loaner/loaner2.jpg)
+![Ready to Launch](http://countingfromzero.net/amsat/loaner/loaner_ready.jpg)
 
 ## To Launch:
 
@@ -61,11 +61,11 @@ A tutorial on using FoxTelem with the CubeSatSim is in this AMSAT Journal Articl
 
 4. Launch by turning on turntable to simulate spin. Start with the low speed (L).
 
-![Launch Eclipse](http://countingfromzero.net/amsat/loaner/loaner3.jpg)
+![Launch Eclipse](http://countingfromzero.net/amsat/loaner/loaner2.jpg)
 
 5. With the lamp off, the Simulator is in eclipse (no sunlight).  To come out of eclipse, turn on the lamp using the switch.  
 
-![Launch Illumination](http://countingfromzero.net/amsat/loaner/cubesatsim_led.JPG)
+![Launch Illumination](http://countingfromzero.net/amsat/loaner/loaner3.jpg)
 
 6. The speed switch on the turntable can be used to change the spin rate (H or L speed).  Tilting the Simulator on the turntable simulates off-axis spins.
 
