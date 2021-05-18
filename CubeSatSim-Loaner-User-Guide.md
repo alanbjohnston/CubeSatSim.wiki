@@ -8,19 +8,19 @@ Here is a video showing how to unpack and set it up: https://cubesatsim.org/loan
 ## Unpacking
 If you received an AMSAT CubeSat Simulator loaner, this section describes how to unpack it.  The loaner contents (your loaner may vary slightly, check enclosed packing list):
 
-         		  	AMSAT CubeSat Simulator A007
-         		  	433 MHz antenna for CubeSatSim
-         		  	RBF Pin
-         		  	Micro USB DC charger cable and plug
-         		  	LED Lamp
-         		  	Raspberry Pi 4 mounted on the back of  7” touch screen
-         		  	Power supply for Raspberry Pi, plugged into the Pi
-         		  	Micro HDMI to HDMI adapter, plugged into the Pi
-         		  	USB extender cable plugged into Pi
-         		  	RTL-SDR radio dongle plugged into USB extender cable
-         		  	433 MHz right angle antenna plugged into RTL-SDR
-         		  	Wireless mouse (USB receiver is plugged into the Pi)
-         		  	Zip ties for return shipping
+         AMSAT CubeSat Simulator with RBF pin
+         433 MHz antenna for CubeSatSim
+         Micro USB DC charger cable and plug
+         LED Lamp
+         Ground Station - Raspberry Pi 4 mounted on the back of  7” touch screen
+         Power supply for Raspberry Pi, plugged into the Pi
+         Micro HDMI to HDMI adapter, plugged into the Pi
+         USB extender cable plugged into Pi
+         RTL-SDR radio dongle plugged into USB extender cable
+         433 MHz right angle antenna plugged into RTL-SDR
+         Wireless mouse (USB receiver is plugged into the Pi)
+         Return shipping information
+         Zip ties for return shipping
 
 
 ![CubeSat Simulator Loaner](http://countingfromzero.net/amsat/loaner/loaner_case.jpg)
