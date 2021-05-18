@@ -1,7 +1,7 @@
 # User Guide for the CubeSatSim Loaner
 This User Guide describes how to setup and use your CubeSatSim Loaner.  Note that the current loaner hardware is the original CubeSatSim vB3 with the TFB running the latest software.  This looks like this:
 
-![AMSAT CubeSat Simulator](http://countingfromzero.net/amsat/loaner/cubesatsim_loaner_sq.JPG)
+![AMSAT CubeSat Simulator](http://countingfromzero.net/amsat/loaner/loaner1.jpg)
 
 Here is a video showing how to unpack and set it up: https://cubesatsim.org/loaner ![Video Introduction](http://countingfromzero.net/amsat/loaner/video.png)
 
@@ -49,7 +49,7 @@ A tutorial on using FoxTelem with the CubeSatSim is in this AMSAT Journal Articl
 
 7. Place the turntable in front of the lamp.  You are now ready for launch!
 
-![Ready to Launch](http://countingfromzero.net/amsat/loaner/cubesatsim_charging.JPG)
+![Ready to Launch](http://countingfromzero.net/amsat/loaner/loaner2.jpg)
 
 ## To Launch:
 
@@ -61,7 +61,7 @@ A tutorial on using FoxTelem with the CubeSatSim is in this AMSAT Journal Articl
 
 4. Launch by turning on turntable to simulate spin. Start with the low speed (L).
 
-![Launch Eclipse](http://countingfromzero.net/amsat/loaner/cubesatsim_setup.JPG)
+![Launch Eclipse](http://countingfromzero.net/amsat/loaner/loaner3.jpg)
 
 5. With the lamp off, the Simulator is in eclipse (no sunlight).  To come out of eclipse, turn on the lamp using the switch.  
 
