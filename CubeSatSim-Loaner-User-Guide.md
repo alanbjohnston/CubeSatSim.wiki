@@ -80,5 +80,7 @@ Now you will see small currents from the solar panels as they face the lamp.  To
 
 3. Use the mouse on the Ground Station to shut down the Pi by clicking on the Raspberry icon (top left) then select Logout at the very bottom then click Shutdown.  The Pi will take about 30 seconds to shutdown.  Flip the switch on the power supply cable to turn it off completely.
 
+![Pi Shutdown](http://countingfromzero.net/amsat/loaner/ground_station_logout.JPG)
+
 3. If you have used the CubeSatSim for a while, its a good idea to recharge the batteries by plugging in the USB charging cable into the micro USB connector.  The red Charging LED will illuminate. Try not to leave the charger plugged in for too long.  A fully discharged CubeSatSim will fully recharge in about 3 hours.
 
