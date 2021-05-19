@@ -35,7 +35,7 @@ If you received an AMSAT CubeSat Simulator loaner, this section describes how to
 
 2. Plug the power supply to the Ground Station in and flip the switch to turn on the Pi.  The screen will flicker a few times, and after 30 seconds or so, you will see FoxTelem running.  If you have used the Ground Station before, you may have to click the Start button to start decoding telemetry.
 
-![Pi Ground Station](http://countingfromzero.net/amsat/loaner/loaner4.jpg)
+![Pi Ground Station](http://countingfromzero.net/amsat/loaner/pi_ground_station2.jpg)
 
 2. Remove the Remove Before Flight (RBF) pin to turn it on. Turn on the turntable to simulate spin. Start with the low speed (L).
 
