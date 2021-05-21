@@ -6,7 +6,7 @@ The CubeSatSim is a low cost satellite emulator that runs on solar panels and ba
 
 Here you will find documentation about this project and detailed install instructions.
 
-This is the new version of the CubeSatSim.  If you have an older version of the CubeSat Simulator, you might be looking for [these instructions](Home-vB3).
+This is the new version of the CubeSatSim.  If you have an older version of the CubeSat Simulator, you might be looking for [these instructions](vB3-Home).
 
 The CubeSatSim has the following features:
 
