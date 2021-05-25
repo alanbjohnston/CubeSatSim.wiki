@@ -2,13 +2,11 @@
 
 The ARISS (Amateur Radio on the International Space Station) Radio Pi is a software image for a Raspberry Pi computer that has various radio and satellite software pre-installed.
 
-It is in Beta testing right now, but you can download a test image here and write it to a 16GB micro SD card or larger.
-
-
+It is in Beta testing right now, but you can download a test image and write it to a 16GB micro SD card or larger.
 
 The username is pi and the password is raspberry.  The image has the following software pre-installed:
 
-The Radio Pi has the following software pre-installed, as well as drivers for the low-cost RTL-SDR USB dongle:
+The Radio Pi has the following software pre-installed, as well as drivers for the low-cost RTL-SDR USB dongle https://www.amazon.com/RTL-SDR-Blog-RTL2832U-Software-Defined/dp/B011HVUEME/:
 
 * OpenWebRX, a Web SDR that allows access to the RTL-SDR using any web browser – no software install required!  It covers 500 kHZ to 1.2 GHz including the amateur radio bands, short wave bands, and selected VHF and UHF bands.  It supports FM, AM, SSB demodulation, and also many digital modes including APRS, FT8, and WSPR.
 * CubicSDR, a nice SDR application that runs on the Raspberry Pi.  This is great for tuning in broadcast FM radio stations or tuning specific signals using the RTL-SDR.
@@ -60,7 +58,7 @@ You can then connect to it over the Ethernet cable using this IP address.
 
 ## VNC Connection 
 
-To connect to the Pi using VNC, your computer or phone needs to be on the same network as the Pi and have a VNC client installed.  Then, you just enter into your VNC client the hostname (ariss-radio) or IP address (you can get this by mousing over the WiFi icon in the top right of the Pi graphical user interface, labeled wlan0) - the port (5900) and all other parameters can be the default.  For example, to connect using Real VNC Viewer on Windows, you only have to put in the hostname or IP address in the VNC Server field and click OK:
+To connect to the Pi using VNC, your computer or phone needs to be on the same network as the Pi and have a VNC client installed.  Then, you just enter into your VNC client the hostname (ariss-radio-pi) or IP address (you can get this by mousing over the WiFi icon in the top right of the Pi graphical user interface, labeled wlan0) - the port (5900) and all other parameters can be the default.  For example, to connect using Real VNC Viewer on Windows, you only have to put in the hostname or IP address in the VNC Server field and click OK:
 
 ![Real VNC Viewer](http://countingfromzero.net/amsat/ariss/ariss-radio-vnc.png)
 
@@ -68,7 +66,7 @@ When you try to connect, you will be prompted for the username, pi, and the pass
 
 ## SSH Connection
 
-To connect to the Pi using SSH, your computer or phone needs to be on the same network as the Pi and you need an SSH client.  Then, you just enter the hostname (ariss-radio) or IP address (you can get by mousing over the WiFi icon in the top right of the Pi graphical user interface under wlan0).  You can leave the port the default (22).  You might have to enter the username pi and the the password, raspberry is the default until you change it.
+To connect to the Pi using SSH, your computer or phone needs to be on the same network as the Pi and you need an SSH client.  Then, you just enter the hostname (ariss-radio-pi) or IP address (you can get by mousing over the WiFi icon in the top right of the Pi graphical user interface under wlan0).  You can leave the port the default (22).  You might have to enter the username pi and the the password, raspberry is the default until you change it.
 
 ## Changing the Password
 
@@ -104,7 +102,7 @@ You may be asked if you want to "Execute" or "Execute in Terminal" - click on ei
 
 ![RTL-TCP on Pi](http://countingfromzero.net/amsat/ariss/ariss-radio-4.png)
 
-This window gives you the IP address to use in your SDR application, in this case 192.168.8.179 (your IP address will be different).  You may also be able to enter the hostname of ariss-radio instead of the IP address.  You can use the default port of 1234.  If your RTL-SDR is not plugged in, the window will open briefly then close.  If this happens, check to make sure your RTL-SDR is plugged in and try again.
+This window gives you the IP address to use in your SDR application, in this case 192.168.8.179 (your IP address will be different).  You may also be able to enter the hostname of ariss-radio-pi instead of the IP address.  You can use the default port of 1234.  If your RTL-SDR is not plugged in, the window will open briefly then close.  If this happens, check to make sure your RTL-SDR is plugged in and try again.
 
 You can also start RTL-SDR using the SSH command line.  You would log into the Pi using SSH then type ./rtl-tcp.sh to run the RTL-TCP Server:
 
