@@ -14,7 +14,7 @@ The Radio Pi has the following software pre-installed, as well as drivers for th
 * CubicSDR, a nice SDR application that runs on the Raspberry Pi.  This is great for tuning in broadcast FM radio stations or tuning specific signals using the RTL-SDR.
 * RTL-TCP, an application that streams the RTL-SDR signal over a network, allowing  you to run any SDR application that supports RTL-TCP access.
 * FoxTelem, AMSAT’s satellite telemetry decoding and uploading software.  This allows for tracking an analyzing telemetry from any of the AMSAT Fox-1 satellites, HuskySat-1, or even the CubeSatSim,
-* QQSSTV, Slow Scan TV (SSTV) decoding software, with scripts for receiving from either the ISS or the CubeSatSim
+* QSSTV, Slow Scan TV (SSTV) decoding software, with scripts for receiving from either the ISS or the CubeSatSim
 * Direwolf, APRS decoding software
 * Gpredict, tracking software that is pre-configured for common amateur radio satellites including AMSAT CubeSats.
 
