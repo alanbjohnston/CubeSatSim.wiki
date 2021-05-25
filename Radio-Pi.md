@@ -4,7 +4,7 @@ The ARISS (Amateur Radio on the International Space Station) Radio Pi is a softw
 
 It is in Beta testing right now, but you can download a test image here and write it to a 16GB micro SD card or larger.
 
-http://cubesatsim.org/ariss-radio-pi.iso.gz
+
 
 The username is pi and the password is raspberry.  The image has the following software pre-installed:
 
@@ -24,15 +24,15 @@ https://www.youtube.com/playlist?list=PL-pgyk1pc4_P2wv84pcIsDarCyM4_H9ni
 
 Here are detailed instructions on how to make your SD card and use it:
 
-First, download the .img.gz file using the URL you have been given. The file is many gigabytes so it will take a while to download.  Don't unzip or extract the file - it can be written to the card as is.
+With the pre-built Raspberry Pi disk image on your SD card, your Pi then should boot up immediately and run the web SDR. 
 
-Next, download belana Etcher software here https://www.balena.io/etcher/  It runs on Windows, Mac, and Linux.  You can also use the Linux command line or on Windows Win32DiskImager.
+You will need a micro SD card with at least 16GB of capacity and a micro SD card writer (such as one of these https://www.amazon.com/s?k=sd+card+usb) and free software such as balenaEtcher: https://www.balena.io/etcher/ You will need to have administrator privileges on your computer in order to do this.
 
-In Etcher, you will need to select the image (the .img.gz file you downloaded), the drive (containing the 8GB or larger micro SD card that you will write the image to - yours will be named something different, but it should match the size of the SD card, in this case 16 GB), then select Flash:
+The image file is larger than 1GB, but with balenaEtcher you can write it from the URL without having to download it first. When you run balenaEtcher, select the Flash from URL option with this URL: http://cubesatsim.org/ariss-radio-pi.iso.gz Insert your micro SD card - the card will be erased in the process of writing. Click on Select Target and select your SD card writer. Then select Flash to begin writing. You will need to input your administrator password, then the write will begin. It will take a while.
 
 ![balena Etcher flashing Pi image](http://countingfromzero.net/amsat/ariss/ariss-radio-14.png)
 
-This will take a few minutes, and then the card will be ready to put in your Pi.  Make sure power is off to your Pi before you insert the card. As soon as you connect power to your Pi, it will turn on and boot up.
+This will take a few minutes, and then the card will be ready to put in your Pi.  Make sure power is off to your Pi before you insert the card.  Plug in your RTL-SDR into the Pi with an antenna connected. As soon as you connect power to your Pi, it will turn on and boot up.
 
 When the ARISS Radio Pi is running, you will have a number of ways of using the Pi:
 
