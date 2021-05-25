@@ -4,9 +4,11 @@ The ARISS (Amateur Radio on the International Space Station) Radio Pi is a softw
 
 It is in Beta testing right now, but you can download a test image and write it to a 16GB micro SD card or larger.
 
-The username is pi and the password is raspberry.  The image has the following software pre-installed:
+The username is pi and the password is raspberry.  
 
 The Radio Pi has the following software pre-installed, as well as drivers for the low-cost RTL-SDR USB dongle https://www.amazon.com/RTL-SDR-Blog-RTL2832U-Software-Defined/dp/B011HVUEME/:
+
+![ARISS Radio Pi](http://countingfromzero.net/amsat/stack/pi_ground_station.jpg)
 
 * OpenWebRX, a Web SDR that allows access to the RTL-SDR using any web browser – no software install required!  It covers 500 kHZ to 1.2 GHz including the amateur radio bands, short wave bands, and selected VHF and UHF bands.  It supports FM, AM, SSB demodulation, and also many digital modes including APRS, FT8, and WSPR.
 * CubicSDR, a nice SDR application that runs on the Raspberry Pi.  This is great for tuning in broadcast FM radio stations or tuning specific signals using the RTL-SDR.
