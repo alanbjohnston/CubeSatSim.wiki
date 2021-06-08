@@ -132,7 +132,7 @@
   
 :white_square_button: Similar data can be displayed in FoxTelem when the CubeSatSim is in BPSK mode and BPSK: Fox/Husky is selected for the Input.  Tuning BPSK is trickier and fewer frames will be decoded compared to FSK.  MIN and MAX payloads are sent every frame for BPSK, so they will update faster. The WOD tab will not show any data.
 
-Command Line Tests:
+## Command Line Tests
 
 :white_square_button: Log into your Pi by either:
 
