@@ -1,22 +1,16 @@
-Regression Testing for CubeSatSim
+# CubeSatSim Test Plan
  
-Software:
- 
-:white_square_button: With the RBF switch inserted, the CubeSatSim is off and pressing the button will not turn it on.  
+:white_square_button: Start with the CubeSatSim shut down and the RBF pin inserted.  If not in this state, perform these steps:
 
-:white_square_button: Red LED will illuminate when charging cable plugged in. Note: On some older CubeSatSim hardware, the Red LED will illuminate when a solar panel is illuminated.
+* If Green Power LED is not illuminated, insert RBF pin. 
+* If Green Power LED is illuminated, press and hold push button until the Green LED flashes slowly.  Release the push button and the Green LED will go out, then the Blue LED will go out.  After 30 seconds, insert the RBF pin.
+* If you are logged into the Pi, type this command: `sudo shutdown now` After 30 seconds, insert the RBF pin. 
  
-:white_square_button:  Removing the RBF switch will turn on the CubeSatSim if the battery is charged.  If the battery is weak, the CubeSatSim may turn on, then shut down repeatedly.  Plugging in the DC charging cable doesn’t always cause it to power up.  If this happens, insert the RBF switch for 10 seconds then remove, and it should power on.  
+:white_square_button: With the RBF pin inserted, the CubeSatSim is off and pressing the button will not turn it on.  
 
-:white_square_button: If the CubeSatSim was shut down using the button and the RBF switch is not inserted, pressing and releasing the button will power it up.  
-
-:white_square_button: On power up, after about 40 seconds, the green LED should come on, blue LED should illuminate.
+:white_square_button:  Removing the RBF switch will turn on the CubeSatSim. After about 30 seconds, the green LED should come on, and a few seconds later the blue LED should illuminate.
  
-:white_square_button: Pressing and releasing button will reboot, and CubeSatSim will start back up in 40 seconds in the same mode.  
-
-:white_square_button: Pressing and holding the button until the green LED blinks slowly will shut down the CubeSatSim.  To power back up, either press and release the button, or insert then remove the RBF switch.
- 
-:white_square_button: On power up, the CubeSatSim will automatically transmit on 434.9 MHz at a particular mode after sending a CW ID of DE CALLSIGN with FM modulation.  
+:white_square_button: On power up, the CubeSatSim will automatically transmit on 434.9 MHz when the Blue Transmit LED is illuminated. The first thing it will transmit is a CW ID of DE CALLSIGN with FM modulation. 
 
 :white_square_button: Press and hold then release to change between different modes.  Each mode sounds different and looks different on SDR waterfall and will begin with the CW ID.
  
@@ -67,3 +61,52 @@ The +X, +Y, and +Z panels show telemetry on solar panel voltage, current, and, i
 After a time, in addition to seeing data in the RT (Real-Time) column, you will see data in the MIN and MAX column, which will be the minimum and maximum values of the telemetry since power up or restart.  These values change about once every 10 seconds.
  
 Similar data can be displayed in FoxTelem when the CubeSatSim is in BPSK mode and BPSK: Fox/Husky is selected for the Input.  Tuning BPSK is trickier and fewer frames will be decoded compared to FSK. Also, MIN and MAX will not show.  The WOD tab will not show any data.
+
+Command Line Tests:
+
+:white_square_button: Log into your Pi by either:
+
+* Plugging an HDMI monitor (using a mini HDMI adapter) and a keyboard (using an OTG cable)
+* Connecting to your Pi using SSH over your WiFi by editing the `wpa_supplicant.conf` file (https://www.raspberrypi.org/documentation/configuration/wireless/headless.md) or running `sudo raspi-config` and selecting System Options then Wireless LAN
+* Connecting to your Pi using SSH over a USB cable.  The Micro USB connector plugs into the Pi Zero USB port (NOT the power port) and the USB connector into your computer which has Apple Bonjour installed.
+
+:white_square_button: Start in the Pi home directory.  To make sure you are here, type: `cd`
+
+:white_square_button: Verify your CubeSatSim configuration by typing: `CubeSatSim/config`  You should get something like this:
+
+`FSK mode is set`
+
+`Current sim.cfg configuration file:`
+
+`W3ZM 82 40.0000 -75.0000`
+
+`Simulated Telemetry is OFF`
+
+`To change, include an OPTION`
+
+`config OPTION`
+
+`Changes CubeSatSim mode, resets, or modifies configuration file`
+
+   `-h     This help info`
+   `-a     Change to AFSK/APRS mode`
+   `-f     Change to FSK/DUV mode`
+   `-b     Change to BPSK mode`
+   `-s     Change to SSTV mode`
+   `-i     Restarts CubeSatsim software`
+   `-c     Change the CALLSIGN in the configuration file sim.cfg`
+   `-m     Change the Simulated Telemetry setting in sim.cfg`
+   `-r     Change the Resets Count in the configuration file sim.cfg`
+   `-l     Change the Latitude and Longitude in the configuration file sim.cfg`
+          `Only used for APRS telemetry`
+
+Hardware Tests:
+
+:white_square_button: If the CubeSatSim was shut down using the button and the RBF switch is not inserted, pressing and releasing the button will power it up.  
+
+:white_square_button: Red LED will illuminate when charging cable plugged in. Note: On some older CubeSatSim hardware, the Red LED will illuminate when a solar panel is illuminated.
+
+:white_square_button: Pressing and releasing button will reboot, and CubeSatSim will start back up in 40 seconds in the same mode.  
+
+:white_square_button: Pressing and holding the button until the green LED blinks slowly will shut down the CubeSatSim.  To power back up, either press and release the button, or insert then remove the RBF switch.
+ 
