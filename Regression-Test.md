@@ -2,9 +2,9 @@ Regression Testing for CubeSatSim
  
 Software:
  
-With the RBF switch inserted, the CubeSatSim is off and pressing the button will not turn it on.  Red LED will illuminate when charging cable plugged in.
+ With the RBF switch inserted, the CubeSatSim is off and pressing the button will not turn it on.  Red LED will illuminate when charging cable plugged in.
  
-Removing the RBF switch will turn on the CubeSatSim if the battery is charged.  If the battery is weak, the CubeSatSim may turn on, then shut down repeatedly.  Plugging in the DC charging cable doesn’t always cause it to power up.  If this happens, insert the RBF switch for 10 seconds then remove, and it should power on.  If the CubeSatSim was shut down using the button and the RBF switch is not inserted, pressing and releasing the button will power it up.  On power up, after about 40 seconds, the green LED should come on, blue LED should illuminate (unless in SSTV mode).
+ Removing the RBF switch will turn on the CubeSatSim if the battery is charged.  If the battery is weak, the CubeSatSim may turn on, then shut down repeatedly.  Plugging in the DC charging cable doesn’t always cause it to power up.  If this happens, insert the RBF switch for 10 seconds then remove, and it should power on.  If the CubeSatSim was shut down using the button and the RBF switch is not inserted, pressing and releasing the button will power it up.  On power up, after about 40 seconds, the green LED should come on, blue LED should illuminate (unless in SSTV mode).
  
 Pressing and releasing button will reboot, and CubeSatSim will start back up in 40 seconds in the same mode.  Pressing and holding the button until the green LED blinks slowly will shut down the CubeSatSim.  To power back up, either press and release the button, or insert then remove the RBF switch.
  
