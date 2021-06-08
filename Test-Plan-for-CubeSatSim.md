@@ -12,13 +12,15 @@
 
 :white_square_button:  Removing the RBF switch will turn on the CubeSatSim. After about 30 seconds, the green LED should come on, and a few seconds later the blue LED should illuminate.
  
-:white_square_button: On power up, the CubeSatSim will automatically transmit on 434.9 MHz when the Blue Transmit LED is illuminated. The first thing it will transmit is a CW ID of DE CALLSIGN with FM modulation. 
+:white_square_button: On power up, the CubeSatSim will automatically transmit on 434.9 MHz when the Blue Transmit LED is illuminated. The first thing it will transmit is a CW ID of DE CALLSIGN with FM modulation.  Listen with a radio or SDR on approximately 434.9 MHz FM demodulation to hear the callsign.
+
+:white_square_button: Depending on what mode the CubeSatSim is in, after the CW callsign, there will be delay of a few seconds or 30 seconds and then you should hear the telemetry or SSTV signal being transmitted.  The Blue Transmit LED should blink
 
 :white_square_button: Press and hold then release to change between different modes.  Each mode sounds different and looks different on SDR waterfall and will begin with the CW ID.
 
 :white_square_button: To test the battery discharge, keep running in FSK mode for several hours (AA batteries) or over an hour (AAA batteries).  In FoxTelem,  you will see the battery voltage fall over time.
 
-:white_square_button: When the voltage falls below 3.5 Volts, Safe Mode will be activated and displayed in FoxTelem.
+:white_square_button: When the voltage falls below 3.5 Volts, Safe Mode will be activated and displayed in FoxTelem as Normal Mode FAIL.
 
 :white_square_button: When the voltage falls below 3.0 Volts, the CubeSatSim will shut down automatically.
 
@@ -30,7 +32,7 @@
 
 :white_square_button: It will take about twice as long to recharge as discharge, so several hours for AA batteries and two hours for the AAA batteries.
 
-
+## AFSK Mode Tests
  
 :white_square_button: Set to AFSK mode (one blink of green LED or `CubeSatSim/config -a`), APRS telemetry should give coordinates and the telemetry string.  
 
@@ -46,34 +48,85 @@
 
 :white_square_button: Pasting into the telemetry spreadsheet should show some currents, voltages, and temperatures.  There are limitations: only solar panel current is displayed, so only strong illumination will generate charging current.
 
+## SSTV Tests
  
 :white_square_button: If in SSTV mode (four blinks of the green LED), the Scottie 2 SSTV image should be easily decoded using MMSSTV or QSSTV, with a short break between images.
 
 :white_square_button: The first image should be the AMSAT Logo after reboot or reset.
 
-:white_square_button: If a Pi Camera is plugged into the Pi Zero, the next images should be camera captures.
+:white_square_button: If a Pi Camera is plugged into the Pi Zero, the next images should be camera captures.  If no camera, you will get a CubeSatSim image transmitted continuously with a few seconds between.
 
-:white_square_button: The Pi Camera LED should illuminate as the photo is taken, a few seconds before the Blue LED illuminates.
+:white_square_button: If a Pi Camera is plugged into the Pi Zero, the Pi Camera LED should illuminate as the photo is taken, a few seconds before the Blue LED illuminates.
+
+## FSK/BPSK Tests
  
 :white_square_button: In FSK or BPSK mode, FoxTelem version 1.09 or later will decode lots of telemetry.  Having FoxTelem control an RTL-SDR or FunCube dongle is the simplest, although you will likely have to display the FFT spectrum and click on the signal peak. The FFT spectrum is at the bottom of the Input tab.  If it isn’t displayed, select Decoder/Show FFT and it will be displayed.  You may need to enter the Center Frequency of 434900 in the kHz box before clicking start.  You can also use an SDR or radio to tune the signal (FM demodulation for FSK and USB for BPSK) with the audio fed into FoxTelem, although this can be trickier to get working, especially with BPSK.
  
 :white_square_button: On boot, you can see the CW ID, then the telemetry signal around 434.9 MHz.  After each power on or reboot, you may need to retune, as the CubeSatSim often transmits on a slightly different frequency around 434.9 MHz.  However, once it starts, the frequency should not drift.  
  
-:white_square_button: To decode the telemetry in FoxTelem, you need to have the CubeSatSim-FSK and CubeSatSim-BPSK spacecraft added.  If they don’t appear as a tab, you can add them by selecting Spacecraft/Add then clicking on the CubeSat_Simulator_DUV.MASTER file to add CubeSatSim-FSK or CubeSat_Simulator_PSK.MASTER file to add CubeSatSim-BPSK.  
+:white_square_button: To decode the telemetry in FoxTelem, you need to have the CubeSatSim-FSK and CubeSatSim-BPSK spacecraft added on FoxTelem version 1.09 or later.  If they don’t appear as a tab, you can add them by selecting Spacecraft/Add then clicking on the CubeSat_Simulator_DUV.MASTER file to add CubeSatSim-FSK or CubeSat_Simulator_PSK.MASTER file to add CubeSatSim-BPSK.  
 
-:white_square_button: With the CubeSatSim in FSK mode (two blinks of green LED), telemetry is easily decoded just by centering the decode on the signal.  In the Input tab, the Frames and Payloads counts at the bottom of the window should increase about every 4 seconds.
+:white_square_button: With the CubeSatSim in FSK mode (two blinks of green LED or `CubeSatSim/config -f`), telemetry is easily decoded just by centering the decode on the signal.  In the Input tab, the Frames and Payloads counts at the bottom of the window should increase by one about every 4 seconds.
  
-:white_square_button: If you click on the CubeSatSim-FSK tab, you should see some data decoded and the Telemetry Frames Decoded count in the top right should be increasing.  Values of 0000 indicates no data has been decoded.  First look at the Temperature field under Computer Hardware.  This temperature should vary slightly with each frame decoded, indicating that new values are being received.  Other values may change more slowly over time.  Under Radio, the TX Antenna should show as Deployed, although it will briefly show as Stowed in the first frame sent after powering up or changing modes.  Under Computer Hardware, the I2C Bus fields show the status of the three I2C buses.  The normal state is Bus 0 FAIL, Bus 1 OK, and Bus 3 OK.  The Camera shows whether a Pi Camera is plugged in and enabled on the Pi.  If I2C Bus 1 and Bus 3 both show as FAIL, the CubeSatSim will generate simulated telemetry.  If at least one of Bus 1 and Bus 3 are OK, then there will be real telemetry, with values of 0 if a sensor is unavailable.
+:white_square_button: If you click on the CubeSatSim-FSK tab then on the Health tab, you should see some non-zero data and the Telemetry Frames Decoded count in the top right should be increasing.  
+
+:white_square_button: FoxTelem decodes three types of telemetry frames: RT (Real-Time, instantaneous sensor readings), MIN (Minimum values stored since the last reboot or reset), and MAX (Maximum values stored since the last reboot or reset). Values of 0000 indicates no data has been decoded for this type of frames.  MIN and MAX frames are sent about every 5 frames, so it might take up to 40 seconds to have received all three types of frames.  If one of the columns stays at 0 for all the values,  it means that type of frame has not been decoded.
+
+:white_square_button: If a STEM Payload Board is plugged in and the Pro Micro/STM 32 has been programmed, you should see STEM Payload OK under the Experiments box.  The values should be non-zero except for Sensor 1 and Sensor 2 which will be zero (unless you have extended your code to use these user-defined fields).
+
+:white_square_button: The battery voltage (Cell A+B+C, which means the three NiMH cells in series) should read in the range of 4.5 V to 3.0 V.  If it is 3.9 V or higher, it is fully charged.  If it is 3.5 V or lower, it is low on charge.
+
+## FSK/BPSK FoxTelem Tests
+
+:white_square_button: First look at the Temperature field under Computer Hardware.  This temperature should vary slightly with each frame decoded, indicating that new values are being received.
+
+:white_square_button: Under Radio, the TX Antenna should show as Deployed, although it will briefly show as Stowed in the first frame sent after powering up or changing modes.  
+
+:white_square_button: Under Computer Hardware, the I2C Bus fields show the status of the three I2C buses.  The normal state for a CubeSatSim is Bus 0 FAIL, Bus 1 OK, and Bus 3 OK.  The normal state for a CubeSatSim Lite is Bus 0 FAIL, Bus 1 OK, and Bus 3 FAIL.
+
+:white_square_button: The Camera shows whether a Pi Camera is plugged in and enabled on the Pi.  
+
+:white_square_button: Your CubeSatSim will normally be sending real telemetry, as indicated by the Simulated Telemetry FAIL setting.  It can be configured using the command line to generate and send simulated telemetry.  If I2C Bus 3 shows as FAIL, the CubeSatSim will automatically switch to simulated telemetry.  A CubeSatSim Lite will automatically send simulated telemetry since Bus 3 will be FAIL.
  
-Under Computer Software, Normal Mode should be OK, unless the battery voltage is below 3.5 V when it will show FAIL to indicate Safe Mode.  The CubeSatSim will shut down automatically soon after the voltage goes below 3.5 V.  Under Battery, the battery voltage will be in the range 3.0 V to 4.5 V.  When charging, the current will be negative and the battery voltage close to or at 4.5 V.  When the battery is fully discharged, the battery charging current will be around 450 mA.  When fully charged, the current will be around 45 mA.  When the charger is unplugged, the battery voltage will always drop down.  If the battery is charged, it will drop to close to 4 V.  If the battery still needs charging, it will drop to a voltage closer to 3.5 V.  When the USB power is not plugged in, the CubeSatSim will run under battery power and draw about 250 mA.  Under PSU (Power Supply Unit), the bus voltage will be very close to 5 V and the current around 160 mA.
+:white_square_button: Under Computer Software, Normal Mode should be OK, unless the battery voltage is below 3.5 V when it will show FAIL to indicate Safe Mode.
+
+:white_square_button: Under Battery, the battery voltage will be in the range 3.0 V to 4.5 V.  
+
+:white_square_button: When running under batter power, the battery current will be in the range of 200 - 350 mA and will vary quite a lot between samples.  When charging, the current will be negative and the battery voltage greater than 4.0 V.  When the battery is fully discharged, the battery charging current will be around -450 mA.  When fully charged, the trickle battery charging current will be around -45 mA.  
+
+:white_square_button: When the USB charging cable is unplugged, the battery voltage will always decrease.  When the USB charging cable is plugged in, the battery voltage will always increase.   If the battery is charged, it will drop to close to 4 V.  If the battery still needs charging, it will drop to a voltage closer to 3.5 V.   
+
+:white_square_button: Under PSU (Power Supply Unit), the bus voltage will be very close to 5 V and the current in the range 120 to 200 mA.
  
-Under Experiments, if the STEM Payload Board is plugged in and the Arduino programmed, it should show STEM Payload OK.  If there is no STEM Payload Board or the Arduino isn’t running the Payload software, it will show as FAIL.  If it is OK, there will be data in the sensors.
+:white_square_button: Under Experiments, if the STEM Payload Board is plugged in and the Arduino programmed, it should show STEM Payload OK.  If there is no STEM Payload Board or the Arduino isn’t running the Payload software, it will show as FAIL.  If it is OK, there will be data in the sensors.
  
-The +X, +Y, and +Z panels show telemetry on solar panel voltage, current, and, if the STEM Payload status is OK, rotation and acceleration.  The -X, -Y, and -Z only show voltage and current.  A voltage of 0 indicates the sensor is unavailable.  Under no illumination or with no solar panel plugged in, the voltage will read around 1 V.  Under room illumination, you will see around 2 V of voltage.  Under lamp illumination or sunlight, you will see a voltage in the range 3 – 5 V.  You will only see a non-zero current under lamp illumination or sunlight.  LED lamp illumination will be less than 10 mA, while sunlight or halogen lamp illumination can be up to 200 mA.  If the CubeSatSim is at rest, and the STEM Payload OK, the rotation will be close to zero.  Rotating in front of the turntable will show a sequence of peaks as each side faces the lamp or sunlight.  If the CubeSatSim is moved, the rotation values will spike, perhaps as high as +/- 50 dps (degrees per second).  If on the turntable, the Low setting will be about 7-9 dps while the High setting around 10 – 12 dps.  If the CubeSatSim is flat on one side, only one rotation value will be non-zero.  If it is tilted, more than one rotation axis will show a non-zero value.  If it is rotating, the green LED on the STEM Payload board will illuminate, and be off if it is still.  If the CubeSatSim is at rest, and the STEM Payload OK, the acceleration will indicate which way gravity is acting on the CubeSatSim. If it is flat on one side, one value will be close to +/- 1 g while the others will be zero. If it is tilted, more than one axis acceleration will show a value. If the CubeSatSim is jolted, the blue LED on the STEM Payload board will illuminate, and be off if it is not being sharply moved.
- 
-After a time, in addition to seeing data in the RT (Real-Time) column, you will see data in the MIN and MAX column, which will be the minimum and maximum values of the telemetry since power up or restart.  These values change about once every 10 seconds.
- 
-Similar data can be displayed in FoxTelem when the CubeSatSim is in BPSK mode and BPSK: Fox/Husky is selected for the Input.  Tuning BPSK is trickier and fewer frames will be decoded compared to FSK. Also, MIN and MAX will not show.  The WOD tab will not show any data.
+:white_square_button: The +X, +Y, and +Z panels show telemetry on solar panel voltage, current, and, if the STEM Payload status is OK, rotation and acceleration.  The -X, -Y, and -Z only show voltage and current.  
+
+:white_square_button: A voltage of 0 indicates the sensor is unavailable.  Under no illumination or with no solar panel plugged in, the voltage will read around 1 V.  
+
+:white_square_button: Under room illumination, you will see around 2 V of voltage.  
+
+:white_square_button: Under lamp illumination or sunlight, you will see a voltage in the range 3 – 5 V.  
+
+:white_square_button: You will only see a non-zero current under lamp illumination or sunlight.  LED lamp illumination will be less than 10 mA, while sunlight or halogen lamp illumination can be up to 200 mA.  
+
+:white_square_button: If the CubeSatSim is at rest, and the STEM Payload OK, the rotation will be close to zero.  
+
+:white_square_button: If the CubeSatSim is moved or bumped, the rotation values will spike, perhaps as high as +/- 50 dps (degrees per second).  
+
+:white_square_button: With the CubeSatSim on the turntable on the Low setting, the rotation rate will be about 7 -9 degrees per second. 
+
+:white_square_button: Turn the CubeSatSim on its side, and the rotation axis will change.
+
+:white_square_button: If it is tilted at an angle, more than one rotation axis will show a non-zero value.  
+
+:white_square_button: If it is rotating, the green LED on the STEM Payload board will illuminate, and be off if it is still.  
+
+:white_square_button: If the CubeSatSim is at rest, and the STEM Payload OK, the acceleration will indicate which way gravity is acting on the CubeSatSim. If it is flat on one side, one value will be close to +/- 1 g while the others will be zero. 
+
+:white_square_button: If it is tilted, more than one axis acceleration will show a value. If the CubeSatSim is jolted, the blue LED on the STEM Payload board will illuminate, and be off if it is not being sharply moved.
+  
+:white_square_button: Similar data can be displayed in FoxTelem when the CubeSatSim is in BPSK mode and BPSK: Fox/Husky is selected for the Input.  Tuning BPSK is trickier and fewer frames will be decoded compared to FSK.  MIN and MAX payloads are sent every frame for BPSK, so they will update faster. The WOD tab will not show any data.
 
 Command Line Tests:
 
