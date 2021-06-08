@@ -92,7 +92,11 @@
 
 :white_square_button: Under Battery, the battery voltage will be in the range 3.0 V to 4.5 V.  
 
-:white_square_button: When running under batter power, the battery current will be in the range of 200 - 350 mA and will vary quite a lot between samples.  When charging, the current will be negative and the battery voltage greater than 4.0 V.  When the battery is fully discharged, the battery charging current will be around -450 mA.  When fully charged, the trickle battery charging current will be around -45 mA.  
+:white_square_button: When running under batter power, the battery current will be in the range of 200 - 350 mA and will vary quite a lot between samples.  
+
+:white_square_button: Red LED will illuminate when charging cable plugged in. Note: On some older CubeSatSim hardware, the Red LED will also illuminate when a solar panel is illuminated.
+
+:white_square_button: When charging with the USB charging cable, the current will be negative and the battery voltage greater than 4.0 V.  When the battery is fully discharged, the battery charging current will be around -450 mA.  When fully charged, the trickle battery charging current will be around -45 mA.  
 
 :white_square_button: When the USB charging cable is unplugged, the battery voltage will always decrease.  When the USB charging cable is plugged in, the battery voltage will always increase.   If the battery is charged, it will drop to close to 4 V.  If the battery still needs charging, it will drop to a voltage closer to 3.5 V.   
 
@@ -158,13 +162,23 @@ Command Line Tests:
 
 :white_square_button: Turn on Simulated Telemetry by typing `CubeSatSim/config -m` then typing `n` for no.
 
-## Hardware Tests
+## Button Tests
 
 :white_square_button: If the CubeSatSim was shut down using the button and the RBF switch is not inserted, pressing and releasing the button will power it up.  
 
-:white_square_button: Red LED will illuminate when charging cable plugged in. Note: On some older CubeSatSim hardware, the Red LED will illuminate when a solar panel is illuminated.
+:white_square_button: Pressing and holding the button until the Green Power LED blinks once will put the CubeSatSim into APRS mode.
+
+:white_square_button: Pressing and holding the button until the Green Power LED blinks twice will put the CubeSatSim into FSK mode.
+
+:white_square_button: Pressing and holding the button until the Green Power LED blinks three times will put the CubeSatSim into BPSK mode.
+
+:white_square_button: Pressing and holding the button until the Green Power LED blinks four times will put the CubeSatSim into SSTV mode.
 
 :white_square_button: Pressing and releasing button will reboot, and CubeSatSim will start back up in 40 seconds in the same mode.  
 
-:white_square_button: Pressing and holding the button until the green LED blinks slowly will shut down the CubeSatSim.  To power back up, either press and release the button, or insert then remove the RBF switch.
+:white_square_button: Pressing and holding the button until the green LED blinks slowly will shut down the CubeSatSim.  
+
+:white_square_button: To power back up a CubeSatSim that has been shutdown, press and release the button if the RBF pin is not plugged in.
+
+:white_square_button: To power back up a CubeSatSim that has been shutdown and has the RBF pin inserted, remove the RBF pin.
  
