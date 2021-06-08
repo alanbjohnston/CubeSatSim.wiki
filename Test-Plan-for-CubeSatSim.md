@@ -158,7 +158,7 @@ Command Line Tests:
 
 :white_square_button: Turn on Simulated Telemetry by typing `CubeSatSim/config -m` then typing `n` for no.
 
-Hardware Tests:
+## Hardware Tests
 
 :white_square_button: If the CubeSatSim was shut down using the button and the RBF switch is not inserted, pressing and releasing the button will power it up.  
 
