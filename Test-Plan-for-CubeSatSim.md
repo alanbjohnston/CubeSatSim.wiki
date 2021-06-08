@@ -72,33 +72,25 @@ Command Line Tests:
 
 :white_square_button: Start in the Pi home directory.  To make sure you are here, type: `cd`
 
-:white_square_button: Verify your CubeSatSim configuration by typing: `CubeSatSim/config`  You should get something like this:
+:white_square_button: Verify your CubeSatSim configuration by typing: `CubeSatSim/config`  The output will tell you which mode is set and print the configuration file sim.cfg
 
-`FSK mode is set`
+:white_square_button: Verify you can change modes using the command line. Change to FSK mode by typing: `CubeSatSim/config -f`  Then, after verifying that it is in FSK mode, change to BPSK mode by typing: `CubeSatSim/config -b`  
 
-`Current sim.cfg configuration file:`
+:white_square_button: Change the callsign by typing: `CubeSatSim/config -c` 
 
-`W3ZM 82 40.0000 -75.0000`
+:white_square_button: Change the reset count by typing: `CubeSatSim/config -r` Change it to a higher integer - changing to a lower integer will make FoxTelem think it is old data and it won't display it properly.
 
-`Simulated Telemetry is OFF`
+:white_square_button: Change the latitude and longitude by typing: `CubeSatSim/config -l`  Change to AFSK mode to verify
 
-`To change, include an OPTION`
+:white_square_button: Test manually reading the sensors by typing: `CubeSatSim/telem`
 
-`config OPTION`
+:white_square_button: Generate a log file: `CubeSatSim/log`  Verify it is stored in a file by clearing any existing log files `rm CubeSatSim/log.txt` then  `CubeSatSim/log`  then `cat CubeSatSim/log.txt`  
 
-`Changes CubeSatSim mode, resets, or modifies configuration file`
+:white_square_button: If you have a CubeSatSim (and not a Lite), check the status of I2C Bus 3 by typing `i2cdetect -y 3 ` You should see sensors listed at 40, 41, 44, and 45.
 
-   `-h     This help info`
-   `-a     Change to AFSK/APRS mode`
-   `-f     Change to FSK/DUV mode`
-   `-b     Change to BPSK mode`
-   `-s     Change to SSTV mode`
-   `-i     Restarts CubeSatsim software`
-   `-c     Change the CALLSIGN in the configuration file sim.cfg`
-   `-m     Change the Simulated Telemetry setting in sim.cfg`
-   `-r     Change the Resets Count in the configuration file sim.cfg`
-   `-l     Change the Latitude and Longitude in the configuration file sim.cfg`
-          `Only used for APRS telemetry`
+:white_square_button: Turn on Simulated Telemetry by typing `CubeSatSim/config -m` then typing `y` for yes. In FoxTelem you will see Simulated Mode ON and also the values changing.
+
+:white_square_button: Turn on Simulated Telemetry by typing `CubeSatSim/config -m` then typing `n` for no.
 
 Hardware Tests:
 
