@@ -1,4 +1,6 @@
 # CubeSatSim Test Plan
+
+## Startup Tests
  
 :white_square_button: Start with the CubeSatSim shut down and the RBF pin inserted.  If not in this state, perform these steps:
 
@@ -13,14 +15,24 @@
 :white_square_button: On power up, the CubeSatSim will automatically transmit on 434.9 MHz when the Blue Transmit LED is illuminated. The first thing it will transmit is a CW ID of DE CALLSIGN with FM modulation. 
 
 :white_square_button: Press and hold then release to change between different modes.  Each mode sounds different and looks different on SDR waterfall and will begin with the CW ID.
- 
-:white_square_button: When fully charged, the CubeSatSim will run for an hour with AAA batteries and several hours with AA batteries.  
 
-:white_square_button: It will take about twice as long to recharge as discharge. 
+:white_square_button: To test the battery discharge, keep running in FSK mode for several hours (AA batteries) or over an hour (AAA batteries).  In FoxTelem,  you will see the battery voltage fall over time.
 
-:white_square_button: With the USB power plugged in, the DC power will supply the CubeSatSim and also charge the battery.
+:white_square_button: When the voltage falls below 3.5 Volts, Safe Mode will be activated and displayed in FoxTelem.
+
+:white_square_button: When the voltage falls below 3.0 Volts, the CubeSatSim will shut down automatically.
+
+:white_square_button: If the CubeSatSim shuts down automatically, plug in the USB charging cable.  The Red Charging LED will illuminate.
+
+:white_square_button: After shutting down and having the charging cable plugged in, pressing the push button will most likely NOT power up the CubeSatSim.  This is normal.
+
+:white_square_button: After the CubeSatSim shuts down automatically, insert the RBF pin and plug in the USB power cable.  After about a minute, removing the RBF pin will power up the CubeSatSim.
+
+:white_square_button: It will take about twice as long to recharge as discharge, so several hours for AA batteries and two hours for the AAA batteries.
+
+
  
-:white_square_button: When in the AFSK mode (one blink of green LED), APRS telemetry should give coordinates and the telemetry string.  
+:white_square_button: Set to AFSK mode (one blink of green LED or `CubeSatSim/config -a`), APRS telemetry should give coordinates and the telemetry string.  
 
 :white_square_button: Run CubeSatSim/config -l and change the APRS coordinates - you should see them change in the APRS packets after it starts up again.
 
@@ -33,6 +45,7 @@
 :white_square_button: If a STEM Payload board is plugged in and the Arduino programmed, there will be an additional string of BME280 xx yy zz aa MPU6050 bb cc dd ee ff gg XS hh ii jj XS 0 0.0 where the letters are digits.   
 
 :white_square_button: Pasting into the telemetry spreadsheet should show some currents, voltages, and temperatures.  There are limitations: only solar panel current is displayed, so only strong illumination will generate charging current.
+
  
 :white_square_button: If in SSTV mode (four blinks of the green LED), the Scottie 2 SSTV image should be easily decoded using MMSSTV or QSSTV, with a short break between images.
 
