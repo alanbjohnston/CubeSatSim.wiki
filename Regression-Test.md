@@ -2,17 +2,43 @@ Regression Testing for CubeSatSim
  
 Software:
  
-:white_square_button: With the RBF switch inserted, the CubeSatSim is off and pressing the button will not turn it on.  Red LED will illuminate when charging cable plugged in.
+:white_square_button: With the RBF switch inserted, the CubeSatSim is off and pressing the button will not turn it on.  
+
+:white_square_button: Red LED will illuminate when charging cable plugged in. Note: On some older CubeSatSim hardware, the Red LED will illuminate when a solar panel is illuminated.
  
-:black_square_button: Removing the RBF switch will turn on the CubeSatSim if the battery is charged.  If the battery is weak, the CubeSatSim may turn on, then shut down repeatedly.  Plugging in the DC charging cable doesn’t always cause it to power up.  If this happens, insert the RBF switch for 10 seconds then remove, and it should power on.  If the CubeSatSim was shut down using the button and the RBF switch is not inserted, pressing and releasing the button will power it up.  On power up, after about 40 seconds, the green LED should come on, blue LED should illuminate (unless in SSTV mode).
+:white_square_button:  Removing the RBF switch will turn on the CubeSatSim if the battery is charged.  If the battery is weak, the CubeSatSim may turn on, then shut down repeatedly.  Plugging in the DC charging cable doesn’t always cause it to power up.  If this happens, insert the RBF switch for 10 seconds then remove, and it should power on.  
+
+:white_square_button: If the CubeSatSim was shut down using the button and the RBF switch is not inserted, pressing and releasing the button will power it up.  
+
+:white_square_button: On power up, after about 40 seconds, the green LED should come on, blue LED should illuminate.
  
-Pressing and releasing button will reboot, and CubeSatSim will start back up in 40 seconds in the same mode.  Pressing and holding the button until the green LED blinks slowly will shut down the CubeSatSim.  To power back up, either press and release the button, or insert then remove the RBF switch.
+:white_square_button: Pressing and releasing button will reboot, and CubeSatSim will start back up in 40 seconds in the same mode.  
+
+:white_square_button: Pressing and holding the button until the green LED blinks slowly will shut down the CubeSatSim.  To power back up, either press and release the button, or insert then remove the RBF switch.
  
-On power up, the CubeSatSim will automatically transmit on 434.9 MHz at a particular mode after sending a CW ID of DE CALLSIGN with FM modulation.  If no CALLSIGN was added in the sim.cfg file, the ID will be just DE.  Press and hold then release to change between different modes.  Each mode sounds different and looks different on SDR waterfall and will begin with the CW ID.
+:white_square_button: On power up, the CubeSatSim will automatically transmit on 434.9 MHz at a particular mode after sending a CW ID of DE CALLSIGN with FM modulation.  
+
+:white_square_button: Press and hold then release to change between different modes.  Each mode sounds different and looks different on SDR waterfall and will begin with the CW ID.
  
-When fully charged, the CubeSatSim will run for over an hour, and take about 1.5 hours to fully recharge.  With the USB power plugged in, the DC power will supply the CubeSatSim and also charge the battery.
+:white_square_button: When fully charged, the CubeSatSim will run for an hour with AAA batteries and several hours with AA batteries.  
+
+:white_square_button: It will take about twice as long to recharge as discharge. 
+
+:white_square_button: With the USB power plugged in, the DC power will supply the CubeSatSim and also charge the battery.
  
-When in the AFSK mode (one blink of green LED), APRS telemetry should give coordinates and the telemetry string.  One packet is sent about ever 4 seconds. The icon should be a satellite.  The telemetry string should begin hi hi 100 … to 650.  If a STEM Payload board is plugged in and the Arduino programmed, there will be an additional string of BME280 xx yy zz aa MPU6050 bb cc dd ee ff gg XS hh ii jj  where the letters are digits.   Pasting into the telemetry spreadsheet should show some currents, voltages, and temperatures.  There are limitations: only solar panel current is displayed, so only strong illumination will generate charging current.
+:white_square_button: When in the AFSK mode (one blink of green LED), APRS telemetry should give coordinates and the telemetry string.  
+
+:white_square_button: Run CubeSatSim/config -l and change the APRS coordinates - you should see them change in the APRS packets after it starts up again.
+
+:white_square_button: One packet is sent about every 4 seconds. 
+
+:white_square_button: The APRS icon should be a satellite.  
+
+:white_square_button: The telemetry string should begin hi hi 100 … to 650.  
+
+:white_square_button: If a STEM Payload board is plugged in and the Arduino programmed, there will be an additional string of BME280 xx yy zz aa MPU6050 bb cc dd ee ff gg XS hh ii jj XS 0 0.0 where the letters are digits.   
+
+:white_square_button: Pasting into the telemetry spreadsheet should show some currents, voltages, and temperatures.  There are limitations: only solar panel current is displayed, so only strong illumination will generate charging current.
  
 If in SSTV mode (four blinks of the green LED), the PD120 SSTV image should be easily decoded using MMSSTV or QSSTV, with a short break between images.
  
