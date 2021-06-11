@@ -4,17 +4,17 @@ These are the exact steps I used to create the Pi image, so  you can recreate it
 
 https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2021-05-28/2021-05-07-raspios-buster-armhf-lite.zip
 
-2. Mount boot and create the wpa_supplicant.conf file and ssh file so that when it boots it has WiFi and SSH is enabled.
+2. Mount boot and create the `wpa_supplicant.conf `file and `ssh` file so that when it boots it has WiFi and SSH is enabled.
 
-3. Logged in using ssh with username pi and password raspberry
+3. Logged in using ssh with username `pi` and password `raspberry`
 
-4. ran sudo raspy-config
+4. ran `sudo raspy-config`
 
 5. Under System Options set hostname to cubesatsim and Boot/Auto Login set to Console Auto Login.  Didn't reboot immediately
 
 6. Under Localization Options, I set the Locale (unchecked en.GB and checked en.US.UTF-8 UTF-8 and C.UTF-8), Timezone (US Eastern), Keyboard (), and WiFi Country (set to US - if you don't do this, WiFi won't work on 3B or 4B)
 
-7. Edited the Message of the Day file sudo vi /etc/motd  Added these lines to it:
+7. Edited the Message of the Day file `sudo vi /etc/mot`d  Added these lines to it:
 
 `This Raspberry Pi image has the CubeSatSim software installed`
 
@@ -30,13 +30,11 @@ https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2
 
 `CubeSatSim/config`
 
-8. Manually edited the /boot/config.txt file:  sudo vi /boot/config.txt  Uncommented this line:
+8. Manually edited the /boot/config.txt file:  `sudo vi /boot/config.txt`  Uncommented this line:
 
 hdmi_safe=1
 
 9. Ran the standard install steps:
-
-To get the software follow these steps:
 
 `sudo apt-get install -y git`
 
