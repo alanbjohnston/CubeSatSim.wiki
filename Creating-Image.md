@@ -46,3 +46,7 @@ hdmi_safe=1
 
 `./install`
 
+10. Entered callsign, latitude, and longitude and said y to reboot.
+
+
+
