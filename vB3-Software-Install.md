@@ -189,7 +189,7 @@ When logged into the Pi type:
 
 `cd CubeSatSim`
 
-`git checkout aprs-rpitx`
+`git checkout aprs-rpitx-v4`
 
 Edit the file afsk/main.c to include your ham radio callsign.  For example, using the nano editor, type:
 
