@@ -1,6 +1,8 @@
 This page shows you how to configure your PC to decode the AFSK telemetry received from the CubeSatSim.  This approach uses SDR#, VBCable, and AFSK 1200 Decoder software. This command line Windows approach is an alternative [Windows automatic AFSK telemetry decoding](Windows-Automatic-AFSK-Telemetry-Decoding).
 
-For the latest CubeSatSim, the recommended approach is to use the FoxTelem software, which works with the RTL-SDR or FunCube dongles and automatically demodulates and decodes the DUV FSK or BPSK telemetry.  The instructions for this are [here](Ground-Station).
+For the latest CubeSatSim, the recommended approach is to use the FoxTelem software, which works with the RTL-SDR or FunCube dongles and automatically demodulates and decodes the DUV FSK or BPSK telemetry.  The instructions for this are [here](3.-Ground-Station).
+
+![ARISS Radio Pi APRS](http://countingfromzero.net/amsat/ariss/APRS%20with%20Coord%20and%20Symbol.PNG)
 
 If you have an older CubeSat Simulator or wish to manually demodulate the signal in your computer or take audio from a radio into your computer, then you can use these instructions.
 
