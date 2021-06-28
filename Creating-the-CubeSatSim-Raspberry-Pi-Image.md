@@ -10,13 +10,13 @@ https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2
 
 4. ran `sudo raspy-config`
 
-5. Under System Options set hostname to cubesatsim and Boot/Auto Login set to Console Auto Login.  Didn't reboot immediately
+5. Under System Options set hostname to cubesatsim and Boot/Auto Login set to Console Auto Login.  Don't reboot immediately
 
 6. Under Localization Options, I set the Locale (unchecked en.GB and checked en.US.UTF-8 UTF-8 and C.UTF-8), Timezone (US Eastern), Keyboard (), and WiFi Country (set to US - if you don't do this, WiFi won't work on 3B or 4B)
 
 7. Edited the Message of the Day file `sudo vi /etc/mot`d  Added these lines to it:
 
-`This Raspberry Pi image has the CubeSatSim software installed`
+`This Raspberry Pi image has the CubeSatSim v1.0 software installed`
 
 `and runs automatically as systemd cubesatsim.service. For more`
 
@@ -24,7 +24,7 @@ https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2
 
 `to the latest version, enter this command:`
 
-`CubeSatSim/update `
+`CubeSatSim/update`
 
 `To see configuration options, enter this command:`
 
