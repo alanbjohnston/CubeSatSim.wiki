@@ -8,7 +8,7 @@ https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2
 
 3. Logged in using ssh with username `pi` and password `raspberry`
 
-4. ran `sudo raspy-config`
+4. ran `sudo raspi-config`
 
 5. Under System Options set hostname to cubesatsim and Boot/Auto Login set to Console Auto Login.  Don't reboot immediately
 
