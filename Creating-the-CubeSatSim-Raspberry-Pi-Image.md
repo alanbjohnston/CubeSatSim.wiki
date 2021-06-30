@@ -12,7 +12,7 @@ https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2
 
 5. Under System Options set hostname to cubesatsim and Boot/Auto Login set to Console Auto Login.  Don't reboot immediately
 
-6. Under Localization Options, I set the Locale (unchecked en.GB and checked en.US.UTF-8 UTF-8 and C.UTF-8), Timezone (US Eastern), Keyboard (), and WiFi Country (set to US - if you don't do this, WiFi won't work on 3B or 4B)
+6. Under Localization Options, I set the Locale (unchecked en.GB and checked en.US.UTF-8 UTF-8 and C.UTF-8), Timezone (US Eastern), Keyboard (Generic 101-key PC, Other, English (US), English (US), default, no compose), and WiFi Country (set to US - if you don't do this, WiFi won't work on 3B or 4B)
 
 7. Edited the Message of the Day file `sudo vi /etc/mot`d  Added these lines to it:
 
