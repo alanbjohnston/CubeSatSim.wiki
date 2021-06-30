@@ -46,7 +46,26 @@ hdmi_safe=1
 
 `./install`
 
-10. Entered callsign, latitude, and longitude and said y to reboot.
+Suggested next step:
+
+10. Set your CALLSIGN
+
+`CubeSatSim/config -c`
+
+11. Set your latitude and longitude
+
+`CubeSatSim/config -l`
+
+12. Set your password
+
+`passwd`
+
+13. Configure your WiFI
+
+`sudo raspi-config` then System Options then Wireless LAN
+
+
+
 
 
 
