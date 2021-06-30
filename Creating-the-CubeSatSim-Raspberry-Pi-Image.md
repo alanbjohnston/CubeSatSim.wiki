@@ -14,7 +14,7 @@ https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2
 
 6. Under Localization Options, I set the Locale (unchecked en.GB and checked en.US.UTF-8 UTF-8 and C.UTF-8), Timezone (US Eastern), Keyboard (Generic 101-key PC, Other, English (US), English (US), default, no compose), and WiFi Country (set to US - if you don't do this, WiFi won't work on 3B or 4B)
 
-7. Edited the Message of the Day file `sudo vi /etc/mot`d  Added these lines to it:
+7. Edited the Message of the Day file `sudo vi /etc/motd`  Added these lines to it:
 
 `This Raspberry Pi image has the CubeSatSim v1.0 software installed`
 
