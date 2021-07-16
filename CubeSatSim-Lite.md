@@ -36,7 +36,7 @@ A CubeSatSim Lite board with this functionality is shown here:
 
 Here is one with a small USB power pack, Pi Camera, and mounted in a 3D printed 1U frame:
 
-
+![CubeSatSim Lite](https://countingfromzero.net/amsat/lite_in_frame1.jpg)![CubeSatSim Lite](https://countingfromzero.net/amsat/lite_in_frame2.jpg)
 
 Here is the schematic for the CubeSatSim Lite Board
 
