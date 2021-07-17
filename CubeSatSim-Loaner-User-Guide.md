@@ -51,7 +51,7 @@ FSK (Frequency Shift Keying) - This mode transmits a continuous signal that make
 
 BPSK (Binary Phase Shift Keying) - This mode transmits a continuous signal that sounds like noise that emulates the AMSAT Fox-1E or HuskSat-1 CubeSats.  You will need FoxTelem to decode.  If you are using SDR#, you will need to decode using USB not NFM. Fox-Telem does decode this signal but tuning can be tricky.
 
-SSTV (Slow Scan TeleVision) - This mode transmits a single image in PD120 format which sounds like a series of tones.  You will need SSTV decoding software such as MMSSTV or QSSTV to decode.
+SSTV (Slow Scan TeleVision) - This mode transmits a single image in Scottie 2 format which sounds like a series of tones.  You will need SSTV decoding software such as MMSSTV or QSSTV to decode.
 
 When you become familiar with the CubeSatSim and the Ground Station, you can try all the different modes.  For now, I'd recommend leaving it in FSK mode.
 
