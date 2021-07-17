@@ -41,7 +41,7 @@ If you received an AMSAT CubeSat Simulator loaner, this section describes how to
 
 ![Launch Eclipse](http://countingfromzero.net/amsat/loaner/loaner2.jpg)
 
-3. The Simulator will automatically start transmitting telemetry in about 45 seconds. You should see a signal on FoxTelem.  You may have to click on the signal to tune it. You can also check this using a radio or a PC running SDR software and dongle, such as a Windows PC running SDR# with an RTL-SDR dongle and an antenna.  Tune to 434.9 MHz for the FM signal.  For the detailed instructions see https://github.com/alanbjohnston/CubeSatSim/wiki/SDR-Ground-Station-Configuration 
+3. The Simulator will automatically start transmitting telemetry in about 45 seconds. You should see a signal on FoxTelem.  You may have to click on the signal to tune it. You can also check this using a radio or a PC running SDR software and dongle, such as a Windows PC running SDR# with an RTL-SDR dongle and an antenna.  Tune to 434.9 MHz  (+/- 15 kHz) for the FM signal.  For the detailed instructions see https://github.com/alanbjohnston/CubeSatSim/wiki/SDR-Ground-Station-Configuration 
 
 4. The CubeSatSim will start in FSK (Frequency Shift Keying) mode.  You can change the mode by using the pushbutton.  The other modes are:
 
