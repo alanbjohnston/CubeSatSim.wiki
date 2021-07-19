@@ -2,8 +2,7 @@ These instructions are adapted from http://zr6aic.blogspot.com/search/label/Repe
 
 First make sure your Raspbian is fully up to date:
 
-sudo apt-get update
-sudo apt-get upgrade
+`sudo apt-get update && sudo apt-get upgrade`
 
 Note: these instructions have been tested with Raspbian Stretch on a Pi 3B - they have not been tested with Buster.  
 
