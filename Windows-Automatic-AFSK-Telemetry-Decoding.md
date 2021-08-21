@@ -22,6 +22,6 @@ To run the demodulator and decoder,  type:
 
 and if the CubeSat Simulator is transmitting on that frequency, you should see frames of telemetry displayed. If your Simulator is transmitting on a slightly different frequency than 434.9 MHz, then you might need to adjust the -f frequency parameter in the command.
 
-To cut and paste the telemetry, highlight the frames of telemetry and copy (Control-C) then paste into the "MultiMon Input" tab of the CubeSatSim TLM Experimental.xlsx spreadsheet https://github.com/alanbjohnston/CubeSatSim/blob/master/spreadsheet/CubeSatSim%20TLM%20Analysis%20-%20Experimental.xlsx 
+To cut and paste the telemetry, highlight the frames of telemetry and copy (Control-C) then paste into the "MultiMon Input" tab of the CubeSatSim TLM Experimental.xlsx spreadsheet https://github.com/alanbjohnston/CubeSatSim/blob/aprs-digitaltxrx/spreadsheet/CubeSatSim%20TLM%20Analysis%20-%20Experimental.xlsx 
 
 Note that SDR# cannot be running at the same time as rtl_fm.  If SDR# is running or you haven't installed the RTL-SDR drivers (see above), then you will get an error.
