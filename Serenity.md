@@ -120,7 +120,7 @@ You can test this by selecting the APRS option and then arrange your screen so y
 
 ![CubicSDR Direwolf APRS](http://countingfromzero.net/amsat/serenity/cubicsdr-direwolf-aprs2.png)
 
-Congratulations, you are ready to receive telemetry from the Serenity CubeSat.
+Congratulations, you are ready to receive telemetry from the Serenity CubeSat - just select option 7 in the script.
 
 You can use Gpredict on your ARISS Radio Pi to track Serenity so you know when to listen with your outside antenna.
 
