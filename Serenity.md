@@ -110,7 +110,7 @@ You will need to follow these steps to load the serenity session configuration f
 
 `Then select File/Session/Open Session then load cubicsdr-serenity-direwolf.xml then Open.`
 
-![CubicSDR Open Session](http://countingfromzero.net/amsat/serenity/cubicsdr-session.png)
+![CubicSDR Open Session](http://countingfromzero.net/amsat/serenity/cubicsdr-session2.png)
 
 You will then need to go back to the terminal window and hit Return.  Direwolf will then run and display the decoded packets.
 
