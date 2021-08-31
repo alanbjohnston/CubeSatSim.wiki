@@ -84,7 +84,7 @@ You are now ready to run the scripts. The packet.sh script fully automates the d
 
 And then select your number, in this case you'd select 7 to decode Serenity.
 
-![Direwolf decoding Serenity](http://countingfromzero.net/amsat/serenity/direwolf.png)
+![Direwolf decoding Serenity](http://countingfromzero.net/amsat/serenity/direwolf2.png)
 
 To quit, either hold down the Control key and press `C` a few times or just close the window.
 
