@@ -108,7 +108,7 @@ You will need to follow these steps to load the serenity session configuration f
 
 ![CubicSDR select RTL-SDR](http://countingfromzero.net/amsat/serenity/cubicsdr-rtlsdr.png)
 
-"Then select File/Session/Open Session then load /home/pi/CubeSatSim/groundstation/cubicsdr-sessions/cubicsdr-serenity-direwolf.xml then Open."
+"Then select File/Session/Open Session then load /home/pi/CubeSatSim/groundstation/cubicsdr-sessions/cubicsdr-aprs-direwolf.xml then Open."
 
 ![CubicSDR Open Session](http://countingfromzero.net/amsat/serenity/cubicsdr-session2.png)
 
@@ -120,6 +120,11 @@ You can test this by selecting the APRS option and then arrange your screen so y
 
 ![CubicSDR Direwolf APRS](http://countingfromzero.net/amsat/serenity/cubicsdr-direwolf-aprs2.png)
 
+Congratulations, you are ready to receive telemetry from the Serenity CubeSat.
+
+You can use Gpredict on your ARISS Radio Pi to track Serenity so you know when to listen with your outside antenna.
+
+Good luck!
 
 
 
