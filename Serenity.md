@@ -102,13 +102,13 @@ There is another script that uses CubicSDR as the SDR.  You will not hear the de
 
 You will need to follow these steps to load the serenity session configuration file which will configure CubicSDR.  Unfortunately, there is no way to automatically load this when you run CubicSDR.
 
-`CubicSDR will load in about 10 sceonds.`
+"CubicSDR will load in about 10 seconds."
 
-`When CubicSDR opens, select Generic RTL2832 device then click Start to begin.`
+"When CubicSDR opens, select Generic RTL2832 device then click Start to begin."
 
 ![CubicSDR select RTL-SDR](http://countingfromzero.net/amsat/serenity/cubicsdr-rtlsdr.png)
 
-`Then select File/Session/Open Session then load cubicsdr-serenity-direwolf.xml then Open.`
+"Then select File/Session/Open Session then load /home/pi/CubeSatSim/groundstation/cubicsdr-sessions/cubicsdr-serenity-direwolf.xml then Open."
 
 ![CubicSDR Open Session](http://countingfromzero.net/amsat/serenity/cubicsdr-session2.png)
 
