@@ -90,7 +90,7 @@ You are now ready to run the scripts. The packet.sh script fully automates the d
 
 `groundstation/packet.sh`
 
-And then select your number, in this case you'd select 7 to decode Serenity.
+And then select your number and hit Return.  I'd suggest first testing with APRS on 2m since there is radio traffic in most places.  You can also select 8 and test the decoder with a pre-recorded WAV file of Serenity telemetry.  The decode looks like this in the Direwolf window:
 
 ![Direwolf decoding Serenity](http://countingfromzero.net/amsat/serenity/direwolf2.png)
 
