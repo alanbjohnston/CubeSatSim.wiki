@@ -65,6 +65,14 @@ Getting the script is easy.  You can do it with just these simple steps. Open a 
 
 `sudo apt-get install -y git`
 
+Uninstall pulse audio:
+
+`sudo apt-get remove -y pulseaudio`
+
+`sudo reboot now`
+
+After the Pi reboots, open a terminal window (a black window) and type:
+
 `cd`
 
 If you are starting with the ARISS Radio Pi image, you can skip this next step as the CubeSatSim software is already installed.
