@@ -10,7 +10,9 @@ SatNOGS observations of Serenity transmissions:
 
 Serenity will transmit on 437.1 MHz in the 70cm amateur radio band.  Here is their IARU coordination information: http://www.amsat.org.uk/iaru/
 
-The signal is digital in AX.25 format at a rate of 4800 bps (4k8).  
+The signal is digital in AX.25 format at a rate of 4800 bps (4k8).  Here is an audio recording of the telemetry:
+
+https://github.com/alanbjohnston/CubeSatSim/blob/FIAB-v3/groundstation/WAV/beacon_test_2.wav
 
 To receive Serenity telemetry, you will need:
 
