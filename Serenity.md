@@ -27,7 +27,7 @@ The easiest setup is to use a Raspberry Pi (3, 3B, 3B+, 4B all work fine) runnin
 You could start with a plain Raspberry Pi and install software such as:
 
 - RTL-SDR drivers 
-- SDR software such as CubicSDR or Gqrx
+- SDR software such as CubicSDR
 - Packet decoding software such as Direwolf
 
 It is much easier to start with a pre-built image such as the ARISS Radio Pi (https://github.com/alanbjohnston/CubeSatSim/wiki/Radio-Pi) 
@@ -49,8 +49,9 @@ For example, the packet.sh script allows you to select a variety of packet sourc
 3. APRS European APRS 2m (144800 kHz)
 4. APRS Australian APRS 2m (145175 kHz)
 5. APRS on another frequency
-6. Serenity CubeSat 4800 bps (437.1 MHz)
-7. Test Serenity CubeSat decoding with WAV file
+6. APRS on ISS (145825 kHz)
+7. Serenity CubeSat 4800 bps (437.1 MHz)
+8. Test Serenity CubeSat decoding with WAV file
 
 Testing your setup with local terrestrial APRS is very good way to make sure things are working.  Unless you are in a very remote area, you should pick up APRS signals and you should see them decoded on your screen.
 
@@ -62,23 +63,32 @@ Getting the script is easy.  You can do it with just these simple steps. Open a 
 
 `sudo apt-get install -y git`
 
-`git clone http://github.com/alanbjohnston/serenity.git`
+`cd`
 
-`cd serenity`
+If you are starting with the ARISS Radio Pi image, you can skip this next step as the CubeSatSim software is already installed.
+
+`git clone http://github.com/alanbjohnston/CubeSatSim.git`
+
+`cd CubeSatSim`
+
+`git pull`
+
+`git checkout FIAB-v3`
+
 
 You are now ready to run the scripts. The packet.sh script fully automates the decoding.  You will hear the decoded signals on the speaker (there is no squelch, so it is a bit noisy). Just type:
 
-`./packet.sh`
+`groundstation/packet.sh`
 
-And then select your number, in this case you'd select 6 to decode Serenity.
+And then select your number, in this case you'd select 7 to decode Serenity.
 
 ![Direwolf decoding Serenity](http://countingfromzero.net/amsat/serenity/direwolf.png)
 
-To quit, either hold down the Control key and press `C` or just close the window.
+To quit, either hold down the Control key and press `C` a few times or just close the window.
 
 There is another script that uses CubicSDR as the SDR.  You will not hear the decoded audio, but you will see the signal in the waterfall and can adjust the frequency for Doppler shift and change the gain and other settings.  To run that script:
 
-`./cubicsdr-packet.sh`
+`groundstation/cubicsdr-packet.sh`
 
 You will need to follow these steps to load the serenity session configuration file which will configure CubicSDR.  Unfortunately, there is no way to automatically load this when you run CubicSDR.
 
