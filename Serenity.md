@@ -1,4 +1,4 @@
-Serenity CubeSat Telemetry
+# Serenity CubeSat Telemetry
 
 Here is information on the Serenity CubeSat built by Teachers in Space: https://teachers-in-space.com/serenity/
 
