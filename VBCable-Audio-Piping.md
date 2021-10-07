@@ -1,6 +1,6 @@
 This page describes how you can configure VBCable to connect the audio output from an SDR such as SDR# or a Web SDR to the audio input so that decoding software such as FoxTelem or AFSK 1200 Decoder can be used to decode telemetry.
 
-IMPORTANT NOTE: If you have an RTL-SDR or FunCube dongle, it is much easier to just use FoxTelem to perform the SDR function.  VBCable is not needed in this case.  This is described here in the [Ground Station configuration](3. Ground-Station).  You can use these instructions if you have a different SDR dongle, or have your radio audio connected to your computer.
+IMPORTANT NOTE: If you have an RTL-SDR or FunCube dongle, it is much easier to just use FoxTelem to perform the SDR function.  VBCable is not needed in this case.  This is described here in the [Ground Station configuration](3.-Ground-Station).  You can use these instructions if you have a different SDR dongle, or have your radio audio connected to your computer.
 
 NOTE: VBCable is Windows software.  For Mac, I recommend Soundflower https://rogueamoeba.com/freebies/soundflower/.
 
