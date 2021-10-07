@@ -10,7 +10,7 @@ All you will need OpenWrt Router. My favorite is the GL.iNET GL-MT300N-V2, avail
 
 All you have to do is follow the steps here to install the RTL-SDR drivers and rtl_tcp application on the Router using these instructions. 
 
-First, configure the Router.  For mine, [These were the steps.](GL-AR150-Open-Source-OpenWrt-Router-Configuration)
+First, configure the Router.  For mine, [These were the steps.](Router-GL-AR150-Open-Source-OpenWrt-Router-Configuration)
 
 Next, [install the RTL-SDR drivers and software on the Router.](RTL-SDR-on-OpenWrt-Router)
 
