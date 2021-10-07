@@ -4,7 +4,7 @@ The GL-AR150 is an example of a low cost OpenWrt router that comes with OpenWrt 
 
 ## OpenWrt Router Configuration
 
-First, setup your OpenWrt router.  These instructions are for the [GL-AR150](GL-AR150-Open-Source-OpenWrt-Router-Configuration.)  You will need to know the administrator password.
+First, setup your OpenWrt router.  These instructions are for the [GL-AR150](Router-GL-AR150-Open-Source-OpenWrt-Router-Configuration.)  You will need to know the administrator password.
 
 Next you will need an SSH client such as PUTTY - download it and install it from https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html (Note: if you have a Mac or run Linux, you already have an SSH client.  Just type `ssh root@192.168.8.1` into a terminal window to connect.
 
