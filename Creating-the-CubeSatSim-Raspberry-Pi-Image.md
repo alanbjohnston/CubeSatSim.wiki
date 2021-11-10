@@ -1,6 +1,6 @@
 These are the exact steps I used to create the Pi image, so  you can recreate it if you want:
 
-1. Download the latest Pi OS Lite image 
+1. Download the Buster Pi OS Lite image (the installer does not yet work with Bullseye):
 
 https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2021-05-28/2021-05-07-raspios-buster-armhf-lite.zip
 
