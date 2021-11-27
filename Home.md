@@ -63,7 +63,7 @@ Here are the steps to build a CubeSatSim:
 
 [9. Put the Board Stack together and mount in the Frame](9.-Board-Stack)
 
-
+The BOM has a sheet "By Steps" which lists the parts needed for each step in order. http://cubesatsim.org/bom  If you have a Google account, you can make a copy of this spreadsheet ("File" then "Make a Copy") and check off each part as you install it.
 
 
 
