@@ -27,5 +27,7 @@ Here are the instructions for operating the CubeSatSim Mini:
 
 7. To shutdown the CubeSatSim Min, press and hold the pushbutton until the green LED flashes slowly.  The CubeSatSim Mini will then shutdown and the LEDs turn off and the Raspberry Pi shutdown.  When shutdown, the Pi still draws current, so if you leave your CubeSatSim Mini like this, the USB power pack will drain in about a day.  So, after shutting down, you should unplug the USB A cable from the USB power pack.  
 
-8.  To charge the USB power pack, it is recommended that you shutdown the CubeSatSim Mini and disconnect the USB A cable as described in the previous step.  Then, plug a micro USB charging cable with a power plug into the charging connector on the micro USB connector of the micro USB power pack.
+8.  To charge the USB power pack, it is recommended that you shutdown the CubeSatSim Mini and disconnect the USB A cable as described in the previous step.  Then, plug a micro USB charging cable with a power plug into the charging connector on the micro USB connector of the micro USB power pack.  The USB power pack is held in place with velcro, so you can remove it or tilt it to get access to the connectors.
+
+
 
