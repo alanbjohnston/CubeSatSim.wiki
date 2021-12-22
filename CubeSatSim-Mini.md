@@ -3,6 +3,7 @@ The CubeSatSim Mini is a low cost version of the AMSAT CubeSat Simulator.  It ha
 * Transmits simulated telemetry in all five modes supported by the CubeSatSim
 * Transmits real sensor data from the STEM Payload Board including gyro/IMU and temperature/pressure/humidity data
 * Portable operation with a USB power pack
+* SMA external antenna
 * Controls and LEDs the same as the full CubeSatSim
 
 ![CubeSatSim Mini](http://countingfromzero.net/amsat/mini/mini1.jpg)
