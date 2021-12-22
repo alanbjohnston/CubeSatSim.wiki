@@ -12,7 +12,7 @@ The CubeSatSim Mini is a low cost version of the AMSAT CubeSat Simulator.  It ha
 
 The current Beta CubeSatSim Mini has some limitations that will be fixed in the next version:
 
-* The RBF switch is not functional.  As a result, the USB power pack needs to be manually unplugged after the CubeSatSim Mini is shutdown or the battery will be drained
+* The RBF switch is not functional.  As a result, the USB power pack needs to be manually unplugged after the CubeSatSim Mini is shutdown or the USB power pack will be drained
 * The micro USB charging port is not functional for charging the USB power pack.  Instead, a micro USB charging cable has to be plugged into the USB power pack charging connector
 * The board has its old name of the CubeSatSim Lite.
 
