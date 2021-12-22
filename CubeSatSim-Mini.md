@@ -5,6 +5,7 @@ The CubeSatSim Mini is a low cost version of the AMSAT CubeSat Simulator.  It ha
 * Portable operation with a USB power pack
 * SMA external antenna
 * Controls and LEDs the same as the full CubeSatSim
+* 3D printed 1U CubeSat frame
 
 ![CubeSatSim Mini](http://countingfromzero.net/amsat/mini/mini1.jpg)
 
