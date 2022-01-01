@@ -65,6 +65,8 @@ Here are the steps to build a CubeSatSim:
 
 The BOM has a sheet "By Steps" which lists the parts needed for each step in order. http://cubesatsim.org/bom  If you have a Google account, you can make a copy of this spreadsheet ("File" then "Make a Copy") and check off each part as you install it.
 
+Here is a set of videos showing the various steps: https://youtube.com/playlist?list=PL-pgyk1pc4_MzuElSC6wYTKJu4z9UWvrx
+
 
 
 
