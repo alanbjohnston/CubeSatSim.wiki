@@ -20,11 +20,11 @@ The CubeSatSim has the following features:
 
 - Tape measure monopole, dipole, or SMA antenna
 
-- Integrated Band Pass Filter
+- Integrated Low Pass Filter
 
 - New 3D printed frame and solar panels
 
-If you don't have the time or money to build a CubeSatSim that transmits real telemetry, you can build a [CubeSat Simulator Lite](CubeSat-Simulator-Lite).
+If you don't have the time or money to build a CubeSatSim that transmits real telemetry, you can build a [CubeSat Simulator Lite](CubeSatSim-Lite).
 
 Here are the four boards that make up the complete board stack.  Left to right: Raspberry Pi Zero WH, Main Board, Battery Board, and STEM Payload Board.
 
