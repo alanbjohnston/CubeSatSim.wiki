@@ -36,7 +36,7 @@
  
 :white_square_button: Set to AFSK mode (one blink of green LED or `CubeSatSim/config -a`), APRS telemetry should give coordinates and the telemetry string.  
 
-:white_square_button: Run CubeSatSim/config -l and change the APRS coordinates - you should see them change in the APRS packets after it starts up again.
+:white_square_button: Run `CubeSatSim/config -l` and change the APRS coordinates - you should see them change in the APRS packets after it starts up again.
 
 :white_square_button: One packet is sent about every 4 seconds. 
 
