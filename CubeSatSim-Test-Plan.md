@@ -8,7 +8,7 @@
 - [ ] If Green Power LED is illuminated, press and hold push button until the Green LED flashes slowly.  Release the push button and the Green LED will go out, then the Blue LED will go out.  After 30 seconds, insert the RBF pin.
 - [ ] If you are logged into the Pi, type this command: `sudo shutdown now` After 30 seconds, insert the RBF pin. 
  
-:white_square_button: With the RBF pin inserted, the CubeSatSim is off and pressing the button will not turn it on.  
+:white_square_button: With the RBF pin inserted, the CubeSatSim is off and pressing the push button will not turn it on.  
 
 :white_square_button:  Removing the RBF switch will turn on the CubeSatSim. After about 30 seconds, the green LED should come on, and a few seconds later the blue LED should illuminate.
  
