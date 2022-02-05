@@ -24,9 +24,7 @@
 
 :white_square_button: The APRS icon should be a satellite.  
 
-:white_square_button: The telemetry string should begin hi hi 100 … to 650.  
-
-:white_square_button: If a STEM Payload board is plugged in and the Arduino programmed, there will be an additional string of BME280 xx yy zz aa MPU6050 bb cc dd ee ff gg XS hh ii jj XS 0 0.0 where the letters are digits.   
+:white_square_button: The telemetry string should begin hi hi 100 … to 650.   
 
 :white_square_button: Pasting into the telemetry spreadsheet should show some currents, voltages, and temperatures.  There are limitations: only solar panel current is displayed, so only strong illumination will generate charging current.
 
@@ -53,8 +51,6 @@
 :white_square_button: If you click on the CubeSatSim-FSK tab then on the Health tab, you should see some non-zero data and the Telemetry Frames Decoded count in the top right should be increasing.  
 
 :white_square_button: FoxTelem decodes three types of telemetry frames: RT (Real-Time, instantaneous sensor readings), MIN (Minimum values stored since the last reboot or reset), and MAX (Maximum values stored since the last reboot or reset). Values of 0000 indicates no data has been decoded for this type of frames.  MIN and MAX frames are sent about every 5 frames, so it might take up to 40 seconds to have received all three types of frames.  If one of the columns stays at 0 for all the values,  it means that type of frame has not been decoded.
-
-:white_square_button: If a STEM Payload Board is plugged in and the Pro Micro/STM 32 has been programmed, you should see STEM Payload OK under the Experiments box.  The values should be non-zero except for Sensor 1 and Sensor 2 which will be zero (unless you have extended your code to use these user-defined fields).
 
 :white_square_button: The battery voltage (Cell A+B+C, which means the three NiMH cells in series) should read in the range of 4.5 V to 3.0 V.  If it is 3.9 V or higher, it is fully charged.  If it is 3.5 V or lower, it is low on charge.
 
@@ -84,7 +80,7 @@
 
 :white_square_button: Under PSU (Power Supply Unit), the bus voltage will be very close to 5 V and the current in the range 120 to 200 mA.
  
-:white_square_button: The +X, +Y, and +Z panels show telemetry on solar panel voltage, current, and, if the STEM Payload status is OK, rotation and acceleration.  The -X, -Y, and -Z only show voltage and current.  
+:white_square_button: The +X, +Y, and +Z panels show telemetry on solar panel voltage, current.  The -X, -Y, and -Z only show voltage and current.  
 
 :white_square_button: A voltage of 0 indicates the sensor is unavailable.  Under no illumination or with no solar panel plugged in, the voltage will read around 0.8 V to 1 V.  
 
@@ -98,7 +94,7 @@
 
 ## STEM Payload Tests
 
-:white_square_button: In FoxTelem, under Experiments, if the STEM Payload Board is plugged in and the Arduino programmed, it should show STEM Payload OK.  If there is no STEM Payload Board or the Arduino isn’t running the Payload software, it will show as FAIL.  If it is OK, there will be data in the sensors.  The rest of the tests in this section assume STEM Payload OK.
+:white_square_button: In FoxTelem, under Experiments, if the STEM Payload Board is plugged in and the Arduino programmed, it should show STEM Payload OK.  If there is no STEM Payload Board or the Arduino isn’t running the Payload software, it will show as FAIL.  If it is OK, there will be non-zero data for the sensors.  The rest of the tests in this section assume STEM Payload OK.
 
 :white_square_button: If CubeSatSim is at rest, and the STEM Payload OK, the rotation will be close to zero.  
 
@@ -115,6 +111,8 @@
 :white_square_button: If the CubeSatSim is at rest, and the STEM Payload OK, the acceleration will indicate which way gravity is acting on the CubeSatSim. If it is flat on one side, one value will be close to +/- 1 g while the others will be zero. 
 
 :white_square_button: If it is tilted, more than one axis acceleration will show a value. If the CubeSatSim is jolted, the blue LED on the STEM Payload board will illuminate, and be off if it is not being sharply moved.
+
+:white_square_button: In AFSK mode, if a STEM Payload board is plugged in and the Arduino programmed, there will be an additional string of BME280 xx yy zz aa MPU6050 bb cc dd ee ff gg XS hh ii jj XS 0 0.0 where the letters are digits.  
   
 ## Command Line Tests
 
