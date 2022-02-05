@@ -16,21 +16,9 @@
 
 :white_square_button: Depending on what mode the CubeSatSim is in, after the CW callsign, there will be delay of a few seconds or 30 seconds and then you should hear the telemetry or SSTV signal being transmitted.  The Blue Transmit LED will sometimes be on, sometimes off depending on the mode.
 
-:white_square_button: Press and hold then release to change between different modes.  Each mode sounds different and looks different on SDR waterfall and will begin with the CW ID.
+:white_square_button: Press and hold the push button then release to change between different modes after a delay of about 30 seconds.  Each mode sounds different and looks different on SDR waterfall and will begin with the CW ID.
 
-:white_square_button: To test the battery discharge, keep running in FSK mode for several hours (AA batteries) or over an hour (AAA batteries).  In FoxTelem,  you will see the battery voltage fall over time.
-
-:white_square_button: When the voltage falls below 3.5 Volts, Safe Mode will be activated and displayed in FoxTelem as Normal Mode FAIL.
-
-:white_square_button: When the voltage falls below 3.0 Volts, the CubeSatSim will shut down automatically.
-
-:white_square_button: If the CubeSatSim shuts down automatically, plug in the USB charging cable.  The Red Charging LED will illuminate.
-
-:white_square_button: After shutting down and having the charging cable plugged in, pressing the push button will most likely NOT power up the CubeSatSim.  This is normal.
-
-:white_square_button: After the CubeSatSim shuts down automatically, insert the RBF pin and plug in the USB power cable.  After about a minute, removing the RBF pin will power up the CubeSatSim.
-
-:white_square_button: It will take about twice as long to recharge as discharge, so several hours for AA batteries and two hours for the AAA batteries.
+(insert table here)
 
 ## AFSK Mode Tests
  
@@ -182,3 +170,18 @@
 
 :white_square_button: To power back up a CubeSatSim that has been shutdown and has the RBF pin inserted, remove the RBF pin.
  
+## Battery Discharge Tests
+
+:white_square_button: To test the battery discharge, keep running in FSK mode for several hours (AA batteries) or over an hour (AAA batteries).  In FoxTelem,  you will see the battery voltage fall over time.
+
+:white_square_button: When the voltage falls below 3.5 Volts, Safe Mode will be activated and displayed in FoxTelem as Normal Mode FAIL.
+
+:white_square_button: When the voltage falls below 3.0 Volts, the CubeSatSim will shut down automatically.
+
+:white_square_button: If the CubeSatSim shuts down automatically, plug in the USB charging cable.  The Red Charging LED will illuminate.
+
+:white_square_button: After shutting down and having the charging cable plugged in, pressing the push button will most likely NOT power up the CubeSatSim.  This is normal.
+
+:white_square_button: After the CubeSatSim shuts down automatically, insert the RBF pin and plug in the USB power cable.  After about a minute, removing the RBF pin will power up the CubeSatSim.
+
+:white_square_button: It will take about twice as long to recharge as discharge, so several hours for AA batteries and two hours for the AAA batteries.
