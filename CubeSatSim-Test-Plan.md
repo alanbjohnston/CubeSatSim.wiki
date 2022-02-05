@@ -12,7 +12,7 @@
 
 :white_square_button:  Removing the RBF switch will turn on the CubeSatSim. After about 30 seconds, the green LED should come on, and a few seconds later the blue LED should illuminate.
  
-:white_square_button: On power up, the CubeSatSim will automatically transmit on 434.9 MHz when the Blue Transmit LED is illuminated. The first thing it will transmit is a CW ID of HI HI DE CALLSIGN with FM modulation.  Listen with a radio or SDR on approximately 434.9 MHz FM demodulation to hear the callsign.
+:white_square_button: On power up, the CubeSatSim will automatically transmit on 434.9 MHz when the Blue Transmit LED is illuminated. The first thing it will transmit is a CW ID of HI HI DE CALLSIGN with FM modulation. (CALLSIGN will the the callsign you set with the `CubeSatSim/config -c` command.  If you have never set it, it will be the default AMSAT)  Listen with a radio or SDR on approximately 434.9 MHz FM demodulation to hear the callsign.
 
 :white_square_button: Depending on what mode the CubeSatSim is in, after the CW callsign, there will be delay of a few seconds or 30 seconds and then you should hear the telemetry or SSTV signal being transmitted.  The Blue Transmit LED should blink
 
