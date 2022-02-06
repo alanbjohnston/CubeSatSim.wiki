@@ -1,6 +1,8 @@
 # CubeSatSim Test Plan
 
-## Startup and LED Tests
+## Basic Tests
+
+### Startup and LED Tests
  
 :white_square_button: Start with the CubeSatSim shut down and the RBF pin inserted.  If not in this state, perform these steps:
 
@@ -18,7 +20,7 @@
 
 :white_square_button: The Red LED will illuminate when the USB charging cable is plugged in. Note: On some older CubeSatSim hardware (vB6 and older version), the Red LED will also illuminate when a solar panel is illuminated.
 
-## AFSK (APRS) Mode Tests
+### AFSK (APRS) Mode Tests
  
 :white_square_button: Set the CubeSatSim to AFSK mode (one blink of Green LED or by typing the command `CubeSatSim/config -a` when logged into the Pi) and around 434.9 MHz FM, you should hear the CW ID and then after a few seconds you should hear short APRS packets of about 2 seconds duration and see the Blue Transmit LED blink on and off with the packets.
 
@@ -32,9 +34,7 @@
 
 :white_square_button: The telemetry string should be displayed in the Comments field and should begin "hi hi" and then a series of three digit numbers.   
 
-:white_square_button: Pasting the telemetry string starting with "hi hi" into the telemetry spreadsheet (https://cubesatsim.org/telem) should show some currents, voltages, and temperatures.  Note that only solar panel current is displayed, so only strong illumination will generate charging current.
-
-## SSTV Tests
+### SSTV Tests
  
 :white_square_button: If in SSTV mode (four blinks of the Green LED), the Scottie 2 SSTV image should be easily decoded using MMSSTV or QSSTV, with a short break between images.
 
@@ -42,7 +42,7 @@
 
 :white_square_button: If a Pi Camera is plugged into the Pi Zero, the first image after reboot or reset will be an image of the CubeSatSim (black background).  After that, every 30 seconds, the Pi Camera LED should illuminate as a photo is taken, then that photo will be transmitted as the Blue LED illuminates.
 
-## FSK/BPSK Tests
+### FSK/BPSK Tests
 
 :white_square_button: Set the CubeSatSim to FSK mode (two blink of Green LED or by typing the command `CubeSatSim/config -f` when logged into the Pi) and around 434.9 MHz FM, you should hear the CW ID and then after a few seconds you should hear a carrier for about 30 seconds, then you should hear the telemetry signal, which sounds like a low rumbling sound.  If you zoom into the waterfall with an SDR,  you can see two peaks, which represents the two binary values being transmitted.
 
@@ -50,7 +50,7 @@
 
 :white_square_button: For both FSK and BPSK, after the startup sequence, the signal will be transmitted continuously.  The Blue Transmit LED will mostly be on, but will blink off ever 4 seconds when a new frame of telemetry data is being sent.
 
-## FSK/BPSK FoxTelem Tests
+### FSK/BPSK FoxTelem Tests
  
 :white_square_button: In FSK or BPSK mode, FoxTelem version 1.09 or later will decode lots of telemetry.  Having FoxTelem control an RTL-SDR or FunCube dongle is the simplest, although you will likely have to display the FFT spectrum and click on the signal peak. The FFT spectrum is at the bottom of the Input tab and is a red line.  If it isn’t displayed, select Decoder/Show FFT and it will be displayed. You might also need to drag a divider bar up from the bottom if your screen resolution is low. You may need to enter the Center Frequency of 434840 in the kHz box before clicking start (don't enter 434900).  You can also use an SDR or radio to tune the signal (FM demodulation for FSK and USB for BPSK) with the audio fed into FoxTelem, although this can be trickier to get working, especially with BPSK.
  
@@ -100,7 +100,7 @@
 
 :white_square_button: Similar data can be displayed in FoxTelem when the CubeSatSim is in BPSK mode and BPSK: Fox/Husky is selected for the Input.  Tuning BPSK is trickier and fewer frames will be decoded compared to FSK.  MIN and MAX payloads are sent every frame for BPSK, so they will update faster. The WOD tab will not show any data.
 
-## STEM Payload Tests
+### STEM Payload Tests
 
 :white_square_button: In FoxTelem, under Experiments, if the STEM Payload Board is plugged in and the Arduino programmed, it should show STEM Payload OK.  If there is no STEM Payload Board or the Arduino isn’t running the Payload software, it will show as FAIL.  If it is OK, there will be non-zero data for the sensors.  The rest of the tests in this section assume STEM Payload OK.
 
@@ -121,7 +121,29 @@
 :white_square_button: If it is tilted, more than one axis acceleration will show a value. If the CubeSatSim is jolted, the Blue LED on the STEM Payload board will illuminate, and be off if it is not being sharply moved.
 
 :white_square_button: In AFSK mode, if a STEM Payload board is plugged in and the Arduino programmed, there will be an additional string of BME280 xx yy zz aa MPU6050 bb cc dd ee ff gg XS hh ii jj XS 0 0.0 where the letters are digits.  
-  
+
+### Button Tests
+
+:white_square_button: If the CubeSatSim was shut down using the button and the RBF switch is not inserted, pressing and releasing the button will power it up.  
+
+:white_square_button: Pressing and holding the button until the Green Power LED blinks once will put the CubeSatSim into APRS mode.
+
+:white_square_button: Pressing and holding the button until the Green Power LED blinks twice will put the CubeSatSim into FSK mode.
+
+:white_square_button: Pressing and holding the button until the Green Power LED blinks three times will put the CubeSatSim into BPSK mode.
+
+:white_square_button: Pressing and holding the button until the Green Power LED blinks four times will put the CubeSatSim into SSTV mode.
+
+:white_square_button: Pressing and releasing button will reboot, and CubeSatSim will start back up in 40 seconds in the same mode.  
+
+:white_square_button: Pressing and holding the button until the Green LED blinks slowly will shut down the CubeSatSim.  
+
+:white_square_button: To power back up a CubeSatSim that has been shutdown, press and release the button if the RBF pin is not plugged in.
+
+:white_square_button: To power back up a CubeSatSim that has been shutdown and has the RBF pin inserted, remove the RBF pin.
+ 
+## Advanced Tests
+
 ## Command Line Tests
 
 Note: You only need to login to your Pi if you want to customize it or configure it.  If not, you can skip these tests.
@@ -158,26 +180,6 @@ Note: You only need to login to your Pi if you want to customize it or configure
 
 :white_square_button: To change the APRS coordinates, type `CubeSatSim/config -l` - you should see them change in the APRS packets after it starts up again.
 
-## Button Tests
-
-:white_square_button: If the CubeSatSim was shut down using the button and the RBF switch is not inserted, pressing and releasing the button will power it up.  
-
-:white_square_button: Pressing and holding the button until the Green Power LED blinks once will put the CubeSatSim into APRS mode.
-
-:white_square_button: Pressing and holding the button until the Green Power LED blinks twice will put the CubeSatSim into FSK mode.
-
-:white_square_button: Pressing and holding the button until the Green Power LED blinks three times will put the CubeSatSim into BPSK mode.
-
-:white_square_button: Pressing and holding the button until the Green Power LED blinks four times will put the CubeSatSim into SSTV mode.
-
-:white_square_button: Pressing and releasing button will reboot, and CubeSatSim will start back up in 40 seconds in the same mode.  
-
-:white_square_button: Pressing and holding the button until the Green LED blinks slowly will shut down the CubeSatSim.  
-
-:white_square_button: To power back up a CubeSatSim that has been shutdown, press and release the button if the RBF pin is not plugged in.
-
-:white_square_button: To power back up a CubeSatSim that has been shutdown and has the RBF pin inserted, remove the RBF pin.
- 
 ## Battery Discharge Tests
 
 :white_square_button: To test the battery discharge, keep running in FSK mode for several hours (AA batteries) or over an hour (AAA batteries).  In FoxTelem,  you will see the battery voltage fall over time.
@@ -193,3 +195,10 @@ Note: You only need to login to your Pi if you want to customize it or configure
 :white_square_button: After the CubeSatSim shuts down automatically, insert the RBF pin and plug in the USB power cable.  After about a minute, removing the RBF pin will power up the CubeSatSim.
 
 :white_square_button: It will take about twice as long to recharge as discharge, so several hours for AA batteries and two hours for the AAA batteries.
+
+## APRS or CW Telemetry Decoding Test
+
+:white_square_button: With the CubeSatSim in APRS or CW mode, copy the telemetry string beginning with "hi hi" followed by a string of 3 digit numbers.
+
+:white_square_button: Pasting the telemetry string starting with "hi hi" into the telemetry spreadsheet (https://cubesatsim.org/telem) should show some currents, voltages, and temperatures.  Note that only solar panel current is displayed, so only strong illumination will generate charging current.
+
