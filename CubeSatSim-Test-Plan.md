@@ -144,7 +144,7 @@
  
 ## Advanced Tests
 
-## Command Line Tests
+### Command Line Tests
 
 Note: You only need to login to your Pi if you want to customize it or configure it.  If not, you can skip these tests.
 
@@ -180,7 +180,7 @@ Note: You only need to login to your Pi if you want to customize it or configure
 
 :white_square_button: To change the APRS coordinates, type `CubeSatSim/config -l` - you should see them change in the APRS packets after it starts up again.
 
-## Battery Discharge Tests
+### Battery Discharge Tests
 
 :white_square_button: To test the battery discharge, keep running in FSK mode for several hours (AA batteries) or over an hour (AAA batteries).  In FoxTelem,  you will see the battery voltage fall over time.
 
@@ -196,7 +196,7 @@ Note: You only need to login to your Pi if you want to customize it or configure
 
 :white_square_button: It will take about twice as long to recharge as discharge, so several hours for AA batteries and two hours for the AAA batteries.
 
-## APRS or CW Telemetry Decoding Test
+### APRS or CW Telemetry Decoding Test
 
 :white_square_button: With the CubeSatSim in APRS or CW mode, copy the telemetry string beginning with "hi hi" followed by a string of 3 digit numbers.
 
