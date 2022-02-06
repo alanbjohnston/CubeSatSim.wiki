@@ -5,32 +5,34 @@
 :white_square_button: Start with the CubeSatSim shut down and the RBF pin inserted.  If not in this state, perform these steps:
 
 - [ ] If Green Power LED is not illuminated, insert RBF pin. 
-- [ ] If Green Power LED is illuminated, press and hold push button until the Green LED flashes slowly.  Release the push button and the Green LED will go out, then the Blue LED will go out.  After 30 seconds, insert the RBF pin.
+- [ ] If Green Power LED is illuminated, press and hold pushbutton until the Green LED flashes slowly.  Release the pushbutton and the Green LED will go out, then the Blue LED will go out.  After 30 seconds, insert the RBF pin.
 - [ ] If you are logged into the Pi, type this command: `sudo shutdown now` After 30 seconds, insert the RBF pin. 
  
-:white_square_button: With the RBF pin inserted, the CubeSatSim is off and pressing the push button will not turn it on.  
+:white_square_button: With the RBF pin inserted, the CubeSatSim is off and pressing the pushbutton will not turn it on.  
 
-:white_square_button:  Removing the RBF switch will turn on the CubeSatSim. After about 30 seconds, the Green LED should come on, and a few seconds later the Blue LED should illuminate.
+:white_square_button:  Removing the RBF switch will turn on the CubeSatSim. Some small LEDs on the STEM Payload board will immediately illuminate.  The small green LED on the Pi Zero will illuminate and blink. After about 30 seconds, the Green LED should come on, and a few seconds later the Blue LED should illuminate.
  
 :white_square_button: On power up, the CubeSatSim will automatically transmit on 434.9 MHz when the Blue Transmit LED is illuminated. The first thing it will transmit is a CW ID of HI HI DE CALLSIGN with FM modulation. (CALLSIGN will the the callsign you set by typing the `CubeSatSim/config -c` command when logged into the Pi.  If you have never set it, it will be the default AMSAT)  Listen with a radio or SDR on approximately 434.9 MHz FM demodulation to hear the callsign.
 
 :white_square_button: Depending on what mode the CubeSatSim is in, after the CW callsign, there will be delay of a few seconds or 30 seconds and then you should hear the telemetry or SSTV signal being transmitted.  The Blue Transmit LED will sometimes be on, sometimes off depending on the mode.
 
-:white_square_button: Red LED will illuminate when the USB charging cable is plugged in. Note: On some older CubeSatSim hardware (vB6 and older version), the Red LED will also illuminate when a solar panel is illuminated.
+:white_square_button: The Red LED will illuminate when the USB charging cable is plugged in. Note: On some older CubeSatSim hardware (vB6 and older version), the Red LED will also illuminate when a solar panel is illuminated.
 
 ## AFSK (APRS) Mode Tests
  
-:white_square_button: Set to AFSK mode (one blink of Green LED or by typing the command `CubeSatSim/config -a` when logged into the Pi), APRS telemetry should give coordinates and the telemetry string.  
+:white_square_button: Set the CubeSatSim to AFSK mode (one blink of Green LED or by typing the command `CubeSatSim/config -a` when logged into the Pi) and around 434.9 MHz FM, you should hear the CW ID and then after a few seconds you should hear short APRS packets of about 2 seconds duration and see the Blue Transmit LED blink on and off with the packets.
+
+:white_square_button: A radio with an APRS TNC or a Ground Station with Direwolf or the OpenWebRX Web SDR set to DIG (Digital) Packet around 434.9 MHz will decode the APRS telemetry packets
 
 :white_square_button: One packet is sent about every 4 seconds. 
 
+:white_square_button: The packets should contain: the CALLSIGN with a suffix of -11 and latitude and longitude coordinates.  The values should be the ones you set using the command line (`CubeSatSim/config -c` for the callsign and `CubeSatSim/config -l` for the latitude and longitude, of if you never set them, they will be the default callsign AMSAT and the default coordinates of Washington, DC, AMSAT's headquarters.  
+
 :white_square_button: The APRS icon should be a satellite.  
 
-:white_square_button: The telemetry string should begin hi hi 100 … to 650.   
+:white_square_button: The telemetry string should be displayed in the Comments field and should begin "hi hi" and then a series of three digit numbers.   
 
-:white_square_button: Pasting into the telemetry spreadsheet should show some currents, voltages, and temperatures.  There are limitations: only solar panel current is displayed, so only strong illumination will generate charging current.
-
-:white_square_button: If you are logged into the Pi, you can type `CubeSatSim/config -l` and change the APRS coordinates - you should see them change in the APRS packets after it starts up again.
+:white_square_button: Pasting the telemetry string starting with "hi hi" into the telemetry spreadsheet (https://cubesatsim.org/telem) should show some currents, voltages, and temperatures.  Note that only solar panel current is displayed, so only strong illumination will generate charging current.
 
 ## SSTV Tests
  
@@ -41,6 +43,14 @@
 :white_square_button: If a Pi Camera is plugged into the Pi Zero, the first image after reboot or reset will be an image of the CubeSatSim (black background).  After that, every 30 seconds, the Pi Camera LED should illuminate as a photo is taken, then that photo will be transmitted as the Blue LED illuminates.
 
 ## FSK/BPSK Tests
+
+:white_square_button: Set the CubeSatSim to FSK mode (two blink of Green LED or by typing the command `CubeSatSim/config -f` when logged into the Pi) and around 434.9 MHz FM, you should hear the CW ID and then after a few seconds you should hear a carrier for about 30 seconds, then you should hear the telemetry signal, which sounds like a low rumbling sound.  If you zoom into the waterfall with an SDR,  you can see two peaks, which represents the two binary values being transmitted.
+
+:white_square_button: Set the CubeSatSim to BPSK mode (three blink of Green LED or by typing the command `CubeSatSim/config -b` when logged into the Pi) and around 434.9 MHz FM, you should hear the CW ID and then after a few seconds you should hear a carrier for about 15 seconds, then about 15 seconds of silence, then you should hear the telemetry signal, which sounds like a buzzing sound.  If you zoom into the waterfall with an SDR,  you can see a rounded peak.  Note that to hear BPSK properly, you should demodulate with USB (Upper Side Band).
+
+:white_square_button: For both FSK and BPSK, after the startup sequence, the signal will be transmitted continuously.  The Blue Transmit LED will mostly be on, but will blink off ever 4 seconds when a new frame of telemetry data is being sent.
+
+## FSK/BPSK FoxTelem Tests
  
 :white_square_button: In FSK or BPSK mode, FoxTelem version 1.09 or later will decode lots of telemetry.  Having FoxTelem control an RTL-SDR or FunCube dongle is the simplest, although you will likely have to display the FFT spectrum and click on the signal peak. The FFT spectrum is at the bottom of the Input tab.  If it isn’t displayed, select Decoder/Show FFT and it will be displayed.  You may need to enter the Center Frequency of 434900 in the kHz box before clicking start.  You can also use an SDR or radio to tune the signal (FM demodulation for FSK and USB for BPSK) with the audio fed into FoxTelem, although this can be trickier to get working, especially with BPSK.
  
@@ -55,8 +65,6 @@
 :white_square_button: FoxTelem decodes three types of telemetry frames: RT (Real-Time, instantaneous sensor readings), MIN (Minimum values stored since the last reboot or reset), and MAX (Maximum values stored since the last reboot or reset). Values of 0000 indicates no data has been decoded for this type of frames.  MIN and MAX frames are sent about every 5 frames, so it might take up to 40 seconds to have received all three types of frames.  If one of the columns stays at 0 for all the values,  it means that type of frame has not been decoded.
 
 :white_square_button: The battery voltage (Cell A+B+C, which means the three NiMH cells in series) should read in the range of 4.5 V to 3.0 V.  If it is 3.9 V or higher, it is fully charged.  If it is 3.5 V or lower, it is low on charge.
-
-## FSK/BPSK FoxTelem Tests
 
 :white_square_button: First look at the Temperature field under Computer Hardware.  This temperature should vary slightly with each frame decoded, indicating that new values are being received.
 
@@ -148,6 +156,8 @@ Note: You only need to login to your Pi if you want to customize it or configure
 
 :white_square_button: Turn on Simulated Telemetry by typing `CubeSatSim/config -m` then typing `y` for yes. In FoxTelem you will see Simulated Mode ON and also the values changing.  Make sure you change it back by running `CubeSatSim/config -m` then typing `n` for no or you will be confused next time you run your CubeSatSim!
 
+:white_square_button: To change the APRS coordinates, type `CubeSatSim/config -l` - you should see them change in the APRS packets after it starts up again.
+
 ## Button Tests
 
 :white_square_button: If the CubeSatSim was shut down using the button and the RBF switch is not inserted, pressing and releasing the button will power it up.  
@@ -178,7 +188,7 @@ Note: You only need to login to your Pi if you want to customize it or configure
 
 :white_square_button: If the CubeSatSim shuts down automatically, plug in the USB charging cable.  The Red Charging LED will illuminate.
 
-:white_square_button: After shutting down and having the charging cable plugged in, pressing the push button will most likely NOT power up the CubeSatSim.  This is normal.
+:white_square_button: After shutting down and having the charging cable plugged in, pressing the pushbutton will most likely NOT power up the CubeSatSim.  This is normal.
 
 :white_square_button: After the CubeSatSim shuts down automatically, insert the RBF pin and plug in the USB power cable.  After about a minute, removing the RBF pin will power up the CubeSatSim.
 
