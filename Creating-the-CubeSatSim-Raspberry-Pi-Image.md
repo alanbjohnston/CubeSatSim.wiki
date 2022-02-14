@@ -1,8 +1,8 @@
 These are the exact steps I used to create the Pi image, so  you can recreate it if you want:
 
-1. Download the Buster Pi OS Lite image (the installer does not yet work with Bullseye):
+1. Download the Pi OS Lite image :
 
-https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2021-05-28/2021-05-07-raspios-buster-armhf-lite.zip
+https://www.raspberrypi.com/software/
 
 2. Mount boot and create the `wpa_supplicant.conf `file and `ssh` file so that when it boots it has WiFi and SSH is enabled.
 
