@@ -1,12 +1,12 @@
 These are the exact steps I used to create the Pi image, so  you can recreate it if you want:
 
-1. Download the Pi OS Lite image :
+1. Download the Pi OS Lite image and write it to a micro SD card:
 
 https://www.raspberrypi.com/software/
 
-2. Mount boot and create the `wpa_supplicant.conf `file and `ssh` file so that when it boots it has WiFi and SSH is enabled.
+2. Mount the SD card on another computer and mount boot and create the `wpa_supplicant.conf `file and `ssh` file so that when it boots it has WiFi and SSH is enabled.
 
-3. Logged in using ssh with username `pi` and password `raspberry`
+3. Plug the micro SD card into the Pi and power it up.  Log in the Pi using ssh with username `pi` and password `raspberry`
 
 4. ran `sudo raspi-config`
 
