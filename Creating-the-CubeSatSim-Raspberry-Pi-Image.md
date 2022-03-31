@@ -16,7 +16,7 @@ https://www.raspberrypi.com/software/
 
 7. Edited the Message of the Day file `sudo vi /etc/motd`  Added these lines to it:
 
-`This Raspberry Pi image has the CubeSatSim v1.0 software installed`
+`This Raspberry Pi image has the CubeSatSim v1.x software installed`
 
 `and runs automatically as systemd cubesatsim.service. For more`
 
