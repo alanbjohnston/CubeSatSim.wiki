@@ -2,11 +2,13 @@ Coming soon is the new CubeSatSim Lite - an all new board that provides the func
 
 # CubeSatSim Lite
 
-The circuit board for the CubeSatSim Lite vB3 is shown here
+The circuit board for the CubeSatSim Lite vB5 is shown here
 
-![CubeSatSim Lite](https://countingfromzero.net/amsat/cubesatsim_lite_vB3.jpg)
+![CubeSatSim Lite](http://countingfromzero.net/amsat/vb5/lite_vb5_blank.jpg)
 
 The CubeSatSim Lite board has all SMD components except for the GPIO connector and will be available at the AMSAT Store fully assembled.
+
+![CubeSatSim Lite](http://countingfromzero.net/amsat/vb5/lite_vb5_built.jpg)
 
 The BOM is available here: https://docs.google.com/spreadsheets/d/1aipwo_GPjR6v25ptgmX-ytKo2cidzvXjQHHQDvVWahU/edit?usp=sharing
 
@@ -16,9 +18,9 @@ Here is the ReadMe for the CubeSatSim Lite: https://cubesatsim.org/download/cube
 
 Here is a set of videos about the CubeSatSim Lite: https://cubesatsim.org/lite-videos
 
-A fully assembled CubeSatSim Lite board is shown here:
+A fully assembled CubeSatSim Lite board is shown here running:
 
-![CubeSatSim Lite](https://countingfromzero.net/amsat/cubesatsim_lite_complete.jpg)
+![CubeSatSim Lite](http://countingfromzero.net/amsat/vb5/lite_vb5_running.jpg)
 
 Here is one with a small USB power pack, Pi Camera, and mounted in a 3D printed 1U frame:
 
