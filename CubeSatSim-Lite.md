@@ -10,7 +10,7 @@ The CubeSatSim Lite board has all SMD components except for the GPIO connector a
 
 ![CubeSatSim Lite](http://countingfromzero.net/amsat/vb5/lite_vb5_built.jpg)
 
-The BOM is available here: https://docs.google.com/spreadsheets/d/1aipwo_GPjR6v25ptgmX-ytKo2cidzvXjQHHQDvVWahU/edit?usp=sharing
+The BOM is available here: https://docs.google.com/spreadsheets/d/1v_T4uaTjKZPN4c26VVDA-Z5S3OZPmDB2Mxq0PVaXGuc/edit?usp=sharing
 
 The CubeSatSim Lite runs the same software as the CubeSatSim but it generates simulated telemetry.  The parameters are randomly generated each time it restarts.
 
@@ -28,6 +28,6 @@ Here is one with a small USB power pack, Pi Camera, and mounted in a 3D printed 
 
 Here is the schematic for the CubeSatSim Lite Board
 
-https://github.com/alanbjohnston/CubeSatSim/blob/master/hardware/lite/vB3/cubesat-sim-lite-0.3_schematic.pdf
+https://github.com/alanbjohnston/CubeSatSim/blob/master/hardware/lite/vB5/cubesat-sim-lite-0.5_schematic.pdf
 
 Back to the [CubeSat Simulator Wiki Home](Home)
