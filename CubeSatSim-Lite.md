@@ -28,6 +28,6 @@ Here is one with a small USB power pack, Pi Camera, and mounted in a 3D printed 
 
 Here is the schematic for the CubeSatSim Lite Board
 
-https://github.com/alanbjohnston/CubeSatSim/blob/master/hardware/lite/vB5/cubesat-sim-lite-0.5_schematic.pdf
+https://github.com/alanbjohnston/CubeSatSim/blob/master/hardware/lite/vB5/cubesatsim-lite-0.5_schematic.pdf
 
 Back to the [CubeSat Simulator Wiki Home](Home)
