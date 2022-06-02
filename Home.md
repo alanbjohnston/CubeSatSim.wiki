@@ -38,6 +38,10 @@ There is a 3D printed frame, including solar panels:
 
 ![Frame Built](http://countingfromzero.net/amsat/vb5/frame_panels2.JPG)
 
+Here is a block diagram of the design:
+
+![Block Diagram](http://countingfromzero.net/amsat/block-diagram.png)
+
 Parts List to build the CubeSatSim is available here http://cubesatsim.org/bom  
 Here is a photo of a kit of parts:
 
