@@ -59,17 +59,17 @@ Apply plenty of liquid flux to all pins, then place the part on the pads. Again,
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3743.jpeg)
 
-Then, solder one pin on the other side of the part, in this case the lower left pin.  Keep applying soldering until the whole pad is filled and the solder is a nice triangle that bridges the pin and the pad.
+Then, solder one pin on the other side of the part, in this case the lower left pin.  You may need to apply more liquid flux. Keep applying soldering until the whole pad is filled and the solder is a nice triangle that bridges the pin and the pad.
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3746.jpeg)
 
-Continue soldering the rest of the pins.  You may need to apply more liquid flux. 
+Continue soldering the rest of the pins.  
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3754.jpeg)
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3757.jpeg)
 
-This image shows a good solder joint on the right and a bad one on the left.  Instead of the triangular shape, the solder is in a ball and does not make good contact with the pin.  Apply lots of liquid flux and reheat, making sure the pin gets heat. 
+This image shows a good solder joint on the right and a bad one on the left.  On the right see the triangular shape that covers the pad and connects to the pin. On the left, the solder is in a ball and does not make good contact with the pin.  Apply lots of liquid flux and reheat, making sure the pin gets heat. 
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3762.jpeg)
 
@@ -80,6 +80,27 @@ Now, both pins are fixed.
 A closeup.
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3765.jpeg)
+
+Next, solder the three integrated circuits (IC):
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3775.jpeg)
+
+You will need to bend the pins slightly to insert them in the PCB.  Pay attention to the "dot" on the IC that marks pin 1, and make sure it is in the upper left when the board is in this position.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3783.jpeg)
+
+Solder only one pin on each IC, then double check the pin 1 mark and the IC is inserted correctly before soldering the rest of the pins.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3784.jpeg)
+
+Now solder the female pin headers for the Pico, BME, and MPU sensors.  NOTE: You can also solder the Pico directly onto the board if you are comfortable drag soldering SMD parts.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3794.jpeg)
+
+You can use the male pin headers to space and align the sockets for the Pico.  Or, if you have a Pico with the male headers already soldered in (Pico H), you can plug in the Pico to set the socket spacing and alignment while you solder the first pins.  Solder one pin on each side of the socket, then check alignment before soldering the remaining pins.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3795.jpeg)
+
 
 
 
