@@ -137,9 +137,22 @@ and soldered on the top.  Solder one pin on either side, then carefully check th
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3813.jpeg)
 
+Then solder the remaining pins.
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3818.jpeg)
 
-Now install a bunch of resistors:
+Now install a bunch of resistors. Make sure the 68 Ohm resistors are rated at 1/2 W - they should be much longer and wider than the other resistors since they need to absorb power from the SR_FRS transmitter board.
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3819.jpeg)
+
+Bend the pins since all resistors are mounted vertically:
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3821.jpeg)
+
+Bend the pins over slightly and solder only one pin on each resistor, then check to make sure it is fully inserted and aligned.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3824.jpeg)
+
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3825.jpeg)
+
