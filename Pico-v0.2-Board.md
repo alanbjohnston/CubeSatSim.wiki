@@ -55,23 +55,31 @@ Next solder the SR_FRS board.
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3741.jpeg)
 
-Apply plenty of liquid flux to all pins, then place the part on the pads. Again, solder one pin while holding down the part with the tweezers. 
+Apply plenty of liquid flux to all pins, then place the part on the pads. Again, solder one pin while holding down the part with the tweezers. Here, I solder the pin on the lower left.
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3743.jpeg)
 
-Then, solder one pin on the other side of the part.
+Then, solder one pin on the other side of the part, in this case the lower left pin.  Keep applying soldering until the whole pad is filled and the solder is a nice triangle that bridges the pin and the pad.
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3746.jpeg)
+
+Continue soldering the rest of the pins.  You may need to apply more liquid flux. 
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3754.jpeg)
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3757.jpeg)
 
+This image shows a good solder joint on the right and a bad one on the left.  Instead of the triangular shape, the solder is in a ball and does not make good contact with the pin.  Apply lots of liquid flux and reheat, making sure the pin gets heat. 
+
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3762.jpeg)
 
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3765.jpeg)
+Now, both pins are fixed.
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3774.jpeg)
+
+A closeup.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3765.jpeg)
 
 
 
