@@ -192,7 +192,7 @@ Do the same for the 1x8 male pin header for the MPU6050 board.
 
 The two boards can then be plugged in and tested.  Next, solder the right angle female camera connector
 
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3840.jpeg)
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3842.jpeg)
 
 Then, plug the ESP32-CAM board in as shown:
 
