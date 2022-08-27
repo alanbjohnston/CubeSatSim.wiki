@@ -32,6 +32,9 @@ Here is a video of the assembly part of this step:
 
 Here is the Pico v0.2 PCB:
 
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3253.jpeg)
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3254.jpeg)
+
 First solder the surface mount parts. You will need these tools:
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3729.jpeg)
