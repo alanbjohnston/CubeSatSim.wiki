@@ -31,8 +31,21 @@ Here is a video of the assembly part of this step:
 
 Here is the Pico v0.2 PCB:
 
-First solder the surface mount parts which includes the SAW Filter and the SR_FRS board.
+First solder the surface mount parts. You will need these tools:
 
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3729.jpeg)
 
-![Pico PCB](![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3728.jpeg)
+Start with the SAW Filter and the SR_FRS board.  
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3728.jpeg)
+
+Apply liquid flux to the footprint, 
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3731.jpeg)
+
+then place the SAW filter with tweezers. 
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3732.jpeg)
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3728.jpeg)
 
