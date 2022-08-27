@@ -2,7 +2,6 @@
 
 These are the instructions for building the STEM Payload board.
 
-![Pico PCB](http://countingfromzero.net/amsat/pico-0v2/)
 
 You will need these tools:
 
@@ -35,5 +34,5 @@ Here is the Pico v0.2 PCB:
 First solder the surface mount parts which includes the SAW Filter and the SR_FRS board.
 
 
-![Pico PCB](![Pico PCB](http://countingfromzero.net/amsat/pico-0v2/IMG_3728.jpeg)
+![Pico PCB](![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3728.jpeg)
 
