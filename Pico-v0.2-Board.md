@@ -165,8 +165,49 @@ The large electrolytic capacitor has one pin marked negative polarity.  Make sur
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3828.jpeg)
 
-Here the parts are installed.
+Then, install the SMA antenna connector if you are not using the tape measure antenna:
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3832.jpeg)
+
+## Initial Testing
+
+With the antenna installed, you can now test the Pico board so far by connecting a micro USB cable:
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3838.jpeg)
+
+You can then install the Pico software by following the steps here https://github.com/alanbjohnston/CubeSatSim/releases
+
+## Continuing the Build
+
+Solder the 1x4 male pin header to the BME280 board.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3839.jpeg)
+
+Do the same for the 1x8 male pin header for the MPU6050 board.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3840.jpeg)
+
+The two boards can then be plugged in and tested.  Next, solder the right angle female camera connector
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3840.jpeg)
+
+Then, plug the ESP32-CAM board in as shown:
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3844.jpeg)
+
+Next, install and solder the green LEDs.  Make sure the longer pin is inserted in the hole labeled '+'
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3846.jpeg)
+
+Install and solder the blue LEDs
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3847.jpeg)
+
+Then install the red LED.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3848.jpeg)
+
+
+
 
 
