@@ -1,7 +1,8 @@
 # Building the Pico v0.2 Board
 
-These are the instructions for building the STEM Payload board.
+These are the instructions for building the Pico board.
 
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3871.jpeg)
 
 You will need these tools:
 
@@ -203,11 +204,38 @@ Install and solder the blue LEDs
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3847.jpeg)
 
-Then install the red LED.
-
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3848.jpeg)
 
+Then install the red LED.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3849.jpeg)
+
+Install more resistors:
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3850.jpeg)
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3851.jpeg)
+
+Solder the switch and RBF connector.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3852.jpeg)
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3853.jpeg)
+
+And then install the last few components:
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3854.jpeg)
+
+The USB-C breadboard is inserted on the bottom of the PCB upside down. Double and triple check this part before soldering in:
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3873.jpeg)
+
+## Final Testing
+
+The Pico board can now be fully tested. If the Pico software is installed, you should see all four green and blue LEDs blink on startup, and the green should stay on solid and blue blink when transmitting
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3855.jpeg)
 
 
-
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3871.jpeg)
 
