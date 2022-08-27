@@ -153,6 +153,20 @@ Bend the pins over slightly and solder only one pin on each resistor, then check
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3824.jpeg)
 
+Trim the leads.
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3825.jpeg)
+
+Next, solder two capacitors and two resistors:
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3826.jpeg)
+
+The large electrolytic capacitor has one pin marked negative polarity.  Make sure it is installed this way:
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3828.jpeg)
+
+Here the parts are installed.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3832.jpeg)
+
 
