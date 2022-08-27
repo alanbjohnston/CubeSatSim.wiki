@@ -47,5 +47,15 @@ then place the SAW filter with tweezers.
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3732.jpeg)
 
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3728.jpeg)
+While soldering the first pin, hold the part in place by pressing down with the tweezers.  Once one pin is soldered, the part should stay in place as you solder the remaining parts.  Be careful not to apply too much solder.  If there are any bridges, apply lots of liquid flux then drag the soldering iron across the pins and the bridge should go away.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3735.jpeg)
+
+Next solder the SR_FRS board.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3741.jpeg)
+
+Apply plenty of liquid flux to all pins, then place the part on the pads. Again, solder one pin while holding down the part with the tweezers. 
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3735.jpeg)
 
