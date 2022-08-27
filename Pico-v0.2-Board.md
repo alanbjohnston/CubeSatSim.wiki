@@ -1,4 +1,4 @@
-# 8.1 Building the STEM Payload Board
+# Building the Pico v0.2 Board
 
 These are the instructions for building the STEM Payload board.
 
@@ -101,6 +101,26 @@ You can use the male pin headers to space and align the sockets for the Pico.  O
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3795.jpeg)
 
+Make sure the BME and MPU female headers are in place before soldering one pin, then checking.
 
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3800.jpeg)
 
+Here's how it looks with the female sockets installed:
 
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3803.jpeg)
+
+If they aren't already soldered, solder the male pins to the Pico board.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3804.jpeg)
+
+Insert the male pin header into the sockets.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3805.jpeg)
+
+Place the Pico board on top and solder the pins.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3806.jpeg)
+
+Here's how it looks when fully soldered:
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3808.jpeg)
