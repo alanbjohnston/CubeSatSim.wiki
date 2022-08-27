@@ -123,4 +123,16 @@ Place the Pico board on top and solder the pins.
 
 Here's how it looks when fully soldered:
 
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3808.jpeg)
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3807.jpeg)
+
+Next, install the stacking GPIO header.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3809.jpeg)
+
+The stacking GPIO pin header is inserted on the bottom of the PCB
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3811.jpeg)
+
+and soldered on the top.  Solder one pin on either side, then carefully check that it is fully inserted and straight and mounted on the correct side.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3813.jpeg)
