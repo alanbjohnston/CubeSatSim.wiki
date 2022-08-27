@@ -57,5 +57,21 @@ Next solder the SR_FRS board.
 
 Apply plenty of liquid flux to all pins, then place the part on the pads. Again, solder one pin while holding down the part with the tweezers. 
 
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3735.jpeg)
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3743.jpeg)
+
+Then, solder one pin on the other side of the part.
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3746.jpeg)
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3754.jpeg)
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3757.jpeg)
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3762.jpeg)
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3765.jpeg)
+
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3774.jpeg)
+
+
 
