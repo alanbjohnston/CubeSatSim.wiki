@@ -18,3 +18,6 @@ Here is a peek of a beta Pico board:
 
 ![Pico PCB](https://countingfromzero.net/amsat/Pico.jpg)
 
+Some very draft assembly instructions are here: 
+
+https://github.com/alanbjohnston/CubeSatSim/wiki/Pico-v0.2-Board
