@@ -134,29 +134,6 @@ Secure the tape measure antenna using the screw and the nut. The screw will cut 
 ![IMG_4097](https://user-images.githubusercontent.com/25288070/192168693-c606803b-0b8d-46d3-af6d-a17211a5771e.jpeg)
 
 
-
-For the antenna, either mount the SMA connector, X11, a chip antenna, E1, and a 0 Ohm jumper R28, or cut a length of tape measure to be 1/4 wavelength of 434.9 MHz (16.4cm) as shown here:
-
-![antenna](http://countingfromzero.net/amsat/pico0v3/IMG_4096.jpeg)
-
-Use the screw and nut to secure the tape measure length to the antenna connector:
-
-![Pico socket](http://countingfromzero.net/amsat/pico0v3/IMG_4097.jpeg)
-
-The CubeSatSim can now be tested in FSK and BPSK modes.  The Raspberry Pi Pico needs to be programmed.  Download the latest .UF2 file here:
-
-https://github.com/alanbjohnston/CubeSatSim/releases
-
-To install it, follow these steps:
-
-* Plug your Raspberry Pi Pico into your computer using the micro USB port while holding down the BOOTSEL button (white button on the Pico). It should mount as a drive RPI-RP2.
-* Drag the .UF2 file from this release to the Pico flash drive
-* You can monitor the serial output using Arduino or a terminal emulator such as PUTTY to see the log files or make configuration changes.
-
-![Testing FSK and BPSK](http://countingfromzero.net/amsat/pico0v3/IMG_4100%202.jpeg)
-
-You should receive a radio signal on 434.9 MHz.  If you have a Ground Station with FoxTelem, you can decode the packets.  You can change modes by typing on the serial port (FSK is f while BPSK is b) or by pressing and holding the BOOTSEL button on the Pico (FSK is two blinks while BPSK is 3 blinks).
-
 Next, install the stacking GPIO header J1:
 
 ![stacking GPIO header](http://countingfromzero.net/amsat/pico0v3/IMG_4146.jpeg)
@@ -172,6 +149,21 @@ Flip the PCB over and solder all 40 pins on the top, being careful not to let th
 Here's how the look when they are installedL
 
 ![attenuator](http://countingfromzero.net/amsat/pico0v3/IMG_4150.jpeg)
+
+The CubeSatSim can now be tested in the FSK and BPSK modes.  The Raspberry Pi Pico needs to be programmed.  Download the latest .UF2 file here:
+
+https://github.com/alanbjohnston/CubeSatSim/releases
+
+To install it, follow these steps:
+
+* Plug your Raspberry Pi Pico into your computer using the micro USB port while holding down the BOOTSEL button (white button on the Pico). It should mount as a drive RPI-RP2.
+* Drag the .UF2 file from this release to the Pico flash drive
+* You can monitor the serial output using Arduino or a terminal emulator such as PUTTY to see the log files or make configuration changes.
+
+![Testing FSK and BPSK](http://countingfromzero.net/amsat/pico0v3/IMG_4100%202.jpeg)
+
+You should receive a radio signal on 434.9 MHz.  If you have a Ground Station with FoxTelem, you can decode the packets.  You can change modes by typing on the serial port (FSK is f while BPSK is b) or by pressing and holding the BOOTSEL button on the Pico (FSK is two blinks while BPSK is 3 blinks).
+
 
 
 Install the Red, Green, and Blue LEDs LED3, LED4, and LED5, and the associated resistors R32, R34, and R35.
