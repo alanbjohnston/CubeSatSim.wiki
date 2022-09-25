@@ -107,84 +107,18 @@ Next, mount the 1x20 female sockets for the Pico.  NOTE: You can also solder the
 
 You can use the male pin headers to space and align the sockets for the Pico.  Or, if you have a Pico with the male headers already soldered in (Pico H), you can plug in the Pico to set the socket spacing and alignment while you solder the first pins.  Solder one pin on each side of the socket, then check alignment before soldering the remaining pins.
 
-For the antenna, either mount the SMA connector, X11, a chip antenna, E1, and a 0 Ohm jumper R28, or cut a length of tape measure to be 1/4 wavelength of 434.9 MHz (16.4cm) as shown here:
+For the antenna, either mount the SMA connector, X11, a chip antenna, E1, and a 0 Ohm jumper R28, or cut a length of tape measure to be 1/4 wavelength of 434.9 MHz 
 
-![antenna](http://countingfromzero.net/amsat/pico0v3/IMG_4096.jpeg)
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3795.jpeg)
 
-Use the screw and nut to secure the tape measure length to the antenna connector:
+Make sure the BME and MPU female headers are in place before soldering one pin, then checking.
 
-![Pico socket](http://countingfromzero.net/amsat/pico0v3/IMG_4097.jpeg)
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3800.jpeg)
 
-The CubeSatSim can now be tested in FSK and BPSK modes.  The Raspberry Pi Pico needs to be programmed.  Download the latest .UF2 file here:
+Here's how it looks with the female sockets installed:
 
-https://github.com/alanbjohnston/CubeSatSim/releases
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3803.jpeg)
 
-To install it, follow these steps:
+Next if the USB-C connector isn't already installed (J9), install the Sparkfun USB-C breakout board.
 
-* Plug your Raspberry Pi Pico into your computer using the micro USB port while holding down the BOOTSEL button (white button on the Pico). It should mount as a drive RPI-RP2.
-* Drag the .UF2 file from this release to the Pico flash drive
-* You can monitor the serial output using Arduino or a terminal emulator such as PUTTY to see the log files or make configuration changes.
-
-![Testing FSK and BPSK](http://countingfromzero.net/amsat/pico0v3/IMG_4100%202.jpeg)
-
-You should receive a radio signal on 434.9 MHz.  If you have a Ground Station with FoxTelem, you can decode the packets.  You can change modes by typing on the serial port (FSK is f while BPSK is b) or by pressing and holding the BOOTSEL button on the Pico (FSK is two blinks while BPSK is 3 blinks).
-
-Next, install the stacking GPIO header J1:
-
-![stacking GPIO header](http://countingfromzero.net/amsat/pico0v3/IMG_4146.jpeg)
-
-It is inserted on the bottom as shown here:
-
-![stacking GPIO header on bottom](http://countingfromzero.net/amsat/pico0v3/IMG_4147.jpeg)
-
-Flip the PCB over and solder all 40 pins on the top, being careful not to let the solder climb up the pin.  Next, install the 68 Ohm 1/2 Watt resistors R26 and R31.  These resistors are fatter and longer than the other resistors since they have to attenuate the transmitter power. Also install the 180 Ohm R29.
-
-![stacking GPIO header on bottom](http://countingfromzero.net/amsat/pico0v3/IMG_4148.jpeg)
-
-Here's how the look when they are installedL
-
-![attenuator](http://countingfromzero.net/amsat/pico0v3/IMG_4150.jpeg)
-
-Next install the and the J2 1x8 female header for the MPU6050, and the J3 1x4 female header for the BME280.  Solder just one pin, then check to make sure it is straight and fully inserted: 
-
-![headers](http://countingfromzero.net/amsat/pico0v3/IMG_4151.jpeg)
-
-Here's how it looks with the Si5351, BME, and MPU plugged in:
-
-![stacking GPIO header on bottom](http://countingfromzero.net/amsat/pico0v3/IMG_4159.jpeg)
-
-If they aren't already soldered, solder the male pins to the Pico board.
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3804.jpeg)
-
-Insert the male pin header into the sockets.
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3805.jpeg)
-
-Place the Pico board on top and solder the pins.
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3806.jpeg)
-
-Here's how it looks when fully soldered:
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3807.jpeg)
-
-Next, install the stacking GPIO header.
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3809.jpeg)
-
-The stacking GPIO pin header is inserted on the bottom of the PCB
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3811.jpeg)
-
-and soldered on the top.  Solder one pin on either side, then carefully check that it is fully inserted and straight and mounted on the correct side.
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3813.jpeg)
-
-Then solder the remaining pins.
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3818.jpeg)
-
-Now install a bunch of resistors:
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3819.jpeg)
+![IMG_4160](https://user-images.githubusercontent.com/25288070/192168101-62c67c14-7748-4ade-89ee-842a0ca01453.jpeg)
