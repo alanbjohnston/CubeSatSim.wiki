@@ -97,11 +97,17 @@ Now, solder the Adafruit Si5351 breakout board using a female socket:
 
 ![Si5351](http://countingfromzero.net/amsat/pico0v3/IMG_4093.jpeg)
 
-Now solder the female pin headers for the Pico, BME, and MPU sensors.  NOTE: You can also solder the Pico directly onto the board if you are comfortable drag soldering SMD parts.
+Solder the 1x7 pin female socket, the insert the 1x7 male pin header and solder onto the Si5351 board
 
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3794.jpeg)
+![Si5351](http://countingfromzero.net/amsat/pico0v3/IMG_4094.jpeg)
+
+Next, mount the 1x20 female sockets for the Pico.  NOTE: You can also solder the Pico directly onto the board if you are comfortable drag soldering SMD parts.
+
+![Pico socket](http://countingfromzero.net/amsat/pico0v3/IMG_4095.jpeg)
 
 You can use the male pin headers to space and align the sockets for the Pico.  Or, if you have a Pico with the male headers already soldered in (Pico H), you can plug in the Pico to set the socket spacing and alignment while you solder the first pins.  Solder one pin on each side of the socket, then check alignment before soldering the remaining pins.
+
+For the antenna, either mount the SMA connector, X11, a chip antenna, E1, and a 0 Ohm jumper R28, or cut a length of tape measure to be 1/4 wavelength of 434.9 MHz 
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3795.jpeg)
 
