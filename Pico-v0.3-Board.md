@@ -29,7 +29,7 @@ For example, here is the checklist for this step:
 
 Here is a video of the assembly part of this step: 
 
-Here is the Pico v0.2 PCB:
+Here is the Pico v0.3 PCB:
 
 First solder the surface mount parts. You will need these tools:
 
@@ -92,6 +92,10 @@ You will need to bend the pins slightly to insert them in the PCB.  Pay attentio
 Solder only one pin on each IC, then double check the pin 1 mark and the IC is inserted correctly before soldering the rest of the pins.
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3784.jpeg)
+
+Now, solder the Adafruit Si5351 breakout board using a female socket:
+
+![Si5351](http://countingfromzero.net/amsat/pico0v3/IMG_4093.jpeg)
 
 Now solder the female pin headers for the Pico, BME, and MPU sensors.  NOTE: You can also solder the Pico directly onto the board if you are comfortable drag soldering SMD parts.
 
