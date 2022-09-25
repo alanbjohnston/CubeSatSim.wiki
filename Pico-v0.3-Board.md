@@ -133,13 +133,7 @@ Secure the tape measure antenna using the screw and the nut. The screw will cut 
 
 ![IMG_4097](https://user-images.githubusercontent.com/25288070/192168693-c606803b-0b8d-46d3-af6d-a17211a5771e.jpeg)
 
-Make sure the BME and MPU female headers are in place before soldering one pin, then checking.
 
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3800.jpeg)
-
-Here's how it looks with the female sockets installed:
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3803.jpeg)
 
 Install the Red, Green, and Blue LEDs LED3, LED4, and LED5, and the associated resistors R32, R34, and R35.
 
