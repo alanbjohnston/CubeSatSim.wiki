@@ -119,6 +119,21 @@ Here's how it looks with the female sockets installed:
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3803.jpeg)
 
+Install the Red, Green, and Blue LEDs LED3, LED4, and LED5, and the associated resistors R32, R34, and R35.
+
+(Not shown)
+
 Next if the USB-C connector isn't already installed (J9), install the Sparkfun USB-C breakout board.
 
 ![IMG_4160](https://user-images.githubusercontent.com/25288070/192168101-62c67c14-7748-4ade-89ee-842a0ca01453.jpeg)
+
+
+
+It is installed on the bottom of the PCB, but it is installed UPSIDE DOWN.  Also, note that the solder mask covers the holes on the top of the PCB making the soldering a bit tricky.  I'd recommend applying liquid solder and using a small amount of solder to ensure that a good electrical contact is made.
+
+![IMG_4161](https://user-images.githubusercontent.com/25288070/192168304-1269d1cc-d77f-48f8-83b5-f8f3aff4bd69.jpeg)
+
+Here's how it looks:
+
+![IMG_4163](https://user-images.githubusercontent.com/25288070/192168332-f9b9065e-250b-496a-8f8f-dda9fe4665ca.jpeg)
+
