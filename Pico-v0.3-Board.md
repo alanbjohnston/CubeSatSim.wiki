@@ -31,7 +31,21 @@ Here is a video of the assembly part of this step:
 
 Here is the Pico v0.3 PCB:
 
-First solder the surface mount parts. You will need these tools:
+
+First, you need to cut a pad on the bottom of the PCB so that the Remove Before Flight Switch (RBF) will work.  Flip the PCB upside down and look for JP5.  With a sharp knife, carefully cut the trace:
+
+![IMG_4168](https://user-images.githubusercontent.com/25288070/192168526-b4221f26-885a-4bc2-afa4-b51efc45aa13.jpeg)
+
+Check with a multimeter in Ohms setting to be sure that it has been cut:
+
+![IMG_4167](https://user-images.githubusercontent.com/25288070/192168523-860436d9-fe40-4c5c-a427-627ed5dd65b0.jpeg)
+
+
+First solder the surface mount parts.  If the SAW filter and SR_FRS transmitter board are already mounted, you can skip to the Through Hole Pars section. 
+
+## SMD Parts
+
+To do the SMD soldering, you will need these tools:
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3729.jpeg)
 
@@ -80,6 +94,8 @@ Now, both pins are fixed.
 A closeup.
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3765.jpeg)
+
+## Through Hole Parts
 
 Next, solder the three integrated circuits (IC):
 
@@ -136,4 +152,11 @@ It is installed on the bottom of the PCB, but it is installed UPSIDE DOWN.  Also
 Here's how it looks:
 
 ![IMG_4163](https://user-images.githubusercontent.com/25288070/192168332-f9b9065e-250b-496a-8f8f-dda9fe4665ca.jpeg)
+
+Solder the switch S1
+
+(Not shown)
+
+
+
 
