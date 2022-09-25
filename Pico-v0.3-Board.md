@@ -123,9 +123,15 @@ Next, mount the 1x20 female sockets for the Pico.  NOTE: You can also solder the
 
 You can use the male pin headers to space and align the sockets for the Pico.  Or, if you have a Pico with the male headers already soldered in (Pico H), you can plug in the Pico to set the socket spacing and alignment while you solder the first pins.  Solder one pin on each side of the socket, then check alignment before soldering the remaining pins.
 
+![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3795.jpeg)
+
 For the antenna, either mount the SMA connector, X11, a chip antenna, E1, and a 0 Ohm jumper R28, or cut a length of tape measure to be 1/4 wavelength of 434.9 MHz 
 
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3795.jpeg)
+![IMG_4096](https://user-images.githubusercontent.com/25288070/192168686-2b5b5949-1f29-443a-aa9a-c55b571f5593.jpeg)
+
+Secure the tape measure antenna using the screw and the nut. The screw will cut threads as you turn it with pressure. Do not over tighten or the threads can get stripped.
+
+![IMG_4097](https://user-images.githubusercontent.com/25288070/192168693-c606803b-0b8d-46d3-af6d-a17211a5771e.jpeg)
 
 Make sure the BME and MPU female headers are in place before soldering one pin, then checking.
 
