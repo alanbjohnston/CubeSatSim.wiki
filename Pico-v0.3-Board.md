@@ -33,6 +33,10 @@ Here is the Pico v0.3 PCB:
 
 <img width="686" alt="cubesatsim-pico-0 3_top" src="https://user-images.githubusercontent.com/25288070/192554309-76bea4f3-2244-4a6c-8ffc-0b1402fbffd1.png"><img width="684" alt="cubesatsim-pico-0 3_bottom" src="https://user-images.githubusercontent.com/25288070/192554327-ced43998-67e1-4d2e-aeb9-27b7a86f60c0.png">
 
+Here is the schematic: 
+<img width="1095" alt="Screen Shot 2022-09-27 at 10 30 33 AM" src="https://user-images.githubusercontent.com/25288070/192554963-e7e25607-ec40-4993-8e2f-325413907901.png">
+
+https://github.com/alanbjohnston/CubeSatSim/blob/pico/hardware/pico/v0.3/cubesatsim-pico-0.3_schematic.pdf
 
 First, you need to cut a pad on the bottom of the PCB so that the Remove Before Flight Switch (RBF) will work.  Flip the PCB upside down and look for JP5.  With a sharp knife, carefully cut the trace:
 
