@@ -319,9 +319,9 @@ Install 3 INA219 boards on the bottom:
 
 ![IMG_4121](https://user-images.githubusercontent.com/25288070/192570736-4038784b-f09c-4974-a305-f59ba313835e.jpeg)
 
-Here they are installed:
+Here they are installed.  The bridged jumpers are shown in red:
 
-(Not shown)
+![IMG_4175](https://user-images.githubusercontent.com/25288070/192579828-3e310887-2c1d-465a-8ca2-d1604d547e90.jpeg)
 
 Install 6 JST 2.0 connectors on the top:
 
@@ -335,19 +335,9 @@ Install 4 INA219 boards on the top:
 
 ![IMG_4114](https://user-images.githubusercontent.com/25288070/192570723-96d2a35e-1a32-423f-b56a-61dbb7f32d39.jpeg)
 
-Here they are installed:
+Here they are installed, showing the bridged jumpers in red.
 
-![IMG_4116](https://user-images.githubusercontent.com/25288070/192570724-3397eaca-7b91-430b-afb2-20b4d0e8c156.jpeg)
-
-The jumpers need to be set:
-
-![IMG_4118](https://user-images.githubusercontent.com/25288070/192570729-7ea927fe-5777-4db4-8d52-95ee5c66428b.jpeg)
-
-![IMG_4119](https://user-images.githubusercontent.com/25288070/192570732-f1a8baa5-e601-4c14-acee-80f934207940.jpeg)
-
-![IMG_4106](https://user-images.githubusercontent.com/25288070/192570709-9e12579f-d6c1-4337-835f-cce96794c51c.jpeg)
-
-
+![IMG_4174](https://user-images.githubusercontent.com/25288070/192579913-4ee00c0c-faaa-4eb6-b50d-f601666e2c4b.jpeg)
 
 
 
