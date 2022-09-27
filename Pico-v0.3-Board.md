@@ -157,6 +157,10 @@ Here's how the look when they are installedL
 
 ![attenuator](http://countingfromzero.net/amsat/pico0v3/IMG_4150.jpeg)
 
+Install the 1k resistors R1 and R9 and the 4.7k resistors R20 and R22.
+
+(Not shown)
+
 The CubeSatSim can now be tested in the FSK and BPSK modes.  The Raspberry Pi Pico needs to be programmed first following these instructions:
 
 1. Download the latest .UF2 file here: https://github.com/alanbjohnston/CubeSatSim/releases
@@ -168,21 +172,21 @@ The CubeSatSim can now be tested in the FSK and BPSK modes.  The Raspberry Pi Pi
 
 ![Testing FSK and BPSK](http://countingfromzero.net/amsat/pico0v3/IMG_4100%202.jpeg)
 
-You should receive a radio signal on 434.9 MHz. It will take a few seconds to power up. The built-in LED on the Pico will blink If you have a Ground Station with FoxTelem, you can decode the packets.  You can change modes by typing on the serial port (FSK is f while BPSK is b) or by pressing and holding the BOOTSEL button on the Pico (FSK is two blinks while BPSK is 3 blinks).
-
-
+You should receive a radio signal on 434.9 MHz. It will take a few seconds to power up. The built-in LED on the Pico will blink after a few seconds then stay on and blink off every 4 seconds or so. If you have a Ground Station with FoxTelem running, you can decode the packets.  You can change modes by typing on the serial port (FSK is f while BPSK is b) or by pressing and holding the BOOTSEL button on the Pico (FSK is two blinks while BPSK is 3 blinks).
 
 Install the Red, Green, and Blue LEDs LED3, LED4, and LED5, and the associated resistors R32, R34, and R35.
 
 (Not shown)
 
-Next if the USB-C connector isn't already installed (J9), install the Sparkfun USB-C breakout board.
+Solder the switch S1 and the RBF switch X1.
+
+(Not shown)
+
+Next if the USB-C connector isn't already installed, J9, install the Sparkfun USB-C breakout board, J8, using a 1x6 pin header.
 
 ![IMG_4160](https://user-images.githubusercontent.com/25288070/192168101-62c67c14-7748-4ade-89ee-842a0ca01453.jpeg)
 
-
-
-It is installed on the bottom of the PCB, but it is installed UPSIDE DOWN.  Also, note that the solder mask covers the holes on the top of the PCB making the soldering a bit tricky.  I'd recommend applying liquid solder and using a small amount of solder to ensure that a good electrical contact is made.
+It is installed on the bottom of the PCB, but it is installed **UPSIDE DOWN**.  Also, note that the solder mask covers the holes on the top of the PCB making the soldering a bit tricky.  I'd recommend applying liquid solder and using a very small amount of solder to ensure that a good electrical contact is made.
 
 ![IMG_4161](https://user-images.githubusercontent.com/25288070/192168304-1269d1cc-d77f-48f8-83b5-f8f3aff4bd69.jpeg)
 
@@ -190,9 +194,17 @@ Here's how it looks:
 
 ![IMG_4163](https://user-images.githubusercontent.com/25288070/192168332-f9b9065e-250b-496a-8f8f-dda9fe4665ca.jpeg)
 
-Solder the switch S1
+Next, install the STEM green and blue LEDs LED1 and LED2 and the associated resistors R13 and R14.
 
 (Not shown)
+
+Install a wire jumper in place of diode D3 - NOTE: diode might be needed in the future here.
+
+(Not shown)
+
+Install the diode D9 and 10k resistor R11.  Install the right angle female socket J4.
+
+(Not shown).
 
 
 
