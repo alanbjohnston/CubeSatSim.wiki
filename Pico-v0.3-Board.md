@@ -319,6 +319,10 @@ Install 6 JST 2.0 connectors:
 
 ![IMG_4112](https://user-images.githubusercontent.com/25288070/192570716-6a307d8d-ac08-4710-9d40-2dbe565dd114.jpeg)
 
+Install 3 INA219 boards on the bottom:
+
+![IMG_4121](https://user-images.githubusercontent.com/25288070/192570736-4038784b-f09c-4974-a305-f59ba313835e.jpeg)
+
 
 
 ![IMG_4118](https://user-images.githubusercontent.com/25288070/192570729-7ea927fe-5777-4db4-8d52-95ee5c66428b.jpeg)
@@ -327,7 +331,7 @@ Install 6 JST 2.0 connectors:
 
 
 
-![IMG_4121](https://user-images.githubusercontent.com/25288070/192570736-4038784b-f09c-4974-a305-f59ba313835e.jpeg)
+
 
 
 
