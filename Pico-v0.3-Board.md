@@ -323,6 +323,13 @@ Install 3 INA219 boards on the bottom:
 
 ![IMG_4121](https://user-images.githubusercontent.com/25288070/192570736-4038784b-f09c-4974-a305-f59ba313835e.jpeg)
 
+Install 4 female headers 1x6:
+
+![IMG_4113](https://user-images.githubusercontent.com/25288070/192570721-574cb439-a212-432d-b513-e305a0c678e3.jpeg)
+
+Install 4 INA219 boards on the top:
+
+![IMG_4114](https://user-images.githubusercontent.com/25288070/192570723-96d2a35e-1a32-423f-b56a-61dbb7f32d39.jpeg)
 
 
 ![IMG_4118](https://user-images.githubusercontent.com/25288070/192570729-7ea927fe-5777-4db4-8d52-95ee5c66428b.jpeg)
@@ -345,7 +352,7 @@ Install 3 INA219 boards on the bottom:
 
 
 
-![IMG_4113](https://user-images.githubusercontent.com/25288070/192570721-574cb439-a212-432d-b513-e305a0c678e3.jpeg)
+
 
 
 
@@ -359,7 +366,7 @@ Install 3 INA219 boards on the bottom:
 
 
 
-![IMG_4114](https://user-images.githubusercontent.com/25288070/192570723-96d2a35e-1a32-423f-b56a-61dbb7f32d39.jpeg)
+
 
 
 
