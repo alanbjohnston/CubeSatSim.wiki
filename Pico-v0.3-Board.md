@@ -206,6 +206,69 @@ Install the diode D9 and 10k resistor R11.  Install the right angle female socke
 
 (Not shown).
 
+# Batt Board v0.1
+
+Here is the Batt PCB v0.1:
+<img width="687" alt="cubesatsim-batt-0 1_top" src="https://user-images.githubusercontent.com/25288070/192563730-a0ae8ee6-5d37-4fc5-8e9f-a5992bfdcc73.png">
+<img width="682" alt="cubesatsim-batt-0 1_bottom" src="https://user-images.githubusercontent.com/25288070/192563734-32cf7d07-2c48-42c2-8a60-0c7b4bcb231b.png">
+
+And the schematic:
+<img width="1085" alt="Screen Shot 2022-09-27 at 11 06 19 AM" src="https://user-images.githubusercontent.com/25288070/192564001-d8d2b159-8a21-41a4-b2fb-f540811350da.png">
+
+
+The battery board components are:
+* Batt PCB v0.1
+* Stacking GPIO header
+* 4 cell battery holder
+* mounting square
+* 4 NiMH AA batteries
+* zip tie
+
+IMPORTANT NOTE: There is a JST 2.0 connector on the board but the new design supplies power through GPIO pin 4 so this connector is only needed for other uses.
+
+IMPORTANT NOTE: If the RBF switch is not installed (or JP5 not cut) or the RBF pin not inserted, the Pico will power up when the Batt board is plugged into the GPIO header stack.
+
+![IMG_4123](https://user-images.githubusercontent.com/25288070/192562560-f2c7ab4c-83d4-4b72-9deb-1729883c1d6a.jpg)
+
+Flip the PCB over to the bottom side and install the GPIO stacking header:
+
+![IMG_4124](https://user-images.githubusercontent.com/25288070/192562576-38dea0fc-c75c-4a40-8c80-4b9bdc8a8cfc.jpeg)
+
+Flip the PCB over the top side and carefully solder the GPIO pins:
+
+![IMG_4125](https://user-images.githubusercontent.com/25288070/192562578-a51d3594-b93b-454e-b6d2-2d0da70734b7.jpeg)
+
+Stick the mounting square on the PCB ready to mount the battery holder:
+
+![IMG_4126](https://user-images.githubusercontent.com/25288070/192562583-a41c15cc-b35b-4952-8568-c0914fc35bf2.jpeg)
+
+Mount the battery holder on the PCB top then flip the PCB upside down and solder the two pins:
+
+![IMG_4127](https://user-images.githubusercontent.com/25288070/192562587-a535ce89-1f51-44ea-ad2c-c07c776c6e71.jpeg)
+
+Trim the leads after soldering:
+
+![IMG_4128](https://user-images.githubusercontent.com/25288070/192562592-ab274127-1fdf-4d8c-bfc8-a836eb6cac90.jpeg)
+
+Insert the 4 NiMH AA batteries:
+
+![IMG_4129](https://user-images.githubusercontent.com/25288070/192562597-a6024563-bcc0-4c1e-b2bc-0f24ece745c9.jpeg)
+
+Check for a voltage around 5V with a multi meter set to DC voltage using the BATT+ and BATT- terminals on the top of the PCB:
+
+![IMG_4131](https://user-images.githubusercontent.com/25288070/192562602-2685ae16-cace-44f5-982c-c1cb0338aaa1.jpeg)
+
+Secure the batteries with the zip tie:
+
+![IMG_4133](https://user-images.githubusercontent.com/25288070/192562606-5cabfbe1-b41d-45f3-a9b3-993c483f12b5.jpeg)
+
+Trim the zip tie end:
+
+![IMG_4134 2](https://user-images.githubusercontent.com/25288070/192562609-35207c03-f462-4a55-9be7-e18d2be20999.jpeg)
+
+
+# Solar PCB v0.1
+
 
 
 
