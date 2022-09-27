@@ -194,6 +194,12 @@ Here's how it looks:
 
 ![IMG_4163](https://user-images.githubusercontent.com/25288070/192168332-f9b9065e-250b-496a-8f8f-dda9fe4665ca.jpeg)
 
+Install the capacitors C2 and C4 and resistors R3 and R8:
+
+(Not shown)
+
+Now you can test in the APRS, SSTV, and CW modes.  On startup and when changing modes, the built-in LED on the Pico and the blue LED will blink when the CW ID is transmitted and you should hear it at 434.9 MHz FM.
+
 Next, install the STEM green and blue LEDs LED1 and LED2 and the associated resistors R13 and R14.
 
 (Not shown)
@@ -209,6 +215,7 @@ Install the diode D9 and 10k resistor R11.  Install the right angle female socke
 # Batt Board v0.1
 
 Here is the Batt PCB v0.1:
+
 <img width="687" alt="cubesatsim-batt-0 1_top" src="https://user-images.githubusercontent.com/25288070/192563730-a0ae8ee6-5d37-4fc5-8e9f-a5992bfdcc73.png">
 <img width="682" alt="cubesatsim-batt-0 1_bottom" src="https://user-images.githubusercontent.com/25288070/192563734-32cf7d07-2c48-42c2-8a60-0c7b4bcb231b.png">
 
@@ -254,7 +261,7 @@ Insert the 4 NiMH AA batteries:
 
 ![IMG_4129](https://user-images.githubusercontent.com/25288070/192562597-a6024563-bcc0-4c1e-b2bc-0f24ece745c9.jpeg)
 
-Check for a voltage around 5V with a multi meter set to DC voltage using the BATT+ and BATT- terminals on the top of the PCB:
+Check for a voltage around 5V with a multi meter set to DC voltage using the BAT+ and BAT- terminals on the top of the PCB:
 
 ![IMG_4131](https://user-images.githubusercontent.com/25288070/192562602-2685ae16-cace-44f5-982c-c1cb0338aaa1.jpeg)
 
@@ -269,6 +276,72 @@ Trim the zip tie end:
 
 # Solar PCB v0.1
 
+Here is the Solar PCB v0.1:
 
+<img width="703" alt="cubesatsim-solar-0 1_top" src="https://user-images.githubusercontent.com/25288070/192571036-30e5f840-5dcc-4866-af1b-6d36e74ba8c3.png">
+<img width="691" alt="cubesatsim-solar-0 1_bottom" src="https://user-images.githubusercontent.com/25288070/192571048-00f21f2c-a373-418e-a86b-c0bbe1c3aeb2.png">
+
+Here is the schematic:
+
+<img width="1095" alt="Screen Shot 2022-09-27 at 11 36 45 AM" src="https://user-images.githubusercontent.com/25288070/192571284-a60baf8c-6451-46e6-a1ee-070195f5e754.png">
+
+The diodes D1 - D6 and resistors R3 and R4 are installed vertically:
+
+![IMG_4114](https://user-images.githubusercontent.com/25288070/192570723-96d2a35e-1a32-423f-b56a-61dbb7f32d39.jpeg)
+
+Here is the polarity of the diodes:
+
+![IMG_4109](https://user-images.githubusercontent.com/25288070/192570710-45de03fa-c157-4c78-8835-546db1817399.jpeg)
+
+They are installed on the PCB top then soldered on the PCB bottom:
+
+![IMG_4116](https://user-images.githubusercontent.com/25288070/192570724-3397eaca-7b91-430b-afb2-20b4d0e8c156.jpeg)
+
+Trim the leads after soldering:
+
+![IMG_4118](https://user-images.githubusercontent.com/25288070/192570729-7ea927fe-5777-4db4-8d52-95ee5c66428b.jpeg)
+
+On the PCB bottom, the GPIO header J1 and three 1x6 female sockets are installed:
+
+![IMG_4119](https://user-images.githubusercontent.com/25288070/192570732-f1a8baa5-e601-4c14-acee-80f934207940.jpeg)
+
+
+
+![IMG_4121](https://user-images.githubusercontent.com/25288070/192570736-4038784b-f09c-4974-a305-f59ba313835e.jpeg)
+
+
+
+![IMG_4106](https://user-images.githubusercontent.com/25288070/192570709-9e12579f-d6c1-4337-835f-cce96794c51c.jpeg)
+
+
+
+
+
+
+![IMG_4111](https://user-images.githubusercontent.com/25288070/192570713-f4623141-c090-4083-8dd1-b1937e6f2e6b.jpeg)
+
+
+
+![IMG_4112](https://user-images.githubusercontent.com/25288070/192570716-6a307d8d-ac08-4710-9d40-2dbe565dd114.jpeg)
+
+
+
+![IMG_4113](https://user-images.githubusercontent.com/25288070/192570721-574cb439-a212-432d-b513-e305a0c678e3.jpeg)
+
+
+
+![IMG_4103](https://user-images.githubusercontent.com/25288070/192570702-9b988850-8487-40d0-b600-6e6e9ea9a2f6.jpeg)
+
+
+
+![IMG_4104](https://user-images.githubusercontent.com/25288070/192570705-5a34b05b-ad7e-4ba2-9e35-ac4f1b3bb28c.jpeg)
+
+
+
+![IMG_4105](https://user-images.githubusercontent.com/25288070/192570707-acd43780-5308-4ee0-9017-1bf74bb86e87.jpeg)
+
+
+
+![IMG_4102](https://user-images.githubusercontent.com/25288070/192570694-35fba418-7c3e-403f-a8ca-e6e3406978c0.jpeg)
 
 
