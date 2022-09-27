@@ -309,6 +309,17 @@ Trim the leads after soldering:
 
 On the PCB bottom, the GPIO header J1 and three 1x6 female sockets are installed:
 
+![IMG_4105](https://user-images.githubusercontent.com/25288070/192570707-acd43780-5308-4ee0-9017-1bf74bb86e87.jpeg)
+
+
+![IMG_4111](https://user-images.githubusercontent.com/25288070/192570713-f4623141-c090-4083-8dd1-b1937e6f2e6b.jpeg)
+
+
+
+![IMG_4112](https://user-images.githubusercontent.com/25288070/192570716-6a307d8d-ac08-4710-9d40-2dbe565dd114.jpeg)
+
+
+
 ![IMG_4118](https://user-images.githubusercontent.com/25288070/192570729-7ea927fe-5777-4db4-8d52-95ee5c66428b.jpeg)
 
 ![IMG_4119](https://user-images.githubusercontent.com/25288070/192570732-f1a8baa5-e601-4c14-acee-80f934207940.jpeg)
@@ -326,11 +337,6 @@ On the PCB bottom, the GPIO header J1 and three 1x6 female sockets are installed
 
 
 
-![IMG_4111](https://user-images.githubusercontent.com/25288070/192570713-f4623141-c090-4083-8dd1-b1937e6f2e6b.jpeg)
-
-
-
-![IMG_4112](https://user-images.githubusercontent.com/25288070/192570716-6a307d8d-ac08-4710-9d40-2dbe565dd114.jpeg)
 
 
 
@@ -341,7 +347,7 @@ On the PCB bottom, the GPIO header J1 and three 1x6 female sockets are installed
 
 
 
-![IMG_4105](https://user-images.githubusercontent.com/25288070/192570707-acd43780-5308-4ee0-9017-1bf74bb86e87.jpeg)
+
 
 
 ![IMG_4116](https://user-images.githubusercontent.com/25288070/192570724-3397eaca-7b91-430b-afb2-20b4d0e8c156.jpeg)
