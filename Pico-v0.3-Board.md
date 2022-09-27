@@ -46,7 +46,6 @@ Check with a multimeter in Ohms setting to be sure that it has been cut:
 
 ![IMG_4167](https://user-images.githubusercontent.com/25288070/192168523-860436d9-fe40-4c5c-a427-627ed5dd65b0.jpeg)
 
-
 First solder the surface mount parts.  If the SAW filter and SR_FRS transmitter board are already mounted, you can skip to the Through Hole Pars section. 
 
 ## SMD Parts
@@ -55,7 +54,7 @@ To do the SMD soldering, you will need these tools:
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3729.jpeg)
 
-Start with the SAW Filter and the SR_FRS board.  
+Start with the SAW Filter U7 and the SR_FRS board U6.  
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3728.jpeg)
 
@@ -103,7 +102,7 @@ A closeup.
 
 ## Through Hole Parts
 
-Next, solder the three integrated circuits (IC):
+Next, solder the three integrated circuits (IC) U2, U4, and U8:
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3775.jpeg)
 
@@ -115,7 +114,7 @@ Solder only one pin on each IC, then double check the pin 1 mark and the IC is i
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3784.jpeg)
 
-Now, solder the Adafruit Si5351 breakout board using a female socket:
+Now, solder the Adafruit Si5351 breakout board using a female socket J6:
 
 ![Si5351](http://countingfromzero.net/amsat/pico0v3/IMG_4093.jpeg)
 
@@ -123,7 +122,7 @@ Solder the 1x7 pin female socket, the insert the 1x7 male pin header and solder 
 
 ![Si5351](http://countingfromzero.net/amsat/pico0v3/IMG_4094.jpeg)
 
-Next, mount the 1x20 female sockets for the Pico.  NOTE: You can also solder the Pico directly onto the board if you are comfortable drag soldering SMD parts.
+Next, mount the 1x20 female sockets for the Pico U1.  NOTE: You can also solder the Pico directly onto the board if you are comfortable drag soldering SMD parts.
 
 ![Pico socket](http://countingfromzero.net/amsat/pico0v3/IMG_4095.jpeg)
 
@@ -131,14 +130,16 @@ You can use the male pin headers to space and align the sockets for the Pico.  O
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3795.jpeg)
 
-For the antenna, either mount the SMA connector, X11, a chip antenna, E1, and a 0 Ohm jumper R28, or cut a length of tape measure to be 1/4 wavelength of 434.9 MHz 
+For the antenna, either mount the 
+* SMA connector, X11
+* The chip antenna, E1, and a 0 Ohm jumper R28, 
+* Or cut a length of tape measure to be 1/4 wavelength of 434.9 MHz (shown here)
 
 ![IMG_4096](https://user-images.githubusercontent.com/25288070/192168686-2b5b5949-1f29-443a-aa9a-c55b571f5593.jpeg)
 
 Secure the tape measure antenna using the screw and the nut. The screw will cut threads as you turn it with pressure. Do not over tighten or the threads can get stripped.
 
 ![IMG_4097](https://user-images.githubusercontent.com/25288070/192168693-c606803b-0b8d-46d3-af6d-a17211a5771e.jpeg)
-
 
 Next, install the stacking GPIO header J1:
 
@@ -156,11 +157,10 @@ Here's how the look when they are installedL
 
 ![attenuator](http://countingfromzero.net/amsat/pico0v3/IMG_4150.jpeg)
 
-The CubeSatSim can now be tested in the FSK and BPSK modes.  The Raspberry Pi Pico needs to be programmed.  Download the latest .UF2 file here:
+The CubeSatSim can now be tested in the FSK and BPSK modes.  The Raspberry Pi Pico needs to be programmed first following these instructions:
 
-https://github.com/alanbjohnston/CubeSatSim/releases
-
-To install it, follow these steps:
+1. Download the latest .UF2 file here: https://github.com/alanbjohnston/CubeSatSim/releases
+1. install it, follow these steps:
 
 * Plug your Raspberry Pi Pico into your computer using the micro USB port while holding down the BOOTSEL button (white button on the Pico). It should mount as a drive RPI-RP2.
 * Drag the .UF2 file from this release to the Pico flash drive
@@ -168,7 +168,7 @@ To install it, follow these steps:
 
 ![Testing FSK and BPSK](http://countingfromzero.net/amsat/pico0v3/IMG_4100%202.jpeg)
 
-You should receive a radio signal on 434.9 MHz.  If you have a Ground Station with FoxTelem, you can decode the packets.  You can change modes by typing on the serial port (FSK is f while BPSK is b) or by pressing and holding the BOOTSEL button on the Pico (FSK is two blinks while BPSK is 3 blinks).
+You should receive a radio signal on 434.9 MHz. It will take a few seconds to power up. The built-in LED on the Pico will blink If you have a Ground Station with FoxTelem, you can decode the packets.  You can change modes by typing on the serial port (FSK is f while BPSK is b) or by pressing and holding the BOOTSEL button on the Pico (FSK is two blinks while BPSK is 3 blinks).
 
 
 
