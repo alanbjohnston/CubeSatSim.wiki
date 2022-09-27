@@ -307,14 +307,15 @@ Trim the leads after soldering:
 
 
 
-On the PCB bottom, the GPIO header J1 and three 1x6 female sockets are installed:
+On the PCB bottom, install the GPIO header J1 and three 1x6 female sockets:
 
 ![IMG_4105](https://user-images.githubusercontent.com/25288070/192570707-acd43780-5308-4ee0-9017-1bf74bb86e87.jpeg)
 
+Flip the PCB to the top and solder.  
 
 ![IMG_4111](https://user-images.githubusercontent.com/25288070/192570713-f4623141-c090-4083-8dd1-b1937e6f2e6b.jpeg)
 
-
+Install 6 JST 2.0 connectors:
 
 ![IMG_4112](https://user-images.githubusercontent.com/25288070/192570716-6a307d8d-ac08-4710-9d40-2dbe565dd114.jpeg)
 
