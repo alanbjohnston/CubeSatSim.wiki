@@ -1,7 +1,12 @@
-# Building the Pico v0.3 Board
+# Building the CubeSatSim Pico
 
-These are the instructions for building the STEM Payload board.
+These are the instructions for building the Pico Board, Batt Board, and Solar Board.
 
+Here is the software for the CubeSatSim Pico: https://github.com/alanbjohnston/CubeSatSim/tree/pico/cubesatsim
+
+# Pico Board v0.3
+
+These are the instructions for building the Pico v0.3 board.
 
 You will need these tools:
 
