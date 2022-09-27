@@ -291,17 +291,25 @@ The diodes D1 - D6 and resistors R3 and R4 are installed vertically:
 
 Here is the polarity of the diodes:
 
-![IMG_4103](https://user-images.githubusercontent.com/25288070/192570702-9b988850-8487-40d0-b600-6e6e9ea9a2f6.jpeg)
+![IMG_4109](https://user-images.githubusercontent.com/25288070/192570710-45de03fa-c157-4c78-8835-546db1817399.jpeg)
+
+
 
 They are installed on the PCB top then soldered on the PCB bottom:
 
-![IMG_4104](https://user-images.githubusercontent.com/25288070/192570705-5a34b05b-ad7e-4ba2-9e35-ac4f1b3bb28c.jpeg)
+![IMG_4103](https://user-images.githubusercontent.com/25288070/192570702-9b988850-8487-40d0-b600-6e6e9ea9a2f6.jpeg)
+
+
 
 Trim the leads after soldering:
 
-![IMG_4118](https://user-images.githubusercontent.com/25288070/192570729-7ea927fe-5777-4db4-8d52-95ee5c66428b.jpeg)
+![IMG_4104](https://user-images.githubusercontent.com/25288070/192570705-5a34b05b-ad7e-4ba2-9e35-ac4f1b3bb28c.jpeg)
+
+
 
 On the PCB bottom, the GPIO header J1 and three 1x6 female sockets are installed:
+
+![IMG_4118](https://user-images.githubusercontent.com/25288070/192570729-7ea927fe-5777-4db4-8d52-95ee5c66428b.jpeg)
 
 ![IMG_4119](https://user-images.githubusercontent.com/25288070/192570732-f1a8baa5-e601-4c14-acee-80f934207940.jpeg)
 
@@ -338,7 +346,7 @@ On the PCB bottom, the GPIO header J1 and three 1x6 female sockets are installed
 
 ![IMG_4116](https://user-images.githubusercontent.com/25288070/192570724-3397eaca-7b91-430b-afb2-20b4d0e8c156.jpeg)
 
-![IMG_4109](https://user-images.githubusercontent.com/25288070/192570710-45de03fa-c157-4c78-8835-546db1817399.jpeg)
+
 
 ![IMG_4114](https://user-images.githubusercontent.com/25288070/192570723-96d2a35e-1a32-423f-b56a-61dbb7f32d39.jpeg)
 
