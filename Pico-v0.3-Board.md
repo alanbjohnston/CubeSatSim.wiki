@@ -315,13 +315,17 @@ Flip the PCB to the top and solder.
 
 ![IMG_4111](https://user-images.githubusercontent.com/25288070/192570713-f4623141-c090-4083-8dd1-b1937e6f2e6b.jpeg)
 
-Install 6 JST 2.0 connectors:
-
-![IMG_4112](https://user-images.githubusercontent.com/25288070/192570716-6a307d8d-ac08-4710-9d40-2dbe565dd114.jpeg)
-
 Install 3 INA219 boards on the bottom:
 
 ![IMG_4121](https://user-images.githubusercontent.com/25288070/192570736-4038784b-f09c-4974-a305-f59ba313835e.jpeg)
+
+Here they are installed:
+
+(Not shown)
+
+Install 6 JST 2.0 connectors on the top:
+
+![IMG_4112](https://user-images.githubusercontent.com/25288070/192570716-6a307d8d-ac08-4710-9d40-2dbe565dd114.jpeg)
 
 Install 4 female headers 1x6:
 
