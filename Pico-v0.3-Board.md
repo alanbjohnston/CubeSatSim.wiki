@@ -30,10 +30,6 @@ For example, here is the checklist for this step:
 
 ## Assembly
 
-### Video
-
-Here is a video of the assembly part of this step: 
-
 Here is the Pico v0.3 PCB:
 
 <img width="686" alt="cubesatsim-pico-0 3_top" src="https://user-images.githubusercontent.com/25288070/192554309-76bea4f3-2244-4a6c-8ffc-0b1402fbffd1.png"><img width="684" alt="cubesatsim-pico-0 3_bottom" src="https://user-images.githubusercontent.com/25288070/192554327-ced43998-67e1-4d2e-aeb9-27b7a86f60c0.png">
