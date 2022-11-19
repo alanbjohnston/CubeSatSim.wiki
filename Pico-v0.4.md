@@ -282,55 +282,52 @@ Here is the schematic:
 
 [cubesatsim-solar-0.2_schematic.pdf](https://github.com/alanbjohnston/CubeSatSim/files/10047820/cubesatsim-solar-0.2_schematic.pdf)
 
-Many of the photos are from the v0.1 Solar PCB which was very similar.
-
 The diodes D1 - D6 and resistors R3 and R4 are installed vertically:
-
-![IMG_4102](https://user-images.githubusercontent.com/25288070/192570694-35fba418-7c3e-403f-a8ca-e6e3406978c0.jpeg)
+![IMG_4617](https://user-images.githubusercontent.com/25288070/202869149-81f9c77b-5948-4b6d-93f1-8c68aea0b3a7.jpeg)
 
 Here is the polarity of the diodes:
 
-![IMG_4109](https://user-images.githubusercontent.com/25288070/192570710-45de03fa-c157-4c78-8835-546db1817399.jpeg)
+![IMG_4618](https://user-images.githubusercontent.com/25288070/202869156-0b88c382-a39c-47f9-9b22-26efe14be07a.jpeg)
 
 They are installed on the PCB top then soldered on the PCB bottom:
 
-![IMG_4103](https://user-images.githubusercontent.com/25288070/192570702-9b988850-8487-40d0-b600-6e6e9ea9a2f6.jpeg)
-
 Trim the leads after soldering:
-
-![IMG_4104](https://user-images.githubusercontent.com/25288070/192570705-5a34b05b-ad7e-4ba2-9e35-ac4f1b3bb28c.jpeg)
 
 On the PCB bottom, install the GPIO header J1 and three 1x6 female sockets:.  Alternatively, after testing the INA219 boards can be soldered directly without sockets.
 
-![IMG_4105](https://user-images.githubusercontent.com/25288070/192570707-acd43780-5308-4ee0-9017-1bf74bb86e87.jpeg)
+![IMG_4625](https://user-images.githubusercontent.com/25288070/202869172-d88342b2-bd4e-45f8-bc09-8250e17ebe20.jpeg)
 
 Flip the PCB to the top and solder.  
 
-![IMG_4111](https://user-images.githubusercontent.com/25288070/192570713-f4623141-c090-4083-8dd1-b1937e6f2e6b.jpeg)
+![IMG_4643](https://user-images.githubusercontent.com/25288070/202869186-2c49689f-df66-4c21-bb86-e7368cecc9ac.jpeg)
 
 Install 3 INA219 boards on the bottom:
 
-![IMG_4121](https://user-images.githubusercontent.com/25288070/192570736-4038784b-f09c-4974-a305-f59ba313835e.jpeg)
+![IMG_4644](https://user-images.githubusercontent.com/25288070/202869209-4fc6e3fe-e290-4334-b6e2-29df49ddeb03.jpeg)
 
 Here they are installed.  Set the jumpers as marked on the PCB.
 
-Install 12 JST 2.0 connectors on the top - there are two for each of the sides of the CubeSat.  This photo shows only one:
+![IMG_4645](https://user-images.githubusercontent.com/25288070/202869225-3d6da2b9-1d3f-4827-b790-7bea799a9d66.jpeg)
 
-![IMG_4112](https://user-images.githubusercontent.com/25288070/192570716-6a307d8d-ac08-4710-9d40-2dbe565dd114.jpeg)
+Install 12 JST 2.0 connectors on the top - there are two for each of the sides of the CubeSat. Apply a drop of superglue to the plastic before attaching them so they will hold together while plugging and unplugging cables:
+
+![IMG_4648](https://user-images.githubusercontent.com/25288070/202869263-b4d58c5a-7e62-4577-9b55-e544a0c60a25.jpeg)
+
+![IMG_4651](https://user-images.githubusercontent.com/25288070/202869272-d35887b1-75e3-4b6d-9627-617ab64ae3cc.jpeg)
 
 DO NOT INSTALL a connector for the battery, as the power goes through the GPIO connector.
 
 Install 4 female headers 1x6:
 
-![IMG_4113](https://user-images.githubusercontent.com/25288070/192570721-574cb439-a212-432d-b513-e305a0c678e3.jpeg)
+![IMG_4652](https://user-images.githubusercontent.com/25288070/202869288-fba5e4e8-0ade-46df-a17d-9c0d2dd77daa.jpeg)
 
 Install 4 INA219 boards on the top:
 
-![IMG_4114](https://user-images.githubusercontent.com/25288070/192570723-96d2a35e-1a32-423f-b56a-61dbb7f32d39.jpeg)
+![IMG_4657](https://user-images.githubusercontent.com/25288070/202869312-3485dcca-34bb-4954-9b51-6950a50e2aaf.jpeg)
 
 Here they are installed, showing the bridged jumpers in red.
 
-![IMG_4174](https://user-images.githubusercontent.com/25288070/192579913-4ee00c0c-faaa-4eb6-b50d-f601666e2c4b.jpeg)
+![IMG_4667](https://user-images.githubusercontent.com/25288070/202869331-f56962a7-d880-4ceb-9188-afddb89bd3ed.jpeg)
 
 
 
