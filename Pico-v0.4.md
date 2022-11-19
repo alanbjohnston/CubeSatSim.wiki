@@ -36,13 +36,15 @@ Here is the Pico v0.4 PCB:
 
 ![unnamed-3](https://user-images.githubusercontent.com/25288070/202867861-49705925-9fed-439b-ae2a-af07fa6aaeb6.png)
 
+Many of the photos here show the v0.3 PCB which is almost identical.
+
 Here is the schematic: 
 
 <img width="1094" alt="Screen Shot 2022-11-19 at 2 20 30 PM" src="https://user-images.githubusercontent.com/25288070/202867885-e3e1cf56-12b5-48e0-a8a0-3087bca3ff83.png">
 
 https://github.com/alanbjohnston/CubeSatSim/blob/pico/hardware/pico/v0.4/cubesatsim-pico-0.4_schematic.pdf
 
-First solder the surface mount parts.  If the SAW filter, SR_FRS transmitter, and clockgen components are already mounted, you can skip to the Through Hole Parts section. 
+First solder the surface mount parts.  If the SAW filter, SR_FRS transmitter, USB-C, and clockgen components are already mounted, you can skip to the Through Hole Parts section. 
 
 ![PCB_SMD_v0 4](https://user-images.githubusercontent.com/25288070/202867775-0aeb7fa4-abec-454e-935a-7f34c4969032.jpg)
 
@@ -98,6 +100,8 @@ A closeup.
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3765.jpeg)
 
+Finally, solder the SMD components USB-C connector J9, clockgen IC U10, crystal Y1, and capacitor C6 (no photo shown).
+
 ## Through Hole Parts
 
 Next, solder the three integrated circuits (IC) U2, U4, and U8:
@@ -112,7 +116,7 @@ Solder only one pin on each IC, then double check the pin 1 mark and the IC is i
 
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3784.jpeg)
 
-Now, solder the Adafruit Si5351 breakout board using a female socket J6:
+Now, if the Si5351 clockgen IC U10 SMD component is not installed, solder the Adafruit Si5351 breakout board using a female socket J6:
 
 ![Si5351](http://countingfromzero.net/amsat/pico0v3/IMG_4093.jpeg)
 
@@ -129,8 +133,8 @@ You can use the male pin headers to space and align the sockets for the Pico.  O
 ![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3795.jpeg)
 
 For the antenna, either mount the 
-* SMA connector, X11
-* The chip antenna, E1, and a 0 Ohm jumper R28, 
+* SMA connector, X11 (not shown)
+* The chip antenna, E1, and a 0 Ohm jumper R28, (not shown)
 * Or cut a length of tape measure to be 1/4 wavelength of 434.9 MHz (shown here)
 
 ![IMG_4096](https://user-images.githubusercontent.com/25288070/192168686-2b5b5949-1f29-443a-aa9a-c55b571f5593.jpeg)
@@ -155,32 +159,28 @@ Here's how the look when they are installedL
 
 ![attenuator](http://countingfromzero.net/amsat/pico0v3/IMG_4150.jpeg)
 
-Install the 1k resistors R1 and R9 and the 4.7k resistors R20 and R22.
+If the SMD resistors R2 and R10 are not installed, install the 1k resistors R1 and R9.  If the SMD resistors R23 and R25, install the 4.7k resistors R20 and R22.
 
 (Not shown)
 
 The CubeSatSim can now be tested in the FSK and BPSK modes.  The Raspberry Pi Pico needs to be programmed first following these instructions:
 
 1. Download the latest .UF2 file here: https://github.com/alanbjohnston/CubeSatSim/releases
-1. install it, follow these steps:
+2. Install it by following these steps:
 
 * Plug your Raspberry Pi Pico into your computer using the micro USB port while holding down the BOOTSEL button (white button on the Pico). It should mount as a drive RPI-RP2.
-* Drag the .UF2 file from this release to the Pico flash drive
+* Drag the .UF2 file that you downloaded in step 1 to the Pico flash drive RPI-RP2.
 * You can monitor the serial output using Arduino or a terminal emulator such as PUTTY to see the log files or make configuration changes.
 
 ![Testing FSK and BPSK](http://countingfromzero.net/amsat/pico0v3/IMG_4100%202.jpeg)
 
-You should receive a radio signal on 434.9 MHz. It will take a few seconds to power up. The built-in LED on the Pico will blink after a few seconds then stay on and blink off every 4 seconds or so. If you have a Ground Station with FoxTelem running, you can decode the packets.  You can change modes by typing on the serial port (FSK is f while BPSK is b) or by pressing and holding the BOOTSEL button on the Pico (FSK is two blinks while BPSK is 3 blinks).
+You should receive a radio signal on 434.9 MHz. It will take a few seconds to power up. The built-in LED on the Pico will blink (unless you are using a Pico W which has WiFi - no LED will blink on this board) after a few seconds then stay on and blink off every 4 seconds or so. If you have a Ground Station with FoxTelem running, you can decode the packets.  You can change modes by typing on the serial port (FSK is f while BPSK is b) or by pressing and holding the BOOTSEL button on the Pico (FSK is two blinks while BPSK is 3 blinks).
 
-Install the Red, Green, and Blue LEDs LED3, LED4, and LED5, and the associated resistors R32, R34, and R35.
+Install the Red, Green, and Blue LEDs LED3, LED4, and LED5, and the associated resistors R32, R34, and R35 (Not shown).
 
-(Not shown)
+Solder the switch S1 and the RBF switch X1 (Not shown).
 
-Solder the switch S1 and the RBF switch X1.
-
-(Not shown)
-
-Next if the USB-C connector isn't already installed, J9, install the Sparkfun USB-C breakout board, J8, using a 1x6 pin header.
+Next if the USB-C connector J9 isn't already installed, install the Sparkfun USB-C breakout board, J8, using a 1x6 pin header.
 
 ![IMG_4160](https://user-images.githubusercontent.com/25288070/192168101-62c67c14-7748-4ade-89ee-842a0ca01453.jpeg)
 
@@ -202,11 +202,11 @@ Next, install the STEM green and blue LEDs LED1 and LED2 and the associated resi
 
 (Not shown)
 
-Install a wire jumper in place of diode D3 - NOTE: diode might be needed in the future here.
+Install the two diodes D2 and D7, being careful about the polarity.
 
 (Not shown)
 
-Install the diode D9 and 10k resistor R11.  Install the right angle female socket J4.
+Install the diode D9 and 10k resistor R11.  Install the right angle female socket J4 on the BOTTOM of the PCB.
 
 (Not shown).
 
@@ -272,16 +272,18 @@ Trim the zip tie end:
 ![IMG_4134 2](https://user-images.githubusercontent.com/25288070/192562609-35207c03-f462-4a55-9be7-e18d2be20999.jpeg)
 
 
-# Solar PCB v0.1
+# Solar PCB v0.2
 
-Here is the Solar PCB v0.1:
+Here is the Solar PCB v0.2:
 
-<img width="703" alt="cubesatsim-solar-0 1_top" src="https://user-images.githubusercontent.com/25288070/192571036-30e5f840-5dcc-4866-af1b-6d36e74ba8c3.png">
-<img width="691" alt="cubesatsim-solar-0 1_bottom" src="https://user-images.githubusercontent.com/25288070/192571048-00f21f2c-a373-418e-a86b-c0bbe1c3aeb2.png">
+![unnamed-4](https://user-images.githubusercontent.com/25288070/202868562-8bf2368e-70e8-48b1-b24f-98c110950fd0.png)
+![unnamed-5](https://user-images.githubusercontent.com/25288070/202868568-07e03a36-e972-4c86-b180-f55e500fa9d8.png)
 
 Here is the schematic:
 
-<img width="1095" alt="Screen Shot 2022-09-27 at 11 36 45 AM" src="https://user-images.githubusercontent.com/25288070/192571284-a60baf8c-6451-46e6-a1ee-070195f5e754.png">
+[cubesatsim-solar-0.2_schematic.pdf](https://github.com/alanbjohnston/CubeSatSim/files/10047820/cubesatsim-solar-0.2_schematic.pdf)
+
+Many of the photos are from the v0.1 Solar PCB which was very similar.
 
 The diodes D1 - D6 and resistors R3 and R4 are installed vertically:
 
@@ -291,21 +293,15 @@ Here is the polarity of the diodes:
 
 ![IMG_4109](https://user-images.githubusercontent.com/25288070/192570710-45de03fa-c157-4c78-8835-546db1817399.jpeg)
 
-
-
 They are installed on the PCB top then soldered on the PCB bottom:
 
 ![IMG_4103](https://user-images.githubusercontent.com/25288070/192570702-9b988850-8487-40d0-b600-6e6e9ea9a2f6.jpeg)
-
-
 
 Trim the leads after soldering:
 
 ![IMG_4104](https://user-images.githubusercontent.com/25288070/192570705-5a34b05b-ad7e-4ba2-9e35-ac4f1b3bb28c.jpeg)
 
-
-
-On the PCB bottom, install the GPIO header J1 and three 1x6 female sockets:
+On the PCB bottom, install the GPIO header J1 and three 1x6 female sockets:.  Alternatively, after testing the INA219 boards can be soldered directly without sockets.
 
 ![IMG_4105](https://user-images.githubusercontent.com/25288070/192570707-acd43780-5308-4ee0-9017-1bf74bb86e87.jpeg)
 
@@ -317,9 +313,7 @@ Install 3 INA219 boards on the bottom:
 
 ![IMG_4121](https://user-images.githubusercontent.com/25288070/192570736-4038784b-f09c-4974-a305-f59ba313835e.jpeg)
 
-Here they are installed.  The bridged jumpers are shown in red:
-
-![IMG_4175](https://user-images.githubusercontent.com/25288070/192579828-3e310887-2c1d-465a-8ca2-d1604d547e90.jpeg)
+Here they are installed.  Set the jumpers as marked on the PCB.
 
 Install 6 JST 2.0 connectors on the top:
 
