@@ -314,9 +314,11 @@ Install 3 INA219 boards on the bottom:
 
 Here they are installed.  Set the jumpers as marked on the PCB.
 
-Install 6 JST 2.0 connectors on the top:
+Install 12 JST 2.0 connectors on the top - there are two for each of the sides of the CubeSat.  This photo shows only one:
 
 ![IMG_4112](https://user-images.githubusercontent.com/25288070/192570716-6a307d8d-ac08-4710-9d40-2dbe565dd114.jpeg)
+
+DO NOT INSTALL a connector for the battery, as the power goes through the GPIO connector.
 
 Install 4 female headers 1x6:
 
