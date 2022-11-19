@@ -293,6 +293,12 @@ They are installed on the PCB top then soldered on the PCB bottom:
 
 Trim the leads after soldering:
 
+On the bottom, install the 1x4 pin header
+
+![IMG_4642 2](https://user-images.githubusercontent.com/25288070/202869448-ab7dc9ba-10a0-4750-9a9d-e89eeaff1160.jpg)
+
+Use this pin header to test the INA219 boards before soldering and mounting them.
+
 On the PCB bottom, install the GPIO header J1 and three 1x6 female sockets:.  Alternatively, after testing the INA219 boards can be soldered directly without sockets.
 
 ![IMG_4625](https://user-images.githubusercontent.com/25288070/202869172-d88342b2-bd4e-45f8-bc09-8250e17ebe20.jpeg)
@@ -325,7 +331,7 @@ Install 4 INA219 boards on the top:
 
 ![IMG_4657](https://user-images.githubusercontent.com/25288070/202869312-3485dcca-34bb-4954-9b51-6950a50e2aaf.jpeg)
 
-Here they are installed, showing the bridged jumpers in red.
+Here they are installed with the jumpers set per the markings on the PCB.
 
 ![IMG_4667](https://user-images.githubusercontent.com/25288070/202869331-f56962a7-d880-4ceb-9188-afddb89bd3ed.jpeg)
 
