@@ -22,10 +22,9 @@ Other tools that are helpful:
 
 ## Checklist
 
-The BOM has a sheet "By Steps" which lists the parts needed for each step in order. http://cubesatsim.org/bom  If you have a Google account, you can make a copy of this spreadsheet ("File" then "Make a Copy") and check off each part as you install it.
+The BOM has a sheet "By Steps" which lists the parts needed for each step in order. https://docs.google.com/spreadsheets/d/1ByTG41r7f3VARUdgwTEE2agh6ibNvTtx3HnqygkxIfs/edit?usp=sharing  If you have a Google account, you can make a copy of this spreadsheet ("File" then "Make a Copy") and check off each part as you install it.
 
-For example, here is the checklist for this step:
-
+For example, here is the checklist for this step (TBD).
 
 
 ## Assembly
