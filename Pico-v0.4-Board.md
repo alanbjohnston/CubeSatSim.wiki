@@ -201,11 +201,11 @@ Next, install the STEM green and blue LEDs LED1 and LED2 and the associated resi
 
 (Not shown)
 
-Install the two diodes D2 and D7, being careful about the polarity.
+Install the two diodes D3 and D7, being careful about the polarity.  With D3 in place, the Pico board can be powered through the USB-C connector and the battery board charged; the red LED will illuminate.  With D7 in place, the micro USB connector on the Pico can be used to charge the Battery board as well. 
 
 (Not shown)
 
-Install the diode D9 and 10k resistor R11.  Install the right angle female socket J4 on the BOTTOM of the PCB.
+Install the diode D9 and 10k resistor R11 and capacitor C5.  Install the right angle female socket J4 on the BOTTOM of the PCB.
 
 (Not shown).
 
