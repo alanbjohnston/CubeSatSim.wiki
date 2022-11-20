@@ -158,7 +158,7 @@ Here's how the look when they are installedL
 
 ![attenuator](http://countingfromzero.net/amsat/pico0v3/IMG_4150.jpeg)
 
-If the SMD resistors R2 and R10 are not installed, install the 1k resistors R1 and R9.  If the SMD resistors R23 and R25, install the 4.7k resistors R20 and R22.
+If the SMD resistors R2 and R10 are not installed, install the 1k resistors R1 and R9.  If the SMD resistors R23 and R25 are not installed, install the 4.7k resistors R20 and R22.
 
 (Not shown)
 
