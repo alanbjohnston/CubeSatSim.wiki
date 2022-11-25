@@ -154,7 +154,7 @@ Flip the PCB over and solder all 40 pins on the top, being careful not to let th
 
 ![stacking GPIO header on bottom](http://countingfromzero.net/amsat/pico0v3/IMG_4148.jpeg)
 
-Here's how the look when they are installedL
+Here's how they look when they are installedL
 
 ![attenuator](http://countingfromzero.net/amsat/pico0v3/IMG_4150.jpeg)
 
