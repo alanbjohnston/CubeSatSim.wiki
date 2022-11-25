@@ -6,7 +6,7 @@ Here is the software for the CubeSatSim Pico: https://github.com/alanbjohnston/C
 
 # Pico Board v0.4
 
-These are the instructions for building the Pico v0.3 board.
+These are the instructions for building the Pico v0.4 board.
 
 You will need these tools:
 
