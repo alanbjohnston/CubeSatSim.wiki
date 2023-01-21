@@ -139,7 +139,10 @@ When finished, it will look like:
 
 For the antenna, either mount the 
 * SMA connector, X11 (not shown)
-* The chip antenna, E1, and a 0 Ohm jumper R28, (not shown)
+* The chip antenna, E1, and a 0 Ohm jumper R28:
+
+![IMG_6667](https://user-images.githubusercontent.com/25288070/213877750-cb3221f2-596b-4166-a027-acba35adfaa0.jpeg)
+
 * Or cut a length of tape measure to be 1/4 wavelength of 434.9 MHz (shown here)
 
 ![IMG_5370](https://user-images.githubusercontent.com/25288070/213875079-22ab2973-1617-4797-87dc-00bba0caab91.jpeg)
@@ -150,7 +153,7 @@ Secure the tape measure antenna using the screw and the nut. The screw will cut 
 
 Next, install the stacking GPIO header J1:
 
-![IMG_5372](https://user-images.githubusercontent.com/25288070/213875105-dea6c895-fd81-4882-a252-f321d0ff84f7.jpeg)
+![IMG_5372](https://user-images.githubusercontent.com/25288070/213877873-79e19a9e-1104-4452-baf4-e809970a7bc8.jpeg)
 
 It is inserted on the bottom as shown here:
 
@@ -216,7 +219,7 @@ Also, note that the solder mask covers the holes on the top of the PCB making th
 
 ![IMG_5393 2](https://user-images.githubusercontent.com/25288070/213875599-0926a4fe-1697-46c4-b9c4-e6a744cccbea.jpeg)
 
-Install the capacitors C2 and C4 and resistors R3 and R8:
+Install the capacitors C2 and C4 and resistors R3 and R8.  C2 is an electrolytic capacitor that looks like a small can.  It needs to be installed with the correct polarity.  The PCB has a label for the + side, which is the upper pin in this photo.  The capacitor itself typically has a label for the - side, which would be the lower pin in this photo:
 
 ![IMG_5394](https://user-images.githubusercontent.com/25288070/213875608-56f0a04e-9d0a-4976-855e-c46ae1248895.jpeg)
 
@@ -226,7 +229,7 @@ Now you can test in the APRS, SSTV, and CW modes.  On startup and when changing 
 
 ![IMG_5399](https://user-images.githubusercontent.com/25288070/213875632-19177f01-9e0b-4e5f-a7f1-3dac945c083f.jpeg)
 
-If you apply power to the USB-C connector at the top of the board, the red LED should illuminate.
+If you apply power to the USB-C connector at the top of the board, the red LED should illuminate.  However, the Pico will not power up until diode D3 is installed in a later step:
 
 ![IMG_5402](https://user-images.githubusercontent.com/25288070/213875654-b55e414d-c118-4467-8fc0-57624edbbab1.jpeg)
 
@@ -250,6 +253,10 @@ Install the diode D9 and 10k resistor R11 and capacitor C5.  Install the right a
 
 ![IMG_5410](https://user-images.githubusercontent.com/25288070/213875747-d1776001-8eab-47d3-9b04-e59de3720df3.jpeg)
 
+Note the correct polarity of the diode D9:
+
+![IMG_6679](https://user-images.githubusercontent.com/25288070/213877998-ab0777da-2a47-4b7a-b547-d8ffa0cfda6c.jpeg)
+
 ![IMG_5413](https://user-images.githubusercontent.com/25288070/213875767-a063cb10-8cdb-49a2-8ae0-e01d763f7465.jpeg)
 
 ![IMG_5414](https://user-images.githubusercontent.com/25288070/213875786-602ef57e-f216-43f0-8090-df8eaf2c80c7.jpeg)
@@ -264,7 +271,7 @@ Solder the female pin sockets on the PCB and solder the pin headers on the board
 
 With D3 in place, the Pico board can be powered through the USB-C connector and the battery board charged; the red LED will illuminate.  With D7 in place, the micro USB connector on the Pico can be used to charge the Battery board as well. 
 
-![IMG_5421 2](https://user-images.githubusercontent.com/25288070/213875849-0c11614d-1ab1-4f9f-a169-91f7487ef9dd.jpeg)
+![IMG_5421 2](https://user-images.githubusercontent.com/25288070/213875849-0c11614d-1ab1-4f9f-a169-91f7fD9487ef9dd.jpeg)
 
 The ESP32-CAM camera can also be plugged into the socket on the bottom of the PCB
 
