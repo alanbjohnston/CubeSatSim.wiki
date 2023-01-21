@@ -373,7 +373,7 @@ Use this pin header to test the INA219 boards before soldering and mounting them
 
 On the PCB bottom, install the GPIO header J1 and three 1x6 female sockets:.  Alternatively, after testing the INA219 boards can be soldered directly without sockets.
 
-![IMG_4625](https://user-images.githubusercontent.com/25288070/202869172-d88342b2-bd4e-45f8-bc09-8250e17ebe20.jpeg)
+![updated](https://user-images.githubusercontent.com/25288070/213878363-2323d3dc-0582-4dc9-9417-2ee6c0ef2c6f.jpeg)
 
 Flip the PCB to the top and solder.  
 
