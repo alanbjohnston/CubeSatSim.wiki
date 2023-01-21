@@ -35,8 +35,6 @@ Here is the Pico v0.4 PCB:
 
 ![unnamed-3](https://user-images.githubusercontent.com/25288070/202867861-49705925-9fed-439b-ae2a-af07fa6aaeb6.png)
 
-Many of the photos here show the v0.3 PCB which is almost identical.
-
 Here is the schematic: 
 
 <img width="1094" alt="Screen Shot 2022-11-19 at 2 20 30 PM" src="https://user-images.githubusercontent.com/25288070/202867885-e3e1cf56-12b5-48e0-a8a0-3087bca3ff83.png">
@@ -105,54 +103,62 @@ Finally, solder the SMD components USB-C connector J9, clockgen IC U10, crystal 
 
 Next, solder the three integrated circuits (IC) U2, U4, and U8:
 
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3775.jpeg)
+![IMG_5351](https://user-images.githubusercontent.com/25288070/213874854-b2d16695-e20d-492f-b2e9-e94258940863.jpeg)
 
 You will need to bend the pins slightly to insert them in the PCB.  Pay attention to the "dot" on the IC that marks pin 1, and make sure it is in the upper left when the board is in this position.
 
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3783.jpeg)
+![IMG_5352](https://user-images.githubusercontent.com/25288070/213874866-993d80ae-41b6-4bb4-b61b-7a5a8f4dc4c0.jpeg)
 
 Solder only one pin on each IC, then double check the pin 1 mark and the IC is inserted correctly before soldering the rest of the pins.
 
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3784.jpeg)
+![IMG_5353](https://user-images.githubusercontent.com/25288070/213874887-dae397f2-866a-4a86-a4d1-d41f5d4a39ef.jpeg)
 
 Now, if the Si5351 clockgen IC U10 SMD component is not installed, solder the Adafruit Si5351 breakout board using a female socket J6:
 
-![Si5351](http://countingfromzero.net/amsat/pico0v3/IMG_4093.jpeg)
+![IMG_5358](https://user-images.githubusercontent.com/25288070/213874911-67d1eb8a-5fcb-4fa2-9fc8-bb876841bcfc.jpeg)
 
 Solder the 1x7 pin female socket, the insert the 1x7 male pin header and solder onto the Si5351 board
 
-![Si5351](http://countingfromzero.net/amsat/pico0v3/IMG_4094.jpeg)
+![IMG_5362](https://user-images.githubusercontent.com/25288070/213874967-4d3a2690-7831-49f0-b1fd-bd7d01a66d5c.jpeg)
 
 Next, mount the 1x20 female sockets for the Pico U1.  NOTE: You can also solder the Pico directly onto the board if you are comfortable drag soldering SMD parts.
 
-![Pico socket](http://countingfromzero.net/amsat/pico0v3/IMG_4095.jpeg)
+![IMG_5365](https://user-images.githubusercontent.com/25288070/213874995-209c969a-6961-4aa6-87c2-0b2516e0cfca.jpeg)
 
-You can use the male pin headers to space and align the sockets for the Pico.  Or, if you have a Pico with the male headers already soldered in (Pico H), you can plug in the Pico to set the socket spacing and alignment while you solder the first pins.  Solder one pin on each side of the socket, then check alignment before soldering the remaining pins.
+You can use the male pin headers to space and align the sockets for the Pico.  
 
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3795.jpeg)
+![IMG_5366](https://user-images.githubusercontent.com/25288070/213875008-f5e1eb93-5222-49b6-8229-004d3f6fb6b9.jpeg)
+
+Or, if you have a Pico with the male headers already soldered in (Pico H), you can plug in the Pico to set the socket spacing and alignment while you solder the first pins.  Solder one pin on each side of the socket, then check alignment before soldering the remaining pins.
+
+![IMG_5367](https://user-images.githubusercontent.com/25288070/213875039-fd9cb799-c71f-40fe-9d75-9a4c7dbc0957.jpeg)
+
+When finished, it will look like:
+
+![IMG_5368](https://user-images.githubusercontent.com/25288070/213875054-03ea9432-8dc5-4ba3-aaa7-5fe045ecff98.jpeg)
 
 For the antenna, either mount the 
 * SMA connector, X11 (not shown)
 * The chip antenna, E1, and a 0 Ohm jumper R28, (not shown)
 * Or cut a length of tape measure to be 1/4 wavelength of 434.9 MHz (shown here)
 
-![IMG_4096](https://user-images.githubusercontent.com/25288070/192168686-2b5b5949-1f29-443a-aa9a-c55b571f5593.jpeg)
+![IMG_5370](https://user-images.githubusercontent.com/25288070/213875079-22ab2973-1617-4797-87dc-00bba0caab91.jpeg)
 
 Secure the tape measure antenna using the screw and the nut. The screw will cut threads as you turn it with pressure. Do not over tighten or the threads can get stripped.
 
-![IMG_4097](https://user-images.githubusercontent.com/25288070/192168693-c606803b-0b8d-46d3-af6d-a17211a5771e.jpeg)
+![IMG_5371](https://user-images.githubusercontent.com/25288070/213875095-243461e3-352c-42b0-9261-5ddd2f912a5d.jpeg)
 
 Next, install the stacking GPIO header J1:
 
-![stacking GPIO header](http://countingfromzero.net/amsat/pico0v3/IMG_4146.jpeg)
+![IMG_5372](https://user-images.githubusercontent.com/25288070/213875105-dea6c895-fd81-4882-a252-f321d0ff84f7.jpeg)
 
 It is inserted on the bottom as shown here:
 
-![stacking GPIO header on bottom](http://countingfromzero.net/amsat/pico0v3/IMG_4147.jpeg)
+![IMG_5373](https://user-images.githubusercontent.com/25288070/213875115-79e4cef7-8235-4765-900e-7ef1daf0c092.jpeg)
 
 Flip the PCB over and solder all 40 pins on the top, being careful not to let the solder climb up the pin.  Next, install the 68 Ohm 1/2 Watt resistors R26 and R31.  These resistors are fatter and longer than the other resistors since they have to attenuate the transmitter power. Also install the 180 Ohm R29.
 
-![stacking GPIO header on bottom](http://countingfromzero.net/amsat/pico0v3/IMG_4148.jpeg)
+![IMG_5374](https://user-images.githubusercontent.com/25288070/213875126-e3c551be-df13-4780-80c6-420a805ead8c.jpeg)
 
 Here's how they look when they are installedL
 
