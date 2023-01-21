@@ -303,7 +303,7 @@ IMPORTANT NOTE: There is a JST 2.0 connector on the board but the new design sup
 
 IMPORTANT NOTE: If the RBF switch is not installed (or JP5 not cut) or the RBF pin not inserted, the Pico will power up when the Batt board is plugged into the GPIO header stack.
 
-![IMG_6576](https://user-images.githubusercontent.com/25288070/213876550-f31b07af-1044-4c8a-9249-af6e816369d6.jpg)
+![IMG_6576](https://user-images.githubusercontent.com/25288070/213878241-9867007e-cd49-464d-bdb6-d5ecc395c92a.jpg)
 
 Flip the PCB over to the bottom side and install the GPIO stacking header:
 
