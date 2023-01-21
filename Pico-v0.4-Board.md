@@ -302,38 +302,37 @@ Flip the PCB over to the bottom side and install the GPIO stacking header:
 
 ![IMG_6579](https://user-images.githubusercontent.com/25288070/213876558-784de7b3-e728-48ce-8458-0dd98622e8c8.jpeg)
 
-Flip the PCB over the top side and carefully solder the GPIO pins:
+Flip the PCB over the top side and carefully solder only the 4 pins on either side of the GPIO connector:
 
-![IMG_4125](https://user-images.githubusercontent.com/25288070/192562578-a51d3594-b93b-454e-b6d2-2d0da70734b7.jpeg)
+![IMG_6578](https://user-images.githubusercontent.com/25288070/213876686-90f71b6c-f9be-434a-b7ed-d2b12993c5b1.jpeg)
 
 Stick the mounting square on the PCB ready to mount the battery holder:
 
-![IMG_4126](https://user-images.githubusercontent.com/25288070/192562583-a41c15cc-b35b-4952-8568-c0914fc35bf2.jpeg)
+![IMG_6580](https://user-images.githubusercontent.com/25288070/213876705-8ab9a42a-c733-4193-9f6a-87cef234e254.jpeg)
 
-Mount the battery holder on the PCB top then flip the PCB upside down and solder the two pins:
+Mount the battery holder on the PCB top:
 
-![IMG_4127](https://user-images.githubusercontent.com/25288070/192562587-a535ce89-1f51-44ea-ad2c-c07c776c6e71.jpeg)
+![IMG_6583](https://user-images.githubusercontent.com/25288070/213876725-e1ae9f2f-17f9-4538-985e-a3602ce113d1.jpeg)
+
+Flip the PCB upside down and solder the two pins:
+
+![IMG_6581](https://user-images.githubusercontent.com/25288070/213876756-14a5b2f3-6132-4bcc-bbfc-3ca2c2db9681.jpeg)
 
 Trim the leads after soldering:
 
-![IMG_4128](https://user-images.githubusercontent.com/25288070/192562592-ab274127-1fdf-4d8c-bfc8-a836eb6cac90.jpeg)
+![IMG_6582](https://user-images.githubusercontent.com/25288070/213876768-bd3e0466-e01d-44ee-a2a8-4cb2b4c09097.jpeg)
 
 Insert the 4 NiMH AA batteries:
 
-![IMG_4129](https://user-images.githubusercontent.com/25288070/192562597-a6024563-bcc0-4c1e-b2bc-0f24ece745c9.jpeg)
+![IMG_6584](https://user-images.githubusercontent.com/25288070/213876784-d88dc8fa-67cd-41b1-9fde-b87a80587b42.jpeg)
 
 Check for a voltage around 5V with a multi meter set to DC voltage using the BAT+ and BAT- terminals on the top of the PCB:
 
-![IMG_4131](https://user-images.githubusercontent.com/25288070/192562602-2685ae16-cace-44f5-982c-c1cb0338aaa1.jpeg)
+![IMG_6587](https://user-images.githubusercontent.com/25288070/213876802-87a322fc-6bc5-4634-9500-a66f016adb3a.jpeg)
 
 Secure the batteries with the zip tie:
 
-![IMG_4133](https://user-images.githubusercontent.com/25288070/192562606-5cabfbe1-b41d-45f3-a9b3-993c483f12b5.jpeg)
-
-Trim the zip tie end:
-
-![IMG_4134 2](https://user-images.githubusercontent.com/25288070/192562609-35207c03-f462-4a55-9be7-e18d2be20999.jpeg)
-
+![IMG_6585](https://user-images.githubusercontent.com/25288070/213876814-741b9fe2-01ec-4eaa-94e3-6f4ce34de980.jpeg)
 
 # Solar PCB v0.2
 
