@@ -219,7 +219,7 @@ Also, note that the solder mask covers the holes on the top of the PCB making th
 
 ![IMG_5393 2](https://user-images.githubusercontent.com/25288070/213875599-0926a4fe-1697-46c4-b9c4-e6a744cccbea.jpeg)
 
-Install the capacitors C2 and C4 and resistors R3 and R8.  C2 is an electrolytic capacitor that looks like a small can.  It needs to be installed with the correct polarity.  The PCB has a label for the + side, which is the upper pin in this photo.  The capacitor itself typically has a label for the - side, which would be the lower pin in this photo:
+Install the capacitors C2 and C4 and resistors R3 and R8.  C4 is an electrolytic capacitor that looks like a small can.  It needs to be installed with the correct polarity.  The PCB has a label for the + side, which is the upper pin in this photo.  The capacitor itself typically has a label for the - lead, the shorter lead in this photo:
 
 ![IMG_5394](https://user-images.githubusercontent.com/25288070/213875608-56f0a04e-9d0a-4976-855e-c46ae1248895.jpeg)
 
