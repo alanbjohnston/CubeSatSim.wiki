@@ -275,7 +275,7 @@ The ESP32-CAM camera can also be plugged into the socket on the bottom of the PC
 
 # Batt Board v0.1
 
-Here is the Batt PCB v0.1:
+Here is the Batt PCB v0.2:
 
 <img width="687" alt="cubesatsim-batt-0 1_top" src="https://user-images.githubusercontent.com/25288070/192563730-a0ae8ee6-5d37-4fc5-8e9f-a5992bfdcc73.png">
 <img width="682" alt="cubesatsim-batt-0 1_bottom" src="https://user-images.githubusercontent.com/25288070/192563734-32cf7d07-2c48-42c2-8a60-0c7b4bcb231b.png">
@@ -285,7 +285,7 @@ And the schematic:
 
 
 The battery board components are:
-* Batt PCB v0.1
+* Batt PCB v0.2
 * Stacking GPIO header
 * 4 cell battery holder
 * mounting square
@@ -296,11 +296,11 @@ IMPORTANT NOTE: There is a JST 2.0 connector on the board but the new design sup
 
 IMPORTANT NOTE: If the RBF switch is not installed (or JP5 not cut) or the RBF pin not inserted, the Pico will power up when the Batt board is plugged into the GPIO header stack.
 
-![IMG_4123](https://user-images.githubusercontent.com/25288070/192562560-f2c7ab4c-83d4-4b72-9deb-1729883c1d6a.jpg)
+![IMG_6576](https://user-images.githubusercontent.com/25288070/213876550-f31b07af-1044-4c8a-9249-af6e816369d6.jpg)
 
 Flip the PCB over to the bottom side and install the GPIO stacking header:
 
-![IMG_4124](https://user-images.githubusercontent.com/25288070/192562576-38dea0fc-c75c-4a40-8c80-4b9bdc8a8cfc.jpeg)
+![IMG_6579](https://user-images.githubusercontent.com/25288070/213876558-784de7b3-e728-48ce-8458-0dd98622e8c8.jpeg)
 
 Flip the PCB over the top side and carefully solder the GPIO pins:
 
