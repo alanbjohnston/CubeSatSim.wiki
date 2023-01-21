@@ -328,11 +328,13 @@ Insert the 4 NiMH AA batteries:
 
 Check for a voltage around 5V with a multi meter set to DC voltage using the BAT+ and BAT- terminals on the top of the PCB:
 
-![IMG_6587](https://user-images.githubusercontent.com/25288070/213876802-87a322fc-6bc5-4634-9500-a66f016adb3a.jpeg)
+![IMG_6588](https://user-images.githubusercontent.com/25288070/213877007-9225f377-c987-4d1e-bd4d-2e322e04b538.jpg)
 
 Secure the batteries with the zip tie:
 
 ![IMG_6585](https://user-images.githubusercontent.com/25288070/213876814-741b9fe2-01ec-4eaa-94e3-6f4ce34de980.jpeg)
+
+Cut off the tail of the zip tie after tightening.
 
 # Solar PCB v0.2
 
