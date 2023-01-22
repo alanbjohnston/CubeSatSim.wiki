@@ -24,10 +24,9 @@ Other tools that are helpful:
 
 Here is the Pico v0.4 PCB:
 
+<img width="594" alt="cubesatsim-pico-0 5_top" src="https://user-images.githubusercontent.com/25288070/213925403-4e13e51a-3fba-402c-8175-15791d8c8063.png">
 
-<img width="604" alt="cubesatsim-pico-0 4_bottom" src="https://user-images.githubusercontent.com/25288070/213898820-3f5e6fa5-f4f9-46bb-afad-5bfe15e1d6aa.png">
-
-<img width="599" alt="cubesatsim-pico-0 4_top" src="https://user-images.githubusercontent.com/25288070/213898821-b7f24f44-987a-4062-95ad-17c57006bacb.png">
+<img width="597" alt="cubesatsim-pico-0 5_bottom" src="https://user-images.githubusercontent.com/25288070/213925405-5936b05a-d34e-4825-8165-32f015fc9f75.png">
 
 Here is the schematic: 
 
