@@ -144,7 +144,7 @@ Finally, solder the through hole components including:
 ![IMG_6538](https://user-images.githubusercontent.com/25288070/213923387-d6bcd444-cef2-4a45-8eec-e660bb8131e8.jpeg)
 
 - Red, Green and Blue LEDs: LED5, LED3, LED2, LED1, LED 4.
-- Stacking GPIO header J1
+- Stacking GPIO header J1 (mounted on the bottom of the PCB)
 - Female sockets 1x20 for the Pico U1
 - Female socket 1x8 for the BME280 J3
 - Female socket 1x4 for the MPU6050 J2
@@ -214,7 +214,7 @@ Next solder the Through-Hole components:
 
 ![IMG_6646](https://user-images.githubusercontent.com/25288070/213924708-67c8c7f5-dae2-492b-861d-05a04786b4e8.jpg)
 
-- Stacking GPIO header J1
+- Stacking GPIO header J1 (mounted on the bottom of the PCB)
 - JST 2.0 connectors JP1 - JP6, JP10 - JP15 
 
 Here's how the board looks finished:
