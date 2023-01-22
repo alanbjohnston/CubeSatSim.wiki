@@ -4,9 +4,9 @@ These are the instructions for building the Pico Board and Solar Board as Surfac
 
 Here is the software for the CubeSatSim Pico: https://github.com/alanbjohnston/CubeSatSim/tree/pico/cubesatsim
 
-# Pico Board v0.4
+# Pico Board v0.2
 
-These are the instructions for building the Pico v0.4 board.
+These are the instructions for building the Pico v0.2 board SMD Components.
 
 You will need these tools:
 
