@@ -20,13 +20,6 @@ You will need these tools:
 Other tools that are helpful:
 - Blue mounting putty (to hold components in place while soldering)
 
-## Checklist
-
-The BOM has a sheet "By Steps" which lists the parts needed for each step in order. https://docs.google.com/spreadsheets/d/1ByTG41r7f3VARUdgwTEE2agh6ibNvTtx3HnqygkxIfs/edit?usp=sharing  If you have a Google account, you can make a copy of this spreadsheet ("File" then "Make a Copy") and check off each part as you install it.
-
-For example, here is the checklist for this step (TBD).
-
-
 ## Assembly
 
 Here is the Pico v0.4 PCB:
@@ -41,67 +34,17 @@ Here is the schematic:
 
 https://github.com/alanbjohnston/CubeSatSim/blob/pico/hardware/pico/v0.4/cubesatsim-pico-0.4_schematic.pdf
 
-First solder the surface mount parts.  If the SAW filter, SR_FRS transmitter, USB-C, and clockgen components are already mounted, you can skip to the Through Hole Parts section. 
+Before soldering the through-hole parts, the SMD parts such as the  SAW filter, SR_FRS transmitter, USB-C, and clockgen components need to be mounted. 
+
+The instructions for this are here: [Pico v0.2 SMD Instructions](Pico-v0.2-SMD-Instructions)
+
+The v0.4 board with all the SMD parts installed looks like this:
 
 ![PCB_SMD_v0 4](https://user-images.githubusercontent.com/25288070/202867775-0aeb7fa4-abec-454e-935a-7f34c4969032.jpg)
 
-## SMD Parts
-
-To do the SMD soldering, you will need these tools:
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3729.jpeg)
-
-Start with the SAW Filter U7 and the SR_FRS board U6.  
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3728.jpeg)
-
-Apply liquid flux to the footprint, 
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3731.jpeg)
-
-then place the SAW filter with tweezers. 
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3732.jpeg)
-
-While soldering the first pin, hold the part in place by pressing down with the tweezers.  Once one pin is soldered, the part should stay in place as you solder the remaining parts.  Be careful not to apply too much solder.  If there are any bridges, apply lots of liquid flux then drag the soldering iron across the pins and the bridge should go away.
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3735.jpeg)
-
-Next solder the SR_FRS board.
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3741.jpeg)
-
-Apply plenty of liquid flux to all pins, then place the part on the pads. Again, solder one pin while holding down the part with the tweezers. Here, I solder the pin on the lower left.
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3743.jpeg)
-
-Then, solder one pin on the other side of the part, in this case the lower left pin.  You may need to apply more liquid flux. Keep applying soldering until the whole pad is filled and the solder is a nice triangle that bridges the pin and the pad.
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3746.jpeg)
-
-Continue soldering the rest of the pins.  
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3754.jpeg)
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3757.jpeg)
-
-This image shows a good solder joint on the right and a bad one on the left.  On the right see the triangular shape that covers the pad and connects to the pin. On the left, the solder is in a ball and does not make good contact with the pin.  Apply lots of liquid flux and reheat, making sure the pin gets heat. 
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3762.jpeg)
-
-Now, both pins are fixed.
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3774.jpeg)
-
-A closeup.
-
-![Pico PCB](https://countingfromzero.net/amsat/pico0v2/IMG_3765.jpeg)
-
-Finally, solder the SMD components USB-C connector J9, clockgen IC U10, crystal Y1, and capacitor C6 (no photo shown).
-
 ## Through Hole Parts
 
-Next, solder the three integrated circuits (IC) U2, U4, and U8:
+First, solder the three integrated circuits (IC) U2, U4, and U8:
 
 ![IMG_5351](https://user-images.githubusercontent.com/25288070/213874854-b2d16695-e20d-492f-b2e9-e94258940863.jpeg)
 
