@@ -14,6 +14,9 @@ Here is the Pico PCB v0.5s:
 
 <img width="714" alt="cubesatsim-pico-0 5s_bottom" src="https://user-images.githubusercontent.com/25288070/213924942-9a4c473d-fc1d-4d4a-b704-eb0ad74c10cf.png">
 
+The grey in the images indicates where solder paste is to be applied.  Note that the Pico processor U1 is mounted on sockets, not SMD soldered, so no paste is applied to these pins.
+
+The optional SMD components D5, J12, and LED6 - LED10 are not mounted, so no paste is applied to these pads.
 
 You will need these tools:
 
