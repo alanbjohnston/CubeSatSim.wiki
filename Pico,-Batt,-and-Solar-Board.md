@@ -214,7 +214,7 @@ Solder the female pin sockets on the PCB and solder the pin headers on the board
 
 With D3 in place, the Pico board can be powered through the USB-C connector and the battery board charged; the red LED will illuminate.  With D7 in place, the micro USB connector on the Pico can be used to charge the Battery board as well. 
 
-![IMG_5421 2](https://user-images.githubusercontent.com/25288070/213875849-0c11614d-1ab1-4f9f-a169-91f7fD9487ef9dd.jpeg)
+![IMG_5421 2](https://user-images.githubusercontent.com/25288070/213925717-66322f9b-6457-4f4c-8f9c-943d89fd9bed.jpeg)
 
 The ESP32-CAM camera can also be plugged into the socket on the bottom of the PCB
 
