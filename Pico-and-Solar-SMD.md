@@ -135,15 +135,18 @@ Finally, solder the through hole components including:
 
 - Red, Green and Blue LEDs: LED5, LED3, LED2, LED1, LED 4.
 - Stacking GPIO header J1
-- Female sockets for the Pico U1
-- Female socket for the BME280 J3
-- Female socket for the MPU6050 J2
+- Female sockets 1x20 for the Pico U1
+- Female socket 1x8 for the BME280 J3
+- Female socket 1x4 for the MPU6050 J2
 - Switch S1
 - RBF Switch X1
+- Female socket 1x8 right angle J4 (mounted on the bottom of the PCB)
 
 Once all these components are installed, the board can be powered up via the Pico micro USB and you should see the red and green LEDs on, the blue LED come on when transmitting.
 
 ![IMG_6551](https://user-images.githubusercontent.com/25288070/213923492-d2d314e5-fa16-4d0c-b7a9-50ee9043d5b0.jpeg)
+
+Note that if you have a Pico W, you will not see a green LED blinking on the Pico.
 
 With power to the USB-C connector on the top, with the RBF 3.5mm plug installed, you should only see the red LED on:
 
