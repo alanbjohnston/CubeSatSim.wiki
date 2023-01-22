@@ -47,7 +47,9 @@ Open the stencil and remove the PCB:
 
 The components can be mounted in any order.  Sometimes it is easier to attach the PCB to cardboard or a board so you don't have to touch the PCB to move it around.
 
-Check resistor values before mounting and double check with a meter if you are unsure.
+Resistors do not have a polarity. Check resistor values before mounting and double check with a meter if you are unsure.
+
+All capacitors except one do not have a polarity.
 
 Some of the components have a polarity - those components will be shown here.
 
@@ -69,3 +71,84 @@ Here's how they look installed on the PCB:
 
 ![IMG_6491](https://user-images.githubusercontent.com/25288070/213922227-f3e088fb-523d-4106-827c-bb5ddbb5d34e.jpg)
 
+The polarity of the chip antenna E1 is indicated by the writing on it.  The side closest to the Y of YAGEO should be on the left as shown here:
+
+![IMG_6503](https://user-images.githubusercontent.com/25288070/213922428-bfc6cc80-0005-4d58-9ed9-fc9740418c62.jpeg)
+
+The capacitor C2 has a polarity indicated by a bar on the component:
+
+![IMG_6504](https://user-images.githubusercontent.com/25288070/213922507-d444facd-d9db-4ec7-bf5b-32d6a301857f.jpeg)
+
+The bar should face up on the PCB as shown here:
+
+![IMG_6506](https://user-images.githubusercontent.com/25288070/213922580-9a8aa320-a947-4980-91fa-ed4eee5b2537.jpeg)
+
+The crystal Y1 has one pad which is notched as you can see from this view of the bottom:
+
+![IMG_6508](https://user-images.githubusercontent.com/25288070/213922637-40cdb9ea-db99-4620-a9e1-e548bf56e08b.jpeg)
+
+If you flip it upside down, it looks like this:
+
+![IMG_6509](https://user-images.githubusercontent.com/25288070/213922656-fe76e0d7-f3cc-454a-b6ee-b58d85b94a37.jpeg)
+
+It then mounts on the PCB like this:
+
+![IMG_6510](https://user-images.githubusercontent.com/25288070/213922678-a9276164-2464-4f28-9b52-ffc808069b73.jpeg)
+
+The SAW BPF also has one pad which is larger than the others:
+
+![IMG_6512](https://user-images.githubusercontent.com/25288070/213922698-a79ec3f1-e27c-4a9b-8680-07c12287b565.jpeg)
+
+If you flip it over, it looks like this:
+
+![IMG_6513](https://user-images.githubusercontent.com/25288070/213922940-76744eda-8868-4805-8a76-a32601a8e126.jpeg)
+
+Here's how it looks installed:
+
+![IMG_6514](https://user-images.githubusercontent.com/25288070/213922965-5d961fa0-7d33-49f1-ad41-30aa95c14058.jpeg)
+
+The clockgen IC U10 has a dot marking pin one, which should be down and to the right:
+
+![IMG_6515](https://user-images.githubusercontent.com/25288070/213923001-f2c880fb-a258-4e46-aefc-420a92d96545.jpeg)
+
+Be careful not to use too much solder paste otherwise the pins will be bridged. Here is how it looks installed:
+
+![IMG_6517](https://user-images.githubusercontent.com/25288070/213923012-74d40c29-8ad9-459d-b39f-62c2ccef2031.jpeg)
+
+The SR_FRS FM Module U6 is difficult to handle since it is too large for tweezers.  Also, try to align the pins with the pads.  When mounted, it looks like:
+
+![IMG_6519](https://user-images.githubusercontent.com/25288070/213923055-ee014791-2303-4ee7-a5b0-2d519feb139b.jpeg)
+
+Here is the complete board:
+
+![IMG_6520](https://user-images.githubusercontent.com/25288070/213923126-4717ceb7-3241-409e-9f6f-786b760aa11c.jpeg)
+
+Here is the board after running through the reflow oven:
+
+![IMG_6523](https://user-images.githubusercontent.com/25288070/213923164-ab163e6b-8b09-4cdc-bb6c-dc18cae1cb28.jpeg)
+
+## Installing the Through-Hole Components
+
+Finally, solder the through hole components including:
+
+![IMG_6538](https://user-images.githubusercontent.com/25288070/213923387-d6bcd444-cef2-4a45-8eec-e660bb8131e8.jpeg)
+
+- Red, Green and Blue LEDs: LED5, LED3, LED2, LED1, LED 4.
+- Stacking GPIO header J1
+- Female sockets for the Pico U1
+- Female socket for the BME280 J3
+- Female socket for the MPU6050 J2
+- Switch S1
+- RBF Switch X1
+
+Once all these components are installed, the board can be powered up via the Pico micro USB and you should see the red and green LEDs on, the blue LED come on when transmitting.
+
+![IMG_6551](https://user-images.githubusercontent.com/25288070/213923492-d2d314e5-fa16-4d0c-b7a9-50ee9043d5b0.jpeg)
+
+With power to the USB-C connector on the top, with the RBF 3.5mm plug installed, you should only see the red LED on:
+
+![IMG_6554](https://user-images.githubusercontent.com/25288070/213923519-bbf6a6dd-34ad-421a-be05-2e3ecb5050d6.jpeg)
+
+With the RBF plug removed, you should see all the LEDs as before:
+
+![IMG_6553](https://user-images.githubusercontent.com/25288070/213923557-4891b26f-22ef-4765-8288-f2f81dd750ca.jpeg)
