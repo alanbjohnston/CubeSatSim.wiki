@@ -223,12 +223,13 @@ The ESP32-CAM camera can also be plugged into the socket on the bottom of the PC
 
 
 
-# Batt Board v0.1
+# Batt Board v0.2
 
 Here is the Batt PCB v0.2:
 
-<img width="687" alt="cubesatsim-batt-0 1_top" src="https://user-images.githubusercontent.com/25288070/192563730-a0ae8ee6-5d37-4fc5-8e9f-a5992bfdcc73.png">
-<img width="682" alt="cubesatsim-batt-0 1_bottom" src="https://user-images.githubusercontent.com/25288070/192563734-32cf7d07-2c48-42c2-8a60-0c7b4bcb231b.png">
+<img width="617" alt="Screen Shot 2023-01-21 at 10 26 04 PM" src="https://user-images.githubusercontent.com/25288070/213960923-7ed11efc-94cc-4cca-ae35-bf52bc10b7e1.png">
+
+<img width="608" alt="Screen Shot 2023-01-21 at 10 26 12 PM" src="https://user-images.githubusercontent.com/25288070/213960925-860f2db5-f12d-477e-ac29-4888720dafa8.png">
 
 And the schematic:
 <img width="1085" alt="Screen Shot 2022-09-27 at 11 06 19 AM" src="https://user-images.githubusercontent.com/25288070/192564001-d8d2b159-8a21-41a4-b2fb-f540811350da.png">
