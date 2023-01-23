@@ -291,8 +291,9 @@ Cut off the tail of the zip tie after tightening.
 
 Here is the Solar PCB v0.2:
 
-![unnamed-4](https://user-images.githubusercontent.com/25288070/202868562-8bf2368e-70e8-48b1-b24f-98c110950fd0.png)
-![unnamed-5](https://user-images.githubusercontent.com/25288070/202868568-07e03a36-e972-4c86-b180-f55e500fa9d8.png)
+<img width="612" alt="Screen Shot 2023-01-21 at 10 27 12 PM" src="https://user-images.githubusercontent.com/25288070/213961035-2be147bb-a134-4ff1-9dc9-bddac0dfab93.png">
+
+<img width="605" alt="Screen Shot 2023-01-21 at 10 27 02 PM" src="https://user-images.githubusercontent.com/25288070/213961042-63a57193-4bd2-47eb-8d23-015e7085725d.png">
 
 Here is the schematic:
 
