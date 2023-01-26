@@ -1,6 +1,6 @@
 1. Download Zadig: [https://zadig.akeo.ie](https://zadig.akeo.ie)
 
-2, Follow the Zadig instructions here (steps 6 - 11 only): [https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/](https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/)
+2. Follow the Zadig instructions here (steps 6 - 11 only): [https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/](https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/)
 
 3. Download SDR++  [https://github.com/AlexandreRouma/SDRPlusPlus/releases/download/1.0.4/sdrpp_windows_x64.zip](https://github.com/AlexandreRouma/SDRPlusPlus/releases/download/1.0.4/sdrpp_windows_x64.zip))
 
