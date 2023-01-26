@@ -1,4 +1,6 @@
-1. Download Zadig: [https://zadig.akeo.ie](https://zadig.akeo.ie)
+# Windows installation steps for sdrpp for the RTL-SDR USB dongle
+
+1. Download Zadig: [https://github.com/pbatard/libwdi/releases/download/v1.4.1/zadig-2.7.exe](https://github.com/pbatard/libwdi/releases/download/v1.4.1/zadig-2.7.exe)
 
 2. Follow the Zadig instructions here (steps 6 - 11 only): [https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/](https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/)  You will need to have an RTL-SDR dongle to plug in at the appropriate step.
 
