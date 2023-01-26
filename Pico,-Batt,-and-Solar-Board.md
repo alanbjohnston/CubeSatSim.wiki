@@ -370,8 +370,9 @@ The resulting stack looks like this:
 
 ![IMG_6660](https://user-images.githubusercontent.com/25288070/214890335-71688aa8-e91b-49f6-b0cc-8a8b9df09509.jpg)
 
+##Camera
 
-
+The instructions for the ESP32-CAM are here: [ESP32 CAM for Pico](ESP32-CAM-for-Pico)
 
 
 
