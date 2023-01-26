@@ -375,7 +375,11 @@ The resulting stack looks like this:
 The instructions for the ESP32-CAM are here: [ESP32 CAM for Pico](ESP32-CAM-for-Pico)
 
 
+## Frame
 
+Here are the v2 Frame STL files: https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/framev2
+
+You need to print two of each.
 
 
 
