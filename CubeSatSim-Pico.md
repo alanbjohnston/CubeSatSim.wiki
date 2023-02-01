@@ -20,4 +20,4 @@ Here is a peek of a beta Pico board:
 
 Some very draft assembly instructions are here: 
 
-https://github.com/alanbjohnston/CubeSatSim/wiki/Pico-v0.2-Board
+https://github.com/alanbjohnston/CubeSatSim/wiki/Pico,-Batt,-and-Solar-Board
