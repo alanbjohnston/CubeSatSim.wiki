@@ -56,14 +56,6 @@ Solder only one pin on each IC, then double check the pin 1 mark and the IC is i
 
 ![IMG_5353](https://user-images.githubusercontent.com/25288070/213874887-dae397f2-866a-4a86-a4d1-d41f5d4a39ef.jpeg)
 
-Now, if the Si5351 clockgen IC U10 SMD component is not installed, solder the Adafruit Si5351 breakout board using a female socket J6:
-
-![IMG_5358](https://user-images.githubusercontent.com/25288070/213874911-67d1eb8a-5fcb-4fa2-9fc8-bb876841bcfc.jpeg)
-
-Solder the 1x7 pin female socket, the insert the 1x7 male pin header and solder onto the Si5351 board
-
-![IMG_5362](https://user-images.githubusercontent.com/25288070/213874967-4d3a2690-7831-49f0-b1fd-bd7d01a66d5c.jpeg)
-
 Next, mount the 1x20 female sockets for the Pico U1.  NOTE: You can also solder the Pico directly onto the board if you are comfortable drag soldering SMD parts.
 
 ![IMG_5365](https://user-images.githubusercontent.com/25288070/213874995-209c969a-6961-4aa6-87c2-0b2516e0cfca.jpeg)
