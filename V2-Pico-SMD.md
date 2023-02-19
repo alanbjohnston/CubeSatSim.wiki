@@ -34,8 +34,6 @@ You will need these tools:
 
 The best way to do SMD soldering is to use solder paste with a stencil and run the board through a reflow oven.  The instructions here will cover this approach.
 
-An alternative approach is to solder each component individually with an iron or hot air.  This approach is covered here for the v0.2 PCB: [Pico v0.2 SMD Instructions](Pico-v0.2-SMD-Instructions)
-
 ## Stencil
 
 Start with your SMD stencil setup.  You will need three blank PCBs of the same thickness, a backing board, the metal stencil, and some tape to secure it all together:
