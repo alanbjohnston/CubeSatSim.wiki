@@ -15,3 +15,9 @@ The V2 CubeSatSim has three boards:
 The Pico and Solar boards can be built with through-hole or SMD components.  Here are the instructions for building the through-hole PCBs (note this assumes a few SMD components have been mounted on the Pico board):
 
 - [Building the Pico Board](V2-Pico)
+
+- [Building the Solar Board](V2-Solar)
+
+- [Building the Batt Board](V2-Batt)
+
+- [Stacking the Boards, Programming the Camera, Printing the 3D Frame](V2-Stacking,-Camera,-Frame)
