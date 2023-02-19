@@ -20,4 +20,4 @@ The Pico and Solar boards can be built with through-hole or SMD components.  Her
 
 - [Building the Batt Board](V2-Batt)
 
-- [Stacking the Boards, Programming the Camera, Printing the 3D Frame](V2-Stacking,-Camera,-Frame)
+- [Stacking the Boards, Programming the Camera, Printing the 3D Frame](V2-Stacking,-Camera,-and-Frame)
