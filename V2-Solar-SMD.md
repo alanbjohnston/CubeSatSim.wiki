@@ -9,6 +9,9 @@ Here is the Solar PCB v0.3s:
 
 <img width="712" alt="cubesatsim-solar-0 3s_bottom" src="https://user-images.githubusercontent.com/25288070/213924864-33a6d166-e0fb-4388-b887-22ad741372ca.png">
 
+## Assembly
+
+The best way to do SMD soldering is to use solder paste with a stencil and run the board through a reflow oven.  The instructions here will cover this approach.
 
 Start with the stencil and apply solder paste:
 
