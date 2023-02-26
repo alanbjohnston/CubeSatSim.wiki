@@ -101,6 +101,10 @@ Now get ready to attach the two sides to the frame bottom:
 
 ![IMG_6986](https://user-images.githubusercontent.com/25288070/221391088-16f126a3-0e71-44ba-a79c-761715a68abb.jpeg)
 
+Attach the two sides to the frame bottom:
+
+![IMG_6989](https://user-images.githubusercontent.com/25288070/221391304-b68d6ae0-cd03-4070-948c-a665e535c945.jpeg)
+
 The sides of the frame with supports that go all the way across are the +X and -X sides:
 
 ![IMG_6981](https://user-images.githubusercontent.com/25288070/221391203-bb76a25a-386c-4d82-b6e4-02e45d0692d2.jpg)
@@ -108,6 +112,59 @@ The sides of the frame with supports that go all the way across are the +X and -
 The sides of the frame with supports that are in a "D" shape, are the +Y and -Y sides:
 
 ![IMG_7007 2](https://user-images.githubusercontent.com/25288070/221391208-7fec3f55-1c2e-4ec8-897f-c2df6b8a10ea.jpg)
+
+Now get ready to mount the solar panels on the +X, -X, +Y, and -Y sides:
+
+![IMG_6995](https://user-images.githubusercontent.com/25288070/221391329-fd1f71fd-8c89-4cff-b7e8-f1b6ac0512ec.jpeg)
+
+Start with the +Y side.  Attach the velcro or double stick tape to corners of the "D":
+
+![IMG_6996](https://user-images.githubusercontent.com/25288070/221391350-565d5115-3590-4d40-afb0-b70fef2d3ae7.jpeg)
+
+Then attach the solar panel.  The bottom of the solar panel should go slightly beyond the bottom frame:
+
+![IMG_6997](https://user-images.githubusercontent.com/25288070/221391378-bb8b354b-a852-4120-ae19-a8f454cf1f02.jpeg)
+
+Do the same to the top panel:
+
+![IMG_6999](https://user-images.githubusercontent.com/25288070/221391397-e2075c02-3089-498d-9f3f-3eac7ad7218d.jpeg)
+
+Now do the +X side:
+
+![IMG_7002](https://user-images.githubusercontent.com/25288070/221391404-4869c5e8-7191-416f-ab0e-450ba6d82383.jpeg)
+
+Attach the velcro or double stick tape to the horizontal frame parts:
+
+![IMG_7004](https://user-images.githubusercontent.com/25288070/221391414-c033efbd-0746-42c6-8e15-1253b8d3afe7.jpeg)
+
+Then attach the solar panels:
+
+![IMG_7005](https://user-images.githubusercontent.com/25288070/221391418-b0896b83-a2a4-4ca4-8dfa-c2ba12a4d168.jpeg)
+
+Do the same thing for the -Y and -X sides.  Here's how it looks with all the solar panels attached:
+
+![IMG_7012](https://user-images.githubusercontent.com/25288070/221391448-10b29fb7-9635-430d-bdb7-2b1a0ca7c943.jpeg)
+
+![IMG_7013](https://user-images.githubusercontent.com/25288070/221391458-ddd46c67-f94f-4375-8310-56aec25ea1cf.jpeg)
+
+Now remove the frame top, and carefully route all the solar panel connectors to the sides.  Locate the -Z solar panel connector which attaches to the bottom solar panel.  Route this one carefully on the -X side.
+
+![IMG_7014](https://user-images.githubusercontent.com/25288070/221391480-de9acc0e-3923-4d4d-8df6-89f253665c46.jpeg)
+
+Align the board stack with the frame:
+
+![IMG_7016](https://user-images.githubusercontent.com/25288070/221391482-f3694787-c2d3-4ba0-b5f5-4afbae31d464.jpeg)
+
+The carefully lower the board stack into the frame.  You may need to wiggle the stack to get the camera past:
+
+![IMG_7017](https://user-images.githubusercontent.com/25288070/221391491-a1783923-5492-42ed-b5a2-9bc656e994e8.jpeg)
+
+Plug in the -Z connector first
+
+![IMG_7018](https://user-images.githubusercontent.com/25288070/221391525-531e2427-531c-4483-9b2d-36260b6fc89e.jpeg)
+
+The plug in the rest:
+
 
 
 
