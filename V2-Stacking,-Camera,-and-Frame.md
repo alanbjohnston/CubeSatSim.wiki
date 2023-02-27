@@ -4,7 +4,7 @@ The three boards in the board stack are shown here:
 
 ![IMG_6963](https://user-images.githubusercontent.com/25288070/221390480-304f6e49-53f8-4d0c-b4dd-313e3c7018d5.jpeg)
 
-The stacking order is (from the bottom, left to right in the above image) Batt board, Pico board, Solar board.  The ESP32-CAM board plugs into the Pico board. The extra stacking headers are already plugged into the Batt board and the Pico board in this photo.
+The stacking order is (from the bottom, left to right in the above image) [Batt board](V2-Batt), [Pico board](V2-Pico), [Solar board](V2-Solar).  The [ESP32-CAM](ESP32-CAM-for-Pico) plugs into the Pico board. The extra stacking headers are already plugged into the Batt board and the Pico board in this photo.
 
 The standoffs to use are M2.5.  screws are used on the top and on the bottom through the bottom frame.
 
