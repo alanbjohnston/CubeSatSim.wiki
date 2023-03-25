@@ -11,6 +11,10 @@ Here are the parts you need:
 - Micro USB Cable for programming
 - Flat head jewelers screwdriver (not shown)
 
+## Testing the Camera
+
+You will test the Camera by using the demo application with the camera plugged into your PC running the Arduino Integrated Development Environment.
+
 Start by plugging the micro USB cable into the ESP32-CAM and then follow these instructions to program it using the Arduino IDE:  https://github.com/alanbjohnston/CubeSatSim/tree/pico/cubesatsim/esp32-cam-send-jpeg-serial#readme
 
 Before doing the next steps, you should test the camera by unplugging the micro-USB adapter board and plugging it into the 1x8 female socket on the Pico board.  In SSTV mode, after sending one stored image (AMSAT logo with white background), it should then send images from the camera.  If not, double check your software installation.
