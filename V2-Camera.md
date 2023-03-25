@@ -50,6 +50,9 @@ It will take a while to download and look like this:
 
 When it is finished, it will look like this:
 
+<img width="737" alt="Screen Shot 2023-03-25 at 6 27 16 PM" src="https://user-images.githubusercontent.com/25288070/227745295-9dcb5ce1-0bde-4dbd-a963-7e026584da98.png">
+
+
 Now you can go under Tools then Boards and select ESP32 Arduino and you will see a long list.  Scroll until you see `AI Thinker ESP32-CAM`
 
 Then go back under Tools and select Port and note the ports present.  Plug in your ESP32-CAM with a micro USB cable and go back under Tools and Ports and you should see a new port - select that port.  My new port was COMX:
