@@ -3,11 +3,16 @@
 
 These are the instructions for building the Solar board with SMD Components. These instructions apply to the v0.3s and v0.4s PCBs.
 
-Here is the Solar PCB v0.3s:
+Here is the Solar PCB v0.4s:
 
-<img width="714" alt="cubesatsim-solar-0 3s_top" src="https://user-images.githubusercontent.com/25288070/213924863-b3707472-72ca-4ab0-aca2-491997b3ff1f.png">
+<img width="671" alt="cubesatsim-solar-0 4s_top" src="https://user-images.githubusercontent.com/25288070/227728427-780761f8-ff49-4be6-8a72-c97d9a559e0b.png">
 
-<img width="712" alt="cubesatsim-solar-0 3s_bottom" src="https://user-images.githubusercontent.com/25288070/213924864-33a6d166-e0fb-4388-b887-22ad741372ca.png">
+<img width="684" alt="cubesatsim-solar-0 4s_bottom" src="https://user-images.githubusercontent.com/25288070/227728428-16f96cb3-1da5-4692-9645-fc1b8dbaba3f.png">
+
+Here's the schematic:
+<img width="1038" alt="Screen Shot 2023-03-25 at 12 04 06 PM" src="https://user-images.githubusercontent.com/25288070/227728530-abbd662e-e0fe-4ad1-8023-cd0a290e4416.png">
+
+Here's all the info on the Solar v0.4s PCB: https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/solar/v0.4s
 
 ## Assembly
 
