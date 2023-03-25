@@ -1,6 +1,6 @@
 ## Solar Panels
 
-Any solar panel that is 5V - 6V and less than 90mm in length will work.  For side with the camera and the side with the pushbutton, USB-C charging port, and the LEDs, the longest dimension of the solar panel is 45mm.
+Any solar panel that is 5V - 6V and less than 90mm (45mm if two panels are used) in length will work.  For side with the camera and the side with the pushbutton, USB-C charging port, and the LEDs, the longest dimension of the solar panel is 45mm.
 
 The recommended solar panels are 72mm x 45mm, and there are two mounted on each side, except the top and bottom that have just one.  (You can also mount two solar panels on the top and bottom, although the solar panels are commonly sold in batches of 10.
 
