@@ -151,7 +151,9 @@ Finally, solder the through hole components including:
 - RBF Switch X1
 - Female socket 1x8 right angle J4 (mounted on the bottom of the PCB)
 
-Once all these components are installed, the board can be powered up via the Pico micro USB and you should see the red and green LEDs on, the blue LED come on when transmitting.
+
+
+I'd recommend installing all the parts *except* J1 the stacking GPIO header.  Then the board can be powered up via the Pico micro USB and tested.  You should see the red and green LEDs on, the blue LED come on when transmitting.
 
 ![IMG_6551](https://user-images.githubusercontent.com/25288070/213923492-d2d314e5-fa16-4d0c-b7a9-50ee9043d5b0.jpeg)
 
@@ -164,4 +166,9 @@ With power to the USB-C connector on the top, with the RBF 3.5mm plug installed,
 With the RBF plug removed, you should see all the LEDs as before:
 
 ![IMG_6553](https://user-images.githubusercontent.com/25288070/213923557-4891b26f-22ef-4765-8288-f2f81dd750ca.jpeg)
+
+Then solder J1 the GPIO stacking header so it is ready to plug into the other boards.
+
+Retest all functionality after installing J1.
+
 
