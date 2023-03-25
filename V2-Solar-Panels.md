@@ -118,6 +118,10 @@ Do the same thing for the -Y and -X sides.  Here's how it looks with all the sol
 
 ![IMG_7013](https://user-images.githubusercontent.com/25288070/221391458-ddd46c67-f94f-4375-8310-56aec25ea1cf.jpeg)
 
+Now you are ready for final integration and assembly after the Flat Sat testing is complete.
+
+Carefully remove the solar panels and take apart the frame, labeling and documenting so you can reproduce it again.
+
 
 
 
