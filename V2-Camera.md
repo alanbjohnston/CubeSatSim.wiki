@@ -1,6 +1,6 @@
 ## ESP32-CAM for Pico
 
-The camera for the Pico board is an ESP32-CAM board, which has its own ESP32 processor that needs to be programmed.
+The camera for the Pico board is an ESP32-CAM board, which has its own ESP32 processor that needs to be pfrogrammed.
 
 Here are the parts you need:
 
@@ -46,14 +46,17 @@ Click on it, then click the Install button that appears.
 
 It will take a while to download and look like this:
 
-<img width="802" alt="Screen Shot 2023-03-25 at 5 20 25 PM" src="https://user-images.githubusercontent.com/25288070/227743473-367bb7ba-8408-49c5-815f-420b26c59c33.png">
+<img width="737" alt="Screen Shot 2023-03-25 at 6 27 16 PM" src="https://user-images.githubusercontent.com/25288070/227745295-9dcb5ce1-0bde-4dbd-a963-7e026584da98.png">
 
 When it is finished, it will look like this:
 
-<img width="737" alt="Screen Shot 2023-03-25 at 6 27 16 PM" src="https://user-images.githubusercontent.com/25288070/227745295-9dcb5ce1-0bde-4dbd-a963-7e026584da98.png">
+<img width="738" alt="Screen Shot 2023-03-25 at 6 29 21 PM" src="https://user-images.githubusercontent.com/25288070/227745355-30cb28fa-78b4-4c48-9359-5c1c32208de1.png">
 
+Click the Close button.
 
-Now you can go under Tools then Boards and select ESP32 Arduino and you will see a long list.  Scroll until you see `AI Thinker ESP32-CAM`
+Now you can go under Tools then Boards and select ESP32 Arduino and you will see a long list.  Scroll until you see `AI Thinker ESP32-CAM` and select it:
+
+<img width="984" alt="Screen Shot 2023-03-25 at 6 40 38 PM" src="https://user-images.githubusercontent.com/25288070/227745698-ef1f97bf-9e39-4915-95fa-a3a8c00a6398.png">
 
 Then go back under Tools and select Port and note the ports present.  Plug in your ESP32-CAM with a micro USB cable and go back under Tools and Ports and you should see a new port - select that port.  My new port was COMX:
 
