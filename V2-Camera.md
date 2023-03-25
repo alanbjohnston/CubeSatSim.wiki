@@ -32,17 +32,29 @@ Now go under Tools then Board then Boards Manager
 
 <img width="624" alt="Screen Shot 2023-03-25 at 5 18 46 PM" src="https://user-images.githubusercontent.com/25288070/227743150-f2491177-c0e0-4ca7-8afc-7027208481d9.png">
 
-In the window that opens, type esp32 
+In the window that opens, type `esp32 `
 
 <img width="806" alt="Screen Shot 2023-03-25 at 5 20 00 PM" src="https://user-images.githubusercontent.com/25288070/227743175-7766712e-bb1f-4dcb-bac2-ece03b8fc688.png">
 
-It will take a few moments, but the following should show up:
+It will take a few moments, but the esp32 boards package by Espressiv Systems should appear.
 
 <img width="802" alt="Screen Shot 2023-03-25 at 5 20 25 PM" src="https://user-images.githubusercontent.com/25288070/227743191-91957ca9-f8ea-4366-acfa-f103e97d0a3e.png">
 
-Click on it, the click Install.  It will take a while to download, but when it is done it will look like this:
+Click on it, the click the Install button that appears.  
 
 <img width="802" alt="Screen Shot 2023-03-25 at 5 20 25 PM" src="https://user-images.githubusercontent.com/25288070/227743222-09670fc3-ee8d-485b-9d74-3ca3d41fc56e.png">
+
+It will take a while to download and look like this:
+
+<img width="802" alt="Screen Shot 2023-03-25 at 5 20 25 PM" src="https://user-images.githubusercontent.com/25288070/227743473-367bb7ba-8408-49c5-815f-420b26c59c33.png">
+
+When it is finished, it will look like this:
+
+Now you can go under Tools Boards and select ESP32 Arduino and you will see a long list.  Scroll until you see `AI Thinker ESP32-CAM`
+
+
+
+
 
 
 
