@@ -15,6 +15,8 @@ Here are the parts you need:
 
 You will test the Camera by using the demo application with the camera plugged into your PC running the Arduino Integrated Development Environment.
 
+The following steps are derived based on https://randomnerdtutorials.com/upload-code-esp32-cam-mb-usb/
+
 Start by plugging the micro USB cable into the ESP32-CAM and then follow these instructions to program it using the Arduino IDE:  https://github.com/alanbjohnston/CubeSatSim/tree/pico/cubesatsim/esp32-cam-send-jpeg-serial#readme
 
 First, install the Arduino IDE 1.8.x (I don't recommend the 2.0 version as I've had issues with it - these instructions are for the v1.8.x version).  Download it here for Windows: https://downloads.arduino.cc/arduino-1.8.19-windows.exe?_gl=1*slp2y4*_ga*MTE1MjQwNTcxMy4xNjQ4Njg0NTEx*_ga_NEXN8H46L5*MTY3OTc3ODI0Ny45Mi4xLjE2Nzk3NzgyNzIuMC4wLjA. 
@@ -58,9 +60,40 @@ Now you can go under Tools then Boards and select ESP32 Arduino and you will see
 
 <img width="984" alt="Screen Shot 2023-03-25 at 6 40 38 PM" src="https://user-images.githubusercontent.com/25288070/227745698-ef1f97bf-9e39-4915-95fa-a3a8c00a6398.png">
 
-Then go back under Tools and select Port and note the ports present.  Plug in your ESP32-CAM with a micro USB cable and go back under Tools and Ports and you should see a new port - select that port.  My new port was COMX:
+Then go back under Tools and select Port and note the ports present.  Plug in your ESP32-CAM with a micro USB cable and go back under Tools and Ports and you should see a new port - select that port.  My new port was COM33:
+
+<img width="669" alt="Screen Shot 2023-03-25 at 7 37 51 PM" src="https://user-images.githubusercontent.com/25288070/227747473-c3e41698-e402-4f31-8eb0-49a725b7bc61.png">
+
+Now go under File then Examples then ESP32 then Camera and select CameraWebServer which will load some example code.  
+
+<img width="573" alt="Screen Shot 2023-03-25 at 7 42 05 PM" src="https://user-images.githubusercontent.com/25288070/227747745-281c39a9-207f-4f63-a8d6-3cef2bb83db2.png">
+
+Scroll down to where it says "Select Camera Model:"
+
+<img width="449" alt="Screen Shot 2023-03-25 at 7 44 06 PM" src="https://user-images.githubusercontent.com/25288070/227747750-c54c963e-2920-420c-9867-31aec4d7bfab.png">
+
+ and make sure every line starting #define CAMERA_MODEL... starts with // except for the line #define CAMERA_MODEL_AI_THINKER
+
+<img width="461" alt="Screen Shot 2023-03-25 at 7 44 24 PM" src="https://user-images.githubusercontent.com/25288070/227747751-c090de04-f9c5-4482-a619-00b713269556.png">
+
+Then scroll down to set the WiFi credentials
+
+<img width="510" alt="Screen Shot 2023-03-25 at 7 53 20 PM" src="https://user-images.githubusercontent.com/25288070/227747876-1ace1c46-2c2a-4c07-887e-414b4c428c5a.png">
+
+Set your wiFi credentials.  For the class network, it will be CubeSatSim and amsatao7 
+
+<img width="475" alt="Screen Shot 2023-03-25 at 7 53 45 PM" src="https://user-images.githubusercontent.com/25288070/227747880-79e1b05f-01c5-41e1-940d-a488ebf393c1.png">
 
 
+Now compile the code by clicking the Right Arrow icon at top (yellow in this image):
+
+<img width="464" alt="Screen Shot 2023-03-25 at 7 50 13 PM" src="https://user-images.githubusercontent.com/25288070/227747789-5c0bd583-8e43-49ec-8066-f9165885631b.png">
+
+It will take a few minutes to compile and upload until it says "Done uploading" at the bottom:
+
+<img width="516" alt="Screen Shot 2023-03-25 at 7 51 36 PM" src="https://user-images.githubusercontent.com/25288070/227747809-04c8e270-cbf5-45a0-a593-129d806ca88f.png">
+
+Click the Serial Monitor button 
 
 
 
