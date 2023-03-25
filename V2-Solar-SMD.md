@@ -22,6 +22,8 @@ Start with the stencil and apply solder paste:
 
 ![IMG_6618](https://user-images.githubusercontent.com/25288070/213924212-9ffad8f0-587e-40c7-8c77-72ccfde18e54.jpeg)
 
+Note that the rest of the photos show the v0.3s version of the PCB, which is slightly different.
+
 ![IMG_6620](https://user-images.githubusercontent.com/25288070/213924232-6d6c3675-7bf3-4fcd-8b85-48bea9532662.jpeg)
 
 Here's how the board looks with solder paste applied:
