@@ -17,6 +17,12 @@ Here is the Pico PCB v0.5s:
 
 The grey in the images indicates where solder paste is to be applied.  Note that the Pico processor U1 is mounted on sockets, not SMD soldered, so no paste is applied to these pins.
 
+Here is the schematic: 
+
+<img width="1096" alt="Screen Shot 2023-03-25 at 11 58 58 AM" src="https://user-images.githubusercontent.com/25288070/227728305-cc6ca97c-5ce6-4e19-80f4-a280a0718ebe.png">
+
+Here is all the info on the Pico v0.6s PCB: [https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/pico/v0.6s](https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/pico/v0.6s)
+
 The optional SMD components D5, J12, and LED6 - LED10 are not mounted, so no paste is applied to these pads.
 
 You will need these tools:
