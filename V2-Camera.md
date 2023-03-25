@@ -40,7 +40,7 @@ It will take a few moments, but the esp32 boards package by Espressiv Systems sh
 
 <img width="802" alt="Screen Shot 2023-03-25 at 5 20 25 PM" src="https://user-images.githubusercontent.com/25288070/227743191-91957ca9-f8ea-4366-acfa-f103e97d0a3e.png">
 
-Click on it, the click the Install button that appears.  
+Click on it, then click the Install button that appears.  
 
 <img width="802" alt="Screen Shot 2023-03-25 at 5 20 25 PM" src="https://user-images.githubusercontent.com/25288070/227743222-09670fc3-ee8d-485b-9d74-3ca3d41fc56e.png">
 
@@ -50,7 +50,9 @@ It will take a while to download and look like this:
 
 When it is finished, it will look like this:
 
-Now you can go under Tools Boards and select ESP32 Arduino and you will see a long list.  Scroll until you see `AI Thinker ESP32-CAM`
+Now you can go under Tools then Boards and select ESP32 Arduino and you will see a long list.  Scroll until you see `AI Thinker ESP32-CAM`
+
+Then go back under Tools and select Port and note the ports present.  Plug in your ESP32-CAM with a micro USB cable and go back under Tools and Ports and you should see a new port - select that port.  My new port was COMX:
 
 
 
