@@ -4,7 +4,7 @@ If the Flat Sat test has completed successfully, you can stack the boards.
 
 You will need:
 
-* Pico Board with RBF plug inserted
+* Pico Board with sensors and Canera installed and RBF plug inserted
 * Solar Board
 * Battery Board
 * two GPIO stacking headers (short version)
