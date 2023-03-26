@@ -43,7 +43,7 @@ In the window that opens, type `esp32`
 
 <img width="806" alt="Screen Shot 2023-03-25 at 5 20 00 PM" src="https://user-images.githubusercontent.com/25288070/227743175-7766712e-bb1f-4dcb-bac2-ece03b8fc688.png">
 
-It will take a few moments, but the esp32 boards package by Espressiv Systems should appear.
+It will take a few moments, but the `esp32 boards package by Espressiv Systems` should appear.
 
 <img width="802" alt="Screen Shot 2023-03-25 at 5 20 25 PM" src="https://user-images.githubusercontent.com/25288070/227743191-91957ca9-f8ea-4366-acfa-f103e97d0a3e.png">
 
@@ -65,7 +65,7 @@ Now you can go under `Tools` then `Boards` and select `ESP32 Arduino` and you wi
 
 <img width="984" alt="Screen Shot 2023-03-25 at 6 40 38 PM" src="https://user-images.githubusercontent.com/25288070/227745698-ef1f97bf-9e39-4915-95fa-a3a8c00a6398.png">
 
-Then go back under `Tools` and select `Port` and note the ports present.  Plug in your ESP32-CAM with a micro USB cable and go back under `Tools` and `Ports` and you should see a new port - select that port.  My new port was COM33:
+Then go back under `Tools` and select `Port` and note the ports present.  Plug in your ESP32-CAM with a micro USB cable and go back under `Tools` and `Ports` and you should see a new port - select that port.  My new port was COM32:
 
 <img width="669" alt="Screen Shot 2023-03-25 at 7 37 51 PM" src="https://user-images.githubusercontent.com/25288070/227747473-c3e41698-e402-4f31-8eb0-49a725b7bc61.png">
 
