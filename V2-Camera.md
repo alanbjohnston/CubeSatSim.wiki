@@ -110,22 +110,31 @@ Scroll down and click the Get Still button and you should get an image:
 
 Your camera is working!
 
+## Installing Camera Software for CubeSatSim
 
+The CameraWebServer code allows you to verify that the Camera works and to see the images.
 
+To install the Camera code so the image is sent to the Pico and transmitted, follow these steps.
 
+First, open this page in your browser: https://github.com/alanbjohnston/CubeSatSim/tree/pico
 
+Click on the Code button then select the Download ZIP option.  This will download a file CubeSatSim-pico.zip  Unzip the file and open the folder then `cubesatsim` then `esp32-cam-send-jpeg-serial` and double click on the `esp32-cam-send-jpeg-serial.ino` file
 
+This will open the code in the Arduino IDE.  Check to make sure the Board is still AI Thinker and the Port is still set. Make sure the Serial Monitor is open. Click on the right arrow icon to compile and upload (yellow in this image);
 
+<img width="907" alt="Screen Shot 2023-03-25 at 8 36 23 PM" src="https://user-images.githubusercontent.com/25288070/227748966-4135615d-8d34-4371-9d79-4a73e5f7a8ec.png">
 
+When it is done compiling, you should see messages scrolling off the Serial Monitor page.  The red LED on the Camera should blink once, then twice, then repeat.
 
-Before doing the next steps, you should test the camera by unplugging the micro-USB adapter board and plugging it into the 1x8 female socket on the Pico board.  In SSTV mode, after sending one stored image (AMSAT logo with white background), it should then send images from the camera.  If not, double check your software installation.
+If this is the case, then your Camera software is installed and working.
+
+## Camera Image Sensor Replacement
 
 Once you know the camera is working and programmed, you will need to swap out the camera sensor:
 
 ![IMG_6595](https://user-images.githubusercontent.com/25288070/213926268-0c67a405-e688-4f24-9a00-6c56d16e272f.jpeg)
 
 First carefully lift up the black locking tab on the camera ribbon cable:
-
 
 ![IMG_6597](https://user-images.githubusercontent.com/25288070/213926308-605f08d9-e628-4ae0-9830-ad5710807890.jpeg)
 
@@ -157,7 +166,11 @@ Stick it onto the ESP32-CAM board, rotating it 90 degrees as shown:
 
 ![IMG_6609](https://user-images.githubusercontent.com/25288070/213926449-fee5541f-7c21-4133-8959-7db043f86b1b.jpeg)
 
-Plug it back into the Pico PCB and test again:
+Now connect it to your PC, and run the Arduino IDE Serial Monitor, and the operation should be the same as before.
+
+## Installing on the Pico Processor Board
+
+Here's how it plugs into the Pico PCB:
 
 ![IMG_5424 2](https://user-images.githubusercontent.com/25288070/213926517-52697395-386a-4a39-88b3-c6e76a2a8cc3.jpeg)
 
