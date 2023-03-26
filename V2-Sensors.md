@@ -13,7 +13,7 @@ Here are the parts you need:
 - Jumper wires (at least 9)
 - Soldering iron, solder
 
-## Soldering Sensors
+## Soldering the Sensors
 
 The purple BME280 sensor and MPU6050 sensors need to have pin headers soldered onto them before they can be tested.
 
