@@ -127,6 +127,8 @@ This will open the code in the Arduino IDE.  Check to make sure the Board is sti
 
 When it is done compiling, you should see messages scrolling off the Serial Monitor page.  The red LED on the Camera should blink once, then twice, then repeat.
 
+<img width="873" alt="Screen Shot 2023-03-25 at 8 42 00 PM" src="https://user-images.githubusercontent.com/25288070/227749096-951ac20c-16f2-4836-af81-6a0825a9a4bd.png">
+
 If this is the case, then your Camera software is installed and working.
 
 ## Camera Image Sensor Replacement
