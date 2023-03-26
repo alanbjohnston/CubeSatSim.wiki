@@ -142,3 +142,6 @@ Here is the board after running through the reflow oven:
 
 ![IMG_6523](https://user-images.githubusercontent.com/25288070/213923164-ab163e6b-8b09-4cdc-bb6c-dc18cae1cb28.jpeg)
 
+After the reflow oven, the board is ready to have the through hole components installed.
+
+[Pico PCB Through Hole Instructions](V2-Pico-SMD-2)
