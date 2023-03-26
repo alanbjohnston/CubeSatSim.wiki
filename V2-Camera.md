@@ -4,12 +4,12 @@ The camera for the Pico board is an ESP32-CAM board, which has its own ESP32 pro
 
 Here are the parts you need:
 
-![IMG_6590](https://user-images.githubusercontent.com/25288070/213926096-94ee40e4-6d7d-4876-be37-a2701c6912e2.jpeg)
-
 - ESP32-CAM board with micro-USB adapter plugged in
 - Camera with ribbon cable
 - Micro USB Cable for programming
 - Flat head jewelers screwdriver (not shown)
+
+![IMG_6590](https://user-images.githubusercontent.com/25288070/213926096-94ee40e4-6d7d-4876-be37-a2701c6912e2.jpeg)
 
 ## Testing the Camera
 
