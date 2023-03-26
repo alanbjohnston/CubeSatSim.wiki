@@ -181,7 +181,7 @@ Now connect it to your PC, and run the Arduino IDE Serial Monitor, and the opera
 
 ## Installing on the Pico Processor Board
 
-Here's how it plugs into the Pico PCB:
+To plug the Camera into the Pico PCB, you will need to unplug it from the USB adapter board. Here's how it plugs into the Pico PCB:
 
 ![IMG_5424 2](https://user-images.githubusercontent.com/25288070/213926517-52697395-386a-4a39-88b3-c6e76a2a8cc3.jpeg)
 
