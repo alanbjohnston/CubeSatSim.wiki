@@ -17,8 +17,6 @@ You will test the Camera by using the demo application with the camera plugged i
 
 The following steps are derived based on https://randomnerdtutorials.com/upload-code-esp32-cam-mb-usb/
 
-Start by plugging the micro USB cable into the ESP32-CAM and then follow these instructions to program it using the Arduino IDE:  https://github.com/alanbjohnston/CubeSatSim/tree/pico/cubesatsim/esp32-cam-send-jpeg-serial#readme
-
 First, install the Arduino IDE 1.8.x (I don't recommend the 2.0 version as I've had issues with it - these instructions are for the v1.8.x version).  Download it here for Windows: https://downloads.arduino.cc/arduino-1.8.19-windows.exe?_gl=1*slp2y4*_ga*MTE1MjQwNTcxMy4xNjQ4Njg0NTEx*_ga_NEXN8H46L5*MTY3OTc3ODI0Ny45Mi4xLjE2Nzk3NzgyNzIuMC4wLjA. 
 
 Run Arduino and it will open a window.  Go under `File` then `Preferences` to open the Preferences window.
@@ -65,7 +63,7 @@ Now you can go under `Tools` then `Boards` and select `ESP32 Arduino` and you wi
 
 <img width="984" alt="Screen Shot 2023-03-25 at 6 40 38 PM" src="https://user-images.githubusercontent.com/25288070/227745698-ef1f97bf-9e39-4915-95fa-a3a8c00a6398.png">
 
-Then go back under `Tools` and select `Port` and note the ports present.  Plug in your ESP32-CAM with a micro USB cable and go back under `Tools` and `Ports` and you should see a new port - select that port.  My new port was COM32:
+Then go back under `Tools` and select `Port` and note the ports present.  Plug in your ESP32-CAM with a micro USB cable to your computer and go back under `Tools` and `Ports` and you should see a new port - select that port.  My new port was COM32:
 
 <img width="669" alt="Screen Shot 2023-03-25 at 7 37 51 PM" src="https://user-images.githubusercontent.com/25288070/227747473-c3e41698-e402-4f31-8eb0-49a725b7bc61.png">
 
@@ -183,7 +181,7 @@ Now connect it to your PC, and run the Arduino IDE Serial Monitor, and the opera
 
 To plug the Camera into the Pico PCB, you will need to unplug it from the USB adapter board. Here's how it plugs into the Pico PCB:
 
-![IMG_5424 2](https://user-images.githubusercontent.com/25288070/213926517-52697395-386a-4a39-88b3-c6e76a2a8cc3.jpeg)
+
 
 Here's how it looks plugged into the Pico board when the three boards are stacked:
 
