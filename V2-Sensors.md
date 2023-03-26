@@ -10,7 +10,7 @@ Here are the parts you need:
 - MPU6050 sensor and 1x8 male pin header
 - Two 4.7k resistors (purple yellow red bands)
 - Solderless breadboard
-- Jumper wires
+- Jumper wires (at least 9)
 - Soldering iron, solder
 
 ## Soldering Sensors
