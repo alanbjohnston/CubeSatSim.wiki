@@ -1,4 +1,4 @@
-## ESP32-CAM for Pico
+## Camera for CubeSatSim V2
 
 The camera for the Pico board is an ESP32-CAM board, which has its own ESP32 processor that needs to be pfrogrammed.
 
