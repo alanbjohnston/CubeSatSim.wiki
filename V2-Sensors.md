@@ -8,7 +8,7 @@ Here are the parts you need:
 - Micro USB Cable for programming Pico
 - BME280 sensor and 1x4 male pin header
 - MPU6050 sensor and 1x8 male pin header
-- Two 4.7k resistors
+- Two 4.7k resistors (purple yellow red bands)
 - Solderless breadboard
 - Jumper wires
 - Soldering iron, solder
@@ -31,9 +31,11 @@ Plug the Pico and the two sensors into the solderless breadboard as shown.
 
 Here is a map of the Pico pins:
 
-Plug in one 4.7k resistors between Pico pins 6 and 36, and another between Pico pins 7 and 36.
+Start with this wiring on the Pico:
 
-Plug in a jumper between pins 17 and 36.
+* Plug in one 4.7k resistor between Pico pin 6 and Pico pin 36.
+* Plug in another 4.7k resistor between Pico pin 7 and Pico pin 36.
+* Plug in a jumper wire between Pico pin 17 and Pico pin 36.
 
 Now connect the micro USB cable into the Pico board.  
 
@@ -53,10 +55,10 @@ Unplug the Pico USB cable to your computer.
 
 Now wire up the BME280 sensor by wiring:
 
-VIN to pin 36 on the Pico
-GND to pin 38 on the Pico
-SCL to pin 6 on the Pico
-SDA to pin 7 on the Pico
+* A jump wire from VIN to pin 36 on the Pico
+* A jump wire from GND to pin 38 on the Pico
+* A jump wire from SCL to pin 6 on the Pico
+* A jump wire from SDA to pin 7 on the Pico
 
 Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.
 
@@ -66,10 +68,10 @@ Unplug the Pico USB cable to your computer.
 
 Now wire up the MPU6050 sensor by wiring:
 
-VCC to VIN on the BME280
-GND to GND on the BME280
-SCL to SCL on the BME280
-SDA to SDA on the BME280
+* A jump wire from VCC on the MPU6050 to VIN on the BME280
+* A jump wire from GND on the MPU6050 to GND on the BME280
+* A jump wire from SCL on the MPU6050 to SCL on the BME280
+* A jump wire from SDA on the MPU6050 to SDA on the BME280
 
 Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.
 
