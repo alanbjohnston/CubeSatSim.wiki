@@ -55,13 +55,6 @@ Here's all the components before going through the reflow oven:
 
 ![IMG_6639](https://user-images.githubusercontent.com/25288070/213924561-361746a8-6ace-4985-b453-0de72541f920.jpeg)
 
-Next solder the Through-Hole components:
+After the reflow oven, the board is ready to have the Through Hole components installed
 
-![IMG_6646](https://user-images.githubusercontent.com/25288070/213924708-67c8c7f5-dae2-492b-861d-05a04786b4e8.jpg)
-
-- Stacking GPIO header J1 (mounted on the bottom of the PCB)
-- JST 2.0 connectors JP1 - JP6, JP10 - JP15 
-
-Here's how the board looks finished:
-
-![IMG_6648](https://user-images.githubusercontent.com/25288070/213924803-69d46e40-c5da-4cf1-af87-896ffb378831.jpg)
+[Solar PCB Through Hole  Instructions](V2-Solar-SMD-2)
