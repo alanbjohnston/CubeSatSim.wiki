@@ -17,10 +17,23 @@ Here's all the info on the Solar v0.4s PCB: https://github.com/alanbjohnston/Cub
 
 ### Solar Board SMD Through Hole Soldering
 
-![IMG_6646](https://user-images.githubusercontent.com/25288070/213924708-67c8c7f5-dae2-492b-861d-05a04786b4e8.jpg)
-
+You will need:
 - Stacking GPIO header J1 (mounted on the bottom of the PCB)
 - JST 2.0 connectors JP1 - JP6, JP10 - JP15 
+- Soldering iron, solder
+- Super glue
+
+![IMG_6646](https://user-images.githubusercontent.com/25288070/213924708-67c8c7f5-dae2-492b-861d-05a04786b4e8.jpg)
+
+Start by mounting the stacking GPIO header on the bottom of the Solar PCB:
+
+Flip the board over and solder the pins on the top.
+
+Next, you will solder the JST 2.0 connectors.  Make sure you have the correct alignment of the connectors:
+
+Place a tiny drop of super glue on each connector before you insert it to give it extra strength.
+
+Solder the pins on the bottom.
 
 Here's how the board looks finished:
 
