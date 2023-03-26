@@ -16,9 +16,9 @@ All the files for this board are here. [https://github.com/alanbjohnston/CubeSat
 The battery board components are:
 * Batt PCB v0.2
 * Stacking GPIO header
-* 4 cell battery holder
+* 3 cell battery holder
 * mounting square
-* 4 NiMH AA batteries
+* 3 NiMH AA batteries
 * zip tie
 
 IMPORTANT NOTE: There is a JST 2.0 connector on the board but the new design supplies power through GPIO pin 4 so this connector is only needed for other uses.
@@ -39,7 +39,7 @@ Stick the mounting square on the PCB ready to mount the battery holder:
 
 ![IMG_6580](https://user-images.githubusercontent.com/25288070/213876705-8ab9a42a-c733-4193-9f6a-87cef234e254.jpeg)
 
-Mount the battery holder on the PCB top:
+Mount the 3 cell battery holder on the PCB top:
 
 ![IMG_6583](https://user-images.githubusercontent.com/25288070/213876725-e1ae9f2f-17f9-4538-985e-a3602ce113d1.jpeg)
 
@@ -51,7 +51,7 @@ Trim the leads after soldering:
 
 ![IMG_6582](https://user-images.githubusercontent.com/25288070/213876768-bd3e0466-e01d-44ee-a2a8-4cb2b4c09097.jpeg)
 
-Insert the 4 NiMH AA batteries:
+Insert the 3 NiMH AA batteries:
 
 ![IMG_6584](https://user-images.githubusercontent.com/25288070/213876784-d88dc8fa-67cd-41b1-9fde-b87a80587b42.jpeg)
 
@@ -64,3 +64,5 @@ Secure the batteries with the zip tie:
 ![IMG_6585](https://user-images.githubusercontent.com/25288070/213876814-741b9fe2-01ec-4eaa-94e3-6f4ce34de980.jpeg)
 
 Cut off the tail of the zip tie after tightening.
+
+The Battery board is now ready for Flat Sat Testing
