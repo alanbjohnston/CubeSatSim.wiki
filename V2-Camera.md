@@ -89,7 +89,7 @@ Set your wiFi credentials.  For the class network, it will be `CubeSatSim` and `
 
 <img width="475" alt="Screen Shot 2023-03-25 at 7 53 45 PM" src="https://user-images.githubusercontent.com/25288070/227747880-79e1b05f-01c5-41e1-940d-a488ebf393c1.png">
 
-Click on the `Serial Monitor` button (on the top right of the window) and select `115200` as the speed:
+Click on the `Serial Monitor` button (on the top right of the window with the magnifier icon) and select `115200` as the speed:
 
 <img width="984" alt="Screen Shot 2023-03-25 at 8 08 20 PM" src="https://user-images.githubusercontent.com/25288070/227748361-a335ab40-adc8-4601-9ddb-7803b1ffe0ee.png">
 
