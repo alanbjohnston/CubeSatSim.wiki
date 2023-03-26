@@ -84,6 +84,9 @@ Set your wiFi credentials.  For the class network, it will be CubeSatSim and ams
 
 <img width="475" alt="Screen Shot 2023-03-25 at 7 53 45 PM" src="https://user-images.githubusercontent.com/25288070/227747880-79e1b05f-01c5-41e1-940d-a488ebf393c1.png">
 
+Click on the Serial Monitor button (on the top right of the window) and select 115200 as the speed:
+
+<img width="984" alt="Screen Shot 2023-03-25 at 8 08 20 PM" src="https://user-images.githubusercontent.com/25288070/227748361-a335ab40-adc8-4601-9ddb-7803b1ffe0ee.png">
 
 Now compile the code by clicking the Right Arrow icon at top (yellow in this image):
 
@@ -93,8 +96,19 @@ It will take a few minutes to compile and upload until it says "Done uploading" 
 
 <img width="516" alt="Screen Shot 2023-03-25 at 7 51 36 PM" src="https://user-images.githubusercontent.com/25288070/227747809-04c8e270-cbf5-45a0-a593-129d806ca88f.png">
 
-Click the Serial Monitor button 
+The Serial Monitor window should then show something like this:
 
+<img width="965" alt="Screen Shot 2023-03-25 at 8 10 09 PM" src="https://user-images.githubusercontent.com/25288070/227748377-03b51cd2-c822-4884-8c1e-a6b198a6d48d.png">
+
+Copy the URL and paste it into your browser (without the '').  If your computer is on the same WiFi that you configured the camera for, you should get this page:
+
+<img width="1312" alt="Screen Shot 2023-03-25 at 8 12 15 PM" src="https://user-images.githubusercontent.com/25288070/227748407-8816bea6-17ff-4512-b868-689c8ef99930.png">
+
+Scroll down and click the Get Still button and you should get an image:
+
+<img width="1317" alt="Screen Shot 2023-03-25 at 8 12 56 PM" src="https://user-images.githubusercontent.com/25288070/227748412-eca45db0-a7e3-4676-a660-f4dc56a77e6c.png">
+
+Your camera is working!
 
 
 
