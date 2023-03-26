@@ -1,6 +1,6 @@
-# Batt Board v0.2
+# Battery Board v0.2
 
-These are the instructions for building the Batt board. These instructions apply to the v0.2 board.
+These are the instructions for building the Battery board. These instructions apply to the v0.2 board.
 
 Here is the Batt PCB v0.2:
 
