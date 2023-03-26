@@ -24,6 +24,7 @@ First, install the Arduino IDE 1.8.x (I don't recommend the 2.0 version as I've 
 Run Arduino and it will open a window.  Go under File then Preferences to open the Preferences window.  There is a box labeled "Additional Boards Manager URLs".  You want to copy and paste this URL into this box:
 
 `https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`
+
 <img width="579" alt="Screen Shot 2023-03-25 at 5 15 01 PM" src="https://user-images.githubusercontent.com/25288070/227743106-4ee784e0-f643-43b1-92c0-1a178ce3aad6.png">
 
 Then click OK
