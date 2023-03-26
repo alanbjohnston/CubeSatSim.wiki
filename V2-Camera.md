@@ -123,7 +123,11 @@ To install the Camera code so the image is sent to the Pico and transmitted, fol
 
 First, open this page in your browser: https://github.com/alanbjohnston/CubeSatSim/tree/pico
 
-Click on the `Code` button then select the `Download ZIP` option.  This will download a file `CubeSatSim-pico.zip`  Unzip the file and open the folder then `cubesatsim` then `esp32-cam-send-jpeg-serial` and double click on the `esp32-cam-send-jpeg-serial.ino` file
+Click on the `Code` button then select the `Download ZIP` option.  
+
+<img width="1236" alt="Screen Shot 2023-03-25 at 8 27 59 PM" src="https://user-images.githubusercontent.com/25288070/227749383-4a37519e-9842-41b3-ac1f-64db74711d63.png">
+
+This will download a file `CubeSatSim-pico.zip`  Unzip the file and open the folder then `cubesatsim` then `esp32-cam-send-jpeg-serial` and double click on the `esp32-cam-send-jpeg-serial.ino` file
 
 This will open the code in the Arduino IDE.  Check to make sure the Board is still AI Thinker and the Port is still set. Make sure the Serial Monitor is open. Click on the right arrow icon to compile and upload (yellow in this image);
 
