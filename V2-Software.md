@@ -17,6 +17,8 @@ Here are the steps to install the software image:
 Drag the .UF2 file you downloaded previously to the Pico flash drive
 * After a few seconds, the LED on the Pico should flash in Morse Code.  If plugged into a Pico board, the green LED on the Pico board should illuminate and the blue LED on the Pico board should turn on when it is transmitting.
 
+### Viewing Software Logs
 
+The software continuously writes a log file to the serial port.  You can view it on a Computer with the Arduino IDE installed with the Pico boards installed.  
 
 
