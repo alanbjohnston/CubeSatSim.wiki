@@ -1,6 +1,5 @@
 ## Building the CubeSatSim Solar SMD PCB
 
-
 These are the instructions for building the Solar board with SMD Components. These instructions apply to the v0.3s and v0.4s PCBs.
 
 Here is the Solar PCB v0.4s:
@@ -16,7 +15,7 @@ Here's all the info on the Solar v0.4s PCB: https://github.com/alanbjohnston/Cub
 
 ## Video
 
-Here is a [video of this step.](https://villanova.zoom.us/rec/play/-fG2MGXcwVvf2zT6xhTBYu9PqX2ZqKwrI__gVLxOHZU2_LMdVA0eHEwKDQbbvhLeHqHdlYSZBihuBye4.l3KM6oorCdzqLSfs?autoplay=true&startTime=1679669513000)
+[video of this step.](https://villanova.zoom.us/rec/play/Z6WrUfbeAV-d9qURHKWAJ8F5jeL0mtbCG8VmmHThrGj6NiGIrybQyKxSuK9gX2UkjQersowTFyJDXko0.OG1RTVnn2VnrhmMx?autoplay=true&startTime=1679673126000)
 
 ## Assembly
 
