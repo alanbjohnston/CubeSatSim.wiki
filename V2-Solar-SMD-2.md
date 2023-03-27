@@ -15,6 +15,10 @@ Here's the schematic:
 
 Here's all the info on the Solar v0.4s PCB: https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/solar/v0.4s
 
+## Video
+
+Here is a [video of this step.](https://villanova.zoom.us/rec/play/5BtwskAsZiWBDpOcg2_n5JKfGe7XUh-vpXwkNgrEdAW0X7SDwWoPawhHAX0FBGsWXKrY20dlw5DzURlS.EFbgwi052TgeOaHf?autoplay=true&startTime=1679675368000)
+
 ### Solar Board SMD Through Hole Soldering
 
 You will need:
