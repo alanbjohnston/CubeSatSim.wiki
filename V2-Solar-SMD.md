@@ -14,6 +14,10 @@ Here's the schematic:
 
 Here's all the info on the Solar v0.4s PCB: https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/solar/v0.4s
 
+## Video
+
+Here is a [video of this step.](https://villanova.zoom.us/rec/play/-fG2MGXcwVvf2zT6xhTBYu9PqX2ZqKwrI__gVLxOHZU2_LMdVA0eHEwKDQbbvhLeHqHdlYSZBihuBye4.l3KM6oorCdzqLSfs?autoplay=true&startTime=1679669513000)
+
 ## Assembly
 
 The best way to do SMD soldering is to use solder paste with a stencil and run the board through a reflow oven.  The instructions here will cover this approach.
