@@ -6,7 +6,6 @@ Here is the software for the CubeSatSim Pico: https://github.com/alanbjohnston/C
 
 # Pico Board PCB
 
-
 These are the instructions for building the Pico board with SMD Components. These instructions apply to the v0.5s and v0.6s PCBs.
 
 Here is the Pico PCB v0.5s:
@@ -22,6 +21,12 @@ Here is the schematic:
 <img width="1096" alt="Screen Shot 2023-03-25 at 11 58 58 AM" src="https://user-images.githubusercontent.com/25288070/227728305-cc6ca97c-5ce6-4e19-80f4-a280a0718ebe.png">
 
 Here is all the info on the Pico v0.6s PCB: [https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/pico/v0.6s](https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/pico/v0.6s)
+
+## Video
+
+Here is a [video of this step.](https://villanova.zoom.us/rec/play/-fG2MGXcwVvf2zT6xhTBYu9PqX2ZqKwrI__gVLxOHZU2_LMdVA0eHEwKDQbbvhLeHqHdlYSZBihuBye4.l3KM6oorCdzqLSfs?autoplay=true&startTime=1679669513000)
+
+## Assembly
 
 The optional SMD components D5, J12, and LED6 - LED10 are not mounted, so no paste is applied to these pads.
 
