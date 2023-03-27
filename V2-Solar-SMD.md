@@ -15,7 +15,7 @@ Here's all the info on the Solar v0.4s PCB: https://github.com/alanbjohnston/Cub
 
 ## Video
 
-[video of this step.](https://villanova.zoom.us/rec/play/Z6WrUfbeAV-d9qURHKWAJ8F5jeL0mtbCG8VmmHThrGj6NiGIrybQyKxSuK9gX2UkjQersowTFyJDXko0.OG1RTVnn2VnrhmMx?autoplay=true&startTime=1679673126000)
+Here is a [video of this step.](https://villanova.zoom.us/rec/play/Z6WrUfbeAV-d9qURHKWAJ8F5jeL0mtbCG8VmmHThrGj6NiGIrybQyKxSuK9gX2UkjQersowTFyJDXko0.OG1RTVnn2VnrhmMx?autoplay=true&startTime=1679673126000)
 
 ## Assembly
 
