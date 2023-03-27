@@ -25,11 +25,11 @@ IMPORTANT NOTE: There is a JST 2.0 connector on the board but the new design sup
 
 IMPORTANT NOTE: If the RBF switch is not installed (or JP5 not cut) or the RBF pin not inserted, the Pico will power up when the Batt board is plugged into the GPIO header stack.
 
-![IMG_6576](https://user-images.githubusercontent.com/25288070/213878241-9867007e-cd49-464d-bdb6-d5ecc395c92a.jpg)
+![IMG_0179](https://user-images.githubusercontent.com/25288070/228092374-3b1a46cc-91af-46c8-8eee-9907e236265a.jpeg)
 
 Flip the PCB over to the bottom side and install the GPIO stacking header:
 
-![IMG_6579](https://user-images.githubusercontent.com/25288070/213876558-784de7b3-e728-48ce-8458-0dd98622e8c8.jpeg)
+![IMG_0180](https://user-images.githubusercontent.com/25288070/228092401-65a8d4f8-1f25-40bf-ad6d-15409d058623.jpeg)
 
 Flip the PCB over the top side and carefully solder only the 4 pins on either side of the GPIO connector:
 
@@ -37,11 +37,11 @@ Flip the PCB over the top side and carefully solder only the 4 pins on either si
 
 Stick the mounting square on the PCB ready to mount the battery holder:
 
-![IMG_6580](https://user-images.githubusercontent.com/25288070/213876705-8ab9a42a-c733-4193-9f6a-87cef234e254.jpeg)
+![IMG_0181](https://user-images.githubusercontent.com/25288070/228092542-2d695c8e-6110-45fd-aa6c-c03e49b87f15.jpeg)
 
 Mount the 3 cell battery holder on the PCB top:
 
-![IMG_6583](https://user-images.githubusercontent.com/25288070/213876725-e1ae9f2f-17f9-4538-985e-a3602ce113d1.jpeg)
+![IMG_0182](https://user-images.githubusercontent.com/25288070/228092586-195c5623-4e9c-4d4f-9a83-1a8c1fe6deeb.jpeg)
 
 Flip the PCB upside down and solder the two pins:
 
@@ -53,11 +53,11 @@ Trim the leads after soldering:
 
 Insert the 3 NiMH AA batteries:
 
-![IMG_6584](https://user-images.githubusercontent.com/25288070/213876784-d88dc8fa-67cd-41b1-9fde-b87a80587b42.jpeg)
+![IMG_0183](https://user-images.githubusercontent.com/25288070/228092637-7abef203-8f69-468b-af9d-bb51081b2491.jpeg)
 
 Check for a voltage around 5V with a multi meter set to DC voltage using the BAT+ and BAT- terminals on the top of the PCB:
 
-![IMG_6588](https://user-images.githubusercontent.com/25288070/213877007-9225f377-c987-4d1e-bd4d-2e322e04b538.jpg)
+![IMG_0193](https://user-images.githubusercontent.com/25288070/228092664-d55e3253-ec5a-4850-a3c6-4d7692eab6c1.jpeg)
 
 Secure the batteries with the zip tie:
 
