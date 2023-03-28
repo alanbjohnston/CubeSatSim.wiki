@@ -11,6 +11,10 @@ Here is the Batt PCB v0.2:
 And the schematic:
 <img width="1085" alt="Screen Shot 2022-09-27 at 11 06 19 AM" src="https://user-images.githubusercontent.com/25288070/192564001-d8d2b159-8a21-41a4-b2fb-f540811350da.png">
 
+## Video
+
+A video of this step is [here.](https://villanova.zoom.us/rec/play/3_yN-EUKhhDQsvn5ILA48wZxsriO_k4XboKdu3KvTKidkMKCEEXye9bt1M3o6k4Wjde5ewhxtA9jV3xw.Uk3VLnjEX97NqSjW?autoplay=true&startTime=1679933110000)
+
 All the files for this board are here. [https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/batt/v0.2](https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/batt/v0.2)
 
 The battery board components are:
@@ -59,9 +63,7 @@ Check for a voltage around 5V with a multi meter set to DC voltage using the BAT
 
 ![IMG_0193](https://user-images.githubusercontent.com/25288070/228092664-d55e3253-ec5a-4850-a3c6-4d7692eab6c1.jpeg)
 
-Secure the batteries with the zip tie:
-
-![IMG_6585](https://user-images.githubusercontent.com/25288070/213876814-741b9fe2-01ec-4eaa-94e3-6f4ce34de980.jpeg)
+Secure the batteries with the zip tie.
 
 Cut off the tail of the zip tie after tightening.
 
