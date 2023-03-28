@@ -26,7 +26,7 @@ Here is all the info on the Pico v0.6s PCB: [https://github.com/alanbjohnston/Cu
 
 ## Video
 
-Here is a [video of this step.]( )
+Here is a [video of this step.](https://villanova.zoom.us/rec/play/rvRS_Z0eOeyjpSdyZb-7WAvGUWI90PJ1vCKSrS0Dk5GHbdslth4BG9R6i2JbOs2G-b5TYrrfFM6lYZn4.qE0nqLUXomWsXS8x?autoplay=true&startTime=1679928655000)
 
 ## Installing the Through-Hole Components
 
