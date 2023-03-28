@@ -30,22 +30,23 @@ Here is a [video of this step.](https://villanova.zoom.us/rec/play/rvRS_Z0eOeyjp
 
 ## Installing the Through-Hole Components
 
-Finally, solder the through hole components including:
+First, we will solder the essential through hole components and then test the board.  These components are:
 
-![IMG_6538](https://user-images.githubusercontent.com/25288070/213923387-d6bcd444-cef2-4a45-8eec-e660bb8131e8.jpeg)
+![IMG_0165](https://user-images.githubusercontent.com/25288070/228094774-b2474960-6dc2-48a2-b044-0d7590ff3a84.jpeg)
 
-- Red, Green and Blue LEDs: LED5, LED3, LED2, LED1, LED 4.
-- Stacking GPIO header J1 (mounted on the bottom of the PCB)
+- Red LED (LED5), Green LEDs (LED1 and LED3) and Blue LEDs (LED2 and LED4)
 - Female sockets 1x20 for the Pico U1
-- Female socket 1x8 for the BME280 J3
-- Female socket 1x4 for the MPU6050 J2
 - Switch S1
-- RBF Switch X1
-- Female socket 1x8 right angle J4 (mounted on the bottom of the PCB)
 
+The female 1x20 sockets for the Raspberry Pi Pico need to be carefully soldered in so they have the right spacing. Otherwise, you won't be able to plug the Raspberry Pi Pico into it.  You can use the Pico itself to set the spacing by plugging it in at right angles as shown here:
 
+![IMG_0168](https://user-images.githubusercontent.com/25288070/228094967-c05e7710-761a-4e47-9957-d30dab5d00b1.jpeg)
 
-I'd recommend installing all the parts *except* J1 the stacking GPIO header.  Then the board can be powered up via the Pico micro USB and tested.  You should see the red and green LEDs on, the blue LED come on when transmitting.
+Next, install the LEDs, being careful not to mix up the colors.  The LEDs have a polarity which is indicated by the positive lead being longer than the other lead.  Also, if you look carefully on the lens, you will see the negative lead has a flattened edge.  For all the LEDs, the positive lead is furthest from the edge of the PCB, and the flattened edge is on the side of the edge of the PCB.
+
+![IMG_0167](https://user-images.githubusercontent.com/25288070/228095662-ca14f62e-3c48-489f-858f-1ab0b6bf54cf.jpeg)
+
+Now the board can be powered up via the Pico micro USB and tested.  You should see the red and green LEDs on, the blue LED come on when transmitting.
 
 ![IMG_6551](https://user-images.githubusercontent.com/25288070/213923492-d2d314e5-fa16-4d0c-b7a9-50ee9043d5b0.jpeg)
 
@@ -59,9 +60,21 @@ With the RBF plug removed, you should see all the LEDs as before:
 
 ![IMG_6553](https://user-images.githubusercontent.com/25288070/213923557-4891b26f-22ef-4765-8288-f2f81dd750ca.jpeg)
 
-Then solder J1 the GPIO stacking header so it is ready to plug into the other boards.
+Then solder the rest of the through hole components including:
 
-Retest all functionality after installing J1.
+- Stacking GPIO header J1 (mounted on the bottom of the PCB)
+- Female socket 1x8 right angle J4 (mounted on the bottom of the PCB)
+- Female socket 1x8 for the BME280 J3
+- Female socket 1x4 for the MPU6050 J2
+
+Start with the two components installed on the bottom of the PCB: the Stacking GPIO header J1 and the female socket 1x8 right angle connector J4:
+
+
+Then on the top of the PCB, install the 1x8 female socket J3 and the 1x4 female socket J2:
+
+
+
+Retest all functionality after this.
 
 
 
