@@ -15,6 +15,8 @@ And the schematic:
 
 A video of this step is [here.](https://villanova.zoom.us/rec/play/3_yN-EUKhhDQsvn5ILA48wZxsriO_k4XboKdu3KvTKidkMKCEEXye9bt1M3o6k4Wjde5ewhxtA9jV3xw.Uk3VLnjEX97NqSjW?autoplay=true&startTime=1679933110000)
 
+## Assembly
+
 All the files for this board are here. [https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/batt/v0.2](https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/batt/v0.2)
 
 The battery board components are:
