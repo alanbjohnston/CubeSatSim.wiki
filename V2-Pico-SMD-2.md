@@ -69,12 +69,62 @@ Then solder the rest of the through hole components including:
 
 Start with the two components installed on the bottom of the PCB: the Stacking GPIO header J1 and the female socket 1x8 right angle connector J4:
 
+![IMG_0171](https://user-images.githubusercontent.com/25288070/228096028-d29d980c-3c3e-4b5f-88e2-14d5bf837b9c.jpeg)
+
+![IMG_0172](https://user-images.githubusercontent.com/25288070/228096159-93261727-799c-4a25-ba96-b28b8f816e53.jpeg)
 
 Then on the top of the PCB, install the 1x8 female socket J3 and the 1x4 female socket J2:
 
+![IMG_0173](https://user-images.githubusercontent.com/25288070/228096207-f1ab3704-ae11-4808-b93c-ef940d1e92ee.jpeg)
 
+![IMG_0174](https://user-images.githubusercontent.com/25288070/228096299-644c4524-31b9-465d-b673-187917ae2dd0.jpeg)
 
 Retest all functionality after this.
+
+## Antenna Installation
+
+There are two options for the antenna - either an SMA antenna or a tape measure antenna.
+
+## SMA Antenna
+
+For the SMA antenna, install the SMA connector X11 in the top left corner
+
+![IMG_0175](https://user-images.githubusercontent.com/25288070/228096465-cd438dd3-84f0-456f-b2c7-954dd9744bf0.jpeg)
+
+Then screw the antenna onto the connector for now.  
+
+![IMG_0178](https://user-images.githubusercontent.com/25288070/228096546-09364324-7ad4-45a1-b4c5-925dade98d89.jpeg)
+
+A short SMA cable will later be used to connect the antenna to the frame.
+
+![SMA Antenna](https://countingfromzero.net/amsat/v1.2/288.jpg)
+
+## Tape Measure Dipole Antenna
+
+For the tape measure antenna, you need two sections of tape measure, two screws, and two nuts:
+
+![IMG_0176](https://user-images.githubusercontent.com/25288070/228096641-f092cc29-be11-466d-97a0-5304028a7f42.jpeg)
+
+
+- 1/4" Tape measure (3/8" and larger ones work too)
+
+- Metal screw, nylon will not make electrical contact 
+
+- Nut, nylon or metal since it is just a spacer 
+
+Extend all the tape out of the measure before cutting or the remaining tape will retract inside and you will need to break open the case.  Be careful of sharp edges, and put electrical tape over the cut edges immediately.
+
+![SMA Antenna](https://countingfromzero.net/amsat/v1.2/287.jpg)
+
+For the dipole antenna, you will need two 1/4 wavelength lengths of tape measure, each with a hole drilled in it.  Drilling the hole can be tricky, so drill the hole first, then cut the tape to length.  Also, using a punch or small screwdriver to dent the tape in the middle can help prevent the drill from moving around.  Also, start with the smallest drill bit you have, ending up with a 3/32" drill bit.  It doesn't matter if the hole is slightly off center.  Using sand paper or emery cloth, remove the paint from the tape around the hole on the bottom (no numbers) side of the tape measure.  Cut to length after you have successfully made the holes, approximately 6.5 inches:
+
+![SMA Antenna](https://countingfromzero.net/amsat/antenna/tape3a.jpg)
+
+On the top of the board, put the screw through the tape measure, install the nut, then screw the screw into the X11 connector.  The screw will cut threads and tighten.
+
+On the bottom of the board, the other tape measure will be held in by the standoffs when the boards are stacked.
+
+![IMG_0177](https://user-images.githubusercontent.com/25288070/228096821-77f97fac-f018-4e75-bfd3-4fb6e9876dfe.jpeg)
 
 
 
