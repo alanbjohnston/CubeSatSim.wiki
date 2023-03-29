@@ -46,19 +46,23 @@ Next, install the LEDs, being careful not to mix up the colors.  The LEDs have a
 
 ![IMG_0167](https://user-images.githubusercontent.com/25288070/228095662-ca14f62e-3c48-489f-858f-1ab0b6bf54cf.jpeg)
 
-Now the board can be powered up via the Pico micro USB and tested.  You should see the red and green LEDs on, the blue LED come on when transmitting.
+## Initial Testing
 
-![IMG_6551](https://user-images.githubusercontent.com/25288070/213923492-d2d314e5-fa16-4d0c-b7a9-50ee9043d5b0.jpeg)
+Now the board can be powered up via the Pico micro USB and tested.  To do these tests, the Raspberry Pi Pico needs to have the software already loaded.  Plug in the Pico board and connect the micro USB cable to the Pico and to a computer or USB plug to power the board.  You will see the red LED immediately illuminate, then the green LED after a few seconds along with the green LED on the Pico.  After about 30 seconds, the blue LED should flash a few times then go on and off slowly.  
 
-Note that if you have a Pico W, you will not see a green LED blinking on the Pico.
+![IMG_0232](https://user-images.githubusercontent.com/25288070/228587520-4fa90348-b778-48e1-a0a4-eb66cf41038b.jpg)
 
-With power to the USB-C connector on the top, with the RBF 3.5mm plug installed, you should only see the red LED on:
+when the blue LED is illuminated the board is transmitting.  If you have a radio or SDR tuned to 434.9 MHz, you will hear the signal.
 
-![IMG_6554](https://user-images.githubusercontent.com/25288070/213923519-bbf6a6dd-34ad-421a-be05-2e3ecb5050d6.jpeg)
+Now, unplug the micro USB cable from the Pico and plug the USB-C power supply into the USB-C connector on the top of the board.  If the power supply is plugged in and the switch on (see photo), you should see the same thing as before: You will see the red LED immediately illuminate, then the green LED after a few seconds along with the green LED on the Pico.  After about 30 seconds, the blue LED should flash a few times then go on and off slowly.  
 
-With the RBF plug removed, you should see all the LEDs as before:
+![IMG_0231](https://user-images.githubusercontent.com/25288070/228589050-2d3f6a05-5954-4ce9-a377-04caca873ea9.jpg)
 
-![IMG_6553](https://user-images.githubusercontent.com/25288070/213923557-4891b26f-22ef-4765-8288-f2f81dd750ca.jpeg)
+Next, plug in the RBF switch plug into the board, and all the LEDs should go out except for the red LED.
+
+![IMG_0233](https://user-images.githubusercontent.com/25288070/228589253-19ceff25-23a7-443f-8e6c-da52bd5de6df.jpg)
+
+## Finish Through Hole Soldering
 
 Then solder the rest of the through hole components including:
 
