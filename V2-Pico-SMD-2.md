@@ -48,6 +48,10 @@ Next, install the LEDs, being careful not to mix up the colors.  The LEDs have a
 
 ## Initial Testing
 
+## Video
+
+Here is a [video of this part of the step](https://villanova.zoom.us/rec/play/3-DdFwgPFZjLZwjuYrTQP_HStizcHzzH9yYHXvjOaxRKmxLPw95jZ23vHfz3xeWaOtUg42bv7c91OnuJ.Vi59ol5AnbasZrz6?autoplay=true&startTime=1680104196000)
+
 Now the board can be powered up via the Pico micro USB and tested.  To do these tests, the Raspberry Pi Pico needs to have the software already loaded.  Plug in the Pico board and connect the micro USB cable to the Pico and to a computer or USB plug to power the board.  You will see the red LED immediately illuminate, then the green LED after a few seconds along with the green LED on the Pico.  After about 30 seconds, the blue LED should flash a few times then go on and off slowly.  
 
 ![IMG_0232](https://user-images.githubusercontent.com/25288070/228587520-4fa90348-b778-48e1-a0a4-eb66cf41038b.jpg)
