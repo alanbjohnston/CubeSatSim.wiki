@@ -2,6 +2,202 @@
 
 For this test, you will need a computer with the Arduino IDE software installed.  You will
 
+## Video
+
+A video of this step is [available here.](https://villanova.zoom.us/rec/play/kIYxyqB1qfT_1S_RC2DvUTthKGyewCUgAUFRg3j0I5VrfjJJlH9rXoPeVjupqqSztoIIqcrbMBzYH8nL.gwbJyWQkW6l6Ml0d?autoplay=true&startTime=1680106391000)
+
+## Testing Pico Board
+
+In this step, you will look at the log output of the Pico board to verify correct operation.
+
+You will need the fully built Pico PCB with a fully programmed Pico plugged into your computer running the Arduino IDE.  Here is what the log output will look like:
+
+
+`Reading mode`
+
+`CubeSatSim Pico v0.39 starting...`
+
+ 
+
+ 
+
+`Pico W detected!`
+
+ 
+
+`Pi 3.3V: 0`
+
+`Blinking pins`
+
+`BPF present - transmit enabled`
+
+`SR_FRS present`
+
+`Diode voltage (temperature): 167`
+
+`CPU Temperature: 94.4`
+
+`Audio In: 32`
+
+`ADC3: 8`
+
+`+Starting Si5351 Library v0.2`
+
+`Starting clockgen frequency 434.9 MHz`
+
+`Starting payload!`
+
+`Could not find a valid BME280 sensor, check wiring!`
+
+`Could not find a valid MPU6050 sensor, check wiring!`
+
+`No payload sensors detected`
+
+`Reading config file`
+
+`Valid latitude and longitude in config file`
+
+ 
+
+`Lat/Lon updated to: 39.027702/-77.078064`
+
+`Writing /sim.cfg file`
+
+`Writing string`
+
+`AMSAT 27 39.027702 -77.078064 no`
+
+`Starting INA219`
+
+`Pico powering INA219s through 3.3V pin`
+
+`I2C +X sensor (bus 1 0x40) not found`
+
+`I2C +Y sensor (bus 1 0x41) not found`
+
+`I2C Batt sensor (bus 1 0x44) not found`
+
+`I2C +Z sensor (bus 2 0x40) not found`
+
+`I2C -X sensor (bus 2 0x41) not found`
+
+`I2C -Y sensor (bus 2 0x44) not found`
+
+`I2C -Z sensor (bus 2 0x45) not found`
+
+`I2C bus 1: 0 I2C bus 3: 0`
+
+`Simulated telemetry mode!!`
+
+`axis: -0.020000 angle: 0.109560 v: 5.078984 i: 180.213959`
+
+`axis: -0.110000 angle: 1.550799 v: 5.039602 i: 159.567520`
+
+`axis: -1.000000 angle: 1.390943 v: 0.692484 i: 22.122011`
+
+`batt: 4.070000 speed: 2.030000 eclipse_time: -132.625000 eclipse: 0.000000 period: 285.250000 temp: 44.880001 max: 62.869999 min: 15.930000`
+
+`Starting pushbutton ISR`
+
+`10772861`
+
+`picosstvpp v0.5 starting`
+
+`Deleted .bin and .pwm files`
+
+`FS directory:`
+
+`.mode 1`
+
+`sim.cfg 32`
+
+`> `
+
+`Enabling ESP32-CAM`
+
+`+No camera detected!`
+
+`Programming SR_FRS!`
+
+ 
+
+`Change settings by typing the letter:`
+
+`h  Help info`
+
+`a  AFSK/APRS mode`
+
+`m  CW mode`
+
+`f  FSK/DUV mode`
+
+`F  Format flash memory`
+
+`b  BPSK mode`
+
+`s  SSTV mode`
+
+`S  I2C scan`
+
+`i  Restart`
+
+`c  Change CALLSIGN`
+
+`C  Debug Camera`
+
+`t  Simulated Telemetry`
+
+`r  Reset Count`
+
+`p  Reset payload and stored EEPROM values`
+
+`l  Change Lat and Lon`
+
+`?  Query sensors`
+
+`v  Read INA219 voltage and current`
+
+`o  Read diode temperature`
+
+`d  Change debug mode`
+
+`w  Connect to WiFi`
+
+ 
+
+`Software version v0.39`
+
+`Config file /sim.cfg contains AMSAT 27 39.027702 -77.078064 no`
+
+ 
+
+`FSK mode`
+
+`Transmitting CW id:  HI HI DE AMSAT`
+
+`++`
+
+`Configuring for FSK`
+
+`Configuring radio`
+
+`Config clock for FSK`
+
+`Enable clock outputs`
+
+`Starting ISR for BPSK/FSK`
+
+`35316755`
+
+`R Microseconds: 41409.89`
+
+`++++`
+
+ 
+
+
+
+
 ## Testing the Pico Board with Sensors
 
 First, plug the sensors and Camera into the Pico board.
