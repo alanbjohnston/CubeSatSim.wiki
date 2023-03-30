@@ -194,6 +194,13 @@ You will need the fully built Pico PCB with a fully programmed Pico plugged into
 `++++`
 
  
+If instead, you see this error message:
+
+
+
+That means there is a problem with your clockgen chip and you may need to instead use a clockgen board.
+
+
 
 
 
