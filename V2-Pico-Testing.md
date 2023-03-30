@@ -220,3 +220,9 @@ Type a ? and return in the Serial Monitor and check for sensor output.
 Put in SSTV mode and verify an image is received by the Ground Station.
 
 Unplug the USB cable to your computer.
+
+
+## Testing Pico Board with Solar Board
+
+Here's the log output with the Camera plugged in and Sensors plugged in and the Solar board plugged in:
+
