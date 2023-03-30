@@ -29,36 +29,41 @@ The sensors are now ready to test.
 
 Plug the Pico and the two sensors into the solderless breadboard as shown.
 
-Here is a map of the Pico pins:
+Here is a map of the Pico pins: https://pico.pinout.xyz
 
-Start with this wiring on the Pico:
+Start by connecting a few pins on the Pico to the solder less bread board.  Use the male to female pins which will plug into the bottom of the Pico:
 
-* Plug in one 4.7k resistor between Pico pin 6 and Pico pin 36.
-* Plug in another 4.7k resistor between Pico pin 7 and Pico pin 36.
-* Plug in a jumper wire between Pico pin 17 and Pico pin 36.
+* Connect the pico pin GP4 (pin 6) to the breadboard. Call this SDA
+* Connect the pico pin GP5 (pin 7) to the breadboard. Call this SCL
+* Connect the pico pin 3V3 (pin 36) to the breadboard. Call this 3V3
+* Connect the pico pin GND (pin 38) to the breadboard. Call this GND
+* Connect the pico pin GP13 (pin 17) to the breadboard.  Call this GP13
+
+Here is how this should look.
+
+The rows of 5 pins are all connected together, so if you plug another wire next to it, they are connected.  This is how we will make the connections to the sensors.
+
+Now take a 4.7k resistor and plug one side into GND and the other into SDA.
+Take the other 4.7k resistor and plug one side into GND and the other into SCL.
+
+Now plug in a jumper wire on the breadboard between 3V3 and GP13
+
+This is how it should look:
 
 Now connect the micro USB cable into the Pico board.  
 
-Install the Arduino IDE with Pico boards.
-
-Download the latest Pico code by opening this link in your browser: https://github.com/alanbjohnston/CubeSatSim/releases/download/v0.39/cubesatsim.ino.rpipicow.v0.39.uf2  This will download a file cubesatsim.ino.rpipicow.v0.39.uf2 
-
-Hold down the button on the pico while you plug in the USB cable to the Pico
-
-A flash drive called RPI-RP2 should have mounted on your computer.
-
-Drag the UF2 file you downloaded to this flash drive.
+Open the Arduino IDE and select the port and run the Serial Monitor.  Make sure the baud rate is set to 115200
 
 Open the Arduino Serial Monitor and type a ? then return and you should get this: OK BME 0 0 0 0 MPU 0 0 0 0
 
 Unplug the Pico USB cable to your computer.
 
-Now wire up the BME280 sensor by wiring:
+Now wire up the BME280 sensor by wiring the labeled pin on the sensor to the breadboard:
 
-* A jump wire from VIN to pin 36 on the Pico
-* A jump wire from GND to pin 38 on the Pico
-* A jump wire from SCL to pin 6 on the Pico
-* A jump wire from SDA to pin 7 on the Pico
+* A jump wire from VIN to 3V3
+* A jump wire from GND to GND
+* A jump wire from SCL to SCL
+* A jump wire from SDA to SDA
 
 Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.
 
