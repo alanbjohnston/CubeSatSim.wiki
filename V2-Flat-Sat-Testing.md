@@ -77,7 +77,7 @@ Type a v and return in the Serial Monitor and you should see the correct battery
 
 `+Y   (1 0x41) Voltage:  2.09V  Current: 0.10 mA`
 
-`+Bat (1 0x44) Voltage:  3.89V  Current: 0.20 mA`
+`+Bat (1 0x44) Voltage:  3.89V  Current: -304.70 mA`
 
 `+Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA`
 
@@ -91,11 +91,11 @@ Plug the USB-C charger into the wall and into the USB-C connector on the Pico bo
 
 ![IMG_0271](https://user-images.githubusercontent.com/25288070/229136171-54af2527-1056-4a4b-b586-573ae7bba507.jpeg)
 
-Type a v and return in the Serial Monitor and you should see the battery charging with a negative current.
+Type a v and return in the Serial Monitor and you should see the battery charging with a slightly larger negative current.
 
-Next, remove the RFB plug and nothing should change.  Unplug the USB-C charging cable and nothing should change.  Next, remove the RBF plug.  
+Open FoxTelem in your Ground Station and verify that you are receiving packets.  Verify that the voltages and currents in the Health tab agree with the Serial Monitor voltages and currents.
 
-![IMG_0274](https://user-images.githubusercontent.com/25288070/229137214-53521e60-074a-498c-832b-d5e31a51b644.jpeg)
+Next, remove the RFB plug and nothing should change.  Unplug the micro USB cable to the Pico, and nothing should change. 
 
 Run FoxTelem on your Ground Station and verify you are getting frames.  The health tab should show the battery charging.
 
