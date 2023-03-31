@@ -10,7 +10,7 @@ You will need:
 * Sensors and Cameras fully assembled and tested
 * micro USB cable to your computer running Arduino IDE software
 * USB-C charger
-* solar panels with connectors soldered on
+* A solar panel with connector soldered on
 * LED lamp
 * Ground Station with FoxTelem and SSTV software
 
@@ -29,7 +29,6 @@ The Pico board should power up normally.
 Run the Arduino IDE on your computer and open the Serial Monitor.
 
 Type a v in the Serial Monitor then return and look for this output showing the sensors.
-
 
 `Read INA219 voltage and current`
 
