@@ -2,6 +2,10 @@
 
 These instructions are for soldering and testing the Sensors.
 
+## Video
+
+Here is a [video of this step](https://villanova.zoom.us/rec/play/SnUvpFuLqFE5MmtWMenXcTJAEXuTPtmLQrH0j2RJh-KjDwU4ZLcGEYNcTCwm78b3hN3KQE0SQxkVM4GH.PUX3fx2BkEm6CS_1?autoplay=true&startTime=1680195548000)
+
 Here are the parts you need:
 
 - Raspberry Pi Pico or Pico W
