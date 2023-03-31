@@ -14,7 +14,7 @@ Here are the parts you need:
 - MPU6050 sensor and 1x8 male pin header
 - Two 4.7k resistors (purple yellow red bands)
 - Solderless breadboard
-- Jumper wires (at least 9)
+- Jumper wires (male to male and male to female)
 - Soldering iron, solder
 
 ## Soldering the Sensors
@@ -31,11 +31,11 @@ The sensors are now ready to test.
 
 ## Testing the Sensors
 
-Plug the Pico and the two sensors into the solderless breadboard as shown.
+Instead of plugging the Raspberry Pi Pico microcontroller into the breadboard, we are going to flip the Pico upside down and connect six pins to the breadboard using female to male jumper wires.  The bottom of the Pico has labels on each of the pins.
 
-Here is a map of the Pico pins: https://pico.pinout.xyz
+Here is a map of the Pico pins as viewed from the top: https://pico.pinout.xyz
 
-Start by connecting a few pins on the Pico to the solder less bread board.  Use the male to female pins which will plug into the bottom of the Pico:
+Start by connecting six pins on the Pico to the solder less bread board.  Use the male to female pins which will plug into the bottom of the Pico:
 
 * Connect the pico pin GP4 (pin 6) to the breadboard. Call this SDA
 * Connect the pico pin GP5 (pin 7) to the breadboard. Call this SCL
@@ -45,7 +45,7 @@ Start by connecting a few pins on the Pico to the solder less bread board.  Use 
 
 Here is how this should look.
 
-The rows of 5 pins are all connected together, so if you plug another wire next to it, they are connected.  This is how we will make the connections to the sensors.
+![IMG_0252](https://user-images.githubusercontent.com/25288070/229009953-ba99325c-bdc5-440a-b2e2-3d9421fd8ec6.jpeg)
 
 Now take a 4.7k resistor and plug one side into GND and the other into SDA.
 Take the other 4.7k resistor and plug one side into GND and the other into SCL.
