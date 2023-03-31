@@ -14,33 +14,39 @@ You will need:
 * LED lamp
 * Ground Station with FoxTelem and SSTV software
 
-## Testing the Pico Board with Sensors
-
-First, plug the sensors and Camera into the Pico board.
-
-Plug a micro USB cable into the Pico and into your computer to power the boards.
-
-The Pico board should power up normally.
-
-Run the Arduino IDE on your computer and open the Serial Monitor.
-
-Type a ? and return in the Serial Monitor and check for sensor output.
-
-Put in SSTV mode and verify an image is received by the Ground Station.
-
-Unplug the USB cable to your computer.
-
 ## Testing Pico and Solar Boards
 
-Next, test the Pico and Solar Boards together.  Connect the boards via the ribbon cable, being very careful not to rotate the boards, which would change the pins and could possibly damage the boards.  Double check the connection.
+First, test the Pico and Solar Boards together.  The two boards will be connected using a ribbon cable allowing the two boards to sit flat without having to stack them.  The boards will be powered through the micro USB cable connected to the Pico.  
 
-Plug the USB cable back into your computer to power the boards.
+Connect the boards via the ribbon cable, being very careful not to rotate the boards, which would change the pins and could possibly damage the boards.  Double check the connection before powering up:
+
+Plug the USB cable bac into your computer to power the boards.
 
 The Pico board should power up normally.
 
 Run the Arduino IDE on your computer and open the Serial Monitor.
 
 Type a v in the Serial Monitor then return and look for this output showing the sensors.
+
+
+`Read INA219 voltage and current`
+
+`Querying INA219 voltage and current sensors`
+
+`+X   (1 0x40) Voltage:  3.21V  Current: -0.05 mA`
+
+`+Y   (1 0x41) Voltage:  2.09V  Current: 0.10 mA`
+
+`+Bat (1 0x44) Voltage:  4.79V  Current: 0.20 mA`
+
+`+Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA`
+
+`-X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA`
+
+`-Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA`
+
+`-Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA`
+
 
 Note that the Batt voltage will not read correctly since the battery is not yet connected.
 
@@ -58,13 +64,38 @@ Connect the Battery board to the other boards using the ribbon cable.  Again, do
 
 With the RBF plug still plugged in, plug the USB cable back into your computer.
 
+![IMG_0260](https://user-images.githubusercontent.com/25288070/229123066-ad5739f5-f01e-475e-94db-7a65905e56e5.jpeg)
+
 Type a v and return in the Serial Monitor and you should see the correct battery voltage.  
+
+`Read INA219 voltage and current`
+
+`Querying INA219 voltage and current sensors`
+
+`+X   (1 0x40) Voltage:  3.21V  Current: -0.05 mA`
+
+`+Y   (1 0x41) Voltage:  2.09V  Current: 0.10 mA`
+
+`+Bat (1 0x44) Voltage:  3.89V  Current: 0.20 mA`
+
+`+Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA`
+
+`-X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA`
+
+`-Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA`
+
+`-Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA`
+
 
 Plug the USB-C charger into the wall and into the USB-C connector on the Pico board.  The red LED on the Pico board should illuminate.
 
 Type a v and return in the Serial Monitor and you should see the battery charging with a negative current.
 
-Next, remove the RBF plug.  Type a v and return in the Serial Monitor and look at the voltages.
+![IMG_0265](https://user-images.githubusercontent.com/25288070/229123368-5222878a-2c02-43f6-a11d-b7299d6f90f2.jpeg)
+
+Next, remove the RBF plug.  Type a v then return in the Serial Monitor and look at the voltages.
+
+![IMG_0262](https://user-images.githubusercontent.com/25288070/229123514-7994c60d-9987-4493-aaeb-d7560902c28a.jpeg)
 
 Next, unplug the USB-C charging cable.  Type a v and return in the Serial Monitor and look at the battery current.  
 
