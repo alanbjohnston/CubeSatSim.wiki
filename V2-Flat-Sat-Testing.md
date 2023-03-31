@@ -20,7 +20,9 @@ First, test the Pico and Solar Boards together.  The two boards will be connecte
 
 Connect the boards via the ribbon cable, being very careful not to rotate the boards, which would change the pins and could possibly damage the boards.  Double check the connection before powering up:
 
-Plug the USB cable bac into your computer to power the boards.
+Plug the USB cable into your computer to power the boards.
+
+![IMG_0259](https://user-images.githubusercontent.com/25288070/229123955-746b322b-e5d7-404d-9ef4-79b38bdcb1f8.jpeg)
 
 The Pico board should power up normally.
 
