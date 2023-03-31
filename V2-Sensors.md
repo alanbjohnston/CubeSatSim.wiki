@@ -96,7 +96,6 @@ Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Ardui
 
 `CubeSatSim Pico v0.39 starting...`
  
- 
 `Pico W detected!`
  
 `Pi 3.3V: 1`
@@ -139,23 +138,38 @@ Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Ardui
 `Pico W detected!`
  
 `Pi 3.3V: 1`
+
 `Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!`
+
 `Calculating gyro offsets and storing in EEPROM`
  
  
 `========================================`
+
 `calculate gyro offsets`
+
 `DO NOT MOVE A MPU6050...`
+
 `Done!!!`
+
 `X : -3.38`
+
 `Y : 1.47`
+
 `Z : 3.07`
+
 `Program will start after 3 seconds`
+
 `========================================ERROR! EEPROM commit failed`
+
 `A07`
+
 `0.00`
+
 `0.00`
+
 `0.00`
+
 `OK BME280 26.82 1009.22 33.60 17.22 MPU6050 0.00 -0.13 0.15 -0.11 0.05 1.57 XS -0.14 0`
 
 Now type a ? then return and you should see non more zero data after BME and MPU:
