@@ -2,7 +2,7 @@
 
 Once the three boards are complete and tested, you are ready to do Flat Sat testing.  The three boards are shown here:
 
-![IMG_6963](https://user-images.githubusercontent.com/25288070/221390480-304f6e49-53f8-4d0c-b4dd-313e3c7018d5.jpeg)
+![221390480-304f6e49-53f8-4d0c-b4dd-313e3c7018d5](https://user-images.githubusercontent.com/25288070/229123841-42296810-32de-4da8-abb8-1918ccfc0387.jpeg)
 
 You will need:
 
