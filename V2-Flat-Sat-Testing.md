@@ -38,7 +38,7 @@ Type a v in the Serial Monitor then return and look for this output showing the 
 
 `+Y   (1 0x41) Voltage:  2.09V  Current: 0.10 mA`
 
-`+Bat (1 0x44) Voltage:  4.79V  Current: 0.20 mA`
+`+Bat (1 0x44) Voltage:  4.40V  Current: 0.20 mA`
 
 `+Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA`
 
@@ -49,7 +49,7 @@ Type a v in the Serial Monitor then return and look for this output showing the 
 `-Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA`
 
 
-Note that the Batt voltage will not read correctly since the battery is not yet connected.
+Note that the Batt voltage is not reading the battery since is not yet connected.  Instead, it is measuring the 5V from the micro USB cable through a diode drop, so it should be a little less than 5V.
 
 Using the Ground Station, check the voltages and currents in FoxTelem.
 
