@@ -65,9 +65,9 @@ Connect the Battery board to the other boards using the ribbon cable.  Again, do
 
 With the RBF plug still plugged in, plug the USB cable back into your computer.
 
-![IMG_0260](https://user-images.githubusercontent.com/25288070/229123066-ad5739f5-f01e-475e-94db-7a65905e56e5.jpeg)
+![IMG_0270](https://user-images.githubusercontent.com/25288070/229135876-247fcf85-9086-47fa-9512-6defa0962f36.jpeg)
 
-Type a v and return in the Serial Monitor and you should see the correct battery voltage.  
+Type a v and return in the Serial Monitor and you should see the correct battery voltage and the battery charging with a negative current.
 
 `Read INA219 voltage and current`
 
@@ -87,26 +87,37 @@ Type a v and return in the Serial Monitor and you should see the correct battery
 
 `-Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA`
 
+Plug the USB-C charger into the wall and into the USB-C connector on the Pico board. 
 
-Plug the USB-C charger into the wall and into the USB-C connector on the Pico board.  The red LED on the Pico board should illuminate.
+![IMG_0271](https://user-images.githubusercontent.com/25288070/229136171-54af2527-1056-4a4b-b586-573ae7bba507.jpeg)
 
 Type a v and return in the Serial Monitor and you should see the battery charging with a negative current.
 
 ![IMG_0265](https://user-images.githubusercontent.com/25288070/229123368-5222878a-2c02-43f6-a11d-b7299d6f90f2.jpeg)
 
-Next, remove the RBF plug.  Type a v then return in the Serial Monitor and look at the voltages.
+Next, unplug the USB-C charging cable and nothing should change.  Next, remove the RBF plug.  
 
-![IMG_0262](https://user-images.githubusercontent.com/25288070/229123514-7994c60d-9987-4493-aaeb-d7560902c28a.jpeg)
+![IMG_0274](https://user-images.githubusercontent.com/25288070/229137214-53521e60-074a-498c-832b-d5e31a51b644.jpeg)
 
-Next, unplug the USB-C charging cable.  Type a v and return in the Serial Monitor and look at the battery current.  
+Run FoxTelem on your Ground Station and verify you are getting frames.  The health tab should show the battery charging.
 
-Next, unplug the USB cable from your computer. The CubeSatSim should continue to run.  The CubeSatSim is running on its own power!  Using the Ground Station, you can verify the telemetry in FoxTelem.
+Next, unplug the USB cable from your computer. The CubeSatSim should continue to run.  
+
+![IMG_0268](https://user-images.githubusercontent.com/25288070/229137624-2fb85246-3126-4a1a-a0af-499079106a57.jpeg)
+
+The CubeSatSim is running on its own power!  Using the Ground Station, you can verify the telemetry in FoxTelem.  The battery current will be positive indicating that it is powering the CubeSatSim.
 
 Next, insert the RBF plug and the CubeSatSim should power down.
 
 Remove the RBF plug and the CubeSatSim should power up and run.  Using the Ground Station, verify the telemetry in FoxTelem and the battery voltage and current.
 
-If you have sunlight available, plug a solar panel into +X and illuminate the solar panel with sunlight.  In FoxTelem, you should see +X panel voltage and current, and the battery current drop as the solar panel provides some power.  Try adding more solar panels until the battery current goes negative.  This indicates that all the power is being supplied by the solar panels and the battery is being charged by the solar panels.
+Plug a solar panel into +X:  
+
+![IMG_0276](https://user-images.githubusercontent.com/25288070/229138015-b5918def-cd2b-41b9-bbf8-94dd89c68ae2.jpeg)
+
+In FoxTelem on your Ground Station, you should see a voltage greater than 1V on the +X solar panel.  If you shine the LED lamp directly on the panel, you should see a small current of a few milliamps.  If the panel is illuminated by sunlight, you will see more current.
+
+The Flat Sat testing is complete!
 
 
 The Flat Sat testing is complete - you are ready to stack and mount the boards.
