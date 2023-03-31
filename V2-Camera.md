@@ -115,9 +115,11 @@ Your camera is working!
 
 ## Installing Camera Software for CubeSatSim
 
-The CameraWebServer code allows you to verify that the Camera works and to see the images.
-
 To install the Camera code so the image is sent to the Pico and transmitted, follow these steps.
+
+## Video
+
+Here is a [video of these steps.](https://villanova.zoom.us/rec/play/TQlQwJj6Mmaq88fyT7N21lvKUJ1ePVaU7cXxgLkBKGG7H8htGF03k0mXeyZhNbCw8ceZYuHKjmJ4e2D4.cRcNlPVu1VtleIeA?autoplay=true&startTime=1680190689000)
 
 First, open this page in your browser: https://github.com/alanbjohnston/CubeSatSim/tree/pico
 
