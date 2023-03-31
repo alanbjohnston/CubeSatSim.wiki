@@ -93,9 +93,7 @@ Plug the USB-C charger into the wall and into the USB-C connector on the Pico bo
 
 Type a v and return in the Serial Monitor and you should see the battery charging with a negative current.
 
-![IMG_0265](https://user-images.githubusercontent.com/25288070/229123368-5222878a-2c02-43f6-a11d-b7299d6f90f2.jpeg)
-
-Next, unplug the USB-C charging cable and nothing should change.  Next, remove the RBF plug.  
+Next, remove the RFB plug and nothing should change.  Unplug the USB-C charging cable and nothing should change.  Next, remove the RBF plug.  
 
 ![IMG_0274](https://user-images.githubusercontent.com/25288070/229137214-53521e60-074a-498c-832b-d5e31a51b644.jpeg)
 
