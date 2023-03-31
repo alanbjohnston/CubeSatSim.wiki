@@ -47,31 +47,71 @@ Here is how this should look.
 
 ![IMG_0252](https://user-images.githubusercontent.com/25288070/229009953-ba99325c-bdc5-440a-b2e2-3d9421fd8ec6.jpeg)
 
-Now take a 4.7k resistor and plug one side into GND and the other into SDA.
-Take the other 4.7k resistor and plug one side into GND and the other into SCL.
-
 Now plug in a jumper wire on the breadboard between 3V3 and GP13
 
-This is how it should look:
+![IMG_0248](https://user-images.githubusercontent.com/25288070/229010201-fdecb984-59bc-48a5-a46a-bc0d052cf298.jpeg)
 
-Now connect the micro USB cable into the Pico board.  
+Now connect the micro USB cable to the Pico board and plug it into your computer running the Arduino IDE.  The Serial Monitor will show this:
 
-Open the Arduino IDE and select the port and run the Serial Monitor.  Make sure the baud rate is set to 115200
+`Reading mode`
 
-Open the Arduino Serial Monitor and type a ? then return and you should get this: OK BME 0 0 0 0 MPU 0 0 0 0
+`CubeSatSim Pico v0.39 starting...`
+ 
+ 
+`Pico W detected!`
+ 
+`Pi 3.3V: 1`
+
+`Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!`
+
+`Could not find a valid BME280 sensor, check wiring!`
+
+`Could not find a valid MPU6050 sensor, check wiring!`
+
+`No payload sensors detected`
+
+`OK BME280 0.0 0.0 0.0 0.0 XS -10.14 0`
+
+You are now ready to test the sensors.
 
 Unplug the Pico USB cable to your computer.
 
-Now wire up the BME280 sensor by wiring the labeled pin on the sensor to the breadboard:
+Now take a 4.7k resistor and plug one side into GND and the other into SDA.
+Take the other 4.7k resistor and plug one side into GND and the other into SCL.
+
+Now wire up the BME280 sensor by plugging it into the breadboard and wiring the labeled pin on the sensor to the breadboard:
 
 * A jump wire from VIN to 3V3
 * A jump wire from GND to GND
 * A jump wire from SCL to SCL
 * A jump wire from SDA to SDA
 
-Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.
+This is how it should look:
 
-Now type a ? then return and you should see non zero data after BME
+![IMG_0243](https://user-images.githubusercontent.com/25288070/229011066-bdcb46cf-bf1f-451f-877f-123d566bd263.jpeg)
+
+Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.  Here is what you should see:
+
+`Reading mode`
+
+`CubeSatSim Pico v0.39 starting...`
+ 
+ 
+`Pico W detected!`
+ 
+`Pi 3.3V: 1`
+
+`Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!`
+
+`Could not find a valid MPU6050 sensor, check wiring!`
+
+`OK BME280 26.20 1009.15 34.17 16.58 XS 2.71 0`
+
+
+
+Now type a ? in the send box at the top of the Serial Monitor, then return and you should see non zero data after BME such as:
+
+`OK BME280 26.32 1009.17 34.03 16.68 XS -3.00 0`
 
 Unplug the Pico USB cable to your computer.
 
@@ -82,13 +122,49 @@ Now wire up the MPU6050 sensor by wiring:
 * A jump wire from SCL on the MPU6050 to SCL on the BME280
 * A jump wire from SDA on the MPU6050 to SDA on the BME280
 
-Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.
+Here's how it should look:
 
-Now type a ? then return and you should see non zero data after BME and MPU
+![IMG_0241](https://user-images.githubusercontent.com/25288070/229011421-bf82c078-07cd-4898-8180-f5db8c17ae44.jpeg)
 
-Verify the BME data changes by breathing on the purple BME280 sensor then immediately typing a ? then return.  You should see an increase in temperature and humidity.
+Here is a closeup of the BME and MPU wiring:
 
-Verify the MPU data changes by tilting the solder less breadboard on its side then typing a ? then return.  You should see the acceleration data change
+![IMG_0239](https://user-images.githubusercontent.com/25288070/229011432-05889bb5-179c-4600-b42f-dc8841c8c6d0.jpeg)
+
+Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.  You should see:
+
+`Reading mode`
+`CubeSatSim Pico v0.39 starting...`
+ 
+ 
+`Pico W detected!`
+ 
+`Pi 3.3V: 1`
+`Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!`
+`Calculating gyro offsets and storing in EEPROM`
+ 
+ 
+`========================================`
+`calculate gyro offsets`
+`DO NOT MOVE A MPU6050...`
+`Done!!!`
+`X : -3.38`
+`Y : 1.47`
+`Z : 3.07`
+`Program will start after 3 seconds`
+`========================================ERROR! EEPROM commit failed`
+`A07`
+`0.00`
+`0.00`
+`0.00`
+`OK BME280 26.82 1009.22 33.60 17.22 MPU6050 0.00 -0.13 0.15 -0.11 0.05 1.57 XS -0.14 0`
+
+Now type a ? then return and you should see non more zero data after BME and MPU:
+
+`OK BME280 26.74 1009.27 33.22 17.21 MPU6050 -0.09 -0.14 -0.19 -0.10 0.05 1.58 XS -1.57 0`
+
+You can verify the BME data changes by breathing on the purple BME280 sensor then immediately typing a ? then return.  You should see an increase in temperature and humidity.
+
+You can verify the MPU data changes by tilting the solder less breadboard on its side then typing a ? then return.  You should see the acceleration data change
 
 ## Installation in the Pico Board
 
