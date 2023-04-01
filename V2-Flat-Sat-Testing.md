@@ -8,21 +8,28 @@ You will need:
 
 * Pico Board with RBF plug, Solar Board, Battery Board fully assembled and tested
 * Sensors and Cameras fully assembled and tested
+* Two 2x20 pin M-F ribbon cables
 * micro USB cable to your computer running Arduino IDE software
 * USB-C charger
 * A solar panel with connector soldered on
 * LED lamp
 * Ground Station with FoxTelem and SSTV software
 
+![IMG_0289](https://user-images.githubusercontent.com/25288070/229262142-7bd59aaa-dcc2-43d0-ad44-9ebdc6a407bf.jpeg)
+
 ## Testing Pico and Solar Boards
 
 First, test the Pico and Solar Boards together.  The two boards will be connected using a ribbon cable allowing the two boards to sit flat without having to stack them.  The boards will be powered through the micro USB cable connected to the Pico.  
 
-Connect the boards via the ribbon cable, being very careful not to rotate the boards, which would change the pins and could possibly damage the boards.  Double check the connection before powering up:
+Connect the boards via the ribbon cable, being very careful not to rotate the boards, which would change the pins and could possibly damage the boards.   Here's how the ribbon cable plugs into the Pico board:
+
+![IMG_0281](https://user-images.githubusercontent.com/25288070/229262174-0fb941dc-3571-4042-9afd-22b713b4de7f.jpeg)
+
+Note that the white connector housing is bigger than female GPIO connector, so it is possible to insert it offset by one row of pins.  This could damage both boards.  So double check to make sure that the connector is centered in the white housing before powering the boards.
 
 Plug the USB cable into your computer to power the boards.
 
-![IMG_0259](https://user-images.githubusercontent.com/25288070/229123955-746b322b-e5d7-404d-9ef4-79b38bdcb1f8.jpeg)
+![IMG_0279](https://user-images.githubusercontent.com/25288070/229262153-e0cd6a38-f6df-452f-8dff-7eb36d71a0c0.jpeg)
 
 The Pico board should power up normally.
 
