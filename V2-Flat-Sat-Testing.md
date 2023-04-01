@@ -17,6 +17,10 @@ You will need:
 
 ![IMG_0289](https://user-images.githubusercontent.com/25288070/229262142-7bd59aaa-dcc2-43d0-ad44-9ebdc6a407bf.jpeg)
 
+## Video
+
+Here is a [video of this step.](https://villanova.zoom.us/rec/play/F3U_hN0hAW-4CJAz4yK8wrXNVn-8qncBBv3ZC8mHwy7Nf0w1dnyUnG4Dc-XU4ewrPXGsfyEu0OI9xeA3.LaiS3KYnuP4yPhEX?autoplay=true&startTime=1680276260000)
+
 ## Testing Pico and Solar Boards
 
 First, test the Pico and Solar Boards together.  The two boards will be connected using a ribbon cable allowing the two boards to sit flat without having to stack them.  The boards will be powered through the micro USB cable connected to the Pico.  
