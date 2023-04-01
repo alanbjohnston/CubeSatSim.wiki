@@ -24,7 +24,9 @@ The standoffs to use are M2.5.  screws are used on the top and on the bottom thr
 
 This image shows the hardware with the left side at the top:
 
-![IMG_6712](https://user-images.githubusercontent.com/25288070/214889286-8af291f9-6ffd-4069-beb5-bcaaf95ddc8e.jpg)
+![IMG_0293](https://user-images.githubusercontent.com/25288070/229292396-405633ad-c977-47b0-a56e-8184e6d1942d.jpeg)
+
+![IMG_0292](https://user-images.githubusercontent.com/25288070/229292410-33a48662-8e8e-46f3-a9ea-222a7989b08d.jpeg)
 
 The standoffs at the bottom are 4 M2.5 15mm.
 
