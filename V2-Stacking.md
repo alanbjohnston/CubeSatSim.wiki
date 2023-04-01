@@ -2,6 +2,10 @@
 
 If the Flat Sat test has completed successfully, you can stack the boards.
 
+## Video
+
+Here is a [video of this step.](https://villanova.zoom.us/rec/play/eGJ2vn1m5GbB0hyGKlWO7AyqMDr4M1jjNdpObXVxOvqZqlxYxkGSV3W7cc2Yf5yj8WX_73lYFIsnp6aV.d5SDB49FOYO8xaZx?autoplay=true&startTime=1680353692000)
+
 You will need:
 
 * Pico Board with sensors and Canera installed and RBF plug inserted
