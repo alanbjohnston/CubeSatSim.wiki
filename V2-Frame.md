@@ -70,52 +70,6 @@ Do the same thing for the -Y and -X sides.  Here's how it looks with all the sol
 
 ![IMG_7013](https://user-images.githubusercontent.com/25288070/221391458-ddd46c67-f94f-4375-8310-56aec25ea1cf.jpeg)
 
-Now remove the frame top and the top solar panels on the +Y and -Y side. Carefully move all the solar panel wires to the side.  Identify and route the -Z solar panel wire (the one on the bottom) as shown.  Orient the board stack with the frame as shown here (note the location of the round hole in the frame bottom):
+Now carefully remove the +Y and -Y solar panels, the disassemble the frame parts.
 
-![IMG_7030](https://user-images.githubusercontent.com/25288070/221472636-1519591a-88e7-41a1-843c-bb2644f113ae.jpeg)
-
-Carefully place the board stack inside the frame.  You will have to spread the sides slightly which will be possible since the screws to the bottom are loose:
-
-![IMG_7031](https://user-images.githubusercontent.com/25288070/221472743-22128748-28b4-470f-af35-367cd0741acc.jpeg)
-
-When the board stack is in place, remount the -Y and +Y top solar panels.  Plug in the -Z, +X, -X, +Y, and -Y solar panel connectors as shown:
-
-![IMG_7034](https://user-images.githubusercontent.com/25288070/221472947-86055503-0a19-4b20-95b7-eab901f71401.jpeg)
-
-Secure the board stack to the frame bottom first with one screw:
-
-![IMG_7036](https://user-images.githubusercontent.com/25288070/221473555-e96e055c-f2f4-426d-9a8e-655fc1a736d4.jpeg)
-
-Then secure it with the other 3 screws:
-
-![IMG_7037](https://user-images.githubusercontent.com/25288070/221473560-c39186f4-6971-4a8d-8dcd-24a1a07f68e6.jpeg)
-
-Plug the +Z solar panel connector on the top frame into the board.  If the SMA antenna is in use, connect the SMA coax to the frame:
-
-![IMG_7043](https://user-images.githubusercontent.com/25288070/221473101-ade6c9b2-d968-4159-9159-d843ceef340e.jpeg)
-
-Carefully lower the top frame into place.  The SMA coax will need to be bent.  This photo with a solar panel removed shows the coax:
-
-![IMG_7045](https://user-images.githubusercontent.com/25288070/221473226-81284044-dd14-4dea-b712-4f40a5eb8a4b.jpeg)
-
-Secure the frame top with 4 plastic screws.  You will need to remove the top -Y and +Y solar panels to do this.
-
-![IMG_7044](https://user-images.githubusercontent.com/25288070/221473343-30fa9341-12a8-49ab-8b8a-51dbf335ba8c.jpeg)
-
-Mount the SMA antenna:
-
-![IMG_7046](https://user-images.githubusercontent.com/25288070/221473386-cec76877-42e1-446f-bbff-00b0d2ff2484.jpeg)
-
-Here's how it looks:
-
-![IMG_7047](https://user-images.githubusercontent.com/25288070/221473621-906fdb85-f323-4f2f-8286-37a464e6f848.jpeg)
-
-![IMG_7049](https://user-images.githubusercontent.com/25288070/221473625-14b01a88-2f21-4c90-93d9-0b59db9e3bb9.jpeg)
-
-![IMG_7048](https://user-images.githubusercontent.com/25288070/221473640-5fa17ba8-6329-4e99-bdc5-828ce1b4129a.jpeg)
-
-Here is the completed CubeSatSim:
-
-![IMG_7078 2](https://user-images.githubusercontent.com/25288070/221473650-2c5b61bd-16ea-4de5-b010-4f7f614647f0.jpeg)
-
-
+The frame is now ready for the Final Assembly.
