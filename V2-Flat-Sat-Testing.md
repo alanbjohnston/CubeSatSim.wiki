@@ -126,7 +126,4 @@ Plug a solar panel into +X:
 
 In FoxTelem on your Ground Station, you should see a voltage greater than 1V on the +X solar panel.  If you shine the LED lamp directly on the panel, you should see a small current of a few milliamps.  If the panel is illuminated by sunlight, you will see more current.
 
-The Flat Sat testing is complete!
-
-
 The Flat Sat testing is complete - you are ready to stack and mount the boards.
