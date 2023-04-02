@@ -100,7 +100,7 @@ Here's how they look installed on the PCB:
 
 Note that in place of diode D12 a zero Ohm resistor (0R) should be installed.
 
-The capacitor C2 has a polarity indicated by a bar on the component:
+The capacitor C2 has a polarity indicated by a bar on the component which is the plus side.  The PCB has the + incorrectly labeled, so the plus side with bar should be down instead of up.
 
 ![IMG_6504](https://user-images.githubusercontent.com/25288070/213922507-d444facd-d9db-4ec7-bf5b-32d6a301857f.jpeg)
 
