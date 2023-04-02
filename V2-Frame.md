@@ -1,8 +1,12 @@
-## Frame
+## Frame Print
 
 Here are the v2 Frame STL files: https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/framev2
 
-You need to print two of each.  Here's the frame parts with the ten Solar panels, plastic screws and nuts, and velcro to secure the panels to the frame:
+You need to print two of each.  
+
+## Frame Test Assembly with Solar Panels
+
+Here's the frame parts with the ten Solar panels, plastic screws and nuts, and velcro to secure the panels to the frame:
 
 ![IMG_6957](https://user-images.githubusercontent.com/25288070/221391021-7436155e-d7e3-4fb2-978e-771d46ae45a2.jpeg)
 
