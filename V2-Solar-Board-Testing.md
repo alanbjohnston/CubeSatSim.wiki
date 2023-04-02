@@ -46,8 +46,6 @@ Here is how it should look:
 
 Now plug the micro USB cable to the Pico into your computer to power the board.
 
-![IMG_0279](https://user-images.githubusercontent.com/25288070/229262153-e0cd6a38-f6df-452f-8dff-7eb36d71a0c0.jpeg)
-
 The Pico board should power up normally.
 
 Run the Arduino IDE on your computer and open the Serial Monitor.
