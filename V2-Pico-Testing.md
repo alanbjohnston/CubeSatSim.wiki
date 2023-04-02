@@ -4,7 +4,7 @@ For this test, you will need:
 * A computer with the Arduino IDE software installed
 * Micro USB cable to connect the Pico to your computer.
 * Fully assembled CubeSatSim Pico board.
-* Ground Station to receive telemetry information.
+* Ground Station with FoxTelem and SSTV software (MMSSTV on Windows or QSSTV on Raspberry Pi)
 
 ## Video
 
