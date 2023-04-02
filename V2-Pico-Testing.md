@@ -207,7 +207,7 @@ That means there is a problem with your clockgen chip and you may need to instea
 
 ## Testing the Pico Board with Sensors
 
-First, plug the sensors and Camera into the Pico board.
+First, plug the sensors into the Pico board.
 
 Plug a micro USB cable into the Pico and into your computer to power the boards.
 
@@ -216,6 +216,32 @@ The Pico board should power up normally.
 Run the Arduino IDE on your computer and open the Serial Monitor.
 
 Type a ? and return in the Serial Monitor and check for sensor output.
+
+Using the Ground Station, verify that FoxTelem says "Payload OK" and displays the sensor data.
+
+
+## Testing the Pico Board with Camera
+
+Plug the Camera into the Pico Board.
+
+Plug a micro USB cable into the Pico and into your computer to power the boards.
+
+The Pico board should power up normally.  You should see the red LED on the camera blink once, then twice, then repeat about every 5 seconds.
+
+Run the Arduino IDE on your computer and open the Serial Monitor.
+
+If you catch the opening log messages, you should see something like this:
+
+`Enabling ESP32-CAM`
+
+`File length: 11686`
+
+`CRC check succeeded!`
+
+`Received a JPEG! Writing to file.`
+
+`Camera detected!`
+
 
 Put in SSTV mode and verify an image is received by the Ground Station.
 
