@@ -58,7 +58,13 @@ Now do the same for the -X side.
 
 If you are using the SMA antenna, mount the antenna and the coax on the +Z side as shown:
 
+![IMG_0303](https://user-images.githubusercontent.com/25288070/229375709-e2ad9a34-e070-431e-aa4f-2e2382105871.jpeg)
+
+![IMG_0301](https://user-images.githubusercontent.com/25288070/229375734-3977de24-c39b-4927-a314-070baadad74c.jpeg)
+
 Put the +Z side on the frame and start the four screws.
+
+![IMG_0299](https://user-images.githubusercontent.com/25288070/229375758-80d48740-f4cf-4f35-9ada-bfeddf0faa48.jpeg)
 
 We will mount the Solar Panels on the +Y and -Y sides when do our Final Assembly.
 
