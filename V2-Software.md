@@ -13,6 +13,8 @@ You will need:
 * micro USB cable to connect to your computer
 * Computer with Arduino IDE running
 
+<img width="1300" alt="Screen Shot 2023-04-01 at 11 19 37 PM" src="https://user-images.githubusercontent.com/25288070/229329379-18c380fd-1e49-414c-8ebe-ab3eb30f31f0.png">
+
 Here are the steps to install the software image:
 
 * Download the UF2 file with the latest software from here onto your computer: https://github.com/alanbjohnston/CubeSatSim/releases/download/v0.39/cubesatsim.ino.rpipicow.v0.39.uf2
