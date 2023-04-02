@@ -2,8 +2,6 @@
 
 These are the instructions for building the Pico Board and Solar Board as full Surface Mount Device (SMD) Boards
 
-Here is the software for the CubeSatSim Pico: https://github.com/alanbjohnston/CubeSatSim/tree/pico/cubesatsim
-
 # Pico Board PCB
 
 These are the instructions for building the Pico board with SMD Components. These instructions apply to the v0.5s and v0.6s PCBs.
