@@ -84,9 +84,9 @@ Type a `v` and return in the Serial Monitor and you should see the correct batte
 
 `Querying INA219 voltage and current sensors`
 
-`+X   (1 0x40) Voltage:  3.21V  Current: -0.05 mA`
+`+X   (1 0x40) Voltage:  1.05V  Current: -0.05 mA`
 
-`+Y   (1 0x41) Voltage:  2.09V  Current: 0.10 mA`
+`+Y   (1 0x41) Voltage:  0.95V  Current: 0.10 mA`
 
 `+Bat (1 0x44) Voltage:  3.89V  Current: -304.70 mA`
 
