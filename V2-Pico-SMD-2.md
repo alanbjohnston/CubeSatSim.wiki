@@ -4,8 +4,6 @@ These are Part 2 of the instructions for building the Pico Board SMD board.
 
 These instructions are for the through hole components after the all the SMD components have been installed and reflowed.
 
-Here is the software for the CubeSatSim Pico: https://github.com/alanbjohnston/CubeSatSim/tree/pico/cubesatsim
-
 # Pico Board PCB
 
 These are the instructions for building the Pico board with SMD Components. These instructions apply to the v0.5s and v0.6s PCBs.
