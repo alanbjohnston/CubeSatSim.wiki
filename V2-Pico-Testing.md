@@ -4,6 +4,7 @@ For this test, you will need:
 * A computer with the Arduino IDE software installed
 * Micro USB cable to connect the Pico to your computer.
 * Fully assembled CubeSatSim Pico board.
+* Ground Station to receive telemetry information.
 
 ## Video
 
@@ -205,7 +206,11 @@ If instead, you see this error message:
 That means there is a problem with your clockgen chip and you may need to instead use a clockgen board.
 
 
+## Testing the Pico Board with the Ground Station
 
+With your Ground Station running FoxTelem in DUV/FSK mode, you should see the radio signal around 434.9 MHz and you should see telemetry payloads being received and decoded.
+
+In the Health tab for CubeSatSim-FSK you should see simulated telemetry displayed.
 
 
 
