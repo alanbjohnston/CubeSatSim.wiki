@@ -7,7 +7,7 @@ Once the three boards are complete and tested, you are ready to do Flat Sat test
 You will need:
 
 * Pico Board with RBF plug, Solar Board, Battery Board fully assembled and tested
-* Sensors and Cameras fully assembled and tested
+* Sensors and Cameras fully assembled and tested and installed in the Pico Board
 * Two 2x20 pin M-F ribbon cables
 * micro USB cable to your computer running Arduino IDE software
 * USB-C charger
