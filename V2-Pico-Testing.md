@@ -1,6 +1,9 @@
 ## Pico Board Testing
 
-For this test, you will need a computer with the Arduino IDE software installed.  You will
+For this test, you will need: 
+* A computer with the Arduino IDE software installed
+* Micro USB cable to connect the Pico to your computer.
+* Fully assembled CubeSatSim Pico board.
 
 ## Video
 
