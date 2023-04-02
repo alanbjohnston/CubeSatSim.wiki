@@ -10,7 +10,7 @@ Here are the steps to get it running on your computer:
 
 * Download the ZIP file from https://www.amsat.org/foxtelem-software-for-windows-mac-linux/  Unzip all the files.
 
-* Plug your RTL-SDR into your computer.  Make sure no other SDR software is running such as sdrpp or SDR#, then run FoxTelem.
+* Plug your RTL-SDR into your computer.  Make sure no other SDR software is running such as sdrpp or SDR#, then run FoxTelem.exe and follow the directions here https://www.amsat.org/foxtelem-software-for-windows-mac-linux/ 
 
 * Follow the directions in this video: https://youtu.be/l1o9LD_2hlU?t=242
 
