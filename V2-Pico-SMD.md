@@ -98,9 +98,7 @@ Here's how they look installed on the PCB:
 
 ![IMG_6491](https://user-images.githubusercontent.com/25288070/213922227-f3e088fb-523d-4106-827c-bb5ddbb5d34e.jpg)
 
-The polarity of the chip antenna E1 is indicated by the writing on it.  The side closest to the Y of YAGEO should be on the left as shown here:
-
-![IMG_6503](https://user-images.githubusercontent.com/25288070/213922428-bfc6cc80-0005-4d58-9ed9-fc9740418c62.jpeg)
+Note that in place of diode D12 a zero Ohm resistor (0R) should be installed.
 
 The capacitor C2 has a polarity indicated by a bar on the component:
 
