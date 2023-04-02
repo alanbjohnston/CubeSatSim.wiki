@@ -100,11 +100,11 @@ Here's how they look installed on the PCB:
 
 Note that in place of diode D12 a zero Ohm resistor (0R) should be installed.
 
-The capacitor C2 has a polarity indicated by a bar on the component which is the plus side.  The PCB has the + incorrectly labeled, so the plus side with bar should be down instead of up.
+The capacitor C2 has a polarity indicated by a bar on the component which is the plus side.  
 
 ![213922507-d444facd-d9db-4ec7-bf5b-32d6a301857f](https://user-images.githubusercontent.com/25288070/229363073-875b330f-d24b-4be0-8974-f74005474721.jpeg)
 
-The bar should face up on the PCB as shown here:
+The PCB has the + incorrectly labeled, so the plus side with bar should be down instead of up as shown here:
 
 <img width="852" alt="Screen Shot 2023-04-02 at 11 28 09 AM" src="https://user-images.githubusercontent.com/25288070/229362855-587738de-4431-46e8-919b-3975237667f2.png">
 The crystal Y1 has one pad which is notched as you can see from this view of the bottom:
