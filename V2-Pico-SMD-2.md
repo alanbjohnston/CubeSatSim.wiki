@@ -8,13 +8,11 @@ These instructions are for the through hole components after the all the SMD com
 
 These are the instructions for building the Pico board with SMD Components. These instructions apply to the v0.5s and v0.6s PCBs.
 
-Here is the Pico PCB v0.5s:
+Here is the Pico PCB v0.6s:
 
-<img width="704" alt="cubesatsim-pico-0 5s_top" src="https://user-images.githubusercontent.com/25288070/213924938-3af4d169-931c-4476-af21-29db1186cdee.png">
+<img width="716" alt="cubesatsim-pico-0 6s_top" src="https://user-images.githubusercontent.com/25288070/229362173-89267ea1-1788-4a97-8233-af4c5b8a2a67.png">
 
-<img width="714" alt="cubesatsim-pico-0 5s_bottom" src="https://user-images.githubusercontent.com/25288070/213924942-9a4c473d-fc1d-4d4a-b704-eb0ad74c10cf.png">
-
-The grey in the images indicates where solder paste is to be applied.  Note that the Pico processor U1 is mounted on sockets, not SMD soldered, so no paste is applied to these pins.
+<img width="715" alt="cubesatsim-pico-0 6s_bottom" src="https://user-images.githubusercontent.com/25288070/229362178-ba86a957-8dbc-4f46-a485-278b5815080b.png">
 
 Here is the schematic: 
 
