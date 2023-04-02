@@ -39,7 +39,7 @@ The Pico board should power up normally.
 
 Run the Arduino IDE on your computer and open the Serial Monitor.
 
-Type a v in the Serial Monitor then return and look for this output showing the sensors.
+Type a `v` in the Serial Monitor then return and look for this output showing the sensors.
 
 `Read INA219 voltage and current`
 
@@ -64,7 +64,7 @@ Note that the Batt voltage is not reading the battery since is not yet connected
 
 Using the Ground Station, check the voltages and currents in FoxTelem.
 
-Plug a solar panel into one of the +X panels.  Type a v and return in the Serial Monitor and verify that you see a change in voltage for +X.  Plug in the LED lamp and shine it on the solar panel.   Type a v and return in the Serial Monitor and verify that you see an increase in voltage for +X. 
+Plug a solar panel into one of the +X panels.  Type a `v` and return in the Serial Monitor and verify that you see a change in voltage for +X.  Plug in the LED lamp and shine it on the solar panel.   Type a `v` and return in the Serial Monitor and verify that you see an increase in voltage for +X. 
 
 ## Testing Pico, Solar, and Battery Boards
 
@@ -78,7 +78,7 @@ With the RBF plug still plugged in, plug the USB cable back into your computer.
 
 ![IMG_0270](https://user-images.githubusercontent.com/25288070/229135876-247fcf85-9086-47fa-9512-6defa0962f36.jpeg)
 
-Type a v and return in the Serial Monitor and you should see the correct battery voltage and the battery charging with a negative current.
+Type a `v` and return in the Serial Monitor and you should see the correct battery voltage and the battery charging with a negative current.
 
 `Read INA219 voltage and current`
 
@@ -102,7 +102,7 @@ Plug the USB-C charger into the wall and into the USB-C connector on the Pico bo
 
 ![IMG_0271](https://user-images.githubusercontent.com/25288070/229136171-54af2527-1056-4a4b-b586-573ae7bba507.jpeg)
 
-Type a v and return in the Serial Monitor and you should see the battery charging with a slightly larger negative current.
+Type a `v` and return in the Serial Monitor and you should see the battery charging with a slightly larger negative current.
 
 Open FoxTelem in your Ground Station and verify that you are receiving packets.  Verify that the voltages and currents in the Health tab agree with the Serial Monitor voltages and currents.
 
