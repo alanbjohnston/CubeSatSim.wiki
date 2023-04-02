@@ -6,6 +6,12 @@ You need to print two of each.
 
 ## Frame Test Assembly with Solar Panels
 
+In this step, we will do a Frame test assembly and mount some of the Solar Panels on the Frame.
+
+## Video
+
+A video of [this step is available here.](https://villanova.zoom.us/rec/play/_jyHyOJ3MTPwFbHro743Rf7-pd2UEhtwbrDH9VTc__7AP8XeFMmjYrPYZAg0v60NYUASs_OXzPnpwSx3.MjxO5K-2RRzFdCxN?autoplay=true&startTime=1680455948000)
+
 Here's the frame parts with the ten Solar panels, plastic screws and nuts, and velcro to secure the panels to the frame:
 
 ![IMG_6957](https://user-images.githubusercontent.com/25288070/221391021-7436155e-d7e3-4fb2-978e-771d46ae45a2.jpeg)
