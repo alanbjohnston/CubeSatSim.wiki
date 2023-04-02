@@ -110,7 +110,7 @@ Next, remove the RFB plug and nothing should change.
 
 Run FoxTelem on your Ground Station and verify you are getting frames.  The health tab should show the battery charging.
 
-Next, unplug the USB cable from your computer. The CubeSatSim should continue to run.  
+Next, unplug the USB cable from your computer. The CubeSatSim should continue to run with the red LED off.  
 
 ![IMG_0268](https://user-images.githubusercontent.com/25288070/229137624-2fb85246-3126-4a1a-a0af-499079106a57.jpeg)
 
