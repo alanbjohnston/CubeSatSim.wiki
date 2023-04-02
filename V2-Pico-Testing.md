@@ -10,8 +10,11 @@ A video of this step is [available here.](https://villanova.zoom.us/rec/play/kIY
 
 In this step, you will look at the log output of the Pico board to verify correct operation.
 
+![IMG_5421 2](https://user-images.githubusercontent.com/25288070/213925717-66322f9b-6457-4f4c-8f9c-943d89fd9bed.jpeg)
+
 You will need the fully built Pico PCB with a fully programmed Pico plugged into your computer running the Arduino IDE.  Here is what the log output will look like:
 
+<img width="982" alt="Screen Shot 2023-04-01 at 11 13 42 PM" src="https://user-images.githubusercontent.com/25288070/229329160-e5ba0530-0b04-418e-b317-f1d5e7f84f5c.png">
 
 `Reading mode`
 
