@@ -27,7 +27,15 @@ Here is a [video of this step.](https://villanova.zoom.us/rec/play/-fG2MGXcwVvf2
 
 ## Assembly
 
-The optional SMD components D5, J12, and LED6 - LED10 are not mounted, so no paste is applied to these pads.
+The optional SMD components D4, E1, R28, and LED6 - LED10 are not mounted, so you don't need to apply to these pads.  If you do, it doesn't really matter.
+
+## Changes to the Board
+
+This a Beta PCB so there are some changes and corrections.  They are:
+
+* In place of diode D12, we will install a 0 Ohm resistor (0R)
+* The polarity of capacitor C3 is printed backwards on the PCB.  The + side should be down, not up.
+
 
 You will need these tools:
 
