@@ -106,7 +106,7 @@ Type a `v` and return in the Serial Monitor and you should see the battery charg
 
 Open FoxTelem in your Ground Station and verify that you are receiving packets.  Verify that the voltages and currents in the Health tab agree with the Serial Monitor voltages and currents.
 
-Next, remove the RFB plug and nothing should change.  Unplug the micro USB cable to the Pico, and nothing should change. 
+Next, remove the RFB plug and nothing should change. 
 
 Run FoxTelem on your Ground Station and verify you are getting frames.  The health tab should show the battery charging.
 
@@ -114,7 +114,7 @@ Next, unplug the USB cable from your computer. The CubeSatSim should continue to
 
 ![IMG_0268](https://user-images.githubusercontent.com/25288070/229137624-2fb85246-3126-4a1a-a0af-499079106a57.jpeg)
 
-The CubeSatSim is running on its own power!  Using the Ground Station, you can verify the telemetry in FoxTelem.  The battery current will be positive indicating that it is powering the CubeSatSim.
+The CubeSatSim is now running on its own power!  Using the Ground Station, you can verify the telemetry in FoxTelem.  The battery current will be positive indicating that it is powering the CubeSatSim.
 
 Next, insert the RBF plug and the CubeSatSim should power down.
 
