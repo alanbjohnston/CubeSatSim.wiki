@@ -48,7 +48,7 @@ Here's how to download and configure MMSSTV
 
 https://hamsoft.ca/pages/mmsstv.php
 
-In the configuration, if you are using VBCable, you will need to configure the input audio device in MMSSTV.  Under the `Option` menu go to `Setup MMSSTV` then under `Sound Card I`n select `Cable Out`.  If you are using the audio loopback plug, you can leave this set to Default. 
+In the configuration, if you are using VBCable, you will need to configure the input audio device in MMSSTV.  Under the `Option` menu go to `Setup MMSSTV` then under `Sound Card In` select `Cable Out`.  If you are using the audio loopback plug, you can leave this set to Default. 
 
 You should see the signal in the MMSSTV window and also the images decoding.  The CubeSatSim Lite does not have a camera, so it just transmits stored images.
 
