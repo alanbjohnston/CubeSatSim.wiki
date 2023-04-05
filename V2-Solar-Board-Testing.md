@@ -74,6 +74,9 @@ Next, move two of the jumpers on the Solar Board:
 
 Plug the USB cable back into your computer to power up the Solar Board.
 
+![Picture23jpg](https://user-images.githubusercontent.com/25288070/230101222-a8327ce7-15d4-423b-a47e-0e9c1dab2bb4.jpg)
+
+
 Run the Arduino IDE on your computer and open the Serial Monitor.
 
 Type a `v` in the Serial Monitor then return and look for this output showing the sensors.
