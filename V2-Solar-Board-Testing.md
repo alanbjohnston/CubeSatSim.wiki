@@ -15,7 +15,7 @@ Here are the parts you need:
 
 ## Video
 
-A video of this step is available here.
+A video of [this step is available here.](https://villanova.zoom.us/rec/play/4Bo_SHHZuzILGIkYBYfGoUVhnQx41o3hGEUl1Lg6DFXD8W2saQnwBHW2oMhAOwDRM2v1duV2AhpBK9hT.l5LMTDsZlCuxq3N4?autoplay=true&startTime=1680626775000).
 
 ## Testing Solar Board
 
