@@ -10,6 +10,8 @@ Here are the parts you need:
 * Solar Panel with connector
 * LED lamp
 
+![IMG_0348](https://user-images.githubusercontent.com/25288070/230094137-f09a3330-6aef-4729-8767-182935ac48fd.jpg)
+
 ## Video
 
 A video of this step is available here.
@@ -27,9 +29,14 @@ Make these jumper connections between the Pico and the Solar Board:
 
 Here is how this should look.
 
-![IMG_0248](https://user-images.githubusercontent.com/25288070/229010201-fdecb984-59bc-48a5-a46a-bc0d052cf298.jpeg)
 
-Here is how it should look:
+![IMG_0344](https://user-images.githubusercontent.com/25288070/230094256-f67cbd6e-3517-4a4c-b778-01819bf27881.jpg)
+
+Here is a closeup:
+
+![IMG_0346](https://user-images.githubusercontent.com/25288070/230094277-e50c2e94-293b-4d35-9957-35c52e771e97.jpg)
+
+![IMG_0347](https://user-images.githubusercontent.com/25288070/230094298-60eec0a9-216d-4d59-a454-40eb41f795da.jpg)
 
 Now plug the micro USB cable to the Pico into your computer to power the board.
 
@@ -51,6 +58,8 @@ Type a `v` in the Serial Monitor then return and look for this output showing th
 
 
 You can then plug a Solar Panel into the +X connector on the Solar Board and type a `v` again to see the voltage.
+
+![IMG_0340](https://user-images.githubusercontent.com/25288070/230094463-6314f261-eee6-4a0e-8220-3589c74de9b9.jpg)
 
 Do the same thing for a Solar Panel in the +Y connector on the Solar Board and see the voltage.
 
