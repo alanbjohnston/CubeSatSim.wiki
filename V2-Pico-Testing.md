@@ -14,7 +14,11 @@ A video of this step is [available here.](https://villanova.zoom.us/rec/play/kIY
 
 In this step, you will look at the log output of the Pico board to verify correct operation.
 
-You will need the fully built Pico PCB with a fully programmed Pico plugged into your computer running the Arduino IDE.  Here is what the log output will look like:
+You will need the fully built Pico PCB with a fully programmed Pico plugged into your computer running the Arduino IDE.  
+
+![Picture1](https://user-images.githubusercontent.com/25288070/230093817-fc69dbe2-c625-42be-be03-f4b2fd831b21.jpg)
+
+Here is what the log output will look like:
 
 <img width="982" alt="Screen Shot 2023-04-01 at 11 13 42 PM" src="https://user-images.githubusercontent.com/25288070/229329160-e5ba0530-0b04-418e-b317-f1d5e7f84f5c.png">
 
@@ -22,13 +26,7 @@ You will need the fully built Pico PCB with a fully programmed Pico plugged into
 
 `CubeSatSim Pico v0.39 starting...`
 
- 
-
- 
-
 `Pico W detected!`
-
- 
 
 `Pi 3.3V: 0`
 
@@ -61,8 +59,6 @@ You will need the fully built Pico PCB with a fully programmed Pico plugged into
 `Reading config file`
 
 `Valid latitude and longitude in config file`
-
- 
 
 `Lat/Lon updated to: 39.027702/-77.078064`
 
@@ -220,7 +216,8 @@ First, plug the sensors into the Pico board.
 
 Plug a micro USB cable into the Pico and into your computer to power the boards.
 
-![IMG_5421 2](https://user-images.githubusercontent.com/25288070/213925717-66322f9b-6457-4f4c-8f9c-943d89fd9bed.jpeg)
+
+![IMG_0382](https://user-images.githubusercontent.com/25288070/230093153-9e3e9266-7d25-4845-b3dc-a146aef9d9f9.jpg)
 
 The Pico board should power up normally.
 
@@ -236,6 +233,8 @@ Using the Ground Station, verify that FoxTelem says "Payload OK" and displays th
 Plug the Camera into the Pico Board.
 
 Plug a micro USB cable into the Pico and into your computer to power the boards.
+
+![IMG_0361](https://user-images.githubusercontent.com/25288070/230093238-11349637-c06a-4556-9a22-9a7540d70d02.jpg)
 
 The Pico board should power up normally.  You should see the red LED on the camera blink once, then twice, then repeat about every 5 seconds.
 
