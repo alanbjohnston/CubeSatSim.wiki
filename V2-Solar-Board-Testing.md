@@ -4,6 +4,7 @@ For this test, you will need a computer with the Arduino IDE software installed 
 
 Here are the parts you need:
 
+* Fully built Solar Board
 * Raspberry Pi Pico or Pico W
 * Micro USB Cable for programming Pico
 * Jumper wires (female to male or female to female)
