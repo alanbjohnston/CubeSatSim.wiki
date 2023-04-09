@@ -15,7 +15,7 @@ Here are the parts you need:
 
 You will test the Camera by using the demo application with the camera plugged into your PC running the Arduino Integrated Development Environment.
 
-The following steps are derived based on https://randomnerdtutorials.com/upload-code-esp32-cam-mb-usb/
+The following steps are based on https://randomnerdtutorials.com/upload-code-esp32-cam-mb-usb/
 
 First, install the Arduino IDE 1.8.x (I don't recommend the 2.0 version as I've had issues with it - these instructions are for the v1.8.x version).  Download it here for Windows: https://downloads.arduino.cc/arduino-1.8.19-windows.exe?_gl=1*slp2y4*_ga*MTE1MjQwNTcxMy4xNjQ4Njg0NTEx*_ga_NEXN8H46L5*MTY3OTc3ODI0Ny45Mi4xLjE2Nzk3NzgyNzIuMC4wLjA. 
 
