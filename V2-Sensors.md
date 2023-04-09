@@ -59,7 +59,7 @@ Now connect the micro USB cable to the Pico board and plug it into your computer
 
 `Reading mode`
 
-`CubeSatSim Pico v0.39 starting...`
+`CubeSatSim Pico v0.40 starting...`
  
  
 `Pico W detected!`
@@ -98,7 +98,7 @@ Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Ardui
 
 `Reading mode`
 
-`CubeSatSim Pico v0.39 starting...`
+`CubeSatSim Pico v0.40 starting...`
  
 `Pico W detected!`
  
@@ -136,7 +136,7 @@ Here is a closeup of the BME and MPU wiring:
 Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.  You should see:
 
 `Reading mode`
-`CubeSatSim Pico v0.39 starting...`
+`CubeSatSim Pico v0.40 starting...`
  
  
 `Pico W detected!`
