@@ -183,7 +183,7 @@ You can verify the MPU data changes by tilting the solder less breadboard on its
 
 ## Installation in the Pico Board
 
-Once the sensors are soldered and tested, you are ready to plug them into the Pico board in the [V2 Pico Testing](V2-Pico-Testing) step.
+Once the sensors are soldered and tested, you are ready to plug them into the Pico board in the [V2 Pico Testing](V2-Pico-Testing#testing-the-pico-board-with-sensors) step.
 
 Make sure the Pico board is powered down. The MPU sensor goes in the upper right side of the Pico board, while the BME sensor goes in the lower side.
 
