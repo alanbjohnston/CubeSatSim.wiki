@@ -25,6 +25,10 @@ Here is the Solar Board schematic:
 
 [cubesatsim-solar-0.2_schematic.pdf](https://github.com/alanbjohnston/CubeSatSim/files/10047820/cubesatsim-solar-0.2_schematic.pdf)
 
+Here is the pins of the Solar Board, with pin 2 being on the top left in the photos on this page.
+
+![image](https://user-images.githubusercontent.com/25288070/230798182-ad1d0727-ba94-4c54-b4d2-d141a024ca99.png)
+
 Here is a map of the Pico pins as viewed from the top: https://pico.pinout.xyz
 
 Make these jumper connections between the Pico and the Solar Board:
