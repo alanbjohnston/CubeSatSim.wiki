@@ -275,7 +275,8 @@ The full log output on the Serial Monitor is shown below:
 
 `-Z   (2 0x45) Voltage:  0.88V  Current: 0.00 mA`
 
-`++++++v`
+With a Solar Panel plugged into the +X connector under normal room lighting, you will see something like this:
+
 
 `Read INA219 voltage and current`
 
@@ -295,7 +296,8 @@ The full log output on the Serial Monitor is shown below:
 
 `-Z   (2 0x45) Voltage:  0.94V  Current: -0.40 mA`
 
-`+++v`
+With a Solar Panel plugged into the +X connector under direct LED lamp illumination, you will see something like this:
+
 
 `Read INA219 voltage and current`
 
@@ -315,6 +317,7 @@ The full log output on the Serial Monitor is shown below:
 
 `-Z   (2 0x45) Voltage:  0.97V  Current: -0.10 mA`
 
-`++++++++`
+
+If you get these results, the Solar Board is fully tested and ready for Flat Sat Testing!
 
 
