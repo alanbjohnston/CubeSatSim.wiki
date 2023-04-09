@@ -39,11 +39,7 @@ In the window that opens, type `esp32`
 
 <img width="806" alt="Screen Shot 2023-03-25 at 5 20 00 PM" src="https://user-images.githubusercontent.com/25288070/227743175-7766712e-bb1f-4dcb-bac2-ece03b8fc688.png">
 
-It will take a few moments, but the `esp32 boards package by Espressif Systems` should appear.
-
-<img width="802" alt="Screen Shot 2023-03-25 at 5 20 25 PM" src="https://user-images.githubusercontent.com/25288070/227743191-91957ca9-f8ea-4366-acfa-f103e97d0a3e.png">
-
-Click on it, then click the `Install` button that appears.  
+It will take a few moments, but the `esp32 boards package by Espressif Systems` should appear.  Click on it, then click the `Install` button that appears.  
 
 <img width="802" alt="Screen Shot 2023-03-25 at 5 20 25 PM" src="https://user-images.githubusercontent.com/25288070/227743222-09670fc3-ee8d-485b-9d74-3ca3d41fc56e.png">
 
