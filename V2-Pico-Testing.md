@@ -194,13 +194,6 @@ Here is what the log output will look like:
 
 `++++`
 
- 
-If instead, you see this error message:
-
-
-
-That means there is a problem with your clockgen chip and you may need to instead use a clockgen board.
-
 
 ## Testing the Pico Board with the Ground Station
 
