@@ -136,6 +136,7 @@ Here is a closeup of the BME and MPU wiring:
 Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.  You should see:
 
 `Reading mode`
+
 `CubeSatSim Pico v0.40 starting...`
  
  
