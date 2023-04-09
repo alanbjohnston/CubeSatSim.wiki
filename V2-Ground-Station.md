@@ -82,6 +82,8 @@ And you should get a message such as this:
 
 If your CubeSatSim is transmitting APRS packets, you should see them decoded like this:
 
+To exit Direwolf, type Control-C or just close the Command Window.
+
 ## MMSSTV for SSTV
 
 Switch the CubeSatSim Lite into SSTV (Slow Scan TeleVision) mode 4: https://youtu.be/_K9sLvUW9Mo?t=839 
