@@ -1,10 +1,18 @@
+The CubeSatSim transmits telemetry in five different modes.  These instructions will allow you to decode all the modes.
+
+The initial instructions are for configuring a Windows Ground Station.  Then instructions for operating the Raspberry Pi Ground Station are covered.
+
 ## Windows Ground Station
 
-The Ground Station for the CubeSatSim utilizes FoxTelem, the open source AMSAT telemetry decoding software by Chris Thompson, G0KLA/AC2CZ which you can download here https://www.amsat.org/foxtelem-software-for-windows-mac-linux/
+Several software packages are needed for a complete Ground Station.
+
+### FoxTelem
+
+For the FSK and BPSK telemetry modes, the Ground Station for the CubeSatSim utilizes FoxTelem, the open source AMSAT telemetry decoding software by Chris Thompson, G0KLA/AC2CZ which you can download here https://www.amsat.org/foxtelem-software-for-windows-mac-linux/
 
 ![FoxTelem](http://countingfromzero.net/amsat/foxtelem2.PNG)
 
-You will need an SDR such as the RTL-SDR.  I recommend this one https://www.amazon.com/gp/product/B0129EBDS2.  You will need a 433 MHz antenna such as https://www.digikey.com/en/products/detail/rf-solutions/ANT-STUBR-433SM/5845732.  Or, you can order an RTL-SDR with a telescopic dipole antenna.
+You will need an SDR such as the RTL-SDR.  I recommend this one https://www.amazon.com/gp/product/B0129EBDS2.  You will need a telescopic dipole or vertical antenna.
 
 Here are the steps to get it running on your computer:
 
@@ -14,35 +22,71 @@ Here are the steps to get it running on your computer:
 
 * Follow the directions in this video: https://youtu.be/l1o9LD_2hlU?t=242
 
-A CubeSatSim Lite board will be sending DUV/FSK telemetry so you should see a signal at 434.9 MHz and be able to decode telemetry.
+The default CubeSatSim will transmit DUV/FSK telemetry so you should see a signal at 434.9 MHz and be able to decode telemetry when one is powered up nearby.
+
+If you change the CubeSatSim to BPSK mode, you can change the mode in FoxTelem and decode this telemetry as well.
 
 ## SDR for Windows
 
-The following steps assume that you have downloaded and installed SDR++ (sdrpp) for Windows.  It is used instead of SDR#.  Since only one application at a time can use the RTL-SDR dongle, you will need to quit FoxTelem before running sdrpp.
+The remaining modes require a Software Defined Radio (SDR).
+
+I recommend downloading and installing SDR++ (sdrpp) for Windows instead of SDR#.  Since only one application at a time can use the RTL-SDR dongle, you will need to quit FoxTelem before running sdrpp.  Here are the steps to get SDR++ running with the RTL-SDR dongle:
 
 https://github.com/alanbjohnston/CubeSatSim/wiki/sdrpp-setup-for-windows
 
-Before doing the next step, make sure you can see and hear the signal from the CubeSatSim Lite in sdrpp by tuning to 434.9 MHz Narrowband FM (NFM) modulation.
+With this installed and an antenna plugged in, if you tune to 434.9 MHz, you should be able to hear and see the CubeSatSim signal.  The remaining modes use Narrowband FM (NFM) modulation.
 
 Watch this video on how to change the mode for the CubeSatSim to APRS mode 1: https://youtu.be/_K9sLvUW9Mo?t=373  
 
 Once you see and hear the APRS packets on sdrpp you are ready for the next step.
 
-## AFSK 1200 Decoder for APRS 
+You will need APRS decoder software and also either audio loopback software or a loopback plug.  An audio loopback plug is easier - you just plug it into the headphone jack of your computer and it connects the output of the speaker to the input of the microphone:
 
-Here's how to download and configure AFSK 1200 Decoder for Windows:  https://github.com/alanbjohnston/CubeSatSim/wiki/Decoding-APRS-AFSK-Telemetry
+![Loopback_plug](https://user-images.githubusercontent.com/25288070/230750616-857ec9a4-0d34-4221-bbe1-493c2dd894b4.jpg)
 
-Note that these instructions are based on SDR#, but the settings are almost the same for sdrpp.  
+If you don't have an audio feedback plug or a headphone jack on your computer, then install VBCable by following these instructions: https://github.com/alanbjohnston/CubeSatSim/wiki/VBCable-Audio-Piping
 
-You can use an audio loopback plug instead of installing the VBCable software.
+If you can hear the sound of the APRS packets coming out your computer speakers, open the Windows `Control Panel `for `Sound`.  If you turn the volume up high, you will see the green level bar in the `Playback` tab.  When you plug in the audio loopback plug, you won't hear it on your computer anymore.  However, you should see it `Recording` tab under a Microphone device.  If you don't see a microphone device, you might need to enable it.
 
-Once you are decoding APRS packets in AFSK 1200 Decoder, you are ready to decode transmitted images.
+If you see the green bar in the speaker device in `Playback` but not in the microphone in Recording, you might have your microphone muted. To fix this, double click on the microphone device in Recording, then click on the Levels tab. If you see a red circle with a slash on the speaker icon like this:
+
+then your microphone is muted. Click on it to Unmute it:
+
+If you can see the green bar in your microphone device, then you are ready to install and configure the APRS decoding software.  Note the order of the enabled microphone devices.  The first one is device 0, then second 1, etc.  Don't count disabled devices.  Note the device number of the microphone that has the green bar.
+
+## Direwolf for Windows
+
+Download the Direwolf APRS decoding software for windows by downloading the zip file from here: https://github.com/wb2osz/direwolf/releases/tag/1.6  
+
+This Windows 64 bit binary should work for most Windows computers: https://github.com/wb2osz/direwolf/releases/download/1.6/direwolf-1.6.0-413855e_x86_64.zip
+
+Unzip the folder and note the location. I recommend changing the name of the folder to just `direwolf` from, for example, `direwolf-1.6-2.0-413855e_x86_64`
+
+Open a Windows command line by typing `cmd` in the Windows search.  You will need to change directories to your downloaded location.  For example, you might need to type:
+
+`cd Downloads/direwolf`
+
+Now, you need to create a configuration file called direwolf.conf with the device number of your microphone that you noted earlier.  For example, if you microphone is the first device, device 0, then typing this command:
+
+`echo "ADEVICE 0 0" > direwolf.conf`
+
+If your microphone is the second device, device 1, then type this command instead:
+
+`echo "ADEVICE 1 0" > direwolf.conf`
+
+Now you can run Direwolf by typing:
+
+`direwolf.exe`
+
+And you should get a message such as this:
+
+If your CubeSatSim is transmitting APRS packets, you should see them decoded like this:
+
+## MMSSTV for SSTV
 
 Switch the CubeSatSim Lite into SSTV (Slow Scan TeleVision) mode 4: https://youtu.be/_K9sLvUW9Mo?t=839 
 
 Once you see the SSTV images in sdrpp, you are ready to install and run MMSSTV on Windows to decode the images.  Note that due to the VBCable or audio feedback plug, you won't hear it, but you can see it on the sdrpp waterfall.
-
-## MMSSTV for SSTV
 
 Here's how to download and configure MMSSTV
 
