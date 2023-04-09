@@ -73,11 +73,11 @@ Scroll down to where it says `Select Camera Model`
 
 <img width="461" alt="Screen Shot 2023-03-25 at 7 44 24 PM" src="https://user-images.githubusercontent.com/25288070/227747751-c090de04-f9c5-4482-a619-00b713269556.png">
 
-Then scroll down to set the WiFi credentials
+Then scroll down where it says `Enter your WiFi credentials`
 
 <img width="510" alt="Screen Shot 2023-03-25 at 7 53 20 PM" src="https://user-images.githubusercontent.com/25288070/227747876-1ace1c46-2c2a-4c07-887e-414b4c428c5a.png">
 
-Set your wiFi credentials.  For the class network, it will be `CubeSatSim` and `amsatao7` 
+Set your WiFi credentials in the `ssid` and `password` field.  For the class network, the said will be `CubeSatSim` and the password will be `amsatao7` (note the password has the letter o, not the number zero)
 
 <img width="475" alt="Screen Shot 2023-03-25 at 7 53 45 PM" src="https://user-images.githubusercontent.com/25288070/227747880-79e1b05f-01c5-41e1-940d-a488ebf393c1.png">
 
