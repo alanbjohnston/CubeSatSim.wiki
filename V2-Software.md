@@ -143,6 +143,6 @@ Here's what you will see from the start when the Pico boots up not plugged into 
 
 `Programming SR_FRS!`
 
-  
+If you see this, you have successfully installed the CubeSatSim software on the Raspberry Pi Pico processor. 
 
 
