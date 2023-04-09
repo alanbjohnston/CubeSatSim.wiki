@@ -20,11 +20,41 @@ Here are the steps to get it running on your computer:
 
 * Plug your RTL-SDR into your computer.  Make sure no other SDR software is running such as sdrpp or SDR#, then run FoxTelem.exe and follow the directions here https://www.amsat.org/foxtelem-software-for-windows-mac-linux/ 
 
-* Follow the directions in this video: https://youtu.be/l1o9LD_2hlU?t=242
+* The first time you run it, you will need to follow the prompts to add spacecraft.  You should say yes to the two CubeSat Simulator spacecraft.  You can say no to the others - it doesn't really matter.
 
-The default CubeSatSim will transmit DUV/FSK telemetry so you should see a signal at 434.9 MHz and be able to decode telemetry when one is powered up nearby.
+* At the `Select audio source here then press start` drop down menu, select `RTL SDR`.  In the `Center Frequency` box, type `434840`. 
 
-If you change the CubeSatSim to BPSK mode, you can change the mode in FoxTelem and decode this telemetry as well.
+![Capture20](https://user-images.githubusercontent.com/25288070/230780926-9318b89f-a8cf-46a1-b0db-a1145b69271b.JPG)
+
+Click `Start` and you should see this:
+
+![Capture21](https://user-images.githubusercontent.com/25288070/230780943-df7c4cbe-992a-437b-be84-b81b6ee41300.JPG)
+
+Drag the horizontal bar towards the bottom of the screen until you see the red spectrum line like this:
+
+![Capture22](https://user-images.githubusercontent.com/25288070/230781000-c746692e-d368-46a5-b0b4-970ca9528ec4.JPG)
+
+* Run the CubeSatSim in FSK mode (the default for a new installation) and you should see this:
+
+![Capture23](https://user-images.githubusercontent.com/25288070/230781047-d531281b-8c6e-4ecf-a268-62aefd1d7062.JPG)
+
+You will probably have to click on the signal peak on the red line to tune the signal. The frames count on the bottom should increase every four seconds or so.  When you see this, click the `CubeSatSim-FSK` tab
+
+![Capture24](https://user-images.githubusercontent.com/25288070/230781082-24d9d9f5-68cc-4a3b-870a-1763c8a64950.JPG)
+
+* Now switch the CubeSatSim to BPSK (mode 3).  Click on the `Input` tab then click `Stop`.  Open the `File` menu then `Settings`. 
+
+![Capture26](https://user-images.githubusercontent.com/25288070/230781158-d32f610d-a58a-45e2-b9ea-10d719b4619f.JPG)
+
+Click the box for `Find Signal`, `Use Costas`, and also lookup your latitude and longitude and enter it, then click OK.  Now, BPSk should tune and the frames count should increase:
+
+![Capture27](https://user-images.githubusercontent.com/25288070/230781283-0f1c9059-e2e7-40ca-8936-b9da69b4a6ca.JPG)
+
+Click on the CubeSatSim-BPSK tab and see the telemetry data.
+
+* There are additional directions in this video: https://youtu.be/l1o9LD_2hlU?t=242
+
+You are now ready to install software to decode the other modes.
 
 ## SDR for Windows
 
