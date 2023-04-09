@@ -170,7 +170,7 @@ Select `Option` then `Setup MMSSTV` to open the configuration menu.
 
 Then click the box next to `Auto Slant` then click `OK`.
 
-![Capture12](https://user-images.githubusercontent.com/25288070/230783651-fbef824c-7b1e-40e6-9d5a-4e582422bd4c.JPG)
+![Capture17](https://user-images.githubusercontent.com/25288070/230783820-3087df99-45a3-4e24-bce2-16f196a287ae.JPG)
 
 You might not need to configure the microphone for MMSTV if you see this when you run it:
  
