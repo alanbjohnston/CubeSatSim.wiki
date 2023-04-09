@@ -10,7 +10,7 @@ Several software packages are needed for a complete Ground Station.
 
 For the FSK and BPSK telemetry modes, the Ground Station for the CubeSatSim utilizes FoxTelem, the open source AMSAT telemetry decoding software by Chris Thompson, G0KLA/AC2CZ which you can download here https://www.amsat.org/foxtelem-software-for-windows-mac-linux/
 
-![FoxTelem](http://countingfromzero.net/amsat/foxtelem2.PNG)
+![image](https://user-images.githubusercontent.com/25288070/230782411-74d2d693-bf7f-4b3f-95fc-1696630e5be8.png)
 
 You will need an SDR such as the RTL-SDR.  I recommend this one https://www.amazon.com/gp/product/B0129EBDS2.  You will need a telescopic dipole or vertical antenna.
 
