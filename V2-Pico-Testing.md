@@ -255,3 +255,4 @@ Put in SSTV mode and verify an image is received by the Ground Station.
 Unplug the USB cable to your computer.
 
 
+If you have completed all these tests, the Pico Board is fully tested and ready for Flat Sat Testing!
