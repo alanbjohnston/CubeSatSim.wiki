@@ -92,7 +92,8 @@ With the audio loopback plugged in, you won't hear it on your computer anymore. 
 
 If you see the green bar in the speaker device in `Playback` but not in the microphone in Recording, you might have your microphone muted. To fix this, double click on the microphone device in Recording, then click on the Levels tab. If you see a red circle with a slash on the speaker icon like this:
 
-![Capture0b](https://user-images.githubusercontent.com/25288070/230782895-7ef9b6de-f14c-4526-8cc8-687d16dd14c8.JPG)
+![Capture0b](https://user-images.githubusercontent.com/25288070/230782969-23e38b6d-df47-4818-9826-86036d4e66e6.JPG)
+
 
 then your microphone is muted. Click on the icon with the speaker with the red line through it to Unmute it:
 
