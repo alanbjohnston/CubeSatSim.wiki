@@ -68,11 +68,13 @@ Open a Windows command line by typing `cmd` in the Windows search.  You will nee
 
 Now, you need to create a configuration file called direwolf.conf with the device number of your microphone that you noted earlier.  For example, if you microphone is the first device, device 0, then typing this command:
 
-`echo "ADEVICE 0 0" > direwolf.conf`
+`echo ADEVICE 0 0 > direwolf.conf`
 
-If your microphone is the second device, device 1, then type this command instead:
+If your microphone is the second device (such as it is on my computer), device 1, then type this command instead:
 
-`echo "ADEVICE 1 0" > direwolf.conf`
+`echo ADEVICE 1 0 > direwolf.conf`
+
+If it is the third device, then replace the 1 with a 2, etc.
 
 Now you can run Direwolf by typing:
 
@@ -90,11 +92,9 @@ Switch the CubeSatSim Lite into SSTV (Slow Scan TeleVision) mode 4: https://yout
 
 Once you see the SSTV images in sdrpp, you are ready to install and run MMSSTV on Windows to decode the images.  Note that due to the VBCable or audio feedback plug, you won't hear it, but you can see it on the sdrpp waterfall.
 
-Here's how to download and configure MMSSTV
+Here's how to download MMSSTV: https://hamsoft.ca/pages/mmsstv.php
 
-https://hamsoft.ca/pages/mmsstv.php
-
-In the configuration, if you are using VBCable, you will need to configure the input audio device in MMSSTV.  Under the `Option` menu go to `Setup MMSSTV` then under `Sound Card In` select `Cable Out`.  If you are using the audio loopback plug, you can leave this set to Default. 
+Iff you are using VBCable instead of a loopback plug, you will need to configure the input audio device in MMSSTV.  Under the `Option` menu go to `Setup MMSSTV` then under `Sound Card In` select `Cable Out`.  If you are using the audio loopback plug, you can leave this set to Default. There are more configuration details at the previous website.
 
 You should see the signal in the MMSSTV window and also the images decoding.  The CubeSatSim Lite does not have a camera, so it just transmits stored images.
 
