@@ -21,6 +21,12 @@ A video of [this step is available here.](https://villanova.zoom.us/rec/play/4Bo
 
 In this step, you will look at the log output of the Pico board to verify correct operation.
 
+Here is the Solar Board schematic:
+
+[cubesatsim-solar-0.2_schematic.pdf](https://github.com/alanbjohnston/CubeSatSim/files/10047820/cubesatsim-solar-0.2_schematic.pdf)
+
+Here is a map of the Pico pins as viewed from the top: https://pico.pinout.xyz
+
 Make these jumper connections between the Pico and the Solar Board:
 
 * Connect the pico pin 3V3 (pin 36) to the Solar Board pin 1
