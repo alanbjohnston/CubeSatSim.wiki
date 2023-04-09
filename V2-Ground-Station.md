@@ -2,6 +2,10 @@ The CubeSatSim transmits telemetry in five different modes.  These instructions 
 
 The initial instructions are for configuring a Windows Ground Station.  Then instructions for operating the Raspberry Pi Ground Station are covered.
 
+## Video
+
+Here is a [video of this step](https://villanova.zoom.us/rec/play/7UPEozSc7eHL3gwMFn9LAT50z5zvNOFTE6i6luHeZMHPCWECgHb4lSlgZZ4yDg-GcndsF8WcRJt9PZ0m.yfCDpyj0I6llNtLD?autoplay=true&startTime=1681057808000)
+
 ## Windows Ground Station
 
 Several software packages are needed for a complete Ground Station.
