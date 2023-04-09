@@ -27,6 +27,8 @@ On the BME280, the side of the board with the sensor IC (the tiny metal can) sho
 
 Solder one pin then check to make sure the pin header is at right angles to the board.  If not, reheat the pin and straighten.  Finish soldering the rest of the pins.
 
+![image](https://user-images.githubusercontent.com/25288070/230796514-3b522ae4-f0cd-49a6-aa44-3f99d2000309.png)
+
 The sensors are now ready to test.
 
 ## Testing the Sensors
