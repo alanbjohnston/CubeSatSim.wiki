@@ -209,7 +209,7 @@ In the Health tab for CubeSatSim-FSK you should see simulated telemetry displaye
 
 ## Testing the Pico Board with Sensors
 
-First, plug the sensors into the Pico board when it is powered off.
+First, plug the tested BME280 and MPU6050 sensors into the Pico board when it is powered off.
 
 Plug a micro USB cable into the Pico and into your computer to power the boards.
 
