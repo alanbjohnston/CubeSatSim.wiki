@@ -30,7 +30,7 @@ Click `Start` and you should see this:
 
 ![Capture21](https://user-images.githubusercontent.com/25288070/230780943-df7c4cbe-992a-437b-be84-b81b6ee41300.JPG)
 
-Drag the horizontal bar towards the bottom of the screen just above the red line until you see the red spectrum line like this:
+Drag the horizontal bar towards the bottom of the screen just above the red line upwards until you see the red spectrum line like this:
 
 ![Capture22](https://user-images.githubusercontent.com/25288070/230781000-c746692e-d368-46a5-b0b4-970ca9528ec4.JPG)
 
@@ -46,7 +46,7 @@ You will probably have to click on the signal peak on the red line to tune the s
 
 ![Capture26](https://user-images.githubusercontent.com/25288070/230781158-d32f610d-a58a-45e2-b9ea-10d719b4619f.JPG)
 
-Click the box for `Find Signal`, `PSK: Use Costas`, and also lookup your latitude and longitude and enter it in the `Lat` and `Long` boxes, then click OK.  Now, BPSk should tune and the frames count should increase:
+Click the boxes for `Find Signal`, `PSK: Use Costas`, and also lookup your latitude and longitude and enter it in the `Lat` and `Long` boxes, then click OK.  Now, BPSK should tune and the frames count should increase:
 
 ![Capture27](https://user-images.githubusercontent.com/25288070/230781283-0f1c9059-e2e7-40ca-8936-b9da69b4a6ca.JPG)
 
@@ -77,23 +77,22 @@ Once you see and hear the APRS packets on sdrpp you are ready for the next step.
 ![Capture0a](https://user-images.githubusercontent.com/25288070/230782147-aa9df12b-7346-4d51-a247-1c9a6abe55a6.JPG)
 
 You will need APRS decoder software and also either audio loopback software or a loopback plug.  An audio loopback plug is easier - you just plug it into the headphone jack of your computer and it connects the output of the speaker to the input of the microphone:
-![Capture0a](https://user-images.githubusercontent.com/25288070/230782136-c2c36234-8474-4abb-b15d-41b49e12ecbe.JPG)
 
 ![Loopback_plug](https://user-images.githubusercontent.com/25288070/230750616-857ec9a4-0d34-4221-bbe1-493c2dd894b4.jpg)
 
 If you don't have an audio feedback plug or a headphone jack on your computer, then install VBCable by following these instructions: https://github.com/alanbjohnston/CubeSatSim/wiki/VBCable-Audio-Piping
 
-If you can hear the sound of the APRS packets coming out your computer speakers, plug in the loopback plug. You will no longer hear it as the audio is being directly fed back to the microphone input on your computer.  In sdrpp and your computer, turn the volume up to full volume. Open the Windows `Control Panel `for `Sound`.  If you turn the volume up high, you will see the green level bar in the `Playback` tab.  
+If you can hear the sound of the APRS packets coming out your computer speakers, plug in the loopback plug. You will no longer hear it as the audio is being directly fed back to the microphone input on your computer.  In sdrpp and your computer, turn the volume up to full volume. Open the Windows `Control Panel `for `Sound`.  If your volume is up high and not muted, you will see the green level bar in the `Playback` tab.  
 
 ![Capture1](https://user-images.githubusercontent.com/25288070/230782235-52b5acb6-bec8-49e7-858e-aa2400eb5490.JPG)
 
-With the audio loopback plugged in, you won't hear it on your computer anymore.  However, you should see it `Recording` tab under a Microphone device.  If you don't see a microphone device, you might need to enable it.
+With the audio loopback plugged in, you won't hear it on your computer anymore.  However, you should see the green bar in the `Recording` tab under a Microphone device.  If you don't see a microphone device, you might need to enable it.
 
 ![Capture2](https://user-images.githubusercontent.com/25288070/230782272-6b7c48ca-638f-488e-b8ee-81206f840edc.JPG)
 
 If you see the green bar in the speaker device in `Playback` but not in the microphone in Recording, you might have your microphone muted. To fix this, double click on the microphone device in Recording, then click on the Levels tab. If you see a red circle with a slash on the speaker icon like this:
 
-![Capture30](https://user-images.githubusercontent.com/25288070/230782291-db19cc25-88bb-4dc8-aaea-c11156fc5ca4.JPG)
+![Capture0b](https://user-images.githubusercontent.com/25288070/230782895-7ef9b6de-f14c-4526-8cc8-687d16dd14c8.JPG)
 
 then your microphone is muted. Click on the icon with the speaker with the red line through it to Unmute it:
 
