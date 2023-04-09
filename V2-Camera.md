@@ -31,8 +31,6 @@ There is a box labeled `Additional Boards Manager URLs`.  You want to copy and p
 
 Then click `OK`
 
-<img width="576" alt="Screen Shot 2023-03-25 at 5 15 40 PM" src="https://user-images.githubusercontent.com/25288070/227743127-5551b9b4-1992-4863-8bf3-07d768ec38ad.png">
-
 Now go under `Tools` then Board then `Boards Manager`
 
 <img width="624" alt="Screen Shot 2023-03-25 at 5 18 46 PM" src="https://user-images.githubusercontent.com/25288070/227743150-f2491177-c0e0-4ca7-8afc-7027208481d9.png">
