@@ -57,12 +57,10 @@ Now plug in a jumper wire on the breadboard between 3V3 and GP13
 
 Now connect the micro USB cable to the Pico board and plug it into your computer running the Arduino IDE.  The Serial Monitor will show this:
 
-`Reading mode`
-
-`CubeSatSim Pico v0.40 starting...`
+    Reading mode
+    CubeSatSim Pico v0.40 starting...
  
- 
-`Pico W detected!`
+    Pico W detected!
  
 `Pi 3.3V: 1`
 
