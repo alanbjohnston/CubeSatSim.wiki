@@ -187,6 +187,16 @@ Now type a ? then return and you should see non more zero data after BME and MPU
 
 `OK BME280 26.74 1009.27 33.22 17.21 MPU6050 -0.09 -0.14 -0.19 -0.10 0.05 1.58 XS -1.57 0`
 
+Here is a snippet of code from the CubeSatSim software that should help you figure out what the numbers after `MPU6050` represent:
+
+`    if (mpuPresent) `
+
+      `sprintf(str, "MPU6050 %.1f %.1f %.1f %.1f %.1f %.1f ",`
+
+        `mpu6050.getGyroX(), mpu6050.getGyroY(), mpu6050.getGyroZ(), mpu6050.getAccX(), mpu6050.getAccY(), mpu6050.getAccZ()); `
+
+where `GyroX `represents the rotational velocity of the X axis gyro, and `AccX` represents the acceleration (g-force) of the X axis accelerometer.
+
 You can verify the BME data changes by breathing on the purple BME280 sensor then immediately typing a ? then return.  You should see an increase in temperature and humidity.
 
 You can verify the MPU data changes by tilting the solder less breadboard on its side then typing a ? then return.  You should see the acceleration data change
