@@ -33,6 +33,8 @@ The sensors are now ready to test.
 
 ## Testing the Sensors
 
+We are going to test the sensors with the programmed Raspberry Pi Pico Board.  If it is programmed, when you power it up, after about twenty seconds, the green LED on the Pico should flash a Morse Code message.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
+
 Instead of plugging the Raspberry Pi Pico microcontroller into the breadboard, we are going to flip the Pico upside down and connect six pins to the breadboard using female to male jumper wires.  The bottom of the Pico has labels on each of the pins.
 
 Here is a map of the Pico pins as viewed from the top: https://pico.pinout.xyz
