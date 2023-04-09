@@ -189,11 +189,11 @@ Now type a ? then return and you should see non more zero data after BME and MPU
 
 Here is a snippet of code from the CubeSatSim software that should help you figure out what the numbers after `MPU6050` represent:
 
-      `if (mpuPresent) `
+      `if (mpuPresent) 
 
-      `sprintf(str, "MPU6050 %.1f %.1f %.1f %.1f %.1f %.1f ",`
+      sprintf(str, "MPU6050 %.1f %.1f %.1f %.1f %.1f %.1f ",
 
-        `mpu6050.getGyroX(), mpu6050.getGyroY(), mpu6050.getGyroZ(), mpu6050.getAccX(), mpu6050.getAccY(), mpu6050.getAccZ()); `
+        mpu6050.getGyroX(), mpu6050.getGyroY(), mpu6050.getGyroZ(), mpu6050.getAccX(), mpu6050.getAccY(), mpu6050.getAccZ()); `
 
 where `GyroX `represents the rotational velocity of the X axis gyro, and `AccX` represents the acceleration (g-force) of the X axis accelerometer.
 
