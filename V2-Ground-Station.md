@@ -148,7 +148,7 @@ If you didn't create the config file, you will see something like this:
 
 ![Capture8](https://user-images.githubusercontent.com/25288070/230783297-c987fd2a-2e57-4ffc-8883-d25628c17b7c.JPG)
 
-To exit Direwolf, type Control-C or just close the Command Window.
+To exit Direwolf, type Control-C or just close the Command Prompt window.
 
 ![Capture9](https://user-images.githubusercontent.com/25288070/230783319-dce24e56-03fb-4fa2-9a25-232565f2a807.JPG)
 
