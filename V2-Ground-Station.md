@@ -60,7 +60,7 @@ Download the Direwolf APRS decoding software for windows by downloading the zip 
 
 This Windows 64 bit binary should work for most Windows computers: https://github.com/wb2osz/direwolf/releases/download/1.6/direwolf-1.6.0-413855e_x86_64.zip
 
-Unzip the folder and note the location. I recommend changing the name of the folder to just `direwolf` from, for example, `direwolf-1.6-2.0-413855e_x86_64`
+Unzip the folder and note the location. I recommend changing the name of the folders to just `direwolf` from, for example, `direwolf-1.6-2.0-413855e_x86_64`
 
 Open a Windows command line by typing `cmd` in the Windows search.  You will need to change directories to your downloaded location.  For example, you might need to type:
 
@@ -90,13 +90,27 @@ To exit Direwolf, type Control-C or just close the Command Window.
 
 Switch the CubeSatSim Lite into SSTV (Slow Scan TeleVision) mode 4: https://youtu.be/_K9sLvUW9Mo?t=839 
 
+Tune SDR++ to 434.9 Narrowband FM (NFM) and you should see a long continuous signal of many tones.
+
 Once you see the SSTV images in sdrpp, you are ready to install and run MMSSTV on Windows to decode the images.  Note that due to the VBCable or audio feedback plug, you won't hear it, but you can see it on the sdrpp waterfall.
 
 Here's how to download MMSSTV: https://hamsoft.ca/pages/mmsstv.php
 
-Iff you are using VBCable instead of a loopback plug, you will need to configure the input audio device in MMSSTV.  Under the `Option` menu go to `Setup MMSSTV` then under `Sound Card In` select `Cable Out`.  If you are using the audio loopback plug, you can leave this set to Default. There are more configuration details at the previous website.
+Download and run the installer.  When you run it the firs time, it will ask you for your callsign.  This is only needed for SSTV transmission, so you can just click Cancel.
 
-You should see the signal in the MMSSTV window and also the images decoding.  The CubeSatSim Lite does not have a camera, so it just transmits stored images.
+Select `Option` then `Setup MMSSTV` then click on the box next to `Auto Slant` then click `OK`.
+
+You might not need to configure the microphone for MMSTV if you see this when you run it:
+  
+You will see the green vertical bar indicating the software is locked onto the SSTV signal, and also the box `Scottie 2` will be selected, which is the SSTV mode that the CubeSatSim transmits in.
+
+But if you see this, it means you need to configure it, or your loopback plug is not inserted, or your audio is muted.
+
+Select `Option` then `Setup MMSSTV` then select the `Misc` tab. Next to `Sound Card In`, there is a dropdown where you can select your microphone device, then click `OK`.  You now should see the green vertical bar and Scottie 2 selected and the image should fill in.
+
+If you are using VBCable instead of a loopback plug, you will need to configure the input audio device in MMSSTV.  Under the `Option` menu go to `Setup MMSSTV` then under `Sound Card In` select `Cable Out`.  
+
+You should see the signal in the MMSSTV window and also the images decoding.  If your CubeSatSim doesn't have a camera, you will see stored images transmitted.  If it has a working camera, you will first see a stored image, then it will send camera images after that.
 
 
 
