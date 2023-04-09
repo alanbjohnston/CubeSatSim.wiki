@@ -110,7 +110,13 @@ Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Ardui
 
 `OK BME280 26.20 1009.15 34.17 16.58 XS 2.71 0`
 
+Here is a snippet of code from the CubeSatSim software that should help you figure out what the numbers after `OK BME` represent:
 
+`    if (bmePresent) `
+
+`   	sprintf(str, "%.1f %.2f %.1f %.2f ", `
+
+`	  bme.readTemperature(), bme.readPressure() / 100.0, bme.readAltitude(SEALEVELPRESSURE_HPA), bme.readHumidity());`
 
 Now type a ? in the send box at the top of the Serial Monitor, then return and you should see non zero data after BME such as:
 
