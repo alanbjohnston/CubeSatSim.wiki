@@ -90,12 +90,13 @@ With the audio loopback plugged in, you won't hear it on your computer anymore. 
 
 ![Capture2](https://user-images.githubusercontent.com/25288070/230782272-6b7c48ca-638f-488e-b8ee-81206f840edc.JPG)
 
-If you see the green bar in the speaker device in `Playback` but not in the microphone in Recording, you might have your microphone muted. To fix this, double click on the microphone device in Recording, then click on the Levels tab. If you see a red circle with a slash on the speaker icon like this:
+If you see the green bar in the speaker device in `Playback` but not in the microphone in `Recording`, you might have your microphone muted. To fix this, double click on the microphone device in Recording, then click on the Levels tab. If you see a red circle with a slash on the speaker icon like this:
 
 ![Capture0b](https://user-images.githubusercontent.com/25288070/230782969-23e38b6d-df47-4818-9826-86036d4e66e6.JPG)
 
+![Capture3](https://user-images.githubusercontent.com/25288070/230783149-d58a2f94-ffbe-4ac1-ab85-a9cf2bf7f001.JPG)
 
-then your microphone is muted. Click on the icon with the speaker with the red line through it to Unmute it:
+then your microphone is muted. Click on the icon with the speaker with the red line through it to Unmute it.
 
 If you can see the green bar in your microphone device, then you are ready to install and configure the APRS decoding software.  Note the order of the enabled microphone devices.  The first one is device 0, then second 1, etc.  Don't count disabled devices.  Note the device number of the microphone that has the green bar.  In my example, the device number is 1 since the audio jack is the second microphone device.
 
@@ -107,11 +108,15 @@ This Windows 64 bit binary should work for most Windows computers: https://githu
 
 Unzip the folder and note the location. I recommend changing the name of the folders to just `direwolf` from, for example, `direwolf-1.6-2.0-413855e_x86_64`
 
-Open a Windows command line by typing `cmd` in the Windows search.  You will need to change directories to your downloaded location.  For example, you might need to type:
+Open a Windows command line by typing `cmd` in the Windows search.  
 
-`cd Downloads/direwolf`
+![Capture4](https://user-images.githubusercontent.com/25288070/230783178-fd0461c7-3e5c-4ce8-a877-1fdf9e6f9861.JPG)
 
-Now, you need to create a configuration file called direwolf.conf with the device number of your microphone that you noted earlier.  For example, if you microphone is the first device, device 0, then typing this command:
+You will need to change directories to your downloaded location.  For example, you might need to type:
+
+`cd Downloads/direwolf/direwolf`
+
+Now, you need to create a configuration file called `direwolf.conf` with the device number of your microphone that you noted earlier.  For example, if you microphone is the first device, device 0, then type this command:
 
 `echo ADEVICE 0 0 > direwolf.conf`
 
@@ -125,17 +130,31 @@ Now you can run Direwolf by typing:
 
 `direwolf.exe`
 
+![Capture5](https://user-images.githubusercontent.com/25288070/230783189-6f06b17c-c8e5-4b3e-9208-6e187e931512.JPG)
+
 And you should get a message such as this:
+
+![Capture7](https://user-images.githubusercontent.com/25288070/230783202-280aee8b-ca95-49df-bd1c-0f9ad9aad849.JPG)
 
 If your CubeSatSim is transmitting APRS packets, you should see them decoded like this:
 
+![Capture6](https://user-images.githubusercontent.com/25288070/230783213-b92e286c-af63-4b90-aeb8-0c33eae5e169.JPG)
+
+If you didn't create the config file, you will see something like this:
+
+![Capture8](https://user-images.githubusercontent.com/25288070/230783297-c987fd2a-2e57-4ffc-8883-d25628c17b7c.JPG)
+
 To exit Direwolf, type Control-C or just close the Command Window.
+
+![Capture9](https://user-images.githubusercontent.com/25288070/230783319-dce24e56-03fb-4fa2-9a25-232565f2a807.JPG)
 
 ## MMSSTV for SSTV
 
 Switch the CubeSatSim Lite into SSTV (Slow Scan TeleVision) mode 4: https://youtu.be/_K9sLvUW9Mo?t=839 
 
 Tune SDR++ to 434.9 Narrowband FM (NFM) and you should see a long continuous signal of many tones.
+
+![image](https://user-images.githubusercontent.com/25288070/230783420-aa54905f-d2ce-40a9-9388-7fa58da2d16a.png)
 
 Once you see the SSTV images in sdrpp, you are ready to install and run MMSSTV on Windows to decode the images.  Note that due to the VBCable or audio feedback plug, you won't hear it, but you can see it on the sdrpp waterfall.
 
