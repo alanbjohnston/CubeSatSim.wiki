@@ -82,7 +82,11 @@ You will need APRS decoder software and also either audio loopback software or a
 
 If you don't have an audio feedback plug or a headphone jack on your computer, then install VBCable by following these instructions: https://github.com/alanbjohnston/CubeSatSim/wiki/VBCable-Audio-Piping
 
-If you can hear the sound of the APRS packets coming out your computer speakers, plug in the loopback plug. You will no longer hear it as the audio is being directly fed back to the microphone input on your computer.  In sdrpp and your computer, turn the volume up to full volume. Open the Windows `Control Panel `for `Sound`.  If your volume is up high and not muted, you will see the green level bar in the `Playback` tab.  
+If you can hear the sound of the APRS packets coming out your computer speakers, plug in the loopback plug. You will no longer hear it as the audio is being directly fed back to the microphone input on your computer.  In sdrpp and your computer, turn the volume up to full volume. Open the Windows `Control Panel `for `Sound`.  
+
+![Capture29](https://user-images.githubusercontent.com/25288070/230783936-2c440579-c1e9-45f1-aeef-534651fd8574.JPG)
+
+If your volume is up high and not muted, you will see the green level bar in the `Playback` tab.  
 
 ![Capture1](https://user-images.githubusercontent.com/25288070/230782235-52b5acb6-bec8-49e7-858e-aa2400eb5490.JPG)
 
