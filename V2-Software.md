@@ -31,7 +31,7 @@ You will need to select the Port after you plug the Pico in with the micro USB c
 
 Click on the Serial Monitor icon to open it.  You should set the baud rate to 115200 using the drop down menu.
 
-Here's what you will see from the start when the Pico boots up not plugged into anything:
+Here's what you will see from the start when the Pico boots up not plugged into anything (the version number may be slightly different):
 
 
 <img width="982" alt="Screen Shot 2023-04-01 at 11 13 42 PM" src="https://user-images.githubusercontent.com/25288070/229329160-e5ba0530-0b04-418e-b317-f1d5e7f84f5c.png">
@@ -39,7 +39,7 @@ Here's what you will see from the start when the Pico boots up not plugged into 
 
 `Reading mode`
 
-`CubeSatSim Pico v0.39 starting...`
+`CubeSatSim Pico v0.40 starting...`
 
  
 
