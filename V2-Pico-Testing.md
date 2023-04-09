@@ -227,7 +227,7 @@ Using the Ground Station, verify that FoxTelem says "Payload OK" and displays th
 
 ## Testing the Pico Board with Camera
 
-Plug the Camera into the Pico Board.
+Plug the Camera into the Pico Board when it is powered down.
 
 Plug a micro USB cable into the Pico and into your computer to power the boards.
 
