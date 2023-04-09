@@ -199,7 +199,11 @@ Here is what the log output will look like:
 
 With your Ground Station running FoxTelem in DUV/FSK mode, you should see the radio signal around 434.9 MHz and you should see telemetry payloads being received and decoded.
 
+![Capture23](https://user-images.githubusercontent.com/25288070/230781047-d531281b-8c6e-4ecf-a268-62aefd1d7062.JPG)
+
 In the Health tab for CubeSatSim-FSK you should see simulated telemetry displayed.
+
+![Capture24](https://user-images.githubusercontent.com/25288070/230781082-24d9d9f5-68cc-4a3b-870a-1763c8a64950.JPG)
 
 
 
