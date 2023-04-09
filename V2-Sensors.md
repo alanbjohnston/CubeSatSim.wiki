@@ -61,18 +61,14 @@ Now connect the micro USB cable to the Pico board and plug it into your computer
     CubeSatSim Pico v0.40 starting...
  
     Pico W detected!
- 
-`Pi 3.3V: 1`
+    Pi 3.3V: 1
+    Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!
 
-`Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!`
+    Could not find a valid BME280 sensor, check wiring!
+    Could not find a valid MPU6050 sensor, check wiring!
+    No payload sensors detected
 
-`Could not find a valid BME280 sensor, check wiring!`
-
-`Could not find a valid MPU6050 sensor, check wiring!`
-
-`No payload sensors detected`
-
-`OK BME280 0.0 0.0 0.0 0.0 XS -10.14 0`
+    OK BME280 0.0 0.0 0.0 0.0 XS -10.14 0
 
 You are now ready to test the sensors.
 
@@ -94,19 +90,16 @@ This is how it should look:
 
 Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.  Here is what you should see:
 
-`Reading mode`
+    Reading mode
 
-`CubeSatSim Pico v0.40 starting...`
+    CubeSatSim Pico v0.40 starting...
  
-`Pico W detected!`
- 
-`Pi 3.3V: 1`
+    Pico W detected!
+    Pi 3.3V: 1
+    Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!
+    Could not find a valid MPU6050 sensor, check wiring!
 
-`Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!`
-
-`Could not find a valid MPU6050 sensor, check wiring!`
-
-`OK BME280 26.20 1009.15 34.17 16.58 XS 2.71 0`
+    OK BME280 26.20 1009.15 34.17 16.58 XS 2.71 0
 
 Here is a snippet of code from the CubeSatSim software that should help you figure out what the numbers after `OK BME` represent:
 
@@ -118,7 +111,7 @@ Here is a snippet of code from the CubeSatSim software that should help you figu
 
 Now type a ? in the send box at the top of the Serial Monitor, then return and you should see non zero data after BME such as:
 
-`OK BME280 26.32 1009.17 34.03 16.68 XS -3.00 0`
+    OK BME280 26.32 1009.17 34.03 16.68 XS -3.00 0
 
 Unplug the Pico USB cable to your computer.
 
@@ -139,51 +132,40 @@ Here is a closeup of the BME and MPU wiring:
 
 Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.  You should see:
 
-`Reading mode`
+    Reading mode`
 
-`CubeSatSim Pico v0.40 starting...`
+    CubeSatSim Pico v0.40 starting...`
  
  
-`Pico W detected!`
+    Pico W detected!
+    Pi 3.3V: 1
+    Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!
+    Calculating gyro offsets and storing in EEPROM
  
-`Pi 3.3V: 1`
+    ========================================
+    calculate gyro offsets
 
-`Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!`
+    DO NOT MOVE A MPU6050...
 
-`Calculating gyro offsets and storing in EEPROM`
- 
- 
-`========================================`
+    Done!!!
 
-`calculate gyro offsets`
+    X : -3.38
+    Y : 1.47
+    Z : 3.07
 
-`DO NOT MOVE A MPU6050...`
+    Program will start after 3 seconds
+    ========================================ERROR! EEPROM commit failed
 
-`Done!!!`
+    A07
+    0.00
+    0.00
+    0.00
 
-`X : -3.38`
-
-`Y : 1.47`
-
-`Z : 3.07`
-
-`Program will start after 3 seconds`
-
-`========================================ERROR! EEPROM commit failed`
-
-`A07`
-
-`0.00`
-
-`0.00`
-
-`0.00`
-
-`OK BME280 26.82 1009.22 33.60 17.22 MPU6050 0.00 -0.13 0.15 -0.11 0.05 1.57 XS -0.14 0`
+    OK BME280 26.82 1009.22 33.60 17.22 MPU6050 0.00 -0.13 0.15 -0.11 0.05 1.57 XS -0.14 0
 
 Now type a ? then return and you should see non more zero data after BME and MPU:
 
-`OK BME280 26.74 1009.27 33.22 17.21 MPU6050 -0.09 -0.14 -0.19 -0.10 0.05 1.58 XS -1.57 0`
+    OK BME280 26.74 1009.27 33.22 17.21 MPU6050 -0.09 -0.14 -0.19 -0.10 0.05 1.58 XS -1.57 0
 
 Here is a snippet of code from the CubeSatSim software that should help you figure out what the numbers after `MPU6050` represent:
 
