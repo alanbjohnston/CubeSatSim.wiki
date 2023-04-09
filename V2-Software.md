@@ -19,11 +19,7 @@ Here are the steps to install the software image:
 * While holding down the BOOTSEL button (white button on the Pico) plug your Raspberry Pi Pico or Pico W into your computer using the micro USB port
 * It should mount as a flash drive called RPI-RP2.
 Drag the .UF2 file you downloaded previously to the Pico flash drive
-* After a few seconds, the LED on the Pico should flash in Morse Code.  
-
-![image](https://user-images.githubusercontent.com/25288070/230796798-76463e35-5257-4156-9fa1-0d9497cbb72c.png)
-
-[Pico Flashing Video](https://countingfromzero.net/amsat/CubeSatSim%20Pico%20Flashing.MOV)
+* After a few seconds, the LED on the Pico should flash in Morse Code.  Here is a short [Pico Flashing Video](https://countingfromzero.net/amsat/CubeSatSim%20Pico%20Flashing.MOV)
 
 * If plugged into a Pico board, the green LED on the Pico board should illuminate and the blue LED on the Pico board should turn on when it is transmitting.
 
