@@ -1,4 +1,4 @@
-These instructions are for the CubeSatSim software for the Raspberry Pi Pico
+These instructions are for the CubeSatSim software for the Raspberry Pi Pico processor.
 
 They include how to install the software, check the software log, and do various debugging.
 
@@ -33,9 +33,7 @@ Click on the Serial Monitor icon to open it.  You should set the baud rate to 11
 
 Here's what you will see from the start when the Pico boots up not plugged into anything (the version number may be slightly different):
 
-
 <img width="982" alt="Screen Shot 2023-04-01 at 11 13 42 PM" src="https://user-images.githubusercontent.com/25288070/229329160-e5ba0530-0b04-418e-b317-f1d5e7f84f5c.png">
-
 
 `Reading mode`
 
