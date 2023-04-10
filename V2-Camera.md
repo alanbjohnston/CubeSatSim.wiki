@@ -182,3 +182,5 @@ You will install the Camera on the Pico Processor Board in the [V2 Pico Testing 
 Here's how it looks plugged into the Pico board when the three boards are stacked:
 
 ![IMG_6610](https://user-images.githubusercontent.com/25288070/213926482-153d0d62-8270-4aa0-b174-bda8c20a75b3.jpeg)
+
+The Camera is now ready to be tested with the Pico Board in [V2 Pico Testing](V2-Pico-Testing)
