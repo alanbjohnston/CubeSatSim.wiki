@@ -45,3 +45,5 @@ Short circuit testing measures the maximum current output from the solar panel. 
 Test each panel to make sure they work.  
 
 Note down the maximum voltage for each size of solar panel.
+
+The Solar Panels are now ready for the next step [V2 Frame](V2-Frame)
