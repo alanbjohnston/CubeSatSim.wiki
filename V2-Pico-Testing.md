@@ -14,7 +14,7 @@ A video of this step is [available here.](https://villanova.zoom.us/rec/play/kIY
 
 In this step, you will look at the log output of the Pico board to verify correct operation.
 
-You will need the fully built Pico PCB with a fully programmed Pico plugged into your computer running the Arduino IDE.  
+You will need the fully built Pico PCB with a fully programmed Pico plugged into your computer running the Arduino IDE.  If the Pico is programmed, when you power it up, after about twenty seconds, the green LED on the Pico should flash a Morse Code message.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
 
 ![Picture1](https://user-images.githubusercontent.com/25288070/230093817-fc69dbe2-c625-42be-be03-f4b2fd831b21.jpg)
 
