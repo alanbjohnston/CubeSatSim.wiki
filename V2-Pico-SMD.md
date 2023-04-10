@@ -153,4 +153,4 @@ Here is the board after running through the reflow oven:
 
 After the reflow oven, the board is ready to have the through hole components installed.
 
-[Pico PCB Through Hole Instructions](V2-Pico-SMD-2)
+The next step is the [Pico PCB Through Hole Soldering in V2 Pico SMD 2](V2-Pico-SMD-2)
