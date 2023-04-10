@@ -1,6 +1,6 @@
-The CubeSatSim transmits telemetry in five different modes.  These instructions will allow you to decode all the modes.
+The CubeSatSim transmits telemetry in five different modes.  Windows software will allow you to decode all the modes.
 
-The initial instructions are for configuring a Windows Ground Station.  Then instructions for operating the Raspberry Pi Ground Station are covered.
+These instructions are for configuring a Windows Ground Station. 
 
 ## Video
 
@@ -42,15 +42,17 @@ Drag the horizontal bar towards the bottom of the screen just above the red line
 
 ![Capture23](https://user-images.githubusercontent.com/25288070/230781047-d531281b-8c6e-4ecf-a268-62aefd1d7062.JPG)
 
-You will probably have to click on the signal peak on the red line to tune the signal. The frames count on the bottom should increase every four seconds or so.  When you see this, click the `CubeSatSim-FSK` tab
+You will probably have to click on the signal peak on the red line to tune the signal. The frames count on the bottom right should increase every four seconds or so.  When you see this, click the `CubeSatSim-FSK` tab.
 
 ![Capture24](https://user-images.githubusercontent.com/25288070/230781082-24d9d9f5-68cc-4a3b-870a-1763c8a64950.JPG)
+
+If you have received telemetry, you should see non-zero values in the boxes.
 
 * Now switch the CubeSatSim to BPSK (mode 3).  Click on the `Input` tab then click `Stop`.  Open the `File` menu then `Settings`. 
 
 ![Capture26](https://user-images.githubusercontent.com/25288070/230781158-d32f610d-a58a-45e2-b9ea-10d719b4619f.JPG)
 
-Click the boxes for `Find Signal`, `PSK: Use Costas`, and also lookup your latitude and longitude and enter it in the `Lat` and `Long` boxes, then click OK.  Now, BPSK should tune and the frames count should increase:
+Check the boxes for `Find Signal`, `PSK: Use Costas`, and also lookup your latitude and longitude and enter it in the `Lat` and `Long` boxes, then click `OK`.  Now, BPSK should tune and the frames count should increase:
 
 ![Capture27](https://user-images.githubusercontent.com/25288070/230781283-0f1c9059-e2e7-40ca-8936-b9da69b4a6ca.JPG)
 
@@ -98,29 +100,27 @@ With the audio loopback plugged in, you won't hear it on your computer anymore. 
 
 ![Capture2](https://user-images.githubusercontent.com/25288070/230782272-6b7c48ca-638f-488e-b8ee-81206f840edc.JPG)
 
-If you see the green bar in the speaker device in `Playback` but not in the microphone in `Recording`, you might have your microphone muted. To fix this, double click on the microphone device in Recording, then click on the Levels tab. If you see a red circle with a slash on the speaker icon like this:
+If you see the green bar in the speaker device in `Playback` but not in the microphone in `Recording`, you might have your microphone muted. To fix this, double click on the microphone device in `Recording`, then click on the `Levels` tab. If you see a red circle with a slash on the speaker icon like this:
 
 ![Capture0b](https://user-images.githubusercontent.com/25288070/230782969-23e38b6d-df47-4818-9826-86036d4e66e6.JPG)
 
-![Capture3](https://user-images.githubusercontent.com/25288070/230783149-d58a2f94-ffbe-4ac1-ab85-a9cf2bf7f001.JPG)
-
 then your microphone is muted. Click on the icon with the speaker with the red line through it to Unmute it.
 
-If you can see the green bar in your microphone device, then you are ready to install and configure the APRS decoding software.  Note the order of the enabled microphone devices.  The first one is device 0, then second 1, etc.  Don't count disabled devices.  Note the device number of the microphone that has the green bar.  In my example, the device number is 1 since the audio jack is the second microphone device.
+If you can see the green bar in your microphone device, then you are ready to install and configure the APRS decoding software.  Note the order of the enabled microphone devices.  The first one is device 0, then second 1, etc.  Don't count disabled devices.  Note the device number of the microphone that has the green bar.  In my example, the device number is 1 since the audio jack is the second microphone device, but on your computer, it might be the first one, so device number 0.
+
+![Capture3](https://user-images.githubusercontent.com/25288070/230783149-d58a2f94-ffbe-4ac1-ab85-a9cf2bf7f001.JPG)
 
 ## Direwolf for Windows
 
-Download the Direwolf APRS decoding software for windows by downloading the zip file from here: https://github.com/wb2osz/direwolf/releases/tag/1.6  
-
-This Windows 64 bit binary should work for most Windows computers: https://github.com/wb2osz/direwolf/releases/download/1.6/direwolf-1.6.0-413855e_x86_64.zip
+Download the Direwolf APRS decoding software for windows by downloading the zip file from here: https://github.com/wb2osz/direwolf/releases/tag/1.6  This Windows 64 bit binary should work for most Windows computers: https://github.com/wb2osz/direwolf/releases/download/1.6/direwolf-1.6.0-413855e_x86_64.zip
 
 Unzip the folder and note the location. I recommend changing the name of the folders to just `direwolf` from, for example, `direwolf-1.6-2.0-413855e_x86_64`
 
-Open a Windows command line by typing `cmd` in the Windows search.  
+Open a Windows Command Prompt by typing `cmd` in the Windows search box.  
 
 ![Capture4](https://user-images.githubusercontent.com/25288070/230783178-fd0461c7-3e5c-4ce8-a877-1fdf9e6f9861.JPG)
 
-You will need to change directories to your downloaded location.  For example, you might need to type:
+You will need to change directories (cd) to your downloaded location.  For example, you might need to type:
 
 `cd Downloads/direwolf/direwolf`
 
@@ -148,7 +148,7 @@ If your CubeSatSim is transmitting APRS packets, you should see them decoded lik
 
 ![Capture6](https://user-images.githubusercontent.com/25288070/230783213-b92e286c-af63-4b90-aeb8-0c33eae5e169.JPG)
 
-If you didn't create the config file, you will see something like this:
+If you didn't create the config file correctly, you will see something like this:
 
 ![Capture8](https://user-images.githubusercontent.com/25288070/230783297-c987fd2a-2e57-4ffc-8883-d25628c17b7c.JPG)
 
@@ -176,7 +176,7 @@ Select `Option` then `Setup MMSSTV` to open the configuration menu.
 
 ![Capture11](https://user-images.githubusercontent.com/25288070/230783640-fa5a2929-047f-4300-9b5b-931bc242dd7a.JPG)
 
-Then click the box next to `Auto Slant` then click `OK`.
+Then click the check box next to `Auto slant` then click `OK`.
 
 ![Capture17](https://user-images.githubusercontent.com/25288070/230783820-3087df99-45a3-4e24-bce2-16f196a287ae.JPG)
 
@@ -184,17 +184,17 @@ You might not need to configure the microphone for MMSTV if you see this when yo
  
 ![Capture15](https://user-images.githubusercontent.com/25288070/230783665-84d36a74-b905-4fad-ad0e-ebf067af4f2c.JPG)
  
-You will see the green vertical bar indicating the software is locked onto the SSTV signal, and also the box `Scottie 2` will be selected, which is the SSTV mode that the CubeSatSim transmits in.
+Note the green vertical bar indicating the software is locked onto the SSTV signal, and also the box `Scottie 2` will be selected, which is the SSTV mode that the CubeSatSim transmits in.
 
-But if you see this, it means you need to configure it, or your loopback plug is not inserted, or your audio is muted.
+But if you see this, with a black or grey vertical bar, and only `Auto` selected, it means you need to configure it, or your loopback plug is not inserted, or your audio is muted:
 
 ![Capture10](https://user-images.githubusercontent.com/25288070/230783688-2ab68db0-2787-4e9a-a55c-55a7401de24c.JPG)
 
-Select `Option` then `Setup MMSSTV` then select the `Misc` tab. Next to `Sound Card In`, there is a dropdown where you can select your microphone device, then click `OK`.  
+To change your input device, select the `Option` menu then `Setup MMSSTV` then select the `Misc` tab. Next to `Sound Card In`, there is a dropdown where you can select your microphone device (in my case, Sterwo Mix), then click `OK`.  
 
 ![Capture14](https://user-images.githubusercontent.com/25288070/230783711-557fbec6-a1af-49b3-8789-6212dfebefee.JPG)
 
-You now should see the green vertical bar and Scottie 2 selected and the image should fill in.
+You now should see the green vertical bar and Scottie 2 selected and the image should fill in over time.
 
 If you are using VBCable instead of a loopback plug, you will need to configure the input audio device in MMSSTV.  Under the `Option` menu go to `Setup MMSSTV` then under `Sound Card In` select `Cable Out`.  
 
@@ -204,3 +204,4 @@ You should see the signal in the MMSSTV window and also the images decoding.  If
 
 ![Capture19](https://user-images.githubusercontent.com/25288070/230783735-b9ac7383-123c-47b5-9ec6-25264a1f2cfc.JPG)
 
+Your Windows Ground Station is complete!
