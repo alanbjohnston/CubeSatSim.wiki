@@ -70,4 +70,4 @@ We will mount the Solar Panels on the +Y and -Y sides when do our Final Assembly
 
 Remove the 8 screws holding the frame together and separate the four sides.
 
-The frame is now ready for the Final Assembly.
+The frame is now ready for the Final Assembly in [V2 Final Integration](V2-Final-Integration)
