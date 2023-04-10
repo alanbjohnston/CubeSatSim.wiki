@@ -193,6 +193,8 @@ Type a ? then return and you should see the same OK and payload data.
 
 If a Ground Station is available, you can verify the sensor data in packets received in FoxTelem.
 
+The Sensors are now ready to be installed in the Pico Board and tested in the next step [V2 Pico Testing](V2-Pico-Testing)
+
 
 
 
