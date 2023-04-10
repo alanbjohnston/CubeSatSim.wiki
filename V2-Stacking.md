@@ -1,6 +1,6 @@
 ### Stacking the Boards
 
-If the Flat Sat test has completed successfully, you can stack the boards.
+If the [V2 Flat Sat Testing](V2-Flat-Sat-Testing) has completed successfully, you can stack the boards.
 
 ## Video
 
