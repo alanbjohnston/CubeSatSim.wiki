@@ -48,7 +48,7 @@ The INA219 ICs have a bar to indicate the side with pin 1:
 
 The PCB also has a bar to indicate pin 1, and all the ICs face the same way with the bar at the top.
 
-![213924523-9c87bc6e-2bb3-4eca-9f7b-5eb32252059f](https://user-images.githubusercontent.com/25288070/230890338-53555f03-e280-4a01-a439-b47ef3a74ca3.jpeg)
+![213924523-9c87bc6e-2bb3-4eca-9f7b-5eb32252059f-2](https://user-images.githubusercontent.com/25288070/230890876-cf5b2d8d-5dab-47dd-9f31-53eecbf2f837.jpeg)
 
 Here's how all the ICs look installed:
 
