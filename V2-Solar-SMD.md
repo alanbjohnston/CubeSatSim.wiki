@@ -60,4 +60,4 @@ Here's all the components before going through the reflow oven:
 
 After the reflow oven, the board is ready to have the Through Hole components installed
 
-[Solar PCB Through Hole  Instructions](V2-Solar-SMD-2)
+The next step is the [Solar PCB Through Hole Instructions V2 Solar SMD 2](V2-Solar-SMD-2)
