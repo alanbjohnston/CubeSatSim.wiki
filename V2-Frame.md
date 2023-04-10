@@ -30,6 +30,8 @@ Here's how they look when mounted:
 
 ![IMG_6983](https://user-images.githubusercontent.com/25288070/221391074-184322fa-f78e-47ee-8724-7c46238af6d7.jpeg)
 
+You can use a small amount of hot glue to mount the nuts in the top and bottom frame as you attach them.  This prevents the screws from falling out when you disassemble the frame later in this step.  However, be careful not to get glue in the threads!
+
 Now get ready to attach the two sides to the frame bottom using the four plastic screws.  Just start the screws - do not tighten them:
 
 ![IMG_6986](https://user-images.githubusercontent.com/25288070/221391088-16f126a3-0e71-44ba-a79c-761715a68abb.jpeg)
@@ -67,6 +69,8 @@ Put the +Z side on the frame and start the four screws.
 ![IMG_0299](https://user-images.githubusercontent.com/25288070/229375758-80d48740-f4cf-4f35-9ada-bfeddf0faa48.jpeg)
 
 We will mount the Solar Panels on the +Y and -Y sides when do our Final Assembly.
+
+You can cut and attach the velcro to the frame sides for the +Y and -Y sides - just don't remove the film and stick to the +Y and -Y Solar Panels.  This way, you will be ready to mount the +Y and -Y Solar Panels in the next step.
 
 Remove the 8 screws holding the frame together and separate the four sides.
 
