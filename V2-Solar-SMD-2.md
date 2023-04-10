@@ -42,3 +42,5 @@ Solder the pins on the bottom.
 Here's how the board looks finished:
 
 ![IMG_6648](https://user-images.githubusercontent.com/25288070/213924803-69d46e40-c5da-4cf1-af87-896ffb378831.jpg)
+
+The next step is [V2 Solar Board Testing](V2-Solar-Board-Testing)
