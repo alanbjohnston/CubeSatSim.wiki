@@ -220,7 +220,7 @@ The Pico board should power up normally.
 
 Run the Arduino IDE on your computer and open the Serial Monitor.
 
-Type a ? and return in the Serial Monitor and check for sensor output.
+Type a ? and return in the Serial Monitor and check for sensor output.  You should get similar to the results in [V2 Sensors](V2-Sensors)
 
 Using the Ground Station, verify that FoxTelem says "Payload OK" and displays the sensor data.
 
