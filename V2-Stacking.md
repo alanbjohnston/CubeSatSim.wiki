@@ -68,4 +68,4 @@ The resulting stack looks like this:
 
 You should now test thoroughly the board stack.
 
-The stack is now ready to be installed in the Frame
+The stack is now ready to be installed in the Frame in [V2 Final Integration](V2-Final-Integration)
