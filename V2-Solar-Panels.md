@@ -26,7 +26,7 @@ Here's how the panels look after the protective film is removed:
 
 ![IMG_6956](https://user-images.githubusercontent.com/25288070/221391009-f9acb34d-fad1-4cba-8474-730e5e3d14ec.jpeg)
 
-##Solar Panel Testing
+## Solar Panel Testing
 
 The solar panels are tested with the Digital Multi Meter (DMM).  They should be tested in constant illumination such as from the LED lamp.
 
