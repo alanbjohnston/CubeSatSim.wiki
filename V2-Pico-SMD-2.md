@@ -132,5 +132,7 @@ On the bottom of the board, the other tape measure will be held in by the stando
 
 ![IMG_0177](https://user-images.githubusercontent.com/25288070/228096821-77f97fac-f018-4e75-bfd3-4fb6e9876dfe.jpeg)
 
+The Pico board is now ready for the next step [V2 Pico Testing](V2-Pico-Testing)
+
 
 
