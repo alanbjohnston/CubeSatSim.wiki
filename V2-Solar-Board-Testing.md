@@ -318,6 +318,6 @@ With a Solar Panel plugged into the +X connector under direct LED lamp illuminat
 `-Z   (2 0x45) Voltage:  0.97V  Current: -0.10 mA`
 
 
-If you get these results, the Solar Board is fully tested and ready for Flat Sat Testing!
+If you get these results, the Solar Board is fully tested and ready for [Flat Sat Testing](V2-Flat-Sat-Testing)!
 
 
