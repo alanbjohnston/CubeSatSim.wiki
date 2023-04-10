@@ -44,19 +44,19 @@ Here's how they look installed with correct polarity:
 
 The INA219 ICs have a bar to indicate the side with pin 1:
 
-![IMG_6629 2](https://user-images.githubusercontent.com/25288070/213924470-481dd75f-313c-4214-803b-45ee89bb46a2.jpg)
+![213924470-481dd75f-313c-4214-803b-45ee89bb46a2](https://user-images.githubusercontent.com/25288070/230890247-f47f4a83-f1b2-4b93-82c4-a07943deaf9a.jpg)
 
-The PCB also has a bar to indicate pin 1, for example here:
+The PCB also has a bar to indicate pin 1, and all the ICs face the same way with the bar at the top.
 
-![IMG_6630](https://user-images.githubusercontent.com/25288070/213924523-9c87bc6e-2bb3-4eca-9f7b-5eb32252059f.jpeg)
+![213924523-9c87bc6e-2bb3-4eca-9f7b-5eb32252059f](https://user-images.githubusercontent.com/25288070/230890338-53555f03-e280-4a01-a439-b47ef3a74ca3.jpeg)
 
 Here's how all the ICs look installed:
 
-![IMG_6636](https://user-images.githubusercontent.com/25288070/213924539-66e72cdd-4768-4624-baac-0de93c7f3460.jpeg)
+![213924539-66e72cdd-4768-4624-baac-0de93c7f3460](https://user-images.githubusercontent.com/25288070/230890418-11a2c993-fbee-4e72-b87f-89fa2e545646.jpeg)
 
 Here's all the components before going through the reflow oven:
 
-![IMG_6639](https://user-images.githubusercontent.com/25288070/213924561-361746a8-6ace-4985-b453-0de72541f920.jpeg)
+![213924561-361746a8-6ace-4985-b453-0de72541f920](https://user-images.githubusercontent.com/25288070/230890482-42226c14-79c5-4e2b-a3b7-3b8c0eac5498.jpeg)
 
 After the reflow oven, the board is ready to have the Through Hole components installed
 
