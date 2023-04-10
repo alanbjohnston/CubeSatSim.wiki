@@ -27,6 +27,8 @@ The battery board components are:
 * 3 NiMH AA batteries
 * zip tie
 
+IMPORTANT NOTE: The v0.2 PCB says `4 cell NiMH batteries` but we are using a 3 cell holder and 3 cells instead.
+
 IMPORTANT NOTE: There is a JST 2.0 connector on the board but the new design supplies power through GPIO pin 4 so this connector is only needed for other uses.
 
 IMPORTANT NOTE: If the RBF switch is not installed (or JP5 not cut) or the RBF pin not inserted, the Pico will power up when the Batt board is plugged into the GPIO header stack.
