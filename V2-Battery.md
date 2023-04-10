@@ -69,4 +69,4 @@ Secure the batteries with the zip tie.
 
 Cut off the tail of the zip tie after tightening.
 
-The Battery board is now ready for Flat Sat Testing
+The Battery board is now ready for [V2 Flat Sat Testing](V2-Flat Sat-Testing)
