@@ -13,6 +13,8 @@ Here are the parts you need:
 
 ![IMG_0348](https://user-images.githubusercontent.com/25288070/230094137-f09a3330-6aef-4729-8767-182935ac48fd.jpg)
 
+You will need the programmed Raspberry Pi Pico processor connected via micro USB cable to your computer running the Arduino IDE.  If the Pico is programmed, when you power it up, after about twenty seconds, the green LED on the Pico should flash a Morse Code message.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
+
 ## Video
 
 A video of [this step is available here.](https://villanova.zoom.us/rec/play/4Bo_SHHZuzILGIkYBYfGoUVhnQx41o3hGEUl1Lg6DFXD8W2saQnwBHW2oMhAOwDRM2v1duV2AhpBK9hT.l5LMTDsZlCuxq3N4?autoplay=true&startTime=1680626775000).
