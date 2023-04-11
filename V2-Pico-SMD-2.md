@@ -28,7 +28,7 @@ Here is a [video of this step.](https://villanova.zoom.us/rec/play/rvRS_Z0eOeyjp
 
 First, we will solder the essential through hole components and then test the board.  These components are:
 
-![IMG_0165](https://user-images.githubusercontent.com/25288070/228094774-b2474960-6dc2-48a2-b044-0d7590ff3a84.jpeg)
+![228094774-b2474960-6dc2-48a2-b044-0d7590ff3a84](https://user-images.githubusercontent.com/25288070/231241357-9cfa005c-729d-4c1a-98fc-337d427481e6.jpeg)
 
 - Red LED (LED5), Green LEDs (LED1 and LED3) and Blue LEDs (LED2 and LED4)
 - Female sockets 1x20 for the Pico U1
@@ -38,7 +38,7 @@ The female 1x20 sockets for the Raspberry Pi Pico need to be carefully soldered 
 
 ![IMG_0168](https://user-images.githubusercontent.com/25288070/228094967-c05e7710-761a-4e47-9957-d30dab5d00b1.jpeg)
 
-Next, install the LEDs, being careful not to mix up the colors.  The LEDs have a polarity which is indicated by the positive lead being longer than the other lead.  Also, if you look carefully on the lens, you will see the negative lead has a flattened edge.  For all the LEDs, the positive lead is furthest from the edge of the PCB, and the flattened edge is on the side of the edge of the PCB.
+Next, install the LEDs, being careful not to mix up the colors.  The LEDs have a polarity which is indicated by the positive lead being longer than the other lead.  In the photo above, the positive lead is indicated by a + which is also marked on the PCB.  Also, if you look carefully on the lens, you will see the negative lead has a flattened edge.  For all the LEDs, the positive lead is furthest from the edge of the PCB, and the flattened edge is on the side of the edge of the PCB.
 
 ![IMG_0167](https://user-images.githubusercontent.com/25288070/228095662-ca14f62e-3c48-489f-858f-1ab0b6bf54cf.jpeg)
 
