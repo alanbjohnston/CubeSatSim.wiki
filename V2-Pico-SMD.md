@@ -145,7 +145,7 @@ The SR_FRS FM Module U6 is difficult to handle since it is too large for tweezer
 
 ![IMG_6519](https://user-images.githubusercontent.com/25288070/213923055-ee014791-2303-4ee7-a5b0-2d519feb139b.jpeg)
 
-Here is the complete board:
+Here is the complete board (note that this shows the chip antenna E1 which can be used in place of the SMA antenna or tape measure antenna:
 
 ![IMG_6520](https://user-images.githubusercontent.com/25288070/213923126-4717ceb7-3241-409e-9f6f-786b760aa11c.jpeg)
 
