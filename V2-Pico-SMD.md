@@ -129,7 +129,7 @@ If you flip it over, it looks like this:
 
 ![IMG_6513](https://user-images.githubusercontent.com/25288070/213922940-76744eda-8868-4805-8a76-a32601a8e126.jpeg)
 
-Here's how it looks installed:
+Here's how it looks installed (note this shows a chip antenna E1 which can be used in place of the tape measure or SMA antenna):
 
 ![IMG_6514](https://user-images.githubusercontent.com/25288070/213922965-5d961fa0-7d33-49f1-ad41-30aa95c14058.jpeg)
 
