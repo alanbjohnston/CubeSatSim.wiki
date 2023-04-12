@@ -121,7 +121,7 @@ Click on the `Code` button then select the `Download ZIP` option.
 
 <img width="1236" alt="Screen Shot 2023-03-25 at 8 27 59 PM" src="https://user-images.githubusercontent.com/25288070/227749383-4a37519e-9842-41b3-ac1f-64db74711d63.png">
 
-This will download a file `CubeSatSim-pico.zip`  Unzip the file and open the folder then `cubesatsim` then `esp32-cam-send-jpeg-serial` and double click on the `esp32-cam-send-jpeg-serial.ino` file.
+This will download a file `CubeSatSim-pico.zip`  Unzip the file and open the folder then `cubesatsim` then `esp32-cam-send-jpeg-serial` and double click on the `esp32-cam-send-jpeg-serial.ino` file to open it in the Arduino IDE.
 
 You will need to install the FastCRC library before you compile the code.  Go under the `Tools` menu then `Manage Libraries` to open the Libraries Manager window.  In the search box, type `FastCRC` then click the `Install` button when that library comes up.  Close the Library Manager.
 
