@@ -161,15 +161,11 @@ Run the Arduino IDE on your computer and open the Serial Monitor.
 
 If you catch the opening log messages, you should see something like this:
 
-`Enabling ESP32-CAM`
-
-`File length: 11686`
-
-`CRC check succeeded!`
-
-`Received a JPEG! Writing to file.`
-
-`Camera detected!`
+    Enabling ESP32-CAM
+    File length: 11686
+    CRC check succeeded!
+    Received a JPEG! Writing to file.
+    Camera detected!
 
 
 Put in SSTV mode and verify an image is received by the Ground Station.
