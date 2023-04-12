@@ -22,13 +22,13 @@ Here is what the log output will look like:
 
 <img width="982" alt="Screen Shot 2023-04-01 at 11 13 42 PM" src="https://user-images.githubusercontent.com/25288070/229329160-e5ba0530-0b04-418e-b317-f1d5e7f84f5c.png">
 
-> Reading mode
+    Reading mode
 
-> CubeSatSim Pico v0.39 starting...`
+    CubeSatSim Pico v0.39 starting...
 
-`Pico W detected!`
+    Pico W detected!
 
-`Pi 3.3V: 0`
+    Pi 3.3V: 0
 
 `Blinking pins`
 
