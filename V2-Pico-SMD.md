@@ -102,7 +102,7 @@ Note that in place of diode D12 a zero Ohm resistor (0R) should be installed.
 
 ![IMG_0408](https://user-images.githubusercontent.com/25288070/231242122-96dec48d-f3d5-4075-b440-7ebbfcadc5d2.jpg)
 
-The capacitor C2 has a polarity indicated by a bar on the component which is the plus side.  
+The capacitor C3 has a polarity indicated by a bar on the component which is the plus side.  
 
 ![213922507-d444facd-d9db-4ec7-bf5b-32d6a301857f](https://user-images.githubusercontent.com/25288070/229363073-875b330f-d24b-4be0-8974-f74005474721.jpeg)
 
