@@ -41,24 +41,16 @@ Run the Arduino IDE on your computer and open the Serial Monitor.
 
 Type a `v` in the Serial Monitor then return and look for this output showing the sensors.
 
-`Read INA219 voltage and current`
+    Read INA219 voltage and current
 
-`Querying INA219 voltage and current sensors`
-
-`+X   (1 0x40) Voltage:  1.05V  Current: -0.05 mA`
-
-`+Y   (1 0x41) Voltage:  0.95V  Current: 0.10 mA`
-
-`+Bat (1 0x44) Voltage:  4.40V  Current: 0.20 mA`
-
-`+Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA`
-
-`-X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA`
-
-`-Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA`
-
-`-Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA`
-
+    Querying INA219 voltage and current sensors
+    +X   (1 0x40) Voltage:  1.05V  Current: -0.05 mA
+    +Y   (1 0x41) Voltage:  0.95V  Current: 0.10 mA
+    +Bat (1 0x44) Voltage:  4.40V  Current: 0.20 mA
+    +Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA
+    -X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA
+    -Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA
+    -Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA
 
 Note that the Batt voltage is not reading the battery since is not yet connected.  Instead, it is measuring the 5V from the micro USB cable through a diode drop, so it should be a little less than 5V.
 
@@ -80,23 +72,16 @@ With the RBF plug still plugged in, plug the USB cable back into your computer.
 
 Type a `v` and return in the Serial Monitor and you should see the correct battery voltage and the battery charging with a negative current.
 
-`Read INA219 voltage and current`
+    Read INA219 voltage and current
 
-`Querying INA219 voltage and current sensors`
-
-`+X   (1 0x40) Voltage:  1.05V  Current: -0.05 mA`
-
-`+Y   (1 0x41) Voltage:  0.95V  Current: 0.10 mA`
-
-`+Bat (1 0x44) Voltage:  3.89V  Current: -304.70 mA`
-
-`+Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA`
-
-`-X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA`
-
-`-Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA`
-
-`-Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA`
+    Querying INA219 voltage and current sensors
+    +X   (1 0x40) Voltage:  1.05V  Current: -0.05 mA
+    +Y   (1 0x41) Voltage:  0.95V  Current: 0.10 mA
+    +Bat (1 0x44) Voltage:  3.89V  Current: -304.70 mA
+    +Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA
+    -X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA
+    -Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA
+    -Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA
 
 Plug the USB-C charger into the wall and into the USB-C connector on the Pico board. 
 
