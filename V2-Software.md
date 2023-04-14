@@ -37,64 +37,6 @@ Here's what you will see from the start when the Pico boots up not plugged into 
 
 <img width="982" alt="Screen Shot 2023-04-01 at 11 13 42 PM" src="https://user-images.githubusercontent.com/25288070/229329160-e5ba0530-0b04-418e-b317-f1d5e7f84f5c.png">
 
-`Reading mode`
-
-`CubeSatSim Pico v0.40 starting...`
-
- 
-
- 
-
-`Pico W detected!`
-
- 
-
-`Pi 3.3V: 0`
-
-`Blinking pins`
-
-`BPF present - transmit enabled`
-
-`SR_FRS present`
-
-`Diode voltage (temperature): 167`
-
-`CPU Temperature: 94.4`
-
-`Audio In: 32`
-
-`ADC3: 8`
-
-`+Starting Si5351 Library v0.2`
-
-`Starting clockgen frequency 434.9 MHz`
-
-`Starting payload!`
-
-`Could not find a valid BME280 sensor, check wiring!`
-
-`Could not find a valid MPU6050 sensor, check wiring!`
-
-`No payload sensors detected`
-
-`Reading config file`
-
-`Valid latitude and longitude in config file`
-
- 
-
-`Lat/Lon updated to: 39.027702/-77.078064`
-
-`Writing /sim.cfg file`
-
-`Writing string`
-
-`AMSAT 27 39.027702 -77.078064 no`
-
-`Starting INA219`
-
-
-
     Reading mode
     CubeSatSim Pico v0.39 starting...
 
