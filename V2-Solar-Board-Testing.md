@@ -108,20 +108,13 @@ The Solar Board has now been tested and is ready for the Flat Sat Testing!
 The full log output on the Serial Monitor is shown below:
 
     Reading mode
-
     CubeSatSim Pico v0.39 starting...
 
-
     Pico W detected!
-
     Pi 3.3V: 0
-
     Blinking pins
-
     BPF not present - no transmitting after CW ID
-
     SR_FRS not present
-
     Diode voltage (temperature): 183
     CPU Temperature: 89.3 
     Audio In: 174
@@ -186,18 +179,8 @@ The full log output on the Serial Monitor is shown below:
     29873860
  
     R Microseconds: 35798.65
-    +v
-    Read INA219 voltage and current
-    Querying INA219 voltage and current sensors
-    +X   (1 0x40) Voltage:  0.88V  Current: 0.10 mA
-    +Y   (1 0x41) Voltage:  0.88V  Current: -0.10 mA
-    +Bat (1 0x44) Voltage:  0.88V  Current: 0.10 mA
-    +Z   (2 0x40) Voltage:  0.88V  Current: 0.00 mA
-    -X   (2 0x41) Voltage:  0.88V  Current: 0.00 mA
-    -Y   (2 0x44) Voltage:  0.88V  Current: -0.10 mA
-    -Z   (2 0x45) Voltage:  0.88V  Current: 0.00 mA
 
-With a Solar Panel plugged into the +X connector under normal room lighting, you will see something like this:
+With a Solar Panel plugged into the +X connector under normal room lighting, you will see something like this when you enter a `v`:
 
     Read INA219 voltage and current
     Querying INA219 voltage and current sensors
@@ -209,7 +192,7 @@ With a Solar Panel plugged into the +X connector under normal room lighting, you
     -Y   (2 0x44) Voltage:  0.96V  Current: -0.20 mA
     -Z   (2 0x45) Voltage:  0.94V  Current: -0.40 mA
 
-With a Solar Panel plugged into the +X connector under direct LED lamp illumination, you will see something like this:
+With a Solar Panel plugged into the +X connector under direct LED lamp illumination, you will see something like this when you input a `v`:
 
     Read INA219 voltage and current
     Querying INA219 voltage and current sensors
