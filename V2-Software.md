@@ -93,55 +93,98 @@ Here's what you will see from the start when the Pico boots up not plugged into 
 
 `Starting INA219`
 
-`Pico powering INA219s through 3.3V pin`
 
-`I2C +X sensor (bus 1 0x40) not found`
 
-`I2C +Y sensor (bus 1 0x41) not found`
+    Reading mode
+    CubeSatSim Pico v0.39 starting...
 
-`I2C Batt sensor (bus 1 0x44) not found`
+    Pico W detected!
+    Pi 3.3V: 0
+    Blinking pins
+    BPF not present - no transmitting after CW ID
+    SR_FRS not present
+    Diode voltage (temperature): 183
+    CPU Temperature: 89.3 
+    Audio In: 174
+    ADC3: 8
+    No Si5351 detected ... Check your wiring or I2C ADDR!
+    Starting payload!
+    Could not find a valid BME280 sensor, check wiring!
+    Could not find a valid MPU6050 sensor, check wiring!
+    No payload sensors detected
+    Reading config file
+    Valid latitude and longitude in config file
+    Lat/Lon updated to: 39.027702/-77.078064
+    Writing /sim.cfg file
+    Writing string 
+    AMSAT 7 39.027702 -77.078064 no 
+    Starting INA219
 
-`I2C +Z sensor (bus 2 0x40) not found`
+    Pico powering INA219s through 3.3V pin
+    I2C +X sensor (bus 1 0x40) not found
+    I2C +Y sensor (bus 1 0x41) not found
+    I2C Batt sensor (bus 1 0x44) not found
+    I2C +Z sensor (bus 2 0x40) not found
+    I2C -X sensor (bus 2 0x41) not found
+    I2C -Y sensor (bus 2 0x44) not found
+    I2C -Z sensor (bus 2 0x45) not found
+    I2C bus 1: 0 I2C bus 3: 0
+    Simulated telemetry mode!!
+    axis: -0.020000 angle: 0.109560 v: 5.078984 i: 180.213959
+    axis: -0.110000 angle: 1.550799 v: 5.039602 i: 159.567520
+    axis: -1.000000 angle: 1.390943 v: 0.692484 i: 22.122011
+    batt: 4.070000 speed: 2.030000 eclipse_time: -132.625000 eclipse: 0.000000 
+    period: 285.250000 temp: 44.880001 max: 62.869999 min: 15.930000
+    I2C bus 0: 1 I2C bus 3: 0
+    Starting pushbutton ISR
+    10763261
+    picosstvpp v0.5 starting
+    Deleted .bin and .pwm files
+    FS directory:
+    .mode 1
+    cam.jpg 1306
+    sim.cfg 31
+    >
+    Enabling ESP32-CAM
+    No camera detected!
 
-`I2C -X sensor (bus 2 0x41) not found`
+    Change settings by typing the letter:
+    h  Help info
+    a  AFSK/APRS mode
+    m  CW mode
+    f  FSK/DUV mode
+    F  Format flash memory
+    b  BPSK mode
+    s  SSTV mode
+    S  I2C scan
+    i  Restart
+    c  Change CALLSIGN
+    C  Debug Camera
+    t  Simulated Telemetry
+    r  Reset Count
+    p  Reset payload and stored EEPROM values
+    l  Change Lat and Lon
+    ?  Query sensors
+    v  Read INA219 voltage and current
+    o  Read diode temperature
+    d  Change debug mode
+    w  Connect to WiFi
 
-`I2C -Y sensor (bus 2 0x44) not found`
+    Software version v0.39 
+    Config file /sim.cfg contains AMSAT 7 39.027702 -77.078064 no
+    FSK mode
+    Transmitting CW id:  HI HI DE AMSAT 
+    No Si5351 detected ... Check your wiring or I2C ADDR!
+    No Si5351 detected ... Check your wiring or I2C ADDR!
+    Config clock for CW without SR_FRS!
+    +
 
-`I2C -Z sensor (bus 2 0x45) not found`
-
-`I2C bus 1: 0 I2C bus 3: 0`
-
-`Simulated telemetry mode!!`
-
-`axis: -0.020000 angle: 0.109560 v: 5.078984 i: 180.213959`
-
-`axis: -0.110000 angle: 1.550799 v: 5.039602 i: 159.567520`
-
-`axis: -1.000000 angle: 1.390943 v: 0.692484 i: 22.122011`
-
-`batt: 4.070000 speed: 2.030000 eclipse_time: -132.625000 eclipse: 0.000000 period: 285.250000 temp: 44.880001 max: 62.869999 min: 15.930000`
-
-`Starting pushbutton ISR`
-
-`10772861`
-
-`picosstvpp v0.5 starting`
-
-`Deleted .bin and .pwm files`
-
-`FS directory:`
-
-`.mode 1`
-
-`sim.cfg 32`
-
-`> `
-
-`Enabling ESP32-CAM`
-
-`+No camera detected!`
-
-`Programming SR_FRS!`
+    Configuring for FSK
+    Radio not configured since no BPF present - no transmitting after CW ID
+    Starting ISR for BPSK/FSK
+    29873860
+ 
+    R Microseconds: 35798.65
 
 If you see this, you have successfully installed the CubeSatSim software on the Raspberry Pi Pico processor. 
 
