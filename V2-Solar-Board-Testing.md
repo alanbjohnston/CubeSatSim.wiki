@@ -59,16 +59,11 @@ Run the Arduino IDE on your computer and open the Serial Monitor.
 
 Type a `v` in the Serial Monitor then return and look for this output showing the sensors.
 
-`Read INA219 voltage and current`
-
-`Querying INA219 voltage and current sensors`
-
-`+X   (1 0x40) Voltage:  0.95V  Current: -0.05 mA`
-
-`+Y   (1 0x41) Voltage:  0.99V  Current: 0.10 mA`
-
-`+Bat (1 0x44) Voltage:  1.02V  Current: 0.20 mA`
-
+    Read INA219 voltage and current
+    Querying INA219 voltage and current sensors
+    +X   (1 0x40) Voltage:  0.95V  Current: -0.05 mA
+    +Y   (1 0x41) Voltage:  0.99V  Current: 0.10 mA
+    +Bat (1 0x44) Voltage:  1.02V  Current: 0.20 mA
 
 You can then plug a Solar Panel into the +X connector on the Solar Board and type a `v` again to see the voltage.
 
@@ -94,23 +89,17 @@ Run the Arduino IDE on your computer and open the Serial Monitor.
 
 Type a `v` in the Serial Monitor then return and look for this output showing the sensors.
 
-`Read INA219 voltage and current`
+    Read INA219 voltage and current
 
-`Querying INA219 voltage and current sensors`
+    Querying INA219 voltage and current sensors
 
-`+X   (1 0x40) Voltage:  0.95V  Current: -0.05 mA`
-
-`+Y   (1 0x41) Voltage:  0.99V  Current: 0.10 mA`
-
-`+Bat (1 0x44) Voltage:  1.02V  Current: 0.20 mA`
-
-`+Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA`
-
-`-X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA`
-
-`-Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA`
-
-`-Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA`
+    +X   (1 0x40) Voltage:  0.95V  Current: -0.05 mA
+    +Y   (1 0x41) Voltage:  0.99V  Current: 0.10 mA
+    +Bat (1 0x44) Voltage:  1.02V  Current: 0.20 mA
+    +Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA
+    -X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA
+    -Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA
+    -Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA
 
 Just as before, plug a Solar Panel into each of the +Z, -X, -Y, and -Z connectors on the Solar Board and verify you see the voltage.
 
@@ -118,164 +107,165 @@ The Solar Board has now been tested and is ready for the Flat Sat Testing!
 
 The full log output on the Serial Monitor is shown below:
 
-`Reading mode`
+    Reading mode
 
-`CubeSatSim Pico v0.39 starting...`
+    CubeSatSim Pico v0.39 starting...
 
 
-`Pico W detected!`
+    Pico W detected!
 
-`Pi 3.3V: 0`
+    Pi 3.3V: 0`
 
-`Blinking pins`
+    Blinking pins`
 
-`BPF not present - no transmitting after CW ID`
+    BPF not present - no transmitting after CW ID`
 
-`SR_FRS not present`
+    SR_FRS not present`
 
-`Diode voltage (temperature): 183`
+    Diode voltage (temperature): 183`
 
-`CPU Temperature: 89.3 `
+    CPU Temperature: 89.3 `
 
-`Audio In: 174`
+    Audio In: 174`
 
-`ADC3: 8`
+    ADC3: 8`
 
-`+No Si5351 detected ... Check your wiring or I2C ADDR!`
+    No Si5351 detected ... Check your wiring or I2C ADDR!`
 
-`Starting payload!`
+    Starting payload!`
 
-`Could not find a valid BME280 sensor, check wiring!`
+    Could not find a valid BME280 sensor, check wiring!`
 
-`Could not find a valid MPU6050 sensor, check wiring!`
+    Could not find a valid MPU6050 sensor, check wiring!`
 
-`No payload sensors detected`
+    No payload sensors detected`
 
-`Reading config file`
+    Reading config file`
 
-`Valid latitude and longitude in config file`
+    Valid latitude and longitude in config file`
 
-`Lat/Lon updated to: 39.027702/-77.078064`
+    Lat/Lon updated to: 39.027702/-77.078064`
 
-`Writing /sim.cfg file`
+    Writing /sim.cfg file`
 
-`Writing string `
+    Writing string `
 
-`AMSAT 7 39.027702 -77.078064 no `
+    AMSAT 7 39.027702 -77.078064 no `
 
-`Starting INA219`
+    Starting INA219`
 
-`I2C bus 1: 1 I2C bus 3: 1`
+    I2C bus 1: 1 I2C bus 3: 1`
 
-`Starting pushbutton ISR`
+    Starting pushbutton ISR`
 
-`10763261`
+    10763261`
 
-`picosstvpp v0.5 starting`
+    picosstvpp v0.5 starting`
 
-`Deleted .bin and .pwm files`
+    Deleted .bin and .pwm files`
 
-`FS directory:`
+    FS directory:`
 
-`.mode 1`
+    .mode 1`
 
-`cam.jpg 13062`
+    cam.jpg 13062`
 
-`sim.cfg 31`
+    sim.cfg 31`
 
-`>`
+    >
 
-`Enabling ESP32-CAM`
+    Enabling ESP32-CAM`
 
-`+No camera detected!`
+    No camera detected!`
 
-`Change settings by typing the letter:`
+    Change settings by typing the letter:`
 
-`h  Help info`
+    h  Help info`
 
-`a  AFSK/APRS mode`
+    a  AFSK/APRS mode`
 
-`m  CW mode`
+    m  CW mode`
 
-`f  FSK/DUV mode`
+    f  FSK/DUV mode`
 
-`F  Format flash memory`
+    F  Format flash memory`
 
-`b  BPSK mode`
+    b  BPSK mode`
 
-`s  SSTV mode`
+    s  SSTV mode`
 
-`S  I2C scan`
+    S  I2C scan`
 
-`i  Restart`
+    i  Restart`
 
-`c  Change CALLSIGN`
+    c  Change CALLSIGN`
 
-`C  Debug Camera`
+    C  Debug Camera`
 
-`t  Simulated Telemetry`
+    t  Simulated Telemetry`
 
-`r  Reset Count`
+    r  Reset Count`
 
-`p  Reset payload and stored EEPROM values`
+    p  Reset payload and stored EEPROM values`
 
-`l  Change Lat and Lon`
+    l  Change Lat and Lon`
 
-`?  Query sensors`
+    ?  Query sensors`
 
-`v  Read INA219 voltage and current`
+    v  Read INA219 voltage and current`
 
-`o  Read diode temperature`
+    o  Read diode temperature`
 
-`d  Change debug mode`
+    d  Change debug mode`
 
-`w  Connect to WiFi`
+    w  Connect to WiFi`
 
-`Software version v0.39 `
+    Software version v0.39 `
 
-`Config file /sim.cfg contains AMSAT 7 39.027702 -77.078064 no`
+    Config file /sim.cfg contains AMSAT 7 39.027702 -77.078064 no`
 
-`FSK mode`
+    FSK mode`
 
-`Transmitting CW id:  HI HI DE AMSAT `
+    Transmitting CW id:  HI HI DE AMSAT `
 
-`No Si5351 detected ... Check your wiring or I2C ADDR!`
+    No Si5351 detected ... Check your wiring or I2C ADDR!`
 
-`No Si5351 detected ... Check your wiring or I2C ADDR!`
+    No Si5351 detected ... Check your wiring or I2C ADDR!`
 
-`Config clock for CW without SR_FRS!`
+    Config clock for CW without SR_FRS!`
 
-`+`
+    +
 
-`Configuring for FSK`
+    Configuring for FSK`
 
-`Radio not configured since no BPF present - no transmitting after CW ID`
+    Radio not configured since no BPF present - no transmitting after CW ID`
 
-`Starting ISR for BPSK/FSK`
+    Starting ISR for BPSK/FSK`
 
-`29873860`
+    29873860`
  
-`R Microseconds: 35798.65`
+    R Microseconds: 35798.65`
 
-`+v`
+    +v`
 
-`Read INA219 voltage and current`
+    Read INA219 voltage and current`
 
-`Querying INA219 voltage and current sensors`
+    Querying INA219 voltage and current sensors`
 
-`+X   (1 0x40) Voltage:  0.88V  Current: 0.10 mA`
+    +X   (1 0x40) Voltage:  0.88V  Current: 0.10 mA`
 
-`+Y   (1 0x41) Voltage:  0.88V  Current: -0.10 mA`
+    +Y   (1 0x41) Voltage:  0.88V  Current: -0.10 mA`
 
-`+Bat (1 0x44) Voltage:  0.88V  Current: 0.10 mA`
+    +Bat (1 0x44) Voltage:  0.88V  Current: 0.10 mA`
 
-`+Z   (2 0x40) Voltage:  0.88V  Current: 0.00 mA`
+    +Z   (2 0x40) Voltage:  0.88V  Current: 0.00 mA`
 
-`-X   (2 0x41) Voltage:  0.88V  Current: 0.00 mA`
+    -X   (2 0x41) Voltage:  0.88V  Current: 0.00 mA`
 
-`-Y   (2 0x44) Voltage:  0.88V  Current: -0.10 mA`
+    -Y   (2 0x44) Voltage:  0.88V  Current: -0.10 mA`
 
-`-Z   (2 0x45) Voltage:  0.88V  Current: 0.00 mA`
+    -Z   (2 0x45) Voltage:  0.88V  Current: 0.00 mA`
+
 
 With a Solar Panel plugged into the +X connector under normal room lighting, you will see something like this:
 
