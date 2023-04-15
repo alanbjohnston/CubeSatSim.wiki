@@ -17,7 +17,8 @@ A video of [this step is available here.](https://villanova.zoom.us/rec/play/ukD
 
 First attach the Board Stack to the Frame Bottom (with -Z solar panel) with screws.  Plug the -Z solar panels into the Solar board.
 
-<img width="856" alt="Screen Shot 2023-04-02 at 3 38 44 PM" src="https://user-images.githubusercontent.com/25288070/229375388-c786f2ce-3b14-4f6a-8bc7-cd86f2ea648f.png">  <img width="979" alt="Screen Shot 2023-04-02 at 3 39 30 PM" src="https://user-images.githubusercontent.com/25288070/229375392-657a8c3b-2152-491a-af0a-fd0f6bfb06ae.png">
+<img width="856" alt="229375388-c786f2ce-3b14-4f6a-8bc7-cd86f2ea648f" src="https://user-images.githubusercontent.com/25288070/232239653-91b3cf50-a919-4e5c-b61d-d2debb46cbb6.png">
+<img width="979" alt="229375392-657a8c3b-2152-491a-af0a-fd0f6bfb06ae" src="https://user-images.githubusercontent.com/25288070/232239659-0ea5edbd-9cbd-4b85-b474-bcb6ae38e141.png">
 
 Then attach +X Frame side, making sure the LEDs, pushbutton, RBF switch, and USB-C charging port aren't blocked by the solar panels.  If the tape measure antenna is used, make sure it comes out between the solar panels. If necessary, move the solar panels slightly.
 
