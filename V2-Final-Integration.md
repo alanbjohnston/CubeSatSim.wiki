@@ -42,11 +42,24 @@ Plug the +X solar panels into the Solar board.
 
 Then attach the +Y solar panels and -Y solar panels to the Frame and plug into the Solar board.
 
-Mount the +Z Frame top.  If the SMA antenna is used, connect the short SMA coax cable between the Pico board and the top Frame and attach the antenna. 
+Plug the +Z solar panel connector on the top frame into the board.  If the SMA antenna is in use, connect the SMA coax to the frame:
 
-Plug in the +Z solar panels into the Solar board.
+![IMG_7043](https://user-images.githubusercontent.com/25288070/221473101-ade6c9b2-d968-4159-9159-d843ceef340e.jpeg)
 
-Secure the +Z Frame top to the +X and -X Frame sides using the plastic screws and nuts.
+Carefully lower the top frame into place.  The SMA coax will need to be bent.  This photo with a solar panel removed shows the coax:
+
+![IMG_7045](https://user-images.githubusercontent.com/25288070/221473226-81284044-dd14-4dea-b712-4f40a5eb8a4b.jpeg)
+
+Secure the frame top with 4 plastic screws.  You might need to move the top -Y and +Y solar panels to do this.
+
+![IMG_7044](https://user-images.githubusercontent.com/25288070/221473343-30fa9341-12a8-49ab-8b8a-51dbf335ba8c.jpeg)
+
+Mount the SMA antenna:
+
+![IMG_7046](https://user-images.githubusercontent.com/25288070/221473386-cec76877-42e1-446f-bbff-00b0d2ff2484.jpeg)
+
+Here's how it looks with the tape measure antenna.
+
 ![IMG_0315](https://user-images.githubusercontent.com/25288070/229375479-6a1acf33-d541-4169-8b49-d0673f926815.jpeg)
 
 Remove the RBF switch and verify operation.
