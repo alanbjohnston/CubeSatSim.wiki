@@ -34,9 +34,9 @@ First, we will solder the essential through hole components and then test the bo
 - Female sockets 1x20 for the Pico U1
 - Switch S1
 
-The female 1x20 sockets for the Raspberry Pi Pico need to be carefully soldered in so they have the right spacing. Otherwise, you won't be able to plug the Raspberry Pi Pico into it.  You can use the Pico itself to set the spacing by plugging it in at right angles as shown here:
+The female 1x20 sockets for the Raspberry Pi Pico need to be carefully soldered in so they have the right spacing. Otherwise, you won't be able to plug the Raspberry Pi Pico into it.  You can use extra male pin headers to set the spacing by plugging it in at right angles as shown here:
 
-![IMG_0168](https://user-images.githubusercontent.com/25288070/228094967-c05e7710-761a-4e47-9957-d30dab5d00b1.jpeg)
+![IMG_0508](https://user-images.githubusercontent.com/25288070/232234545-cdcd46b0-1321-4433-aabc-34d3207b53b8.jpg)
 
 Next, install the LEDs, being careful not to mix up the colors.  The LEDs have a polarity which is indicated by the positive lead being longer than the other lead.  In the photo above, the positive lead is indicated by a + which is also marked on the PCB.  Also, if you look carefully on the lens, you will see the negative lead has a flattened edge.  For all the LEDs, the positive lead is furthest from the edge of the PCB, and the flattened edge is on the side of the edge of the PCB.
 
