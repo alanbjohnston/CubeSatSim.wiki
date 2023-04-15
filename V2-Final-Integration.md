@@ -7,6 +7,10 @@ You will need:
 
 ![IMG_0314](https://user-images.githubusercontent.com/25288070/229375375-2c84e889-7784-48ae-b994-76427720b406.jpeg)
 
+You can ask your instructor for a short red RBF plug which makes it easier to install the board stack in the frame:
+
+![IMG_0518](https://user-images.githubusercontent.com/25288070/232236870-92b78f73-e5fa-4ee8-b966-888f428192e7.jpg)
+
 ## Video
 
 A video of [this step is available here.](https://villanova.zoom.us/rec/play/ukD4fJ3LPYbJnXlvqflhebf1jnkTjl-FVf9-UjaNo8I1G_Djt8pGSF7SzZPyzWFASyEOCyl8sehOmCyd.TWNLH6P-LKaSr_37?autoplay=true&startTime=1680459050000)
