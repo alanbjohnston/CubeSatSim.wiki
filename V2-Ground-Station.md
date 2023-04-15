@@ -48,7 +48,7 @@ You will probably have to click on the signal peak on the red line to tune the s
 
 If you have received telemetry, you should see non-zero values in the boxes.
 
-* Now switch the CubeSatSim to BPSK (mode 3).  Click on the `Input` tab then click `Stop`.  Open the `File` menu then `Settings`. 
+* Now switch the CubeSatSim to BPSK (mode 3).  You will press and hold the pushbutton on the CubeSatSim and release it when the green LED blinks 3 times.  Click on the `Input` tab then click `Stop`.  Open the `File` menu then `Settings`. 
 
 ![Capture26](https://user-images.githubusercontent.com/25288070/230781158-d32f610d-a58a-45e2-b9ea-10d719b4619f.JPG)
 
@@ -76,7 +76,7 @@ With this installed and an antenna plugged in, if you tune to 434.9 MHz, you sho
 
 You should use the Zoom slider in the top right side of sdrpp so that you can see the whole signal but it doesn't take up the entire width like this.
 
-Watch this video on how to change the mode for the CubeSatSim to APRS mode 1: https://youtu.be/_K9sLvUW9Mo?t=373  
+Watch this video on how to change the mode for the CubeSatSim to APRS mode 1: https://youtu.be/_K9sLvUW9Mo?t=373  You will press and hold the pushbutton on the CubeSatSim and release it when the green LED blinks 1 time. 
 
 Once you see and hear the APRS packets on sdrpp you are ready for the next step.
 
@@ -160,7 +160,7 @@ To exit Direwolf, type Control-C or just close the Command Prompt window.
 
 ## MMSSTV for SSTV
 
-Switch the CubeSatSim into SSTV (Slow Scan TeleVision) mode 4: https://youtu.be/_K9sLvUW9Mo?t=839 
+Switch the CubeSatSim into SSTV (Slow Scan TeleVision) mode 4: https://youtu.be/_K9sLvUW9Mo?t=839 You will press and hold the pushbutton on the CubeSatSim and release it when the green LED blinks 4 times. 
 
 Tune SDR++ to 434.9 Narrowband FM (NFM) and you should see a long continuous signal of many tones.
 
