@@ -16,7 +16,7 @@ In this step, you will look at the log output of the Pico board to verify correc
 
 You will need the fully built Pico PCB with a fully programmed Pico plugged into your computer running the Arduino IDE.  If the Pico is programmed, when you power it up, after about twenty seconds, the green LED on the Pico should flash a Morse Code message.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
 
-![Picture1](https://user-images.githubusercontent.com/25288070/230093817-fc69dbe2-c625-42be-be03-f4b2fd831b21.jpg)
+![IMG_0513](https://user-images.githubusercontent.com/25288070/232235472-a575d3b0-0222-476c-8e0e-6e771da49cb2.jpeg)
 
 Here is what the log output will look like:
 
@@ -123,10 +123,22 @@ With your Ground Station running FoxTelem in DUV/FSK mode, you should see the ra
 
 ![Capture23](https://user-images.githubusercontent.com/25288070/230781047-d531281b-8c6e-4ecf-a268-62aefd1d7062.JPG)
 
+If you don't see anything, make sure the blue transmit LED on the Pico Board is on, occasionally blinking off.  Try unplugging the USB cable then plugging it back in.  Watch the red line in FoxTelem.  When the blue LED flashes at the start, you should see a signal turning on and off - this is the Morse Code transmission.  After that, you should see the continuous signal as shown above.  If you don't, look back closely at the log output in the Serial Monitor in the Arduino IDE and see if you see these two errors:
+
+    No Si5351 detected on bus 1
+    No Si5351 detected on bus 2 ... Check your wiring or I2C ADDR!
+
+
+If you do, that means that there is a problem with your clockgen IC U10.  This sometimes happens.  If this happens, let your instructor know as you will need to solder the following parts:
+
+
+![IMG_0215](https://user-images.githubusercontent.com/25288070/232235819-ba4e039b-4cc3-4bfb-90ef-5e4112c1f0d3.jpeg)
+![IMG_0216](https://user-images.githubusercontent.com/25288070/232235824-59101318-a824-4e78-8de9-20c427e537d6.jpeg)
+
+
 In the Health tab for CubeSatSim-FSK you should see simulated telemetry displayed.
 
 ![Capture24](https://user-images.githubusercontent.com/25288070/230781082-24d9d9f5-68cc-4a3b-870a-1763c8a64950.JPG)
-
 
 
 ## Testing the Pico Board with Sensors
@@ -135,8 +147,7 @@ First, plug the tested BME280 and MPU6050 sensors into the Pico board when it is
 
 Plug a micro USB cable into the Pico and into your computer to power the boards.
 
-
-![IMG_0382](https://user-images.githubusercontent.com/25288070/230093153-9e3e9266-7d25-4845-b3dc-a146aef9d9f9.jpg)
+![IMG_0517](https://user-images.githubusercontent.com/25288070/232235808-55800033-b01a-4401-9fe4-2d005b106ab0.jpeg)
 
 The Pico board should power up normally.
 
