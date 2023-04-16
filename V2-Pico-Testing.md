@@ -126,9 +126,7 @@ With your Ground Station running FoxTelem in DUV/FSK mode, you should see the ra
 
 If you don't see anything, make sure the blue transmit LED on the Pico Board is on, occasionally blinking off.  Try unplugging the USB cable then plugging it back in.  Watch the red line in FoxTelem as it powers up.  When the blue LED flashes at the start, you should see a signal turning on and off - this is the Morse Code transmission.  After that, you should see the continuous signal as shown above.  If you don't, look back closely at the log output in the Serial Monitor in the Arduino IDE and see if you see these two errors:
 
-    No Si5351 detected on bus 1
-    No Si5351 detected on bus 2 ... Check your wiring or I2C ADDR!
-
+    No Si5351 detected on bus 1 ... Check your wiring or I2C ADDR!
 
 If you do, run an I2C bus scan by typing S and you should see this in the Serial Monitor:
 
@@ -143,7 +141,7 @@ If you do, run an I2C bus scan by typing S and you should see this in the Serial
     
     complete
 
-If you see instead `No I2C devices found on bus 1` then this means there is a problem with your clockgen IC U10.  This sometimes happens.  If this happens, let your instructor know as you will need to solder the following parts:
+If you see instead `No I2C devices found on bus 1` then this means there is a problem with your clockgen IC U10.  This sometimes happens.  If this happens, let your instructor know as you will need to solder the following parts and also upgrade to the v0.41 software:
 
 ![IMG_0215](https://user-images.githubusercontent.com/25288070/232235819-ba4e039b-4cc3-4bfb-90ef-5e4112c1f0d3.jpeg)
 ![IMG_0216](https://user-images.githubusercontent.com/25288070/232235824-59101318-a824-4e78-8de9-20c427e537d6.jpeg)
