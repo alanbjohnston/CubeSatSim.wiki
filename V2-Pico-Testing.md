@@ -16,7 +16,7 @@ In this step, you will look at the log output of the Pico board to verify correc
 
 You will need the fully built Pico PCB with a fully programmed Pico plugged into your computer running the Arduino IDE. If your Pico hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
 
-Plug the Pico into the PCB power it up via the micro USB cable connected to your computer. The red and green LEDs should illuminate.  After about twenty seconds, the blue LED on the Pico should flash a Morse Code message.  After that, the blue LED should mostly be on, blinking off for a moment every 4 seconds. 
+Plug the Pico into the PCB power it up via the micro USB cable connected to your computer. The red and green LEDs should illuminate. If the Pico isn't programmed with the CubeSatSim software, only the red LED will illuminate.  After about twenty seconds, the blue LED on the Pico should flash a Morse Code message.  After that, the blue LED should mostly be on, blinking off for a moment every 4 seconds. 
 ![IMG_0513](https://user-images.githubusercontent.com/25288070/232235472-a575d3b0-0222-476c-8e0e-6e771da49cb2.jpeg)
 
 Here is what the log output will look like:
