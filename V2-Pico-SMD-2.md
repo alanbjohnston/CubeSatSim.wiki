@@ -97,6 +97,8 @@ For the SMA antenna, install the SMA connector X11 in the top left corner
 
 ![IMG_0175](https://user-images.githubusercontent.com/25288070/228096465-cd438dd3-84f0-456f-b2c7-954dd9744bf0.jpeg)
 
+Use some liquid flux to solder the pins of the connector, as it will take a lot of heat and solder to solder it.
+
 Then screw the antenna onto the connector for now.  
 
 ![IMG_0178](https://user-images.githubusercontent.com/25288070/228096546-09364324-7ad4-45a1-b4c5-925dade98d89.jpeg)
@@ -107,14 +109,13 @@ A short SMA cable will later be used to connect the antenna to the frame.
 
 ## Tape Measure Dipole Antenna
 
-For the tape measure antenna, you need two sections of tape measure, two screws, and two nuts:
+For the tape measure antenna, you need two sections of tape measure, a screw and a nut:
 
-![IMG_0176](https://user-images.githubusercontent.com/25288070/228096641-f092cc29-be11-466d-97a0-5304028a7f42.jpeg)
-
+![Uploading 228096641-f092cc29-be11-466d-97a0-5304028a7f42.jpeg…]()
 
 - 1/4" Tape measure (3/8" and larger ones work too)
 
-- Metal screw, nylon will not make electrical contact 
+- Metal screw (nylon will not make electrical contact) 
 
 - Nut, nylon or metal since it is just a spacer 
 
@@ -130,7 +131,7 @@ On the top of the board, put the screw through the tape measure, install the nut
 
 On the bottom of the board, the other tape measure will be held in by the standoffs when the boards are stacked.
 
-![IMG_0177](https://user-images.githubusercontent.com/25288070/228096821-77f97fac-f018-4e75-bfd3-4fb6e9876dfe.jpeg)
+![228096821-77f97fac-f018-4e75-bfd3-4fb6e9876dfe](https://user-images.githubusercontent.com/25288070/232321296-506e369f-2ab2-479a-97f4-e6950661d4f6.jpeg)
 
 The Pico board is now ready for the next step [V2 Pico Testing](V2-Pico-Testing)
 
