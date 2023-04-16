@@ -111,7 +111,7 @@ A short SMA cable will later be used to connect the antenna to the frame.
 
 For the tape measure antenna, you need two sections of tape measure, a screw and a nut:
 
-![Uploading 228096641-f092cc29-be11-466d-97a0-5304028a7f42.jpeg…]()
+![228096641-f092cc29-be11-466d-97a0-5304028a7f42](https://user-images.githubusercontent.com/25288070/232321518-b53ff487-2400-4ba1-9560-e72498b67173.jpeg)
 
 - 1/4" Tape measure (3/8" and larger ones work too)
 
