@@ -14,8 +14,9 @@ A video of this step is [available here.](https://villanova.zoom.us/rec/play/kIY
 
 In this step, you will look at the log output of the Pico board to verify correct operation.
 
-You will need the fully built Pico PCB with a fully programmed Pico plugged into your computer running the Arduino IDE.  If the Pico is programmed, when you power it up, after about twenty seconds, the green LED on the Pico should flash a Morse Code message.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
+You will need the fully built Pico PCB with a fully programmed Pico plugged into your computer running the Arduino IDE. If your Pico hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
 
+Plug the Pico into the PCB power it up via the micro USB cable connected to your computer. The red and green LEDs should illuminate.  After about twenty seconds, the blue LED on the Pico should flash a Morse Code message.  After that, the blue LED should mostly be on, blinking off for a moment every 4 seconds. 
 ![IMG_0513](https://user-images.githubusercontent.com/25288070/232235472-a575d3b0-0222-476c-8e0e-6e771da49cb2.jpeg)
 
 Here is what the log output will look like:
@@ -123,14 +124,26 @@ With your Ground Station running FoxTelem in DUV/FSK mode, you should see the ra
 
 ![Capture23](https://user-images.githubusercontent.com/25288070/230781047-d531281b-8c6e-4ecf-a268-62aefd1d7062.JPG)
 
-If you don't see anything, make sure the blue transmit LED on the Pico Board is on, occasionally blinking off.  Try unplugging the USB cable then plugging it back in.  Watch the red line in FoxTelem.  When the blue LED flashes at the start, you should see a signal turning on and off - this is the Morse Code transmission.  After that, you should see the continuous signal as shown above.  If you don't, look back closely at the log output in the Serial Monitor in the Arduino IDE and see if you see these two errors:
+If you don't see anything, make sure the blue transmit LED on the Pico Board is on, occasionally blinking off.  Try unplugging the USB cable then plugging it back in.  Watch the red line in FoxTelem as it powers up.  When the blue LED flashes at the start, you should see a signal turning on and off - this is the Morse Code transmission.  After that, you should see the continuous signal as shown above.  If you don't, look back closely at the log output in the Serial Monitor in the Arduino IDE and see if you see these two errors:
 
     No Si5351 detected on bus 1
     No Si5351 detected on bus 2 ... Check your wiring or I2C ADDR!
 
 
-If you do, that means that there is a problem with your clockgen IC U10.  This sometimes happens.  If this happens, let your instructor know as you will need to solder the following parts:
+If you do, run an I2C bus scan by typing S and you should see this in the Serial Monitor:
 
+    S
+    I2C scan
+    I2C scanScanning I2C Bus 1
+    I2C device found at bus 1 address 0x60  !
+    done
+    
+    +Scanning I2C Bus 2
+    No I2C devices found on bus 2
+    
+    complete
+
+If you see instead `No I2C devices found on bus 1` then this means there is a problem with your clockgen IC U10.  This sometimes happens.  If this happens, let your instructor know as you will need to solder the following parts:
 
 ![IMG_0215](https://user-images.githubusercontent.com/25288070/232235819-ba4e039b-4cc3-4bfb-90ef-5e4112c1f0d3.jpeg)
 ![IMG_0216](https://user-images.githubusercontent.com/25288070/232235824-59101318-a824-4e78-8de9-20c427e537d6.jpeg)
