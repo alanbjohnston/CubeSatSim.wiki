@@ -30,7 +30,10 @@ Here's how they look when mounted:
 
 ![IMG_6983](https://user-images.githubusercontent.com/25288070/221391074-184322fa-f78e-47ee-8724-7c46238af6d7.jpeg)
 
-You can use a small amount of hot glue to mount the nuts in the top and bottom frame as you attach them.  This prevents the screws from falling out when you disassemble the frame later in this step.  However, be careful not to get glue in the threads!
+You can use a small amount of hot glue to mount the nuts in the top and bottom frame as you attach them.  This prevents the screws from falling out when you disassemble the frame later in this step.  However, be careful not to get glue in the threads.
+
+![IMG_0532](https://user-images.githubusercontent.com/25288070/232533521-326eb468-47a4-4668-8eb7-ca4263bb8791.jpg)
+![IMG_0530](https://user-images.githubusercontent.com/25288070/232533534-82e75f29-2df8-4597-b292-596ba50ace3d.jpg)
 
 Now get ready to attach the two sides to the frame bottom using the four plastic screws.  Just start the screws - do not tighten them:
 
