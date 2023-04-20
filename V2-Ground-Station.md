@@ -206,4 +206,31 @@ You should see the signal in the MMSSTV window and also the images decoding.  If
 
 ![Capture19](https://user-images.githubusercontent.com/25288070/230783735-b9ac7383-123c-47b5-9ec6-25264a1f2cfc.JPG)
 
+
+## Morse Code (CW)
+
+Next, you will setup a Morse Code decoder called Fldigi for Windows using sdrpp.
+
+Download Go to https://sourceforge.net/projects/fldigi/files/ 
+
+Click on `fldigi` folder.  Click on `fldigi-4.1.26_setup.exe` file and download.
+
+Run `fldigi-4.1.26_setup.exe` and go through installer steps.
+
+Run the Fldigi application.   
+
+The first time, you can skip entering the callsign.  On the Soundcard/Devices menu, click checkbox next to PortAudio and select your default speaker soundcard.  Click Next until you can click Finish.  Then the application will start:
+
+![image](https://user-images.githubusercontent.com/25288070/233451283-efb5e221-33b4-4633-85af-521a86aa8d5e.png)
+
+Run sdrpp.exe with RTL-SDR dongle plugged in.  Tune to 434.9 MHz NFM.  Put the CubeSatSim into mode 5 for Morse Code (5 blinks of the green LED).  Tune sdrpp until  you hear the Morse code clearly.
+
+In Fldigi, look in the waterfall for the Morse code signal.  If you don’t see it, you may need to change your soundcard.  Go under the Configure menu then Config Dialog then select Soundcard then Devices.    PortAudio should be checked.  Try changing the Capture soundcard then Save then Close.  Now look for the signal in the Waterfall.  Try turning up volume in sdrpp.exe
+
+![image](https://user-images.githubusercontent.com/25288070/233451460-20473f0c-df33-414c-82da-22e12ac456e3.png)
+
+Once you click on the signal, the red box will move there and you should start seeing numbers decoded in the yellow box in Fldigi. These should look like the numbers you received in APRS packets.
+
+
+
 Your Windows Ground Station is complete!
