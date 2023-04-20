@@ -233,4 +233,26 @@ Once you click on the signal, the red box will move there and you should start s
 
 ![image](https://user-images.githubusercontent.com/25288070/233451945-2e41a381-23f0-4032-bf38-1a5c2de4bbe2.png)
 
+## Decoding APRS and CW Telemetry
+
+Once you have telemetry data from APRS or CW you can decode them in a spreadsheet.   The telemetry is a whole series of numbers beginning with hi hi such as:
+
+`AMSAT HI HI 100 VA99 199 199 299 299 299 270 386 342 301 300 446 400 400 400 500 500 500 500 600 600 600 651`
+
+Download the telemetry analysis spreadsheet at https://github.com/alanbjohnston/CubeSatSim/tree/master/spreadsheet  Note that there is an online spreadsheet if you have a Google account but don't have a spreadsheet application. https://cubesatsim.org/telem  On the online spreadsheet, you will need to make a copy so you can edit it.  On the downloaded spreadsheet, you will need to open the spreadsheet and Enable Editing by clicking the button:
+
+![Spreadsheet](https://countingfromzero.net/amsat/Spreadsheet_Enable_Editing.PNG)  
+
+In the Data Input tab, position the cursor at the top (A1) and paste the data.
+
+![Spreadsheet](https://countingfromzero.net/amsat/Spreadsheet_Pasted_Data.PNG)  
+
+Now look at the Current Graphs tab and you should see updated graphs.
+
+![Spreadsheet](https://countingfromzero.net/amsat/Spreadsheet_Current_Graphs.PNG)  
+
+You can also look at the Voltage and Temperature Graphs.
+
+In order to update the graphs,  you will need to clear the existing data then copy and paste new data from the AFSK 1200 Window.  Note that only 80 data points are graphed (data in A1 - A161).  To clear the existing data, go to the Data Input tab in the spreadsheet, then highlight the cells with the data (e.g. A1 through whatever row has data in it).  If you are using Excel, right click then choose Clear Contents.  If you are using the Google Docs online spreadsheet or Libra Office, hit Backspace.  Don't delete the cells or the formulas may become broken.  If this happens, even with valid data, the graphs will be blank.  If this happens, you will need to download the spreadsheet again from Github and then paste in the data again.
+
 Your Windows Ground Station is complete!
