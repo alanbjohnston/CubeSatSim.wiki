@@ -231,6 +231,6 @@ In Fldigi, look in the waterfall for the Morse code signal.  If you don’t see 
 
 Once you click on the signal, the red box will move there and you should start seeing numbers decoded in the yellow box in Fldigi. These should look like the numbers you received in APRS packets.
 
-
+![image](https://user-images.githubusercontent.com/25288070/233451945-2e41a381-23f0-4032-bf38-1a5c2de4bbe2.png)
 
 Your Windows Ground Station is complete!
