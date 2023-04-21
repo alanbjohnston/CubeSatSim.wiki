@@ -6,8 +6,10 @@ Once the three boards are complete and tested, you are ready to do Flat Sat test
 
 You will need:
 
-* Pico Board with RBF plug, Solar Board, Battery Board fully assembled and tested
-* Sensors and Cameras fully assembled and tested and installed in the Pico Board
+* Processor Board with Sensors and Cameras fully assembled and tested
+* Solar Board fully assembled and tested
+* Battery Board fully assembled and tested
+* Remove Before Flight plug with RBF tag
 * Two 2x20 pin M-F ribbon cables
 * micro USB cable to your computer running Arduino IDE software
 * USB-C charger
@@ -62,7 +64,13 @@ Plug a solar panel into one of the +X panels.  Type a `v` and return in the Seri
 
 Next we will test the Pico, Solar, and Battery Boards together.
 
-Unplug the USB cable from your computer and plug in the RBF plug.
+Unplug the USB cable from your computer.
+
+Assemble the Remove Before Flight (RBF) plug by screwing the black cap onto the 3.5mm plug and inserting the split ring of the RBF tag into the cap:
+
+<RBF photo>
+
+Plug the RBF plug into the Processor Board.
 
 Connect the Battery board to the other boards using the ribbon cable.  Again, double check the configuration.
 
