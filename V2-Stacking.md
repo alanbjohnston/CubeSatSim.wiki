@@ -66,6 +66,6 @@ The resulting stack looks like this:
 
 ![IMG_6660](https://user-images.githubusercontent.com/25288070/214890335-71688aa8-e91b-49f6-b0cc-8a8b9df09509.jpg)
 
-You should now test thoroughly the board stack.
+You should now test thoroughly the board stack by running these tests: [V2 CubeSatSim Test Plan](V2-CubeSatSim-Test-Plan)
 
 The stack is now ready to be installed in the Frame in [V2 Final Integration](V2-Final-Integration)
