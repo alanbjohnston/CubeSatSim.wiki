@@ -23,7 +23,7 @@ Then, put the -Z frame bottom on the Board Stack and secure with four screws thr
 
 <img width="979" alt="229375392-657a8c3b-2152-491a-af0a-fd0f6bfb06ae" src="https://user-images.githubusercontent.com/25288070/233729099-c0e16e5d-fb0b-4a29-8b78-8e3f8c3fe28c.png">
 
-Plug the -Z solar panels into the Solar board.
+Flip the Board Stack right side up so the Solar Board is on the top. Plug the -Z solar panel JST connector into the Solar board.
 
 Then attach the -X Frame side, making sure the Camera isn't blocked by the solar panels. If the tape measure antenna is used, make sure it comes out between the solar panels. If necessary, move the solar panels slightly. 
 
