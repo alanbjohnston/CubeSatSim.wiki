@@ -1,16 +1,34 @@
 # CubeSatSim Test Plan
 
-### Startup and LED Tests
+## Quick Test
  
 :white_square_button: Start with the CubeSatSim shut down and the RBF pin inserted.
 
 :white_square_button:  Removing the RBF switch turns on the CubeSatSim. Within 30 seconds, the Green LED should come on, and a few seconds later the Blue LED should begin to blink.
  
-:white_square_button: On power up, the CubeSatSim will automatically transmit on 434.9 MHz (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz) when the Blue Transmit LED blinks. The first thing it will transmit is a Morse Code (known as CW for Continuous Wave) ID of HI HI DE CALLSIGN with FM modulation. (CALLSIGN will the the callsign you set by entering the `c` command in the Serial Monitor.  If you have never set it, it will be the default AMSAT.  You should set it to W3YP)  Listen with a radio or SDR on approximately 434.9 MHz (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz) FM demodulation to hear the Morse code callsign.
+:white_square_button: On power up, the CubeSatSim will automatically transmit on 434.9 MHz (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz) when the Blue Transmit LED blinks. The first thing it will transmit is a Morse Code (known as CW for Continuous Wave) ID of HI HI DE CALLSIGN with FM modulation. (CALLSIGN will the the callsign you set by entering the `c` command in the Serial Monitor.  If you have never set it, it will be the default AMSAT)  Listen with a radio or SDR on approximately 434.9 MHz (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz) FM demodulation to hear the Morse code callsign.
 
 :white_square_button: Depending on what mode the CubeSatSim is in, after the CW callsign, there will be delay of a few seconds or 30 seconds and then you should hear the telemetry or SSTV signal being transmitted.  The Blue Transmit LED will sometimes be on, sometimes off depending on the mode.
 
 :white_square_button: The Red LED will illuminate when the USB charging cable is plugged in.  It will also illuminate when the Pico is connected to a micro USB cable. 
+
+:white_square_button: Set the CubeSatSim to AFSK mode (one blink of Green LED or by typing the `a` command in the Serial Monitor) and around 434.9 MHz FM (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz), you should hear the CW ID and then after a few seconds you should hear short APRS packets of about 2 seconds duration and see the Blue Transmit LED blink on and off with the packets.
+
+:white_square_button: Open FoxTelem in your Ground Station.  If it isn't already stopped, click the `Stop` button. Go under the `File` menu then `Delete Payload Files` and click OK.  The data in the `CubeSatSim-FSK` and `CubeSatSim-BPSK` tabs will now be all zeros. The `Telem Format` must be set to `BPSK 1200bps (Fox1E)` in the `Input` tab of FoxTelem and then click the `Start` button.
+
+:white_square_button: Set the CubeSatSim to BPSK mode (three blinks of the Green LED or by typing the `b` command in the Serial Monitor)) In the FFT window (red line), you should see the BPSK signal after the CW ID.  Click on the center of the peak if it isn't already centered.  Within a few seconds, the `Frames` and `Payloads` counts at the bottom of the window should increase by one about every 4 seconds.
+
+:white_square_button: Click on the `CubeSatSim-BPSK` tab then on the `Health` tab, you should see some non-zero data and the `Telemetry Frames Decoded` count in the top right should be increasing every 4 seconds or so.  In the box labeled `Battery`, look at the field for `A+B+C Cell Voltage`.  This value should be in the range 3.5 V to 4.5 V.  The `Current (mA)` should be a few hundred milliAmps.
+
+:white_square_button: In the box labeled `Experiments`, it should say `STEM Payload Status OK` and there should be non-zero values in the fields below it.   In the `+X Panel`, `+Y Panel`, or `+Z Panel` boxes, at least one of the `Acceleration` values should be non-zero.
+
+:white_square_button: Plug in the USB-C charger and make sure it is plugged into the wall and switched on. The red LED should illuminate.  In the box labeled `Battery`, the `Current (mA)` should be negative indicating the charging is happening.
+
+:white_square_button: Under the Computer Hardware box, if the Camera field says OK, then you don't need to test SSTV mode.   To test SSTV, set the CubeSatSim to SSTV mode (four blinks of the Green LED or by typing the `s` command in the Serial Monitor) and around 434.9 MHz FM (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz).  Run the SSTV decoding software.  The first image should be the AMSAT logo with a white background.  After that, images from the Camera should be transmitted.
+
+## Full Test
+
+Complete the Quick Test above then these tests:
 
 ### AFSK (APRS) Mode Tests
  
