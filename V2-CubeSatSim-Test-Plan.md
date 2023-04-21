@@ -4,7 +4,7 @@
  
 :white_square_button: Start with the CubeSatSim shut down and the RBF pin inserted.
 
-:white_square_button:  Removing the RBF switch turns on the CubeSatSim. Within 30 seconds, the Green LED should come on, and a few seconds later the Blue LED should begin to blink.
+:white_square_button:  Remove the RBF pin to turn on the CubeSatSim. Within 30 seconds, the Green LED should come on, and a few seconds later the Blue LED should begin to blink.
  
 :white_square_button: On power up, the CubeSatSim will automatically transmit on 434.9 MHz (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz) when the Blue Transmit LED blinks. The first thing it will transmit is a Morse Code (known as CW for Continuous Wave) ID of HI HI DE CALLSIGN with FM modulation. (CALLSIGN will the the callsign you set by entering the `c` command in the Serial Monitor.  If you have never set it, it will be the default AMSAT)  Listen with a radio or SDR on approximately 434.9 MHz (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz) FM demodulation to hear the Morse code callsign.
 
