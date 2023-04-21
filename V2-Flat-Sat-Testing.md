@@ -68,7 +68,9 @@ Unplug the USB cable from your computer.
 
 Assemble the Remove Before Flight (RBF) plug by screwing the black cap onto the 3.5mm plug and inserting the split ring of the RBF tag into the cap:
 
-<RBF photo>
+![image](https://user-images.githubusercontent.com/25288070/233649637-bc2ec4a8-41b4-4cdf-af65-3b2507e83199.png)
+
+![image](https://user-images.githubusercontent.com/25288070/233649709-7a4ea3e9-e612-40df-ba93-6ce09cb94541.png)
 
 Plug the RBF plug into the Processor Board.
 
