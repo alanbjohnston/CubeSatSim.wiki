@@ -15,7 +15,7 @@ You can ask your instructor for a short red RBF plug which makes it easier to in
 
 A video of [this step is available here.](https://villanova.zoom.us/rec/play/ukD4fJ3LPYbJnXlvqflhebf1jnkTjl-FVf9-UjaNo8I1G_Djt8pGSF7SzZPyzWFASyEOCyl8sehOmCyd.TWNLH6P-LKaSr_37?autoplay=true&startTime=1680459050000)
 
-First attach the Board Stack to the Frame Bottom (with -Z solar panel) with screws.  Put the Board Stack upside down (Solar Board facing down) and align it as shown here:
+First attach the Board Stack to the Frame Bottom (with -Z solar panel) with screws.  Put the Board Stack upside down (Solar Board facing down) and align it as shown here looking down on the bottom of the Battery Board:
 
 <img width="856" alt="229375388-c786f2ce-3b14-4f6a-8bc7-cd86f2ea648f" src="https://user-images.githubusercontent.com/25288070/232239653-91b3cf50-a919-4e5c-b61d-d2debb46cbb6.png">
 
