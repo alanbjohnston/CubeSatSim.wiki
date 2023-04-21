@@ -56,9 +56,9 @@ Type a `v` in the Serial Monitor then return and look for this output showing th
 
 Note that the Batt voltage is not reading the battery since is not yet connected.  Instead, it is measuring the 5V from the micro USB cable through a diode drop, so it should be a little less than 5V.
 
-Using the Ground Station, check the voltages and currents in FoxTelem.
+Open FoxTelem in your Ground Station and verify that you are receiving packets. I would recommend putting both the CubeSatSim and FoxTelem in BPSK mode 3 (three blinks).  Verify that the voltages and currents in the Health tab agree with the Serial Monitor voltages and currents.
 
-Plug a solar panel into one of the +X panels.  Type a `v` and return in the Serial Monitor and verify that you see a change in voltage for +X.  Plug in the LED lamp and shine it on the solar panel.   Type a `v` and return in the Serial Monitor and verify that you see an increase in voltage for +X. 
+Plug a solar panel into one of the +X panels.  Type a `v` and return in the Serial Monitor and verify that you see a change in voltage for +X. You should also see the change in voltage in FoxTelem.  Plug in the LED lamp and shine it on the solar panel.   Type a `v` and return in the Serial Monitor and verify that you see an increase in voltage for +X by typing a `v` and checking the voltage in FoxTelem. 
 
 ## Testing Pico, Solar, and Battery Boards
 
@@ -91,17 +91,19 @@ Type a `v` and return in the Serial Monitor and you should see the correct batte
     -Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA
     -Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA
 
+Verify you also see this in FoxTelem.
+
 Plug the USB-C charger into the wall and into the USB-C connector on the Pico board. 
 
 ![IMG_0271](https://user-images.githubusercontent.com/25288070/229136171-54af2527-1056-4a4b-b586-573ae7bba507.jpeg)
 
 Type a `v` and return in the Serial Monitor and you should see the battery charging with a slightly larger negative current.
 
-Open FoxTelem in your Ground Station and verify that you are receiving packets.  Verify that the voltages and currents in the Health tab agree with the Serial Monitor voltages and currents.
+Verify that the voltages and currents in the Ground Station in FoxTelem in the Health tab agree with the Serial Monitor voltages and currents.
 
-Next, remove the RFB plug and nothing should change. 
+Next, remove the RBF plug and nothing should change. 
 
-Run FoxTelem on your Ground Station and verify you are getting frames.  The health tab should show the battery charging.
+In FoxTelem on your Ground Station, verify you are getting frames.  The Health tab should show the battery charging.
 
 Next, unplug the USB cable from your computer. The CubeSatSim should continue to run with the red LED off.  
 
