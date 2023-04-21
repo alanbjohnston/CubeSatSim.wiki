@@ -68,3 +68,5 @@ Congratulations!  Your CubeSatSimm is complete!
 
 ![IMG_0332](https://user-images.githubusercontent.com/25288070/229375488-63701339-4360-4db6-be86-f8981cb8b0fb.jpeg)
 
+You should now test thoroughly your CubeSatSim by running these tests: [V2 CubeSatSim Test Plan](V2-CubeSatSim-Test-Plan)
+
