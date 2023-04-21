@@ -21,7 +21,7 @@ First attach the Board Stack to the Frame Bottom (with -Z solar panel) with scre
 
 Then, put the -Z frame bottom on the Board Stack and secure with four screws through these four holes.  Start each screw with a few turns, but don't tighten then until all four screws are started.
 
-<img width="979" alt="229375392-657a8c3b-2152-491a-af0a-fd0f6bfb06ae" src="https://user-images.githubusercontent.com/25288070/232239659-0ea5edbd-9cbd-4b85-b474-bcb6ae38e141.png">
+<img width="979" alt="229375392-657a8c3b-2152-491a-af0a-fd0f6bfb06ae" src="https://user-images.githubusercontent.com/25288070/233729099-c0e16e5d-fb0b-4a29-8b78-8e3f8c3fe28c.png">
 
 Plug the -Z solar panels into the Solar board.
 
