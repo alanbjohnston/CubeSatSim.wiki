@@ -6,7 +6,7 @@ Once the three boards are complete and tested, you are ready to do Flat Sat test
 
 You will need:
 
-* Processor Board with Sensors and Cameras fully assembled and tested
+* Processor Board with Sensors and Cameras and antenna fully assembled and tested
 * Solar Board fully assembled and tested
 * Battery Board fully assembled and tested
 * Remove Before Flight plug with RBF tag
