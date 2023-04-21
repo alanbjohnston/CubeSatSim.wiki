@@ -1,7 +1,5 @@
 # CubeSatSim Test Plan
 
-## Basic Tests
-
 ### Startup and LED Tests
  
 :white_square_button: Start with the CubeSatSim shut down and the RBF pin inserted.
@@ -28,7 +26,7 @@
 
 :white_square_button: The telemetry string should be displayed in the Comments field and should begin "hi hi" and then a series of three digit numbers.   
 
-### FSK/BPSK Tests
+### FSK/BPSK Mode Tests
 
 :white_square_button: Set the CubeSatSim to FSK mode (two blinks of the Green LED or by typing the `f` command in the Serial Monitor) and around 434.9 MHz (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz) FM, you should hear the CW ID and then after a few seconds you should hear a carrier for about 30 seconds, then you should hear the telemetry signal, which sounds like a low rumbling sound.  If you zoom into the waterfall with an SDR,  you can see two peaks, which represents the two binary values being transmitted.
 
@@ -36,7 +34,7 @@
 
 :white_square_button: For both FSK and BPSK, after the startup sequence, the signal will be transmitted continuously.  The Blue Transmit LED will mostly be on, but will blink off every 4 seconds when a new frame of telemetry data is being sent.
 
-### FSK/BPSK FoxTelem Tests
+### FSK/BPSK Mode FoxTelem Tests
  
 :white_square_button: In FSK or BPSK mode, FoxTelem version 1.09 or later will decode the telemetry.  Having FoxTelem control an RTL-SDR or FunCube dongle is the simplest, although you might have to display the FFT (Fast Fourier Transform) spectrum (red line towards the bottom of the window) and click on the signal peak to tune it. The FFT spectrum is at the bottom of the Input tab and is a red line.  If it isn’t displayed, select Decoder/Show FFT and the red FFT line will be displayed. You might also need to drag a divider bar up from the bottom if your screen resolution is low. You may need to enter the Center Frequency of 434840 in the kHz box before clicking `Start` (don't enter 434900).  You can also use an SDR or radio to tune the signal (FM demodulation for FSK and USB for BPSK) with the audio fed into FoxTelem, although this can be trickier to get working, especially with BPSK.
  
@@ -106,7 +104,7 @@
 
 :white_square_button: If it is tilted, more than one axis `Acceleration` will show a value. If the CubeSatSim is jostled, the Blue LED on the +Y side of the Pico board will illuminate, and be off if it is not being sharply moved. 
 
-### SSTV Tests
+### SSTV Mode Tests
  
 :white_square_button: If in SSTV mode (four blinks of the Green LED, or typing the 's' command in the Serial Monitor), the sound of SSTV tones should start after the CW ID around 434.9 MHz FM (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz)
 
