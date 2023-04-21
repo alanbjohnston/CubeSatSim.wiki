@@ -106,7 +106,7 @@
 
 ### SSTV Mode Tests
  
-:white_square_button: If in SSTV mode (four blinks of the Green LED, or typing the 's' command in the Serial Monitor), the sound of SSTV tones should start after the CW ID around 434.9 MHz FM (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz)
+:white_square_button: If in SSTV mode (four blinks of the Green LED, or typing the `s` command in the Serial Monitor), the sound of SSTV tones should start after the CW ID around 434.9 MHz FM (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz)
 
 :white_square_button: The Scottie 2 SSTV image should be easily decoded using MMSSTV or QSSTV, with a short break between images.
 
@@ -116,7 +116,7 @@
 
 ### CW Mode Tests
  
-:white_square_button: If in CW mode (five blinks of the Green LED, or typing the 'm' command in the Serial Monitor), you should hear Morse Code (CW) transmitted around 434.9 MHz FM (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz)
+:white_square_button: If in CW mode (five blinks of the Green LED, or typing the `m` command in the Serial Monitor), you should hear Morse Code (CW) transmitted around 434.9 MHz FM (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz)
 
 :white_square_button: The CW will be HI HI then a sequence of numbers representing the telemetry.
 
