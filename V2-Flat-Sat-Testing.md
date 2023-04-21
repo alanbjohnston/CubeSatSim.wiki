@@ -58,11 +58,11 @@ Note that the Batt voltage is not reading the battery since is not yet connected
 
 Open FoxTelem in your Ground Station and verify that you are receiving packets. I would recommend putting both the CubeSatSim and FoxTelem in BPSK mode 3 (three blinks).  
 
-<BPSK image>
+BPSK image
 
 Verify that the voltages and currents in the Health tab agree with the Serial Monitor voltages and currents.
 
-<Health tab>
+Health tab
 
 Plug a solar panel into one of the +X panels.  Type a `v` and return in the Serial Monitor and verify that you see a change in voltage for +X. You should also see the change in voltage in FoxTelem.  Plug in the LED lamp and shine it on the solar panel.   Type a `v` and return in the Serial Monitor and verify that you see an increase in voltage for +X by typing a `v` and checking the voltage in FoxTelem. 
 
