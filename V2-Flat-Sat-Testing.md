@@ -95,7 +95,7 @@ Type a `v` and return in the Serial Monitor and you should see the correct batte
 
 Verify you also see this in FoxTelem.
 
-Plug the USB-C charger into the wall and into the USB-C connector on the Pico board. 
+Plug the USB-C charger into the wall and into the USB-C connector on the Pico board. Make sure the switch is set to on (down side of switch is towards the USB-C connector).
 
 ![IMG_0271](https://user-images.githubusercontent.com/25288070/229136171-54af2527-1056-4a4b-b586-573ae7bba507.jpeg)
 
@@ -103,17 +103,17 @@ Type a `v` and return in the Serial Monitor and you should see the battery charg
 
 Verify that the voltages and currents in the Ground Station in FoxTelem in the Health tab agree with the Serial Monitor voltages and currents.
 
-Next, remove the RBF plug and nothing should change. 
+Next, unplug the USB cable from your computer.  The red LED should stay on if the USB-C charger is plugged in and switched on.
 
-In FoxTelem on your Ground Station, verify you are getting frames.  The Health tab should show the battery charging.
+Next, remove the RBF plug and the red LED should turn off.
 
-Next, unplug the USB cable from your computer. The CubeSatSim should continue to run with the red LED off.  
+In FoxTelem on your Ground Station, verify you are still getting a signal and decoding frames in the Health tab.  
 
 ![IMG_0268](https://user-images.githubusercontent.com/25288070/229137624-2fb85246-3126-4a1a-a0af-499079106a57.jpeg)
 
 The CubeSatSim is now running on its own power!  Using the Ground Station, you can verify the telemetry in FoxTelem.  The battery current will be positive indicating that it is powering the CubeSatSim.
 
-Next, insert the RBF plug and the CubeSatSim should power down.
+Next, insert the RBF plug and all the LEDs should turn off and the CubeSatSim should power down.  No signal will be received by FoxTelem.
 
 Remove the RBF plug and the CubeSatSim should power up and run.  Using the Ground Station, verify the telemetry in FoxTelem and the battery voltage and current.
 
