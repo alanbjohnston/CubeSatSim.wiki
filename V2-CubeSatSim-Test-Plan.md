@@ -28,19 +28,11 @@
 
 :white_square_button: The telemetry string should be displayed in the Comments field and should begin "hi hi" and then a series of three digit numbers.   
 
-### SSTV Tests
- 
-:white_square_button: If in SSTV mode (four blinks of the Green LED), the Scottie 2 SSTV image should be easily decoded using MMSSTV or QSSTV, with a short break between images.
-
-:white_square_button: If no Pi Camera is plugged in or not working, the first image should be the AMSAT Logo on a white background after reboot or reset. Then, after that, every 30 seconds an image of the CubeSatSim will be transmitted on a black background as the Blue LED illuminates.
-
-:white_square_button: If a Pi Camera is plugged into the Pi Zero, the first image after reboot or reset will be the AMSAT Logo on a white background.  After that, every 30 seconds, the Camera will take a photo, then that photo will be transmitted as the Blue LED illuminates.
-
 ### FSK/BPSK Tests
 
-:white_square_button: Set the CubeSatSim to FSK mode (two blink of Green LED or by typing the `f` command in the Serial Monitor) and around 434.9 MHz (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz) FM, you should hear the CW ID and then after a few seconds you should hear a carrier for about 30 seconds, then you should hear the telemetry signal, which sounds like a low rumbling sound.  If you zoom into the waterfall with an SDR,  you can see two peaks, which represents the two binary values being transmitted.
+:white_square_button: Set the CubeSatSim to FSK mode (two blinks of the Green LED or by typing the `f` command in the Serial Monitor) and around 434.9 MHz (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz) FM, you should hear the CW ID and then after a few seconds you should hear a carrier for about 30 seconds, then you should hear the telemetry signal, which sounds like a low rumbling sound.  If you zoom into the waterfall with an SDR,  you can see two peaks, which represents the two binary values being transmitted.
 
-:white_square_button: Set the CubeSatSim to BPSK mode (three blink of Green LED or by typing the `b` command in the Serial Monitor)) and around 434.9 MHz (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz) FM, you should hear the CW ID and then you should hear the telemetry signal a few moments later, which sounds like a buzzing sound.  If you zoom into the waterfall with an SDR,  you can see a rounded peak.  Note that to hear BPSK properly, you should demodulate with USB (Upper Side Band).
+:white_square_button: Set the CubeSatSim to BPSK mode (three blinks of the Green LED or by typing the `b` command in the Serial Monitor)) and around 434.9 MHz (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz) FM, you should hear the CW ID and then you should hear the telemetry signal a few moments later, which sounds like a buzzing sound.  If you zoom into the waterfall with an SDR,  you can see a rounded peak.  Note that to hear BPSK properly, you should demodulate with USB (Upper Side Band).
 
 :white_square_button: For both FSK and BPSK, after the startup sequence, the signal will be transmitted continuously.  The Blue Transmit LED will mostly be on, but will blink off every 4 seconds when a new frame of telemetry data is being sent.
 
@@ -82,11 +74,11 @@
 
 :white_square_button: Under `PSU` (Power Supply Unit), the bus voltage and current will read the same as the battery voltage and current.
  
-:white_square_button: The `+X Panel`, `+Y Panel`, and `+Z Panel` boxes show telemetry of the solar panel voltage, current, and acceleration (gravity).  The `-X Panel`, `-Y Panel`, and -`Z Panel` only show voltage and current.  
+:white_square_button: The `+X Panel`, `+Y Panel`, and `+Z Panel` boxes show telemetry of the solar panel voltage, current, and acceleration (gravity).  The `-X Panel`, `-Y Panel`, and `-Z Panel` only show voltage and current.  
 
 :white_square_button: A voltage of 0 indicates the sensor is unavailable.  Under no illumination or with no solar panel plugged in, the voltage will read around 0.8 V to 1 V.  
 
-:white_square_button: Under room illumination, you will see around 2 V of voltage.  
+:white_square_button: Under room illumination, you will see a voltage of around 2 V.  
 
 :white_square_button: Under lamp illumination or sunlight, you will see a voltage up to 6 V.  
 
@@ -94,39 +86,53 @@
 
 :white_square_button: Similar data can be displayed in FoxTelem when the CubeSatSim is in BPSK mode and `BPSK 1200bps (Fox1E)` is selected for the `Telem Format`.  MIN and MAX payloads are sent every frame for BPSK, so they will update faster. The WOD tab will not show any data.
 
-### STEM Payload Tests
+### Sensor Tests
 
-:white_square_button: In FoxTelem, under Experiments, if the STEM Payload Board is plugged in and the Arduino programmed, it should show STEM Payload OK.  If there is no STEM Payload Board or the Arduino isn’t running the Payload software, it will show as FAIL.  If it is OK, there will be non-zero data for the sensors.  The rest of the tests in this section assume STEM Payload OK.
+:white_square_button: In FoxTelem, under `Experiments`, if at least one of the BME280 or MPU6050 sensors is functioning, it will say `STEM Payload Status OK`.  If neither are plugged in or functioning, it will show as `STEM Payload Status FAIL`.  If it is OK, there will be non-zero data at least one of the two sensors.  The rest of the tests in this section assume the status is OK.
 
-:white_square_button: If CubeSatSim is at rest, and the STEM Payload OK, the rotation will be close to zero.  
+:white_square_button: If the CubeSatSim is at rest, the Rotation under the `+X Panel`, `+Y Panel`, and `+Z Panel` will be close to zero.  
 
-:white_square_button: If the CubeSatSim is moved or bumped, the rotation values will spike, perhaps as high as +/- 50 dps (degrees per second).  
+:white_square_button: If the CubeSatSim is moved or bumped, the `Rotation` values will spike, perhaps as high as +/- 50 dps (degrees per second).  
 
-:white_square_button: With the CubeSatSim on the turntable on the Low setting, the rotation rate will be about 7 -9 degrees per second. 
+:white_square_button: With the CubeSatSim on the turntable on the Low setting, the `Rotation` rate will be about 7 -9 degrees per second. If it is sitting upright (+Z Panel facing up), the Rotation value will the in the `+Z Panel`.
 
-:white_square_button: Turn the CubeSatSim on its side, and the rotation axis will change.
+:white_square_button: Turn the CubeSatSim on its side on the turntable, and the rotation axis will change to the side that is facing up (e.g. `+/-X Panel` or `+/-Y Panel`)
 
-:white_square_button: If it is tilted at an angle, more than one rotation axis will show a non-zero value.  
+:white_square_button: If it is tilted at an angle on the turntable, more than one `Rotation` axis will show a non-zero value.  
 
-:white_square_button: If it is rotating, the Green LED on the STEM Payload board will illuminate, and be off if it is still.  
+:white_square_button: If it is rotating, the Green LED on the +Y side of the Pico board will illuminate, and be off if it is still.  
 
-:white_square_button: If the CubeSatSim is at rest, and the STEM Payload OK, the acceleration will indicate which way gravity is acting on the CubeSatSim. If it is flat on one side, one value will be close to +/- 1 g while the others will be zero. 
+:white_square_button: If the CubeSatSim is at rest, the `Acceleration` field in the `+X Panel`, `+Y Panel`, and `+Z Panel` will indicate which way gravity is acting on the CubeSatSim. If it is flat on one side, one value will be around 1 g while the others will be close to zero. 
 
-:white_square_button: If it is tilted, more than one axis acceleration will show a value. If the CubeSatSim is jolted, the Blue LED on the STEM Payload board will illuminate, and be off if it is not being sharply moved.
+:white_square_button: If it is tilted, more than one axis `Acceleration` will show a value. If the CubeSatSim is jostled, the Blue LED on the +Y side of the Pico board will illuminate, and be off if it is not being sharply moved. 
 
-:white_square_button: In AFSK mode, if a STEM Payload board is plugged in and the Arduino programmed, there will be an additional string of BME280 xx yy zz aa MPU6050 bb cc dd ee ff gg XS hh ii jj XS 0 0.0 where the letters are digits.  
+### SSTV Tests
+ 
+:white_square_button: If in SSTV mode (four blinks of the Green LED, or typing the 's' command in the Serial Monitor), the sound of SSTV tones should start after the CW ID around 434.9 MHz FM (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz)
+
+:white_square_button: The Scottie 2 SSTV image should be easily decoded using MMSSTV or QSSTV, with a short break between images.
+
+:white_square_button: If no Pi Camera is plugged in or not working, the first image should be the AMSAT Logo on a white background after reboot or reset. Then, after that, every 30 seconds an image of the CubeSatSim will be transmitted on a black background as the Blue LED illuminates.
+
+:white_square_button: If a Pi Camera is plugged into the Pi Zero, the first image after reboot or reset will be the AMSAT Logo on a white background.  After that, every 30 seconds, the Camera will take a photo, then that photo will be transmitted as the Blue LED illuminates.
+
+### CW Mode Tests
+ 
+:white_square_button: If in CW mode (five blinks of the Green LED, or typing the 'm' command in the Serial Monitor), you should hear Morse Code (CW) transmitted around 434.9 MHz FM (unless a -15 kHz frequency offset has been set using the `o` command in the Serial Monitor in which case it will be at 434.875 MHz)
+
+:white_square_button: The CW will be HI HI then a sequence of numbers representing the telemetry.
 
 ### Button Tests
 
-:white_square_button: If the CubeSatSim was shut down using the button and the RBF switch is not inserted, pressing and releasing the button will power it up.  
+:white_square_button: Pressing and holding the button until the Green Power LED blinks once will put the CubeSatSim into APRS mode after a reboot.  If it is already in APRS mode, nothing will happen.
 
-:white_square_button: Pressing and holding the button until the Green Power LED blinks once will put the CubeSatSim into APRS mode.
+:white_square_button: Pressing and holding the button until the Green Power LED blinks twice will put the CubeSatSim into FSK mode after a reboot.  If it is already in FSK mode, nothing will happen.
 
-:white_square_button: Pressing and holding the button until the Green Power LED blinks twice will put the CubeSatSim into FSK mode.
+:white_square_button: Pressing and holding the button until the Green Power LED blinks three times will put the CubeSatSim into BPSK mode after a reboot.  If it is already in BPSK mode, nothing will happen.
 
-:white_square_button: Pressing and holding the button until the Green Power LED blinks three times will put the CubeSatSim into BPSK mode.
+:white_square_button: Pressing and holding the button until the Green Power LED blinks four times will put the CubeSatSim into SSTV mode after a reboot.  If it is already in SSTV mode, nothing will happen.
 
-:white_square_button: Pressing and holding the button until the Green Power LED blinks four times will put the CubeSatSim into SSTV mode.
+:white_square_button: Pressing and holding the button until the Green Power LED blinks five times will put the CubeSatSim into CW mode after a reboot.  If it is already in CW mode, nothing will happen.
 
 :white_square_button: Pressing and releasing button will reboot, and CubeSatSim will start back up in 40 seconds in the same mode.  
 
@@ -140,58 +146,36 @@
 
 ### Command Line Tests
 
-Note: You only need to login to your Pi if you want to customize it or configure it.  If not, you can skip these tests.
+Note: These tests are for custom configuration of your CubeSatSim using the Arduino Serial Monitor set to the appropriate Port and 115200 baud rate.
 
-:white_square_button: Log into your Pi by either:
+:white_square_button: Connect your Pico processor to your computer using a micro USB cable.  Running the Arduino IDE Serial Monitor will show log messages on boot.  After boot, periodic log status messages or a series of `+` will be shown.
 
-* Plugging an HDMI monitor (using a mini HDMI adapter) and a keyboard (using an OTG cable)
-* Connecting to your Pi using SSH over your WiFi by editing the `wpa_supplicant.conf` file (https://www.raspberrypi.org/documentation/configuration/wireless/headless.md) or running `sudo raspi-config` and selecting System Options then Wireless LAN
-* Connecting to your Pi using SSH over a USB cable.  The Micro USB connector plugs into the Pi Zero USB port (NOT the power port) and the USB connector into your computer which has Apple Bonjour installed.
+:white_square_button: Verify your CubeSatSim configuration by typing `h` in the Serial Monitor and then either typing `Return` or clicking the `Send` button.  The output will list all the possible commands by letter (note some are upper case and others are lower case) and then tell you which mode is set and print the configuration file which is loaded on boot.  
 
-:white_square_button: If your Pi Zero W or Pi Zero W 2 is on your WiFi network or if you are using Ethernet over USB, you can log into the Pi using SSH.  For example, on Windows or Mac,  you can type this in the command line: `ssh pi@cubesatsim.lan`.  You might have to answer `yes` to some questions, then you will be prompted for your password.  If you have never changed it, it will be the default `rapsberry`
+:white_square_button: Verify you can change modes using the command line. Change to FSK mode by typing `f`  Then, after verifying that it is in FSK mode, change to BPSK mode by typing `b`  
 
-:white_square_button: Start in the Pi home directory.  To make sure you are here, type: `cd`
+:white_square_button: Change the callsign by typing: `c` then entering the callsign, such as W3YP, in all capitals then `Return`.
 
-:white_square_button: Verify your CubeSatSim configuration by typing: `CubeSatSim/config`  The output will tell you which mode is set and print the configuration file sim.cfg.  This will also show all the different configuration options.
+:white_square_button: Change the latitude and longitude by typing: `l` then entering the numbers then `Return`.  Change to AFSK mode to verify that it changed.
 
-:white_square_button: Verify you can change modes using the command line. Change to FSK mode by typing: `CubeSatSim/config -f`  Then, after verifying that it is in FSK mode, change to BPSK mode by typing: `CubeSatSim/config -b`  
-
-:white_square_button: Change the callsign by typing: `CubeSatSim/config -c` 
-
-:white_square_button: Change the latitude and longitude by typing: `CubeSatSim/config -l`  Change to AFSK mode to verify
-
-:white_square_button: Test manually reading the current and voltage sensors by typing: `CubeSatSim/telem`
-
-:white_square_button: Generate a log file: `CubeSatSim/log`    
+:white_square_button: Test manually reading the current and voltage sensors by typing `v`  You should see seven readings.
  
-:white_square_button: To see the CubeSatSim log, type `CubeSatSim/log`  After a few seconds, you should get a lot of text scrolling across the screen and a file called CubeSatSim/log.txt which has this information stored in it.  
+:white_square_button: Do a scan of the I2C buses by typing `S` (capital S). You should see multiple sensors listed at different addresses on each bus.
 
-:white_square_button: To see the CubeSatSim transmit log, type `CubeSatSim/log -r` After a few seconds, you should get a lot of text scrolling across the screen and a file called CubeSatSim/logr.txt which has this information stored in it.  Verify it is stored in a file by clearing any existing log files by typing `rm CubeSatSim/logr.txt` then  `CubeSatSim/logr`  then `cat CubeSatSim/logr.txt`
+:white_square_button: Turn on Simulated Telemetry by typing `m` then typing `y` for yes. In FoxTelem you will see `Simulated Mode ON` and also the values changing.  Make sure you change it back by running `m` then typing `n` for no or you will be confused next time you run your CubeSatSim!
 
-:white_square_button: If you have a CubeSatSim (and not a Lite), check the status of I2C Bus 3 by typing `i2cdetect -y 3 ` You should see sensors listed at 40, 41, 44, and 45.
+:white_square_button: To see the data stream from the Camera, type `C` (capital C) - you should see a series of messages about a JPEG file that is sent by the Camera over a serial interface.
 
-:white_square_button: Turn on Simulated Telemetry by typing `CubeSatSim/config -m` then typing `y` for yes. In FoxTelem you will see Simulated Mode ON and also the values changing.  Make sure you change it back by running `CubeSatSim/config -m` then typing `n` for no or you will be confused next time you run your CubeSatSim!
-
-:white_square_button: To change the APRS coordinates, type `CubeSatSim/config -l` - you should see them change in the APRS packets after it starts up again.
+:white_square_button: To see the sensor data from the BME and MPU sensors, type `?` - you should see a line of sensor data.  If either sensor is not functioning, you will zeros instead of values.
 
 ### Battery Discharge Tests
 
-:white_square_button: To test the battery discharge, keep running in FSK mode for several hours (AA batteries) or over an hour (AAA batteries).  In FoxTelem,  you will see the battery voltage fall over time.
+:white_square_button: To test the battery discharge, keep running in BPSK mode for at least 10 minutes.  In FoxTelem,  you will see the battery voltage fall over time.
 
-:white_square_button: When the voltage falls below 3.5 Volts, Safe Mode will be activated and displayed in FoxTelem as Normal Mode FAIL.
-
-:white_square_button: When the voltage falls below 3.0 Volts, the CubeSatSim will shut down automatically.
-
-:white_square_button: If the CubeSatSim shuts down automatically, plug in the USB charging cable.  The Red Charging LED will illuminate.
-
-:white_square_button: After shutting down and having the charging cable plugged in, pressing the pushbutton will most likely NOT power up the CubeSatSim.  This is normal.
-
-:white_square_button: After the CubeSatSim shuts down automatically, insert the RBF pin and plug in the USB power cable.  After about a minute, removing the RBF pin will power up the CubeSatSim.
-
-:white_square_button: It will take about twice as long to recharge as discharge, so several hours for AA batteries and two hours for the AAA batteries.
+:white_square_button: Plug in the USB-C charging cable.  The Red Charging LED will illuminate and FoxTelem or `v` will show a negative battery current indicating charging.
 
 ### APRS or CW Telemetry Decoding Test
 
 :white_square_button: With the CubeSatSim in APRS or CW mode, copy the telemetry string beginning with "hi hi" followed by a string of 3 digit numbers.
 
-:white_square_button: Pasting the telemetry string starting with "hi hi" into the telemetry spreadsheet (https://cubesatsim.org/telem) should show some currents, voltages, and temperatures.  Note that only solar panel current is displayed, so only strong illumination will generate charging current.
+:white_square_button: Pasting the telemetry string starting with "hi hi" into even rows of `Data Input` sheet of the telemetry spreadsheet (https://cubesatsim.org/telem) should show some currents, voltages, and temperatures.  Note that only solar panel current is displayed, so only strong illumination will generate charging current.
