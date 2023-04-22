@@ -186,4 +186,4 @@ Note: These tests are for custom configuration of your CubeSatSim using the Ardu
 
 :white_square_button: With the CubeSatSim in APRS or CW mode, copy the telemetry string beginning with "hi hi" followed by a string of 3 digit numbers.
 
-:white_square_button: Pasting the telemetry string starting with "hi hi" into even rows of `Data Input` sheet of the telemetry spreadsheet (https://cubesatsim.org/telem) should show some currents, voltages, and temperatures.  Note that only solar panel current is displayed, so only strong illumination will generate charging current.
+:white_square_button: Copy and pasting the telemetry string starting with "hi hi" into even rows of `Data Input` sheet of the telemetry spreadsheet (https://cubesatsim.org/telem) should show some currents, voltages, and temperatures.  Note that only solar panel current is displayed, so only strong illumination will generate charging current.
