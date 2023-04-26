@@ -60,6 +60,8 @@ Open FoxTelem in your Ground Station and verify that you are receiving packets. 
 
 ![image](https://user-images.githubusercontent.com/25288070/233700950-e033f098-b8a0-4430-ab7f-dcd1ffa3ee07.png)
 
+If you don't see a signal in FoxTelem after the morse code, try unplugging the ribbon cable to only the Processor Board is powered up.  If the signal appears, you might need to remove R11 and R12 on the Solar Board - talk to your instructor on how to do this.
+
 Verify that the voltages and currents in the Health tab agree with the Serial Monitor voltages and currents.
 
 ![image](https://user-images.githubusercontent.com/25288070/233700978-e51e972c-8d3d-4d9f-96a6-657239bfd59c.png)
