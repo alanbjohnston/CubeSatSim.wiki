@@ -60,7 +60,9 @@ Open FoxTelem in your Ground Station and verify that you are receiving packets. 
 
 ![image](https://user-images.githubusercontent.com/25288070/233700950-e033f098-b8a0-4430-ab7f-dcd1ffa3ee07.png)
 
-If you don't see a signal in FoxTelem after the morse code, try unplugging the ribbon cable to only the Processor Board is powered up.  If the signal appears, you might need to remove R11 and R12 on the Solar Board - talk to your instructor on how to do this.
+If you don't see a signal in FoxTelem after the morse code, try plugging the Solar Board underneath the Pico board without any ribbon cables.  If the signal appears in FoxTelem, the issue is with the ribbon cables and not your boards.  If still no signal, try unplugging the Solar Board so only the Processor Board is powered up.  
+
+If the signal appears, you might need to remove R11 and R12 on the Solar Board - talk to your instructor on how to do this.
 
 ![IMG_0618](https://user-images.githubusercontent.com/25288070/234888877-9a9f55a3-b1dc-487c-89b7-07ffb58b25a0.jpeg)
 
