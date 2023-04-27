@@ -120,6 +120,8 @@ Here is what the log output will look like:
 
 ## Testing the Pico Board with the Ground Station
 
+Make sure your CubeSatSim is in FSK mode (hold down the pushbutton and release during two blinks of the Green LED, or by typing the `f` command in the Serial Monitor)
+
 With your Ground Station running FoxTelem in DUV/FSK mode, you should see the radio signal around 434.9 MHz and you should see telemetry payloads being received and decoded.
 
 ![Capture23](https://user-images.githubusercontent.com/25288070/230781047-d531281b-8c6e-4ecf-a268-62aefd1d7062.JPG)
@@ -141,7 +143,7 @@ If you do, run an I2C bus scan by typing S and you should see this in the Serial
     
     complete
 
-If you see instead `No I2C devices found on bus 1` then this means there is a problem with your clockgen IC U10.  This sometimes happens.  If this happens, let your instructor know as you will need to solder the following parts and also upgrade to the v0.41 software:
+If you see instead `No I2C devices found on bus 1` then this means there is a problem with your clockgen IC U10.  This sometimes happens.  If this happens, let your instructor know as you will need to solder the following parts and also upgrade to the v0.41 software using these instruction: [V2 Software](V2-Software)
 
 ![IMG_0215](https://user-images.githubusercontent.com/25288070/232235819-ba4e039b-4cc3-4bfb-90ef-5e4112c1f0d3.jpeg)
 ![IMG_0216](https://user-images.githubusercontent.com/25288070/232235824-59101318-a824-4e78-8de9-20c427e537d6.jpeg)
@@ -190,7 +192,7 @@ If you catch the opening log messages, you should see something like this:
     Camera detected!
 
 
-Put in SSTV mode and verify an image is received by the Ground Station.
+Put your CubeSatSim in SSTV mode (four blinks of the Green LED or by typing the `s` command in the Serial Monitor) and verify an image is received by the Ground Station.
 
 Unplug the USB cable to your computer.
 
