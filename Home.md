@@ -3,7 +3,7 @@
 There is beta release for the new CubeSatSim hardware and software.  
 
 ### The beta wiki instructions are here: 
-https://github.com/alanbjohnston/CubeSatSim/wiki/v1.3.2-0.-Home.  
+https://CubeSatSim.org/wiki-beta
 
 ### The beta Bill of Materials (BOM) is here: 
 https://CubeSatSim.org/bom-beta.
