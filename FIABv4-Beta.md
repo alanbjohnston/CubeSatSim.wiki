@@ -24,7 +24,7 @@ Known issues:
 - OpenWebRX on the Raspberry Pi Firefox browser works, but there are random lines that show up in the waterfall.  To decode SSTV, select DIG (digital mode) then SSTV from the pulldown.  This will open the SSTV window on the left.  The modulation will be set to USB so you need to click on FM to set it back.  If it is running when the image starts, it should automatically detect the mode and decode in the window.
 - QSSTV - no known issues
 - Direwolf - no known issues
-- SDR++ - sometimes to get the audio to the speakers, you have to click on the 
+- SDR++ - sometimes to get the audio to the speakers, you have to right click on the Speaker icon at the top right of the screen, select a different device, such as Loopback, then select HDMI again.  Make sure the volume is up in both SDR++ and on the Pi.
 
 If you find bugs issues, or just have suggestions, email me at ku2y@arrl.net
 
