@@ -4,7 +4,7 @@ You can find the latest Raspberry Pi disk image here:
 
 http://cubesatsim.org/download/
 
-For example, fox-in-box-v4-v4beta.iso.zip is the fourth version.
+For example, fox-in-box-v4-v5beta.iso.zip is the fifth version.
 
 This is image can be written to a 16GB SD card or larger using, for example, BalanaEtcher https://etcher.balena.io
 
@@ -16,7 +16,7 @@ It has the following software:
 
 - OpenWebRX - a Web SDR that loads automatically on boot.  Starts in 70cm band for CubeSatSim but you can change bands.  Has a built in APRS packet decoder and a new SSTV decoder.  You can configure it using a web interface.  Click on the Settings icon on the right then enter the username admin password raspberry
 - QSSTV - for decoding SSTV images. Runs automatically after selecting the frequency.
-- Direwolf - for decoding APRS packets. Runs automatically af
+- Direwolf - for decoding APRS packets. Runs automatically after selecting the frequency.
 - SDR++ - a general purpose SDR.  Just click the Play triangle icon in the top left to start.
 - FoxTelem - doesn't yet work with the RTL-SDR
 
