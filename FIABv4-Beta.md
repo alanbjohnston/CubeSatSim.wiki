@@ -4,7 +4,7 @@ You can find the latest Raspberry Pi disk image here:
 
 http://cubesatsim.org/download/
 
-For example, fox-in-box-v4-v5beta.iso.zip is the fifth version.
+For example, `fox-in-box-v4-v5beta.iso.zip` is the fifth version.
 
 This is image can be written to a 16GB SD card or larger using, for example, BalanaEtcher https://etcher.balena.io
 
