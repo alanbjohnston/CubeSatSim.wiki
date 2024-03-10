@@ -101,13 +101,13 @@ The SR_FRS FM Module U6 is difficult to handle since it is too large for tweezer
 
 ![IMG_6519](https://user-images.githubusercontent.com/25288070/213923055-ee014791-2303-4ee7-a5b0-2d519feb139b.jpeg)
 
-Here is the complete board (note that this shows the chip antenna E1 which can be used in place of the SMA antenna or tape measure antenna:
+Here is the complete board before going through the Reflow oven:
 
-![IMG_6520](https://user-images.githubusercontent.com/25288070/213923126-4717ceb7-3241-409e-9f6f-786b760aa11c.jpeg)
+![IMG_6015](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/cf1ace26-7fd3-4b2e-9a26-e0942439ec8d)
 
 Here is the board after running through the reflow oven:
 
-![IMG_6523](https://user-images.githubusercontent.com/25288070/213923164-ab163e6b-8b09-4cdc-bb6c-dc18cae1cb28.jpeg)
+![IMG_6016](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/0a47a712-c21a-4fed-beab-5af6829482bd)
 
 After the reflow oven, the board is ready to have the through hole components installed.
 
