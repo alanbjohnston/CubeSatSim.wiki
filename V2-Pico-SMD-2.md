@@ -85,32 +85,63 @@ You are now ready for some initial testing!
 
 ## Video
 
-Here is a [video of this part of the step](https://villanova.zoom.us/rec/play/3-DdFwgPFZjLZwjuYrTQP_HStizcHzzH9yYHXvjOaxRKmxLPw95jZ23vHfz3xeWaOtUg42bv7c91OnuJ.Vi59ol5AnbasZrz6?autoplay=true&startTime=1680104196000)
+Here is a video of this part of the step.
 
-Now the board can be powered up via the Pico micro USB and tested.  To do these tests, the Raspberry Pi Pico needs to have the software already installed.  If it is programmed, when you power it up, after about twenty seconds, the green LED on the Pico should flash a Morse Code message.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
+### Red LED Test
 
-Plug in the Pico board and connect the micro USB cable to the Pico and to a computer or USB plug to power the board.  You will see the red LED immediately illuminate, then the green LED after a few seconds along with the green LED on the Pico.  After about 30 seconds, the blue LED should flash a few times then go on and off slowly.  
+For this test, you will need the PCB and the USB-C charging cable.
 
-![IMG_0232](https://user-images.githubusercontent.com/25288070/228587520-4fa90348-b778-48e1-a0a4-eb66cf41038b.jpg)
+Plug in the USB-C charging cable into the USB-C connector.  If the cable is plugged into a power plug or a computer, the red LED should illuminate.
 
-when the blue LED is illuminated the board is transmitting.  If you have a radio or SDR tuned to 434.9 MHz, you will hear the signal.
+![IMG_6030](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/333c1d9b-d7f7-4a7d-983e-b9f7485e9c57)
 
-Now, unplug the micro USB cable from the Pico and plug the USB-C power supply into the USB-C connector on the top of the board.  If the power supply is plugged in and the switch on (see photo), you should see the same thing as before: You will see the red LED immediately illuminate, then the green LED after a few seconds along with the green LED on the Pico.  After about 30 seconds, the blue LED should flash a few times then go on and off slowly.  
+### Green and Blue LED Tests
 
-![IMG_0231](https://user-images.githubusercontent.com/25288070/228589050-2d3f6a05-5954-4ce9-a377-04caca873ea9.jpg)
+For this test, you will need the PCB, the USB-C charging cable, the Raspberry Pi Zero W with the programmed SD card inserted.
 
-Next, plug in the RBF switch plug into the board, and all the LEDs should go out except for the red LED.
+![IMG_6034](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5e9cebed-0047-4e03-a124-b038a0b177ad)
 
-![IMG_0233](https://user-images.githubusercontent.com/25288070/228589253-19ceff25-23a7-443f-8e6c-da52bd5de6df.jpg)
+
+To do these tests, the Raspberry Pi Zero needs to have the software already installed.  If it is programmed, when you power it up, after about twenty seconds, the green LED on the Pico should flash a Morse Code message.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
+
+Plug in the Pi Zero W into the bottom of the PCB
+
+![IMG_6035](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/baaadc96-fa0c-4653-8e51-181fcc57300b)
+
+Connect the USB-C charging cable to the PCB and to a computer or USB plug to power the board.  You will see the red LED immediately illuminate, then the green LED after a few seconds along with the green LED on the Pi Zero underneath.  After about 30 seconds, the blue LED should flash a few times then go on and off slowly.  
+
+![IMG_6036](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/37fc265d-11f6-4860-9dff-e86030006772)
+
+To see the green LED on the Pi Zero, you have to look underneath
+
+![IMG_6043](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c26b430d-9490-4616-8a54-b4a914e6d8b0)
+
+When the blue LED is illuminated, the board is transmitting radio signals.  If you have a radio or SDR tuned to 434.9 MHz, you will hear the signal.
+
+Next, test out the pushbutton by pressing and holding the pushbutton until it blinks slowly, 
+
+![IMG_6046](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/9dce08e7-2d3d-4b69-8219-da47061e531d)
+
+As shown on this video:
+
+After waiting 30 seconds for the Pi Zero to shut down, plug in the RBF switch plug into the board, and all the LEDs should go out except for the red LED.
+
+![IMG_6048](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1a9d7ccb-9862-4971-a9e1-87f1efa150eb)
 
 ## Finish Through Hole Soldering
 
 Then solder the rest of the through hole components including:
 
-- Stacking GPIO header J1 (mounted on the bottom of the PCB)
-- Female socket 1x8 right angle J4 (mounted on the bottom of the PCB)
-- Female socket 1x8 for the BME280 J3
-- Female socket 1x4 for the MPU6050 J2
+- Female sockets 1x20 J2 and J3
+- Female socket 1x8 for the BME280 J5
+- Female socket 1x4 for the MPU6050 J4
+- Green LED1 and Blue LED2
+- JST connector 
+- Qwiic adapter board
+- Male 1x4 pin header
+
+![IMG_6054](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1b7e4b77-003a-4c2c-a926-52f5e0f9bbc3)
+
 
 Start with the two components installed on the bottom of the PCB: the Stacking GPIO header J1 and the female socket 1x8 right angle connector J4:
 
