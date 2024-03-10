@@ -26,7 +26,7 @@ Here is a video of this step.
 
 ## Assembly
 
-The optional SMT components D4, E1, R28, and LED6 - LED10 are not mounted, so you don't need to apply solder paste to these pads.  If you do, it doesn't really matter.
+The optional SMT component D6 is not mounted, so you don't need to apply solder paste to these pads.  If you do, it doesn't really matter.
 
 ## Changes to the Board
 
