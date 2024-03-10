@@ -96,17 +96,6 @@ The capacitor C7 has a polarity indicated by a bar on the component which is the
 The PCB has a + labeled, so the plus side with bar should be down:
 
 <img width="852" alt="Screen Shot 2023-04-02 at 11 28 09 AM" src="https://user-images.githubusercontent.com/25288070/229362855-587738de-4431-46e8-919b-3975237667f2.png">
-The crystal Y1 has one pad which is notched as you can see from this view of the bottom:
-
-![IMG_6508](https://user-images.githubusercontent.com/25288070/213922637-40cdb9ea-db99-4620-a9e1-e548bf56e08b.jpeg)
-
-If you flip it upside down, it looks like this:
-
-![IMG_6509](https://user-images.githubusercontent.com/25288070/213922656-fe76e0d7-f3cc-454a-b6ee-b58d85b94a37.jpeg)
-
-It then mounts on the PCB like this:
-
-![IMG_6510](https://user-images.githubusercontent.com/25288070/213922678-a9276164-2464-4f28-9b52-ffc808069b73.jpeg)
 
 The SR_FRS FM Module U6 is difficult to handle since it is too large for tweezers.  Also, try to align the pins with the pads.  When mounted, it looks like:
 
