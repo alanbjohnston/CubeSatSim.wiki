@@ -2,6 +2,10 @@
 
 These are the instructions for building the STEM Payload Board and Solar Board as full Surface Mount Device (SMD) Boards
 
+Here's what the board looks like when finished:
+
+![IMG_6100](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8b101808-afd1-49a3-b470-d01ffcf70a57)
+
 # STEM Payload PCB
 
 These are the instructions for building the v1.3.2b STEM Payload board with SMT Components. 
