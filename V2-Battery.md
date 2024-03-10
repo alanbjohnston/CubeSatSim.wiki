@@ -125,7 +125,15 @@ Here's how it looks from the side:
 
 ![IMG_5676](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/aef78a72-ee7c-493f-a684-eca1ce1637e1)
 
-The batteries can be inserted and secured with zip ties:
+Insert the batteries, paying attention to the polarity as marked on the battery holders.
+
+It is a good idea to test your battery polarity using a voltmeter.  Use the BAT+ (J1) and BAT- (J2) test points on the board, being very careful not to short them together:
+
+![IMG_5691](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/745f7f42-07aa-4718-adae-ef787ec02a04)
+
+If you read a positive voltage in the range 3V - 4.5V, your Battery board is "nominal" and ready to be used.  If you get a negative voltage, check that the red and black test leads are plugged into the positive and common inputs on your meter, or that your batteries aren't inserted backwards.
+
+The batteries can secured with zip ties:
 
 ![IMG_5677](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/e2af4b4d-2e60-42ef-bfd0-5d2ff71534e1)
 
@@ -140,11 +148,6 @@ Here's how it looks on the bottom:
 
 ![IMG_5680](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/19dd9972-4dd2-439f-9e6d-c6992b2749c3)
 
-It is a good idea to test your battery polarity using a voltmeter.  Use the BAT+ (J1) and BAT- (J2) test points on the board, being very careful not to short them together:
-
-![IMG_5691](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/745f7f42-07aa-4718-adae-ef787ec02a04)
-
-If you read a positive voltage in the range 3V - 4.5V, your Battery board is "nominal" and ready to be used.  If you get a negative voltage, check that the red and black test leads are plugged into the positive and common inputs on your meter, or that your batteries aren't inserted backwards.
 
 Here's how the completed board looks with the JST jumper wire connected to the JST connector:
 
