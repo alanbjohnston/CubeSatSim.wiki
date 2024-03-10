@@ -1,6 +1,6 @@
 ## Building the CubeSatSim Solar SMD PCB
 
-These are the instructions for building the Solar board with SMD Components.
+These are the instructions for building the Solar board with SMT Components.
 
 Here is the Solar PCB v1.3.2:
 
