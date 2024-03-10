@@ -102,7 +102,7 @@ For this test, you will need the PCB, the USB-C charging cable, the Raspberry Pi
 ![IMG_6034](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5e9cebed-0047-4e03-a124-b038a0b177ad)
 
 
-To do these tests, the Raspberry Pi Zero needs to have the software already installed.  If it is programmed, when you power it up, after about twenty seconds, the green LED on the Pico should flash a Morse Code message.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
+To do these tests, the Raspberry Pi Zero needs to have the software already installed.  If your Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
 
 Plug in the Pi Zero W into the bottom of the PCB
 
@@ -128,32 +128,69 @@ After waiting 30 seconds for the Pi Zero to shut down, plug in the RBF switch pl
 
 ![IMG_6048](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1a9d7ccb-9862-4971-a9e1-87f1efa150eb)
 
+Unplug the USB-C cable and Pi Zero W to continue soldering.
+
 ## Finish Through Hole Soldering
 
 Then solder the rest of the through hole components including:
 
 - Female sockets 1x20 J2 and J3
 - Female socket 1x8 for the BME280 J5
+- BME280 sensor with 1x4 male pin header
 - Female socket 1x4 for the MPU6050 J4
+- MPU6050 sensor with 1x8 male pin header
 - Green LED1 and Blue LED2
 - JST connector 
 - Qwiic adapter board
 - Male 1x4 pin header
+- Raspberry Pi Pico microcontroller
+- micro USB cable, or micro USB adapter for USB-C cable
 
 ![IMG_6054](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1b7e4b77-003a-4c2c-a926-52f5e0f9bbc3)
 
+Start with J2 and J3 the female 1x20 sockets for the Raspberry Pi Pico microcontroller. They need to be installed vertically and with the right spacing, otherwise the Pico won't plug in.  Use blue putty and the Pico to help hold the sockets in place as shown:
 
-Start with the two components installed on the bottom of the PCB: the Stacking GPIO header J1 and the female socket 1x8 right angle connector J4:
+![IMG_6055](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a5fcefc4-8460-4e0a-b68d-b37f427b13bc)
 
-![IMG_0171](https://user-images.githubusercontent.com/25288070/228096028-d29d980c-3c3e-4b5f-88e2-14d5bf837b9c.jpeg)
+Flip the PCB upside down and solder one pin on each header:
 
-![IMG_0172](https://user-images.githubusercontent.com/25288070/228096159-93261727-799c-4a25-ba96-b28b8f816e53.jpeg)
+![IMG_6056](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/e556a6d3-7eda-45b1-b19d-6883bc9c1073)
 
-Then on the top of the PCB, install the 1x8 female socket J3 and the 1x4 female socket J2:
+Look carefully from the side to be sure it is vertical and spaced correctly:
 
-![IMG_0173](https://user-images.githubusercontent.com/25288070/228096207-f1ab3704-ae11-4808-b93c-ef940d1e92ee.jpeg)
+![IMG_6057](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b77cf455-b966-493f-916b-2db88e4d2c16)
 
-![IMG_0174](https://user-images.githubusercontent.com/25288070/228096299-644c4524-31b9-465d-b673-187917ae2dd0.jpeg)
+![IMG_6058](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a9b94c96-1fc3-4915-92dd-e5dc83142308)
+
+Carefully solder the remaining pins, being careful not to bridge any pins:
+
+![IMG_6061](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c7ced202-e0dd-47f7-9f35-545bea94b2ea)
+
+## Pico Testing
+
+For this test, you will need the PCB, the Raspberry Pi Pico which has been programmed, and a micro USB cable plugged into your computer with the Arduino IDE software installed.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
+
+Plug the Pico into the PCB with the micro USB towards the edge of the PCB and connect the micro USB cable
+
+![IMG_6063 copy](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/67498558-2872-4ccf-a906-31cc7423492b)
+
+On your computer, run the Arduino IDE.  Plug the USB cable into your computer, and select the Serial Monitor in the Arduino software.
+
+You should see messages displaying such as:
+
+
+
+## Pico and Pi Zero Testing
+
+For this test, you will need the PCB, the Raspberry Pi Pico which has been programmed and the Pi Zero W with the SD card which has also been programmed.  If your Pico or Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
+
+Plug the Pi Zero W into the bottom of the PCB and plug the Pico in the top with the micro USB facing the edge of the PCB.  Plug in the USB-C power cable:
+
+![IMG_6064](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/80689841-112e-4bbb-89ff-3dc5cc4456c7)
+
+The red LED should immediately illuminate, followed by the green LED, then the blue LED should go on and off.  The Pico green LED should blink about once every second.
+
+
 
 Retest all functionality after this.
 
