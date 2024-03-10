@@ -23,9 +23,33 @@ You will need:
 
 Here is a [video of this step.](https://villanova.zoom.us/rec/play/F3U_hN0hAW-4CJAz4yK8wrXNVn-8qncBBv3ZC8mHwy7Nf0w1dnyUnG4Dc-XU4ewrPXGsfyEu0OI9xeA3.LaiS3KYnuP4yPhEX?autoplay=true&startTime=1680276260000)
 
-## Testing Pico and Solar Boards
+## Testing Battery and STEM Payload Boards
 
-First, test the Pico and Solar Boards together.  The two boards will be connected using a ribbon cable allowing the two boards to sit flat without having to stack them.  The boards will be powered through the micro USB cable connected to the Pico.  
+First, test the Battery and STEM Payload boards together.  
+
+Plug the Pi Zero W into the bottom of the Battery board
+
+Plug a 20x2 pin GPIO stacking header on top of the Battery board
+
+Plug the STEM Payload board on top of the Battery board.
+
+Make sure the RBF plug is inserted in the STEM Payload board.
+
+Plug a JST jumper cable between the Battery Board and the STEM Payload Board.
+
+Plug the USB-C charger into the wall and into the USB-C connector on the Pico board. 
+
+![IMG_0271](https://user-images.githubusercontent.com/25288070/229136171-54af2527-1056-4a4b-b586-573ae7bba507.jpeg)
+
+Remove the RBF pin and Pi Zero should power up.  Log into the Pi Zero after 30 seconds.
+
+Type a `CubeSatSim/config -v` and return in the Serial Monitor and you should see the battery charging with a slightly larger negative current.
+
+Verify that the voltages and currents in the Ground Station in FoxTelem in the Health tab agree with the Serial Monitor voltages and currents.
+
+Remove the USB-C cable and the Pi Zero should keep running but the red LED will go out.
+
+The Battery should show a lower voltage and a positive current indicating that the CubeSatSim is running on battery.
 
 Connect the boards via the ribbon cable, being very careful not to rotate the boards, which would change the pins and could possibly damage the boards.   Here's how the ribbon cable plugs into the Pico board:
 
@@ -33,28 +57,20 @@ Connect the boards via the ribbon cable, being very careful not to rotate the bo
 
 Note that the white connector housing is bigger than female GPIO connector, so it is possible to insert it offset by one row of pins.  This could damage both boards.  So double check to make sure that the connector is centered in the white housing before powering the boards.
 
-Plug the USB cable into your computer to power the boards.
+Log into the Pi Zero.
 
-![IMG_0279](https://user-images.githubusercontent.com/25288070/229262153-e0cd6a38-f6df-452f-8dff-7eb36d71a0c0.jpeg)
-
-The Pico board should power up normally.
-
-Run the Arduino IDE on your computer and open the Serial Monitor.
-
-Type a `v` in the Serial Monitor then return and look for this output showing the sensors.
+Type a `CubeSatSim/config -v` then return and look for this output showing the sensors.
 
     Read INA219 voltage and current
 
     Querying INA219 voltage and current sensors
-    +X   (1 0x40) Voltage:  1.05V  Current: -0.05 mA
-    +Y   (1 0x41) Voltage:  0.95V  Current: 0.10 mA
+    +X   (1 0x40) Voltage:  0V  Current: -0.05 mA
+    +Y   (1 0x41) Voltage:  0V  Current: 0.10 mA
     +Bat (1 0x44) Voltage:  4.40V  Current: 0.20 mA
-    +Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA
-    -X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA
-    -Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA
-    -Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA
-
-Note that the Batt voltage is not reading the battery since is not yet connected.  Instead, it is measuring the 5V from the micro USB cable through a diode drop, so it should be a little less than 5V.
+    +Z   (2 0x40) Voltage:  0V  Current: -0.30 mA
+    -X   (2 0x41) Voltage:  0V  Current: -0.10 mA
+    -Y   (2 0x44) Voltage:  0V  Current: -0.10 mA
+    -Z   (2 0x45) Voltage:  0.V  Current: -0.10 mA
 
 Open FoxTelem in your Ground Station and verify that you are receiving packets. I would recommend putting both the CubeSatSim and FoxTelem in BPSK mode 3 (three blinks).  
 
@@ -62,24 +78,17 @@ Open FoxTelem in your Ground Station and verify that you are receiving packets. 
 
 If you don't see a signal in FoxTelem after the morse code, try plugging the Solar Board underneath the Pico board without any ribbon cables.  If the signal appears in FoxTelem, the issue is with the ribbon cables and not your boards.  If still no signal, try unplugging the Solar Board so only the Processor Board is powered up.  
 
-If the signal appears, you might need to remove R11 and R12 on the Solar Board - talk to your instructor on how to do this.
-
-![IMG_0618](https://user-images.githubusercontent.com/25288070/234888877-9a9f55a3-b1dc-487c-89b7-07ffb58b25a0.jpeg)
-
-![IMG_0619](https://user-images.githubusercontent.com/25288070/234888888-a733a27a-b41b-4e8f-baab-256398c248d5.jpeg)
-
-
 Verify that the voltages and currents in the Health tab agree with the Serial Monitor voltages and currents.
 
 ![image](https://user-images.githubusercontent.com/25288070/233700978-e51e972c-8d3d-4d9f-96a6-657239bfd59c.png)
 
-Plug a solar panel into one of the +X panels.  Type a `v` and return in the Serial Monitor and verify that you see a change in voltage for +X. You should also see the change in voltage in FoxTelem.  Plug in the LED lamp and shine it on the solar panel.   Type a `v` and return in the Serial Monitor and verify that you see an increase in voltage for +X by typing a `v` and checking the voltage in FoxTelem. 
+Plug a solar panel into one of the +X panels.  Type a `CubeSatSim/config -v` and return in the Pi Zero and verify that you see a change in voltage for +X. You should also see the change in voltage in FoxTelem.  Plug in the LED lamp and shine it on the solar panel.   Type a `CubeSatSim/config -v` and return in Pi Zero and verify that you see an increase in voltage for +X on the Pi Zero and checking the voltage in FoxTelem. 
 
-## Testing Pico, Solar, and Battery Boards
+In the Pi Zero, type the command `sudo shutdown now` to shutdown the Pi Zero.  After 30 seconds, plug in the RBF pin.
 
-Next we will test the Pico, Solar, and Battery Boards together.
+## Testing STEM Payload, Solar, and Battery Boards
 
-Unplug the USB cable from your computer.
+Next we will test the STEM Payload, Solar, and Battery Boards together.
 
 Assemble the Remove Before Flight (RBF) plug by screwing the black cap onto the 3.5mm plug and inserting the split ring of the RBF tag into the cap:
 
@@ -87,15 +96,21 @@ Assemble the Remove Before Flight (RBF) plug by screwing the black cap onto the 
 
 ![image](https://user-images.githubusercontent.com/25288070/233649709-7a4ea3e9-e612-40df-ba93-6ce09cb94541.png)
 
-Plug the RBF plug into the Processor Board.
+Make sure the RBF is plugged in.
 
-Connect the Battery board to the other boards using the ribbon cable.  Again, double check the configuration.
+Plug a stacking GPIO header into the STEM Payload Board.
+
+Plug another JST jumper into the STEM Payload Board.
+
+Plug the Solar Board on top of the STEM Payload Board.
+
+Plug the other end of the JST jumper to the Solar Board.
 
 With the RBF plug still plugged in, plug the USB cable back into your computer.
 
 ![IMG_0270](https://user-images.githubusercontent.com/25288070/229135876-247fcf85-9086-47fa-9512-6defa0962f36.jpeg)
 
-Type a `v` and return in the Serial Monitor and you should see the correct battery voltage and the battery charging with a negative current.
+Type a `CubeSatSim/config -v` and return in the Pi Zero and you should see the correct battery voltage and the battery charging with a negative current.
 
     Read INA219 voltage and current
 
@@ -110,13 +125,6 @@ Type a `v` and return in the Serial Monitor and you should see the correct batte
 
 Verify you also see this in FoxTelem.
 
-Plug the USB-C charger into the wall and into the USB-C connector on the Pico board. Make sure the switch is set to on (down side of switch is towards the USB-C connector).
-
-![IMG_0271](https://user-images.githubusercontent.com/25288070/229136171-54af2527-1056-4a4b-b586-573ae7bba507.jpeg)
-
-Type a `v` and return in the Serial Monitor and you should see the battery charging with a slightly larger negative current.
-
-Verify that the voltages and currents in the Ground Station in FoxTelem in the Health tab agree with the Serial Monitor voltages and currents.
 
 Next, unplug the USB cable from your computer.  The red LED should stay on if the USB-C charger is plugged in and switched on.
 
