@@ -32,9 +32,9 @@ First, we will solder the essential through hole components and then test the bo
 ![IMG_6018](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/87b72928-ca19-42ce-b43c-35c35ac28202)
 
 - Red LED (LED5), Green LEDs (LED3) and Blue LEDs (LED4)
-- Stacking GPIO header J1
 - Switch S1
 - RBF Switch X1
+- Stacking GPIO header J1
 
 First, install the LEDs, being careful not to mix up the colors.  The LEDs have a polarity which is indicated by the positive lead being longer than the other lead.  In the photo above, the positive lead is indicated by a + which is also marked on the PCB.  Also, if you look carefully on the lens, you will see the negative lead has a flattened edge.  For all the LEDs, the positive lead is furthest from the edge of the PCB, and the flattened edge is on the side of the edge of the PCB. 
 
@@ -58,6 +58,28 @@ Solder the other pin and trim the leads with the side cutters:
 Here's how it looks:
 
 ![IMG_6022](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/842516e9-c233-43ef-bd7e-6fa8a3cf895e)
+
+Flip the PCB over again to the bottom and insert the stacking GPIO header J1:
+
+![IMG_6034 copy](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a0558ec9-de16-410e-8a98-1fb52b53e072)
+
+Flip it over the to the top again and it should look like this:
+
+![IMG_6023](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/888088fa-5676-490a-978a-e4d4263c77a5)
+
+Solder only one pin on each side of the header:
+
+![IMG_6024](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/43fe38bc-5cde-4c82-9176-3325d9623797)
+
+Check carefully that it is fully inserted and straight:
+
+![IMG_6027](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/f16e617d-a947-4d07-ad68-b2444978a19e)
+
+Solder the rest of the pins, being careful to use a minimum of solder and don't bridge any pins:
+
+![IMG_6028](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5c2f5e21-3f88-41ba-b0c2-8bd4f42c8030)
+
+You are now ready for some initial testing!
 
 ## Initial Testing
 
