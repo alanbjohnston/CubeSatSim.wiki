@@ -4,43 +4,55 @@ These are Part 2 of the instructions for building the Pico Board SMD board.
 
 These instructions are for the through hole components after the all the SMD components have been installed and reflowed.
 
-# Pico Board PCB
+# STEM Payload Board PCB
 
-These are the instructions for building the Pico board with SMD Components. These instructions apply to the v0.5s and v0.6s PCBs.
+These are the instructions for building the STEM Payload board with SMT Components. 
 
-Here is the Pico PCB v0.6s:
+Here's the v1.3.2b PCB:
 
-<img width="716" alt="cubesatsim-pico-0 6s_top" src="https://user-images.githubusercontent.com/25288070/229362173-89267ea1-1788-4a97-8233-af4c5b8a2a67.png">
+![cubesatsim-STEM-b1 3 2b_top](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1151bf12-03a0-42d4-aaca-912c095218bc)
 
-<img width="715" alt="cubesatsim-pico-0 6s_bottom" src="https://user-images.githubusercontent.com/25288070/229362178-ba86a957-8dbc-4f46-a485-278b5815080b.png">
+![cubesatsim-STEM-b1 3 2b_bottom](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/94e232db-622b-4a85-88e8-6eb565c4c4b9)
 
-Here is the schematic: 
+## Schematic
 
-<img width="1096" alt="Screen Shot 2023-03-25 at 11 58 58 AM" src="https://user-images.githubusercontent.com/25288070/227728305-cc6ca97c-5ce6-4e19-80f4-a280a0718ebe.png">
+Here's the schematic for the v1.3.2 STEM Payload board for reference:
 
-Here is all the info on the Pico v0.6s PCB: [https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/pico/v0.6s](https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/pico/v0.6s)
+<img width="1088" alt="Screen Shot 2023-09-24 at 9 01 13 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/4f45ba39-092f-4420-a57b-9217db91b455">
+
 
 ## Video
 
-Here is a [video of this step.](https://villanova.zoom.us/rec/play/rvRS_Z0eOeyjpSdyZb-7WAvGUWI90PJ1vCKSrS0Dk5GHbdslth4BG9R6i2JbOs2G-b5TYrrfFM6lYZn4.qE0nqLUXomWsXS8x?autoplay=true&startTime=1679928655000)
+Here is a video of this step.
 
 ## Installing the Through-Hole Components
 
 First, we will solder the essential through hole components and then test the board.  These components are:
 
-![228094774-b2474960-6dc2-48a2-b044-0d7590ff3a84](https://user-images.githubusercontent.com/25288070/231241357-9cfa005c-729d-4c1a-98fc-337d427481e6.jpeg)
+![IMG_6018](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/87b72928-ca19-42ce-b43c-35c35ac28202)
 
-- Red LED (LED5), Green LEDs (LED1 and LED3) and Blue LEDs (LED2 and LED4)
-- Female sockets 1x20 for the Pico U1
+- Red LED (LED5), Green LEDs (LED3) and Blue LEDs (LED4)
+- Stacking GPIO header J1
 - Switch S1
+- RBF Switch X1
 
-The female 1x20 sockets for the Raspberry Pi Pico need to be carefully soldered in so they have the right spacing. Otherwise, you won't be able to plug the Raspberry Pi Pico into it.  You can use extra male pin headers to set the spacing by plugging it in at right angles as shown here:
+First, install the LEDs, being careful not to mix up the colors.  The LEDs have a polarity which is indicated by the positive lead being longer than the other lead.  In the photo above, the positive lead is indicated by a + which is also marked on the PCB.  Also, if you look carefully on the lens, you will see the negative lead has a flattened edge.  For all the LEDs, the positive lead is furthest from the edge of the PCB, and the flattened edge is on the side of the edge of the PCB. 
 
-![IMG_0508](https://user-images.githubusercontent.com/25288070/232234545-cdcd46b0-1321-4433-aabc-34d3207b53b8.jpg)
+Insert the three LEDs on the top of the PCB, being careful not to mix up the colors!  Flip the PCB over and bend the leads slightly so they are held in position
 
-Next, install the LEDs, being careful not to mix up the colors.  The LEDs have a polarity which is indicated by the positive lead being longer than the other lead.  In the photo above, the positive lead is indicated by a + which is also marked on the PCB.  Also, if you look carefully on the lens, you will see the negative lead has a flattened edge.  For all the LEDs, the positive lead is furthest from the edge of the PCB, and the flattened edge is on the side of the edge of the PCB.
 
-![IMG_0167](https://user-images.githubusercontent.com/25288070/228095662-ca14f62e-3c48-489f-858f-1ab0b6bf54cf.jpeg)
+Solder one pin on each LED
+
+![IMG_6019](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a093e869-685b-4387-9ef5-1fc79c2a4ce9)
+
+Flip the PCB over and make sure the LEDs are fully inserted and straight.  If they aren't, apply gentle pressure to the LED lens as you reheat the pin.
+
+![IMG_6020](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d71f33d4-0fe1-40a6-8e6d-d4c16832e5b0)
+
+Solder the other pin and trim the leads with the side cutters:
+
+![IMG_6021](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b3e7f068-fea7-4486-b529-cd24a26383cb)
+
 
 ## Initial Testing
 
