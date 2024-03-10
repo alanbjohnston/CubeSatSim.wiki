@@ -122,7 +122,7 @@ Next, test out the pushbutton by pressing and holding the pushbutton until it bl
 
 ![IMG_6046](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/9dce08e7-2d3d-4b69-8219-da47061e531d)
 
-As shown on this video:
+As shown on this video: https://countingfromzero.net/amsat/BlinkSequence.MOV
 
 After waiting 30 seconds for the Pi Zero to shut down, plug in the RBF switch plug into the board, and all the LEDs should go out except for the red LED.
 
