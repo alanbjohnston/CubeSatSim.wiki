@@ -1,8 +1,8 @@
-# Building the CubeSatSim Pico SMD PCB Part 2
+# Building the CubeSatSim SMT PCB Part 2
 
-These are Part 2 of the instructions for building the Pico Board SMD board.
+These are Part 2 of the instructions for building the STEM Payload Board.
 
-These instructions are for the through hole components after the all the SMD components have been installed and reflowed.
+These instructions are for the through hole components after the all the SMT components have been installed and reflowed.
 
 # STEM Payload Board PCB
 
