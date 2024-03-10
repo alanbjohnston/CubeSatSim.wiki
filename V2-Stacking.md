@@ -18,53 +18,95 @@ he three boards in the board stack are shown here:
 
 ![IMG_6963](https://user-images.githubusercontent.com/25288070/221390480-304f6e49-53f8-4d0c-b4dd-313e3c7018d5.jpeg)
 
-The stacking order is (from the bottom, left to right in the above image) [Batt board](V2-Batt), [Pico board](V2-Pico), [Solar board](V2-Solar).  The [ESP32-CAM](ESP32-CAM-for-Pico) plugs into the Pico board. The extra stacking headers are already plugged into the Batt board and the Pico board in this photo.
+# 8.2 Stacking the Boards
 
-The standoffs to use are M2.5.  screws are used on the top and on the bottom through the bottom frame.
+This step will stack the three boards and the Pi Zero.
 
-This image shows the hardware with the left side at the top:
+## Video
 
-![IMG_0293](https://user-images.githubusercontent.com/25288070/229292396-405633ad-c977-47b0-a56e-8184e6d1942d.jpeg)
+Here is a [video of stacking the boards](https://villanova.zoom.us/rec/play/GRGX91be_nW_mDqPL_2KWZoSziuqe8zdnfJiX4n1XZkMJZ0WpLucB7mtMCuo9CTWGRcT_Q-JChma7xh5.8mS2zI0fXfh6x9I-?autoplay=true&startTime=1707682275000)
 
-![IMG_0292](https://user-images.githubusercontent.com/25288070/229292410-33a48662-8e8e-46f3-a9ea-222a7989b08d.jpeg)
+In order to stack the boards, we will need a set of 2.5mm steel, brass, or nylon spacers and two GPIO stacking headers.
 
-The standoffs at the bottom are 4 M2.5 15mm.
+Standoffs are described by the thread size (M2.5 in this case), length of the standoff (6, 10, and 15mm), and length of the standoff threads if any (+6mm). Also M2.5 screws and nuts are used.  Here are the standoff pieces needed for the three board stack along with their names in their correct order and orientation.  On the left is if you order the individual pieces using the BOM.  On the right is if you buy a standoff set such as https://www.amazon.com/gp/product/B08HS7MFYZ/ and combine them.  These instructions will describe the BOM parts with the kit combined parts in parentheses.  The photos may show the combined parts.
 
-The standoffs between each the three boards are made up M2.5 20mm+6mm and M2.5 6mm+6mm.  There are 8 of these.
+![275285798-235e8919-c375-4184-9b94-0055ff5023ca](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/37834eef-de17-4a1d-a268-14269ee2a79b)
 
-Start stacking with the Batt board. The 15mm standoffs go underneath the board, and the four 20mm+6mm, nut, and 6mm+6mm stacks goes on the top.  The resulting stack looks like this:
+If you use the standoff kit, you will need 8x M2.5 screws, 10x M2.5 nuts, 12x 6+6mm, 8x 15+6mm, and 4x 10mm.
 
-![IMG_6965](https://user-images.githubusercontent.com/25288070/221390584-3bbc76dd-a3e1-4963-b7b2-0bf693759840.jpeg)
+You will also need two stacking GPIO headers to give extra spacing between the boards.  They are identical to the ones soldered onto the Battery and STEM Payload boards.
 
-From the side, it looks like this:
+Start with the Pi Zero and two 11mm and 6+6mm standoffs (or wo 10mm and 6+6mm standoffs):
 
-![IMG_6964](https://user-images.githubusercontent.com/25288070/221390593-7a25863f-d24f-4cff-996d-a901fc233a5b.jpeg)
+![IMG_5969](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8c20ef0b-cd45-437e-b394-2bbcf65064d7)
 
-Next, plug the Pico board on top, making sure there is a stacking header in between the boards.  Make sure the RBF plug is inserted, otherwise the CubeSatSim will power up.
+The 11mm goes on top, the 6+6mm goes on the bottom.  They go in the holes closest to get GPIO header pins
 
-![IMG_6966](https://user-images.githubusercontent.com/25288070/221390629-358e3cce-f2c5-4d02-87af-2a9670c66d01.jpeg)
+![IMG_5965](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/13072932-a018-42d8-bcf3-f98932f48363)
 
-Plug the ESP32-CAM board into the side of the Pico board:
+Next, take the Battery board. You will use 4x 23+6mm standoffs, and 2x 18mm standoffs (from the kit, make two sets of 10mm and a nut and a 6+6mm, and four sets of 6+6mm and a nut and a 15+6mm standoff). 
+  
+![IMG_5962](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8bad5fdb-6a99-480c-b0f4-f4ab2961ed99)
 
-![IMG_6967](https://user-images.githubusercontent.com/25288070/221390640-bac5ff0d-b418-460f-b061-b0729e1e260a.jpeg)
+Plug the Pi Zero into the bottom of the Battery board.  The two 18mm standoffs (10mm, nut, and 6+6mm standoffs) will go under the other two corners of the Battery board
 
-Screw the four 20mm+6mm, nut, and 6mm+6mm stack into the board:
+![IMG_5960](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/42731e92-7e03-471b-a81d-b22b16d9b8ec)
 
-![IMG_6968](https://user-images.githubusercontent.com/25288070/221390673-8c92bbbd-16d6-4ed1-ae70-e97e0ef8b2f3.jpeg)
+Screw the four 23+6mm standoffs (6+6mm, nut, and 15+6mm standoffs) into the top of the Battery board
 
-Next, plug the Solar board on top, meowing sure there is a stacking header in between:
+![IMG_5959](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/fdd5b4d7-3fc8-430b-a6f9-c15a3ccd0222)
 
-![IMG_6969](https://user-images.githubusercontent.com/25288070/221390684-55c43618-4aca-45cd-a13c-45db5b4ba6cc.jpeg)
+Next, put a stacking GPIO header onto the Battery board so the STEM Payload board can be plugged on top:
 
-Secure the Solar board with four screws:
+![IMG_5937](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/bf0fa329-a1e4-4c1d-98cf-98d107d6b466)
 
-![IMG_6970](https://user-images.githubusercontent.com/25288070/221390691-af0df0fe-de1e-4d69-8c34-ace99e32d4a2.jpeg)
+If you are building the tape measure antenna version, it will look like this:
 
-The four remaining screws are to secure the stack to the bottom of the frame.
+![t_IMG_5935](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/07970b70-b7a4-4f26-b362-259cc3bdd676)
 
-The resulting stack looks like this:
+Next, use four 23+6mm standoffs (make up four more  6+6mm, nut, and 15+6mm standoffs) and screw them into the top of the STEM Payload board.  If the SMA antenna is in use, make sure the coax cables are screwed in.
 
-![IMG_6660](https://user-images.githubusercontent.com/25288070/214890335-71688aa8-e91b-49f6-b0cc-8a8b9df09509.jpg)
+![IMG_5941](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/cefd4735-99d5-475b-aa76-b3acdc9327ac)
+
+Here's how it looks from the sides:
+
+![IMG_5943 2](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/019e1348-d0ca-4c44-b89b-e3050615459c)
+
+![IMG_5944](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d21c1ca6-d727-4507-85e6-c495b020857c)
+
+Another stacking GPIO header is plugged into the top of the STEM Payload board so that the Solar board can be plugged in on top
+
+![IMG_5947](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/418aa147-e607-42d1-8fc3-937ce8b0ad11)
+
+If you are building the tape measure antenna version, it will look like this:
+
+![t_IMG_5933](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8de88ada-721c-4453-b32b-f0ab2e79756d)
+
+Now plug the Solar board on top.  Connect the JST cable from the Battery board and the JST cable from the STEM Payload board.  It doesn't matter which connector you use.
+
+![IMG_5949](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/fec1b884-9954-4911-9163-9adb44be4a60)
+
+Use four M2.5 screws to secure the board
+
+![IMG_5952](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8948f11d-9ed9-4b35-9ee1-652d8f2cd3b8)
+
+If you are building the tape measure antenna version, here's how it looks:
+
+![t_IMG_5929](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/767f3bac-6e07-4ce8-9acd-25d4e450db7a)
+
+Here's how it looks from the side with the SMA antennas:
+
+![IMG_5954](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/0ccec5b0-70e6-4fd1-bc6b-e0bf1f63aa26)
+
+![IMG_5955](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/421ace29-3615-49fc-939b-3969c7440b55)
+
+![IMG_5957](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/2b588a39-e9b2-4cbd-ad8f-f7d9f2e673b5)
+
+You can test the CubeSatSim by removing the RBF pin.  Unless the batteries are fully depleted (NiMH batteries normally come charged up), the green light on the Pi will flicker and the CubeSatSim will boot up and start running.  
+
+The green LED on the Main Board will be lit up after booting is complete and the software is running.  The blue LED on the Main Board will be lit up when the CubeSatSim is transmitting.  The red LED on the Main Board will be lit up when the battery is being charged by either the micro USB power supply.
+
+The pushbutton on the Main Board can be used to reboot or shutdown the CubeSatSim.  Pressing and releasing the pushbutton will cause the green LED to turn off and the Pi to reboot. Pressing and holding the pushbutton until the green LED flashes three times slowly then releasing will shutdown the Pi.  Once it has shutdown, it is safe to plug the RBF pin back in.  Pressing the pushbutton with the RBF pin inserted will not turn on the Pi.
 
 You should now test thoroughly the board stack by running these tests: [V2 CubeSatSim Test Plan](V2-CubeSatSim-Test-Plan)
 
