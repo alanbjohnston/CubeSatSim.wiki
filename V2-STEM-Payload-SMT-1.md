@@ -18,6 +18,8 @@ Here's the schematic for the v1.3.2 STEM Payload board for reference:
 
 <img width="1088" alt="Screen Shot 2023-09-24 at 9 01 13 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/4f45ba39-092f-4420-a57b-9217db91b455">
 
+https://github.com/alanbjohnston/CubeSatSim/blob/2fb3b02f10ab5b119891897827e346d461e7886e/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2b_schematic.pdf
+
 ## Video
 
 Here is a video of this step.
