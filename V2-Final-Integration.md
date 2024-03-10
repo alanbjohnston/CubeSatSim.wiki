@@ -5,8 +5,6 @@ You will need:
 * Board Stack of three boards, fully tested
 * Frame parts and hardware and solar panels, with test fit complete
 
-![IMG_0314](https://user-images.githubusercontent.com/25288070/229375375-2c84e889-7784-48ae-b994-76427720b406.jpeg)
-
 ## Video
 
 A video of [this step is available
