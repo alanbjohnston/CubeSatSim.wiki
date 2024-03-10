@@ -1,74 +1,153 @@
-# Battery Board v0.2
+# 5. Battery Board 
 
-These are the instructions for building the Battery board. These instructions apply to the v0.2 board.
+These instructions are to build and test the Battery board version v1.3.2.1.
 
-Here is the Batt PCB v0.2:
+![IMG_5695](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c4410a8e-09fc-4c3a-948d-28c0afd5b497)
 
-<img width="617" alt="Screen Shot 2023-01-21 at 10 26 04 PM" src="https://user-images.githubusercontent.com/25288070/213960923-7ed11efc-94cc-4cca-ae35-bf52bc10b7e1.png">
+Here is the PCB top and bottom:
 
-<img width="608" alt="Screen Shot 2023-01-21 at 10 26 12 PM" src="https://user-images.githubusercontent.com/25288070/213960925-860f2db5-f12d-477e-ac29-4888720dafa8.png">
+<img width="712" alt="Screenshot 2024-01-15 at 4 28 38 PM" src="https://github.com/alanbjohnston/CubeSatSim/blob/7bdc7b40408baa588a83d360d2112190a803403d/hardware/beta-v1.3.2/cubesatsim-battery-b1.3.2.1b_top.png">
 
-And the schematic:
-<img width="1085" alt="Screen Shot 2022-09-27 at 11 06 19 AM" src="https://user-images.githubusercontent.com/25288070/192564001-d8d2b159-8a21-41a4-b2fb-f540811350da.png">
+<img width="708" alt="Screenshot 2024-01-15 at 4 28 45 PM" src="https://github.com/alanbjohnston/CubeSatSim/blob/7bdc7b40408baa588a83d360d2112190a803403d/hardware/beta-v1.3.2/cubesatsim-battery-b1.3.2.1b_bottom.png">
+
+Here is the schematic
+
+<img width="1012" alt="Screenshot 2024-01-23 at 1 18 37 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c799e54d-9be0-4501-8a5c-b5c87acad45a">
+
+https://github.com/alanbjohnston/CubeSatSim/blob/beta/hardware/beta-v1.3.2/cubesatsim-battery-b1.3.2.1_schematic.pdf
+
+Here is the board with the top on the left with the AMSAT logo and the bottom on the right:
+
+![IMG_5756](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b05f8c73-1418-4a2d-a1fe-a9fdc0ee99ee)
+
+You will need these tools:
+
+- Safety glasses (to protect eyes while soldering or trimming leads) 
+- Soldering iron and solder (I use lead-free solder, but leaded solder is easier to work with)
+- Liquid flux, either in a bottle or pen
+
+Other tools that are helpful:
+- Multimeter (to read battery voltage)
+- [Blue mounting putty](https://www.amazon.com/Loctite-Fun-Tak-Mounting-2-Ounce-1087306/dp/B001F57ZPW/ref=sr_1_5_pp?crid=16JRC8JX6P0SD&keywords=blue%2Bputty&qid=1704722289&sprefix=blue%2B%2Caps%2C1090&sr=8-5&th=1)(to hold components in place while soldering) 
+
+## Checklist
+
+The BOM has a sheet "By Steps" which lists the parts needed for each step in order. https://docs.google.com/spreadsheets/d/1Ta5UaJcinGozcheROrkfwXdGSDUZrXvQ1_nbIBdIIOY/edit?usp=sharing If you have a Google account, you can make a copy of this spreadsheet ("File" then "Make a Copy") and check off each part as you install it.
+
+For example, here is the checklist for this step:
+
+![BOM Checklist](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/62c512fd-9211-4f0b-8740-caf6f04b5348)
+
+# Battery Board Instructions
 
 ## Video
 
-A video of this step is [here.](https://villanova.zoom.us/rec/play/3_yN-EUKhhDQsvn5ILA48wZxsriO_k4XboKdu3KvTKidkMKCEEXye9bt1M3o6k4Wjde5ewhxtA9jV3xw.Uk3VLnjEX97NqSjW?autoplay=true&startTime=1679933110000)
+Here is a [video of this step](https://villanova.zoom.us/rec/play/uGsTsKK9oBwnv5tTgicE2Hr9heWTZFQRsTdmqi6teJKdVNaeWxu746AqruP7Lp_2lBIF6BMKfvJuJ6yo.Ez0VckQXLCbhL7Oq?autoplay=true&startTime=1706199108000). 
 
 ## Assembly
 
-All the files for this board are here. [https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/batt/v0.2](https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/batt/v0.2)
+The Battery Board stacks on top of the Pi Zero and under the STEM Payload Board. 
 
-The battery board components are:
-* Batt PCB v0.2
-* Stacking GPIO header
-* 3 cell battery holder
-* mounting square
-* 3 NiMH AA batteries
-* zip tie
+## SMT Steps
 
-IMPORTANT NOTE: The v0.2 PCB says `4 cell NiMH batteries` but we are using a 3 cell holder and 3 cells instead.
+Start by mounting U2, R1, and C1 SMT components.
 
-IMPORTANT NOTE: There is a JST 2.0 connector on the board but the new design supplies power through GPIO pin 4 so this connector is only needed for other uses.
+Apply solder paste using the stencil, then mount the components with tweezers.  Note the orientation of U2, with the pin one strip facing up.
 
-IMPORTANT NOTE: If the RBF switch is not installed (or JP5 not cut) or the RBF pin not inserted, the Pico will power up when the Batt board is plugged into the GPIO header stack.
+Run the board through the Reflow Oven on Wave 2.
 
-![IMG_0179](https://user-images.githubusercontent.com/25288070/228092374-3b1a46cc-91af-46c8-8eee-9907e236265a.jpeg)
+After it cools down, continue with the Through Hole Steps.
 
-Flip the PCB over to the bottom side and install the GPIO stacking header:
+## Through Hole Steps
 
-![IMG_0180](https://user-images.githubusercontent.com/25288070/228092401-65a8d4f8-1f25-40bf-ad6d-15409d058623.jpeg)
+You will need the following parts to make the Battery board as described in the BOM https://cubesatsim.org/bom-beta:
 
-Flip the PCB over the top side and carefully solder only the 4 pins on either side of the GPIO connector:
+- Battery PCB
+- Stacking GPIO header J1
+- Three Nickel Metal Hydride (NiMH) cells (AA size) 
+- Battery holders (AA size) BT1 and BT2
+- JST 2.0 jumper cable
+- JST 2.0 connector JP1
+- Two small zip ties
 
-![IMG_6578](https://user-images.githubusercontent.com/25288070/213876686-90f71b6c-f9be-434a-b7ed-d2b12993c5b1.jpeg)
+The parts are shown here:
 
-Stick the mounting square on the PCB ready to mount the battery holder:
+![IMG_5644](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d94a38ba-1dd8-4a4b-ac13-038caddb45e5)
 
-![IMG_0181](https://user-images.githubusercontent.com/25288070/228092542-2d695c8e-6110-45fd-aa6c-c03e49b87f15.jpeg)
+Flip the PCB upside down and mount the stacking GPIO header J1 on the bottom of the PCB:
 
-Mount the 3 cell battery holder on the PCB top:
+![IMG_5666](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/929d9d40-20b9-4fa2-95b8-5d4c7c8a0299)
 
-![IMG_0182](https://user-images.githubusercontent.com/25288070/228092586-195c5623-4e9c-4d4f-9a83-1a8c1fe6deeb.jpeg)
+Insert it on the bottom as shown:
 
-Flip the PCB upside down and solder the two pins:
+![IMG_5667](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8ddea39d-3b5b-4c78-8a75-af677b6c05b7)
 
-![IMG_6581](https://user-images.githubusercontent.com/25288070/213876756-14a5b2f3-6132-4bcc-bbfc-3ca2c2db9681.jpeg)
+Flip the PCB to the top.  Solder one pin on either side, using the pad next to each pin to heat both the pin and the pad:
 
-Trim the leads after soldering:
+![IMG_5669](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/47e41805-9d1b-4859-bad7-157cd4e39151)
 
-![IMG_6582](https://user-images.githubusercontent.com/25288070/213876768-bd3e0466-e01d-44ee-a2a8-4cb2b4c09097.jpeg)
+Make sure the GPIO header is fully inserted and straight and on the correct side:
 
-Insert the 3 NiMH AA batteries:
+![IMG_5670](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/46882d76-f198-4279-930d-99a519d37c26)
 
-![IMG_0183](https://user-images.githubusercontent.com/25288070/228092637-7abef203-8f69-468b-af9d-bb51081b2491.jpeg)
+Only solder six pins on either side, as shown in the next photo.  
 
-Check for a voltage around 5V with a multi meter set to DC voltage using the BAT+ and BAT- terminals on the top of the PCB:
 
-![IMG_0193](https://user-images.githubusercontent.com/25288070/228092664-d55e3253-ec5a-4850-a3c6-4d7692eab6c1.jpeg)
+On the top of the PCB, first mount the battery holder BT1 and battery holder BT2:
 
-Secure the batteries with the zip tie.
+![IMG_5696](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/76c0a8c9-bb2c-481f-8d56-80dff97b3a0d)
 
-Cut off the tail of the zip tie after tightening.
+There is a small tab on the bottom of the battery holders that fits in a hole in the PCB - make sure it is inserted so the battery polarity is correct and the holder is flat against the PCB.
 
-The Battery board is now ready for [V2 Flat Sat Testing](V2-Flat-Sat-Testing)
+Also, the dual battery holder BT2 is a little close to the standoff hole on the bottom left of the PCB, as this photo shows:
+
+![IMG_5648](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/084af3e8-6cb2-4a19-9bf5-c89e8f791500)
+
+![IMG_5696](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8e773dda-36d0-44dc-b100-03f04e234904)
+
+Here's how it looks with both battery holders soldered in:
+
+![IMG_5655](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d777d776-aea7-4633-b4d3-a907515634cf)
+
+Next, on the top of the PCB, insert the JST connector JP1. 
+
+![IMG_5672](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c8b2bfac-62a6-4f6f-ad62-0af8980d8053)
+
+Make sure the slot is facing the edge of the PCB and hold in place with blue putty:
+
+![IMG_5673](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/3bb679af-099e-44e5-a54d-c1e96e4c29ba)
+
+Solder the pins on the other side:
+
+![IMG_5674](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/098162e0-4b55-4817-a5e0-dfd421293b03)
+
+Here's how it looks from the side:
+
+![IMG_5676](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/aef78a72-ee7c-493f-a684-eca1ce1637e1)
+
+The batteries can be inserted and secured with zip ties:
+
+![IMG_5677](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/e2af4b4d-2e60-42ef-bfd0-5d2ff71534e1)
+
+The two zip ties are inserted through the holes as shown:
+
+![IMG_5678](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/682db57b-f21d-45e8-9096-a320e1916b0d)
+
+Close the zip ties, tighten, and cut off the excess:
+![IMG_5679](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/be313fa1-324f-4400-a546-2f7fafec85d5)
+
+Here's how it looks on the bottom:
+
+![IMG_5680](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/19dd9972-4dd2-439f-9e6d-c6992b2749c3)
+
+It is a good idea to test your battery polarity using a voltmeter.  Use the BAT+ (J1) and BAT- (J2) test points on the board, being very careful not to short them together:
+
+![IMG_5691](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/745f7f42-07aa-4718-adae-ef787ec02a04)
+
+If you read a positive voltage in the range 3V - 4.5V, your Battery board is "nominal" and ready to be used.  If you get a negative voltage, check that the red and black test leads are plugged into the positive and common inputs on your meter, or that your batteries aren't inserted backwards.
+
+Here's how the completed board looks with the JST jumper wire connected to the JST connector:
+
+![IMG_5695](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c4410a8e-09fc-4c3a-948d-28c0afd5b497)
+
+The next step is to [assemble the Solar Board](v1.3.2-6.-Solar-Board).
