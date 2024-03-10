@@ -9,59 +9,138 @@ You will need:
 
 ## Video
 
-A video of [this step is available here.](https://villanova.zoom.us/rec/play/ukD4fJ3LPYbJnXlvqflhebf1jnkTjl-FVf9-UjaNo8I1G_Djt8pGSF7SzZPyzWFASyEOCyl8sehOmCyd.TWNLH6P-LKaSr_37?autoplay=true&startTime=1680459050000)
+A video of [this step is available
 
-First attach the Board Stack to the Frame Bottom (with -Z solar panel) with screws.  Put the Board Stack upside down (Solar Board facing down) and align it as shown here looking down on the bottom of the Battery Board:
 
-<img width="856" alt="229375388-c786f2ce-3b14-4f6a-8bc7-cd86f2ea648f" src="https://user-images.githubusercontent.com/25288070/232239653-91b3cf50-a919-4e5c-b61d-d2debb46cbb6.png">
+The Board Stack is now ready to go into the Frame.  
 
-Then, put the -Z frame bottom on the Board Stack and secure with four screws through these four holes.  Start each screw with a few turns, but don't tighten then until all four screws are started.
+## Video
 
-<img width="979" alt="229375392-657a8c3b-2152-491a-af0a-fd0f6bfb06ae" src="https://user-images.githubusercontent.com/25288070/233729099-c0e16e5d-fb0b-4a29-8b78-8e3f8c3fe28c.png">
+Here is a [video of the frame assembly](https://villanova.zoom.us/rec/play/LdkgtsyjOpDn15pW68ttbLsNNSVbhu3_VaL7eeFSZy39_VaUWICW8cn1LCbcq1iFijgWoNWMG7hPWrQ.5xbQyurD4pF_Lhuq?autoplay=true&startTime=1703097553000)
 
-Flip the Board Stack right side up so the Solar Board is on the top. Plug the -Z solar panel JST connector into the Solar board.
+The 1U frame of the CubeSatSim has solar panels on each face, which are labeled by the Cartesian axes X, Y, and Z. For the sides that face in the direction of the axes (see https://en.wikipedia.org/wiki/Cartesian_coordinate_system#/media/File:Coord_system_CA_0.svg), they are labeled +X, +Y, and +Z.  For the sides that face in the opposite direction, they are labeled -X, -Y, and -Z.  The CubeSat Design Specification (CDS) standard also has drawings showing the X, Y, and Z sides of a 1U CubeSat https://www.cubesat.org/cds-announcement. Here is a figure from that document:
 
-Then attach the -X Frame side, making sure the Camera isn't blocked by the solar panels. If the tape measure antenna is used, make sure it comes out between the solar panels. If necessary, move the solar panels slightly. 
+![X Y Z Coordinates](http://countingfromzero.net/amsat/camera/X_Y_Z_CubeSat.PNG)
 
-<img width="894" alt="S:Users:alan:Desktop:Screen Shot 2023-04-02 at 3 41 42 PM pngcreen Shot 2023-04-02 at 3 41 42 PM" src="https://user-images.githubusercontent.com/25288070/229375467-5dadb2a0-d727-4b76-bf57-ccf03dfd76fc.png">
+On the CubeSatSim, the **+Z side** is the top of the CubeSatSim, the **+X side** has the pushbutton, micro USB connector, and the LEDs.  The **-X side** has the Camera.  The STEM Payload printed circuit board has the axes labeled on it as well.
 
-Secure the -X Frame to the -Z Frame using the plastic screws and nuts.
+In the [Step 6. Solar Panels and Frame](v1.3-6.-Solar-Panels-and-Frame) you soldered the JST connectors to the solar panels, did a test fit of the frame parts, and mounted the solar panels on the top (+Z), bottom (-Z), and sides (+X and -X).
 
-![IMG_0318](https://user-images.githubusercontent.com/25288070/229375440-d41f20a8-bb20-4844-92a4-ee8c4a848e2f.jpeg)
+To build the frame, we will now attach the board stack to the bottom frame, then attach the two sides, then the top.   
 
-Plug the -X solar panels into the Solar board.
+![292069094-f5535e82-49a3-46b0-96d9-933eb7f3b628](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b658e314-dc55-4373-b0db-ea51c5fceb60)
+ 
+Four screws mount the bottom of the board stack to the frame bottom. In this photo, the LEDs and other connectors are facing to the left. The Pi Camera ribbon cable is routed as shown here:
 
-Then attach +X Frame side, making sure the LEDs, pushbutton, RBF switch, and USB-C charging port aren't blocked by the solar panels.  If the tape measure antenna is used, make sure it comes out between the solar panels. If necessary, move the solar panels slightly.
+![IMG_4901](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/f81d271d-ca5a-4d1b-bc46-ce3ca3f0a2e3)
 
-<img width="1423" alt="Screen Shot 2023-04-02 at 3 42 25 PM" src="https://user-images.githubusercontent.com/25288070/229375464-1080c23d-3595-49c9-8de0-ded1595f8210.png">
+Place the -Z frame on top and secure with four screws:
 
-Secure the +X Frame to the -Z Frame using the plastic screws and nuts.
+![IMG_4904 2](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/64859f26-d184-4193-9dfe-928cf35c2e74)
 
-![IMG_0320](https://user-images.githubusercontent.com/25288070/229375432-f0dedc1d-5774-47eb-bb04-2383023fcd75.jpeg)
+Flip it so the -Z frame is on the bottom. Here's how it looks from the +X side, the side with the LEDs and connectors.  
 
-Plug the +X solar panels into the Solar board.
+![IMG_4905](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/9ecc6abd-3268-47f9-80e9-7224f35f2215)
 
-Then attach the +Y solar panels and -Y solar panels to the Frame and plug into the Solar board.
+The Pi Camera should face outward on the **-X side** opposite the LEDs and switches as shown here:
 
-Plug the +Z solar panel connector on the top frame into the board.  If the SMA antenna is in use, connect the SMA coax to the frame:
+![IMG_4907](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/34c3a0ae-3d48-44a9-acec-58e1ebc3ee65)
 
-![IMG_7043](https://user-images.githubusercontent.com/25288070/221473101-ade6c9b2-d968-4159-9159-d843ceef340e.jpeg)
+The solar panel JST connectors plug into the Solar board on the top of the stack.  Start by plugging in the JST connector from the bottom frame into the -Z solar panel connector on the Solar board.
 
-Carefully lower the top frame into place.  The SMA coax will need to be bent.  This photo with a solar panel removed shows the coax:
+If you are using the SMA antennas, make sure the SMA coax cables are screwed into the STEM Payload board.
 
-![IMG_7045](https://user-images.githubusercontent.com/25288070/221473226-81284044-dd14-4dea-b712-4f40a5eb8a4b.jpeg)
+The first frame side to be mounted is the -X side which has the Pi Camera mount.  We will mount the Camera using four M2 nylon screws and four M2 nylon nuts:  
 
-Secure the frame top with 4 plastic screws.  You might need to move the top -Y and +Y solar panels to do this.
+![IMG_4911](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1160bedc-52e3-40f4-b2c1-68feecf82747)
 
-![IMG_7044](https://user-images.githubusercontent.com/25288070/221473343-30fa9341-12a8-49ab-8b8a-51dbf335ba8c.jpeg)
+Here's how the Camera looks from inside and outside the frame when it is mounted. 
 
-Mount the SMA antenna:
+![IMG_5522](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d89144ac-09b5-4546-9b8e-fa2e89dae8a0)
+![IMG_5525](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5b9f5b9a-75b0-4bc0-9ee3-76fb79e4c851)
 
-![IMG_7046](https://user-images.githubusercontent.com/25288070/221473386-cec76877-42e1-446f-bbff-00b0d2ff2484.jpeg)
+Carefully stand up the frame, being careful not to stress the Pi Camera ribbon cable and snap into position on the bottom frame. Here's how it looks from the outside:
 
-Here's how it looks with the tape measure antenna.
+![IMG_4915](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a2e68821-6b08-4693-9b3b-d25fabbfd678)
 
-![IMG_0315](https://user-images.githubusercontent.com/25288070/229375479-6a1acf33-d541-4169-8b49-d0673f926815.jpeg)
+Here's how it looks from the top:
+
+![IMG_4921](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/07cbbf65-cc13-452c-b05a-364e6a2a11cc)
+
+Secure the -X frame with two nylon screws and two nuts to the -Z bottom frame. 
+
+![IMG_4925](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c4a1c7c4-08fa-4ed4-89ce-b7051cd7a80d)
+
+Here is how it looks from the the -X side:
+
+![IMG_4927](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/6c221cc9-1b68-4567-99a0-c8d22f8c2978)
+
+Plug in the two -X solar panel JST cables into the Solar board.
+
+The next frame side to be mounted is the **+X side**.  We will use the frame without the camera mount and two nylon screws and two nylon nuts.
+
+![IMG_4930](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/20095812-40d7-458a-87e9-db7832d258e2)
+
+Snap the side frame onto the bottom frame:
+
+![IMG_4931](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/dffe839a-9f0c-4eb7-b0ce-82d05b8cfe9f)
+
+Secure the side frame to the bottom frame with the two screws and nuts:
+
+![IMG_4932](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/680c0d77-0e1f-49ee-8308-4716d08677fa)
+
+Plug in the two +X JST cables into the Solar board.  Here's how it looks from the top with both sides attached and the solar panels plugged in:
+
+![IMG_4936](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/05138147-f206-425a-b281-f5002b264f7a)
+
+Next, we will  connect the top frame +Z, but we won't secure it with screws until all the solar panels have been plugged in:
+
+![IMG_4941](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/777832ee-e758-41fb-9c83-ab78c712404e)
+
+If you are using the SMA antennas, remove the nuts from the coax and insert the coax through the frame, then put the nut on the other side to secure the coax.  Plug in the +Z JST cable into the Solar board:
+
+![IMG_4951](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8b1cc65c-30b6-4077-87aa-1bf493d2d45c)
+
+Then, carefully bend the coax so that you can put the top frame in place:
+
+![IMG_4952](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/97d7bae0-d5e3-41cc-b8b5-e8559d9d5e33)
+
+The two SMA antennas can now be screwed on:
+
+![IMG_4953](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/7743cacd-2933-400b-a959-c412729b7200)
+
+Don't secure the top frame to the sides until all the solar panel connections have been made.
+
+Note that the video and the photos here show velcro to attach the solar panels, the new recommendation is to use clear double stick tape https://www.amazon.com/dp/B00004Z4BU It is easier to remove with velcro, but with the double stick tape, the solar panels are held more securely.
+
+Now we will attach the -Y solar panels with three pieces of tape/velcro for each panel:
+
+![IMG_4958](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/701a8b13-fd44-4989-bde7-c59464aa5414)
+
+Stick the tape/velcro to the frame as shown:
+
+![IMG_4960](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/fa096296-2678-4c00-987d-46876c8560fc)
+
+Plug the two -Y JST solar panel connections to the Solar board.  If you need to, you can raise the top frame since it isn't secured yet:
+
+![IMG_4966](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/392a7b0a-753e-4121-9c17-b7e087da0b2c)
+
+Stick the two solar panels onto the frame:
+
+![IMG_4963](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b636d28f-5a03-464a-b24c-acb8e0c656eb)
+
+Now do the same thing for the +Y solar panels.  First stick the tape/velcro to the frame.  Then connect the +Y JST connectors to the Solar board. Then stick the panels onto the frame. 
+
+![IMG_4967](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/143e252d-a468-4359-9c8c-259c22296d8f)
+
+Now you can secure the top frame using four plastic screws and four nuts
+
+![IMG_4979](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/358cbb5b-bcc5-4845-8ed4-edf8e795ab84)
+
+Here's how it looks:
+
+![IMG_4969](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1d4b992c-b6f3-452d-af67-b36932e6ceb2)
+
 
 Remove the RBF switch and verify operation.
 
