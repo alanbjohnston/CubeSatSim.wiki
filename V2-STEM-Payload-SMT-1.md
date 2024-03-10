@@ -1,10 +1,10 @@
 # Building the CubeSatSim STEM Payload SMT Part 1
 
-These are the instructions for building the Pico Board and Solar Board as full Surface Mount Device (SMD) Boards
+These are the instructions for building the STEM Payload Board and Solar Board as full Surface Mount Device (SMD) Boards
 
-# Pico Board PCB
+# STEM Payload PCB
 
-These are the instructions for building the Pico board with SMT Components. These instructions apply to the v0.5s and v0.6s PCBs.
+These are the instructions for building the v1.3.2b STEM Payload board with SMT Components. T
 
 Here's the v1.3.2b PCB:
 
@@ -152,4 +152,4 @@ Here is the board after running through the reflow oven:
 
 After the reflow oven, the board is ready to have the through hole components installed.
 
-The next step is the [Pico PCB Through Hole Soldering in V2 STEM Payload SMT 2](V2-STEM-Payload-SMT-2)
+The next step is the [STEM Payload PCB Through Hole Soldering in V2 STEM Payload SMT 2](V2-STEM-Payload-SMT-2)
