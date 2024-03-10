@@ -1,23 +1,37 @@
-## Building the CubeSatSim Solar SMD PCB Part 2
+## Building the CubeSatSim Solar SMT PCB Part 2
 
-These are the instructions for building the Solar board with SMD Components. These instructions apply to the v0.3s and v0.4s PCBs.
+These are the instructions for building the Solar board v1.3.2 with SMT Components. 
 
 These are the Through Hole instructions after the Solar SMD components have been installed and reflowed.
 
-Here is the Solar PCB v0.4s:
+Here is the Solar PCB v1.3.2:
 
-<img width="671" alt="cubesatsim-solar-0 4s_top" src="https://user-images.githubusercontent.com/25288070/227728427-780761f8-ff49-4be6-8a72-c97d9a559e0b.png">
+<img width="607" alt="cubesatsim-solar-b1 3 2 _top" 
+src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/634acbe3-b9d5-4d0f-8ec3-24764b56eafd">
 
-<img width="684" alt="cubesatsim-solar-0 4s_bottom" src="https://user-images.githubusercontent.com/25288070/227728428-16f96cb3-1da5-4692-9645-fc1b8dbaba3f.png">
+<img width="652" alt="cubesatsim-solar-b1 3 2 _bottom" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c6cbb5c2-3aeb-4943-8bb8-5537943ecb74">
 
-Here's the schematic:
-<img width="1038" alt="Screen Shot 2023-03-25 at 12 04 06 PM" src="https://user-images.githubusercontent.com/25288070/227728530-abbd662e-e0fe-4ad1-8023-cd0a290e4416.png">
+Here is the schematic:
 
-Here's all the info on the Solar v0.4s PCB: https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/solar/v0.4s
+![schematic solar](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/9fce69ca-ea0b-488b-b97c-cf030605109f)
+
+https://github.com/alanbjohnston/CubeSatSim/blob/beta-v1.3.1/hardware/beta-v1.3.2/cubesatsim-solar-b1.3.2_schematic.pdf
+
+You will need these tools:
+
+* Safety glasses (to protect eyes while soldering or trimming leads)
+* Soldering iron and solder (I use lead-free solder, but leaded solder is easier to work with)
+* Needle nose pliers (to bend leads and hold parts)
+* Side cutters (to trim leads)
+* glue, such as super glue gel to attach the JST connectors to the PCB
+
+Other tools that are helpful:
+
+*  [Blue mounting putty](https://www.amazon.com/Loctite-Fun-Tak-Mounting-2-Ounce-1087306/dp/B001F57ZPW/ref=sr_1_5_pp?crid=16JRC8JX6P0SD&keywords=blue%2Bputty&qid=1704722289&sprefix=blue%2B%2Caps%2C1090&sr=8-5&th=1)(to hold components in place while soldering) 
 
 ## Video
 
-Here is a [video of this step.](https://villanova.zoom.us/rec/play/5BtwskAsZiWBDpOcg2_n5JKfGe7XUh-vpXwkNgrEdAW0X7SDwWoPawhHAX0FBGsWXKrY20dlw5DzURlS.EFbgwi052TgeOaHf?autoplay=true&startTime=1679675368000)
+Here is a video
 
 ### Solar Board SMD Through Hole Soldering
 
