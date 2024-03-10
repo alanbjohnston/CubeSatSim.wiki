@@ -1,188 +1,69 @@
 ## Camera for CubeSatSim V2
 
-The camera for the Pico board is an ESP32-CAM board, which has its own ESP32 processor that needs to be programmed.
+Pi Camera Instructions
 
-Here are the parts you need:
+Here are the parts you need for the Pi Camera:
+* Side frame with camera mount
+* Two small 80mm x 35mm solar panels (or 57mm x 28mm), wired in parallel
+* Pi Camera
+* 6.3 inch (16 mm) Camera cable for the Pi Zero W
 
-- ESP32-CAM board with micro-USB adapter plugged in
-- Camera with ribbon cable
-- Micro USB Cable for programming
-- Flat head jewelers screwdriver (not shown)
+### Video
 
-![IMG_6590](https://user-images.githubusercontent.com/25288070/213926096-94ee40e4-6d7d-4876-be37-a2701c6912e2.jpeg)
+Here is a video on the Raspberry Pi Camera Installation (only the first 8 minutes are relevant): https://youtu.be/5ras2Y0Cfec
 
-## Testing the Camera
+Most Pi Cameras come with the cable to connect to a full sized Pi, so you may need to buy a Pi Zero W Camera Cable as well:
 
-You will test the Camera by using the demo application with the camera plugged into your PC running the Arduino Integrated Development Environment.
+![Camera Install](http://countingfromzero.net/amsat/v1.2/51.jpg)
 
-The following steps are based on https://randomnerdtutorials.com/upload-code-esp32-cam-mb-usb/
+To disconnect the Pi Camera Cable, identify the slide lock on the connector on the back of the Pi Camera.  In this photo it is the black plastic piece:
 
-First, install the Arduino IDE 1.8.x (I don't recommend the 2.0 version as I've had issues with it - these instructions are for the v1.8.x version).  Download it here for Windows: https://downloads.arduino.cc/arduino-1.8.19-windows.exe?_gl=1*slp2y4*_ga*MTE1MjQwNTcxMy4xNjQ4Njg0NTEx*_ga_NEXN8H46L5*MTY3OTc3ODI0Ny45Mi4xLjE2Nzk3NzgyNzIuMC4wLjA. 
+![Camera Install](https://countingfromzero.net/amsat/v1.2/51a.jpg)
 
-Run Arduino and it will open a window.  Go under `File` then `Preferences` to open the Preferences window.
+Carefully move the slide lock away from the board, to the right in this photo.  You might need to move it a little on one side, then the other side.  It only moves out a few millimeters and does not come completely off:
 
-<img width="468" alt="Screen Shot 2023-03-25 at 8 43 38 PM" src="https://user-images.githubusercontent.com/25288070/227749156-b2b323d2-f8ae-4115-a6ca-424644f91d59.png">
+![Camera Install](http://countingfromzero.net/amsat/v1.2/52.jpg)
 
-There is a box labeled `Additional Boards Manager URLs`.  You want to copy and paste this URL into this box:
+The cable will now be loose and you can slide it out and remove it.
 
-`https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json`
+![Camera Install](http://countingfromzero.net/amsat/v1.2/54.jpg)
 
-<img width="579" alt="Screen Shot 2023-03-25 at 5 15 01 PM" src="https://user-images.githubusercontent.com/25288070/227743106-4ee784e0-f643-43b1-92c0-1a178ce3aad6.png">
+Slide the 6.3 inch (16 mm) Pi Zero Camera Cable into the connector.  Make sure the metal contacts on the cable are facing the PCB, in this photo the contacts face down:
 
-Then click `OK`
+![Camera Install](http://countingfromzero.net/amsat/v1.2/56.jpg)
 
-Now go under `Tools` then Board then `Boards Manager`
+Carefully move the slide lock towards the board (to the right in this photo) to hold the cable securely.  Make sure the cable doesn't slide over or get crooked:
 
-<img width="624" alt="Screen Shot 2023-03-25 at 5 18 46 PM" src="https://user-images.githubusercontent.com/25288070/227743150-f2491177-c0e0-4ca7-8afc-7027208481d9.png">
+![Camera Install](https://countingfromzero.net/amsat/v1.2/57.jpg)
 
-In the window that opens, type `esp32`
+This is how it looks on the other side.
 
-<img width="806" alt="Screen Shot 2023-03-25 at 5 20 00 PM" src="https://user-images.githubusercontent.com/25288070/227743175-7766712e-bb1f-4dcb-bac2-ece03b8fc688.png">
+![Camera Install](http://countingfromzero.net/amsat/v1.2/58.jpg)
 
-It will take a few moments, but the `esp32 boards package by Espressif Systems` should appear.  Click on it, then click the `Install` button that appears.  
+Don't forget to remove the plastic film over the camera lens!
 
-<img width="802" alt="Screen Shot 2023-03-25 at 5 20 25 PM" src="https://user-images.githubusercontent.com/25288070/227743222-09670fc3-ee8d-485b-9d74-3ca3d41fc56e.png">
+The camera cable plugs into the Pi Zero on the opposite side to the micro SD card. This is how the Pi Zero Camera Cable and the Pi look when ready to connect:
 
-It will take a while to download and look like this:
+![Camera Install](http://countingfromzero.net/amsat/v1.2/59.jpg)
 
-<img width="737" alt="Screen Shot 2023-03-25 at 6 27 16 PM" src="https://user-images.githubusercontent.com/25288070/227745295-9dcb5ce1-0bde-4dbd-a963-7e026584da98.png">
+The other end of the Pi Zero Camera Cable connects to the Pi Zero WH on the opposite side to the micro SD card slot.  Identify the slide lock, in this photo it is the black plastic:
 
-When it is finished, it will look like this:
+![Camera Install](http://countingfromzero.net/amsat/v1.2/60.jpg)
 
-<img width="738" alt="Screen Shot 2023-03-25 at 6 29 21 PM" src="https://user-images.githubusercontent.com/25288070/227745355-30cb28fa-78b4-4c48-9359-5c1c32208de1.png">
+Carefully move the slide lock away from the board, in this photo to the left. Be very very careful - it is very easy to break it. You might need to move it a little on one side, then the other side.  It only moves out a few millimeters and does not come completely off.  There may be a plastic "blank" in the slot - you can remove it.
 
-Click the `Close` button.
+![Camera Install](http://countingfromzero.net/amsat/v1.2/61.jpg)
 
-Now you can go under `Tools` then `Boards` and select `ESP32 Arduino` and you will see a long list.  Scroll until you see `AI Thinker ESP32-CAM` and select it:
+Insert the Pi Zero Camera Cable into the connector.  Make sure the metal contacts are facing the PCB, in this photo facing down:
 
-<img width="984" alt="Screen Shot 2023-03-25 at 6 40 38 PM" src="https://user-images.githubusercontent.com/25288070/227745698-ef1f97bf-9e39-4915-95fa-a3a8c00a6398.png">
+![Camera Install](https://countingfromzero.net/amsat/v1.2/62.jpg)
 
-Then go back under `Tools` and select `Port` and note the ports present.  Plug in your ESP32-CAM with a micro USB cable to your computer and go back under `Tools` and `Ports` and you should see a new port - select that port.  My new port was COM32:
+Carefully move the slide lock towards the board (to the left in this photo) to hold the cable securely.  Make sure the cable doesn't slide over or get crooked.
 
-<img width="669" alt="Screen Shot 2023-03-25 at 7 37 51 PM" src="https://user-images.githubusercontent.com/25288070/227747473-c3e41698-e402-4f31-8eb0-49a725b7bc61.png">
+Here is what the Pi Zero W and the Pi Camera look like:
 
-Now go under `File` then `Examples` then `ESP32` then `Camera` and select `CameraWebServer` which will load some example code.  
+![Camera Install](https://countingfromzero.net/amsat/v1.2/63.jpg)
 
-<img width="573" alt="Screen Shot 2023-03-25 at 7 42 05 PM" src="https://user-images.githubusercontent.com/25288070/227747745-281c39a9-207f-4f63-a8d6-3cef2bb83db2.png">
-
-Scroll down to where it says `Select Camera Model`
-
-<img width="449" alt="Screen Shot 2023-03-25 at 7 44 06 PM" src="https://user-images.githubusercontent.com/25288070/227747750-c54c963e-2920-420c-9867-31aec4d7bfab.png">
-
- and make sure every line starting `#define CAMERA_MODEL...` starts with `//` except for the line `#define CAMERA_MODEL_AI_THINKER`
-
-<img width="461" alt="Screen Shot 2023-03-25 at 7 44 24 PM" src="https://user-images.githubusercontent.com/25288070/227747751-c090de04-f9c5-4482-a619-00b713269556.png">
-
-Then scroll down where it says `Enter your WiFi credentials`
-
-<img width="510" alt="Screen Shot 2023-03-25 at 7 53 20 PM" src="https://user-images.githubusercontent.com/25288070/227747876-1ace1c46-2c2a-4c07-887e-414b4c428c5a.png">
-
-Set your WiFi credentials in the `ssid` and `password` field.  For the class network, the said will be `CubeSatSim` and the password will be `amsatao7` (note the password has the letter o, not the number zero)
-
-<img width="475" alt="Screen Shot 2023-03-25 at 7 53 45 PM" src="https://user-images.githubusercontent.com/25288070/227747880-79e1b05f-01c5-41e1-940d-a488ebf393c1.png">
-
-Click on the `Serial Monitor` button (on the top right of the window with the magnifier icon) and select `115200` as the speed:
-
-<img width="984" alt="Screen Shot 2023-03-25 at 8 08 20 PM" src="https://user-images.githubusercontent.com/25288070/227748361-a335ab40-adc8-4601-9ddb-7803b1ffe0ee.png">
-
-Now compile the code by clicking the Right Arrow icon at top (yellow in this image):
-
-<img width="464" alt="Screen Shot 2023-03-25 at 7 50 13 PM" src="https://user-images.githubusercontent.com/25288070/227747789-5c0bd583-8e43-49ec-8066-f9165885631b.png">
-
-It will take a few minutes to compile and upload until it says `Done uploading` at the bottom:
-
-<img width="516" alt="Screen Shot 2023-03-25 at 7 51 36 PM" src="https://user-images.githubusercontent.com/25288070/227747809-04c8e270-cbf5-45a0-a593-129d806ca88f.png">
-
-The `Serial Monitor` window should then show something like this:
-
-<img width="965" alt="Screen Shot 2023-03-25 at 8 10 09 PM" src="https://user-images.githubusercontent.com/25288070/227748377-03b51cd2-c822-4884-8c1e-a6b198a6d48d.png">
-
-Copy the URL and paste it into your browser (without the '').  If your computer is on the same WiFi that you configured the camera for, you should get this page:
-
-<img width="1312" alt="Screen Shot 2023-03-25 at 8 12 15 PM" src="https://user-images.githubusercontent.com/25288070/227748407-8816bea6-17ff-4512-b868-689c8ef99930.png">
-
-Scroll down and click the `Get Still` button and you should get an image:
-
-<img width="1317" alt="Screen Shot 2023-03-25 at 8 12 56 PM" src="https://user-images.githubusercontent.com/25288070/227748412-eca45db0-a7e3-4676-a660-f4dc56a77e6c.png">
-
-Your camera is working!
-
-## Installing Camera Software for CubeSatSim
-
-To install the Camera code so the image is sent to the Pico and transmitted, follow these steps.
-
-## Video
-
-Here is a [video of these steps.](https://villanova.zoom.us/rec/play/TQlQwJj6Mmaq88fyT7N21lvKUJ1ePVaU7cXxgLkBKGG7H8htGF03k0mXeyZhNbCw8ceZYuHKjmJ4e2D4.cRcNlPVu1VtleIeA?autoplay=true&startTime=1680190689000)
-
-First, open this page in your browser: https://github.com/alanbjohnston/CubeSatSim/tree/pico
-
-Click on the `Code` button then select the `Download ZIP` option.  
-
-<img width="1236" alt="Screen Shot 2023-03-25 at 8 27 59 PM" src="https://user-images.githubusercontent.com/25288070/227749383-4a37519e-9842-41b3-ac1f-64db74711d63.png">
-
-This will download a file `CubeSatSim-pico.zip`  Unzip the file and open the folder then `cubesatsim` then `esp32-cam-send-jpeg-serial` and double click on the `esp32-cam-send-jpeg-serial.ino` file to open it in the Arduino IDE.
-
-You will need to install the FastCRC library before you compile the code.  Go under the `Tools` menu then `Manage Libraries` to open the Libraries Manager window.  In the search box, type `FastCRC` then click the `Install` button when that library comes up.  Close the Library Manager.
-
-In the Tools menu, check to make sure the Board is still AI Thinker and the Port is still set. Make sure the Serial Monitor is open. Click on the right arrow icon to compile and upload (yellow in this image);
-
-<img width="907" alt="Screen Shot 2023-03-25 at 8 36 23 PM" src="https://user-images.githubusercontent.com/25288070/227748966-4135615d-8d34-4371-9d79-4a73e5f7a8ec.png">
-
-When it is done compiling, you should see messages scrolling off the Serial Monitor page.  The red LED on the Camera should blink once, then twice, then repeat.
-
-<img width="873" alt="Screen Shot 2023-03-25 at 8 42 00 PM" src="https://user-images.githubusercontent.com/25288070/227749096-951ac20c-16f2-4836-af81-6a0825a9a4bd.png">
-
-If this is the case, then your Camera software is installed and working.
-
-## Camera Image Sensor Replacement
-
-Once you know the camera is working and programmed, you will need to swap out the camera sensor:
-
-![IMG_6595](https://user-images.githubusercontent.com/25288070/213926268-0c67a405-e688-4f24-9a00-6c56d16e272f.jpeg)
-
-First carefully lift up the black locking tab on the camera ribbon cable:
-
-![IMG_6597](https://user-images.githubusercontent.com/25288070/213926308-605f08d9-e628-4ae0-9830-ad5710807890.jpeg)
-
-![IMG_6598](https://user-images.githubusercontent.com/25288070/213926309-aa293526-9a4a-410f-9958-ac12ba3de5ce.jpeg)
-
-Once you have done this, the ribbon cable will be able to slide out.
-
-![IMG_6599](https://user-images.githubusercontent.com/25288070/213926334-e82e2c29-4ce4-4a54-8b3d-4b90611a767e.jpeg)
-
-Next, you will plug in the wide angle camera ribbon cable:
-
-![IMG_6601](https://user-images.githubusercontent.com/25288070/213926353-7791d014-bfe1-423e-b2a3-371186e2816d.jpeg)
-
-Slide the ribbon cable into the connector, then carefully press down on the black locking tab to secure it in place:
-
-![IMG_6605](https://user-images.githubusercontent.com/25288070/213926368-ecb9e6d3-5bb3-4036-8ed2-815de67f7ffe.jpeg)
-
-![IMG_6602](https://user-images.githubusercontent.com/25288070/213926366-7615ebf4-48cb-49c4-942d-5dc47a57bb4d.jpeg)
-
-![IMG_6604](https://user-images.githubusercontent.com/25288070/213926367-3fec2900-b602-4233-9783-41a70ba713ea.jpeg)
-
-Next, cut a small square of double stick tape and apply it to the back of the new camera sensor:
-
-![IMG_6606](https://user-images.githubusercontent.com/25288070/213926412-56b57f34-7c37-4190-9e28-5929f09da8ce.jpeg)
-
-![IMG_6607](https://user-images.githubusercontent.com/25288070/213926413-9558b9ab-fa5f-4307-9ed2-c3f9fcf0a40b.jpeg)
-
-Stick it onto the ESP32-CAM board, rotating it 90 degrees as shown:
-
-![IMG_6609](https://user-images.githubusercontent.com/25288070/213926449-fee5541f-7c21-4133-8959-7db043f86b1b.jpeg)
-
-Now connect it to your PC, and run the Arduino IDE Serial Monitor, and the operation should be the same as before.
-
-## Installing on the Pico Processor Board
-
-You will install the Camera on the Pico Processor Board in the [V2 Pico Testing ](V2-Pico-Testing#testing-the-pico-board-with-camera) step.
-
-
-
-Here's how it looks plugged into the Pico board when the three boards are stacked:
-
-![IMG_6610](https://user-images.githubusercontent.com/25288070/213926482-153d0d62-8270-4aa0-b174-bda8c20a75b3.jpeg)
+Note that the LED on the Pi Camera will blink once when the Pi Zero boots up and whenever it takes a photo.  
 
 The Camera is now ready to be tested with the Pico Board in [V2 Pico Testing](V2-Pico-Testing)
