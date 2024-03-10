@@ -8,10 +8,12 @@ Here is a [video of this step.](https://villanova.zoom.us/rec/play/eGJ2vn1m5GbB0
 
 You will need:
 
-* Pico Board with sensors and Canera installed and RBF plug inserted
+* STEM Payload Board with sensors and RBF plug inserted
 * Solar Board
 * Battery Board
+* Pi Zero W
 * two GPIO stacking headers (short version)
+* two JST jumper cables
 * various 2.5mm standoffs
 
 The four boards in the board stack are shown here: 
