@@ -38,10 +38,12 @@ First, we will solder the essential through hole components and then test the bo
 
 First, install the LEDs, being careful not to mix up the colors.  The LEDs have a polarity which is indicated by the positive lead being longer than the other lead.  In the photo above, the positive lead is indicated by a + which is also marked on the PCB.  Also, if you look carefully on the lens, you will see the negative lead has a flattened edge.  For all the LEDs, the positive lead is furthest from the edge of the PCB, and the flattened edge is on the side of the edge of the PCB. 
 
-Insert the three LEDs on the top of the PCB, being careful not to mix up the colors!  Flip the PCB over and bend the leads slightly so they are held in position
+Insert the three LEDs on the top of the PCB, being careful not to mix up the colors!  Also insert the switch S1 and RBF switch X1.
+
+Flip the PCB over and bend the leads slightly so they are held in position
 
 
-Solder one pin on each LED
+Solder one pin on each component
 
 ![IMG_6019](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a093e869-685b-4387-9ef5-1fc79c2a4ce9)
 
@@ -53,6 +55,9 @@ Solder the other pin and trim the leads with the side cutters:
 
 ![IMG_6021](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b3e7f068-fea7-4486-b529-cd24a26383cb)
 
+Here's how it looks:
+
+![IMG_6022](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/842516e9-c233-43ef-bd7e-6fa8a3cf895e)
 
 ## Initial Testing
 
