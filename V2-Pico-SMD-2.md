@@ -29,12 +29,15 @@ Here is a video of this step.
 
 First, we will solder the essential through hole components and then test the board.  These components are:
 
-![IMG_6018](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/87b72928-ca19-42ce-b43c-35c35ac28202)
-
 - Red LED (LED5), Green LEDs (LED3) and Blue LEDs (LED4)
 - Switch S1
 - RBF Switch X1
 - Stacking GPIO header J1
+- PCB from Part 1 Assembly
+
+![IMG_6018](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/87b72928-ca19-42ce-b43c-35c35ac28202)
+
+
 
 First, install the LEDs, being careful not to mix up the colors.  The LEDs have a polarity which is indicated by the positive lead being longer than the other lead.  In the photo above, the positive lead is indicated by a + which is also marked on the PCB.  Also, if you look carefully on the lens, you will see the negative lead has a flattened edge.  For all the LEDs, the positive lead is furthest from the edge of the PCB, and the flattened edge is on the side of the edge of the PCB. 
 
