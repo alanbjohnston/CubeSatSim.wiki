@@ -14,9 +14,10 @@ You will need:
 * two GPIO stacking headers (short version)
 * various 2.5mm standoffs
 
-he three boards in the board stack are shown here:
+The four boards in the board stack are shown here: 
 
-![IMG_6963](https://user-images.githubusercontent.com/25288070/221390480-304f6e49-53f8-4d0c-b4dd-313e3c7018d5.jpeg)
+![CubeSatSim Board Stack v1.3](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/cc721ca9-ae91-4263-bfa5-4b26efd656b3)
+
 
 # 8.2 Stacking the Boards
 
