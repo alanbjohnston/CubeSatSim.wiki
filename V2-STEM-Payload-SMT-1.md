@@ -1,33 +1,30 @@
-# Building the CubeSatSim Pico SMD PCB
+# Building the CubeSatSim STEM Payload SMT Part 1
 
 These are the instructions for building the Pico Board and Solar Board as full Surface Mount Device (SMD) Boards
 
 # Pico Board PCB
 
-These are the instructions for building the Pico board with SMD Components. These instructions apply to the v0.5s and v0.6s PCBs.
+These are the instructions for building the Pico board with SMT Components. These instructions apply to the v0.5s and v0.6s PCBs.
 
-Here is the Pico PCB v0.6s:
+Here's the v1.3.2b PCB:
 
-<img width="716" alt="cubesatsim-pico-0 6s_top" src="https://user-images.githubusercontent.com/25288070/229362173-89267ea1-1788-4a97-8233-af4c5b8a2a67.png">
+![cubesatsim-STEM-b1 3 2b_top](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1151bf12-03a0-42d4-aaca-912c095218bc)
 
-<img width="715" alt="cubesatsim-pico-0 6s_bottom" src="https://user-images.githubusercontent.com/25288070/229362178-ba86a957-8dbc-4f46-a485-278b5815080b.png">
+![cubesatsim-STEM-b1 3 2b_bottom](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/94e232db-622b-4a85-88e8-6eb565c4c4b9)
 
+## Schematic
 
-The grey in the images indicates where solder paste is to be applied.  Note that the Pico processor U1 is mounted on sockets, not SMD soldered, so no paste is applied to these pins.
+Here's the schematic for the v1.3.2 STEM Payload board for reference:
 
-Here is the schematic: 
-
-<img width="1096" alt="Screen Shot 2023-03-25 at 11 58 58 AM" src="https://user-images.githubusercontent.com/25288070/227728305-cc6ca97c-5ce6-4e19-80f4-a280a0718ebe.png">
-
-Here is all the info on the Pico v0.6s PCB: [https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/pico/v0.6s](https://github.com/alanbjohnston/CubeSatSim/tree/pico/hardware/pico/v0.6s)
+<img width="1088" alt="Screen Shot 2023-09-24 at 9 01 13 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/4f45ba39-092f-4420-a57b-9217db91b455">
 
 ## Video
 
-Here is a [video of this step.](https://villanova.zoom.us/rec/play/-fG2MGXcwVvf2zT6xhTBYu9PqX2ZqKwrI__gVLxOHZU2_LMdVA0eHEwKDQbbvhLeHqHdlYSZBihuBye4.l3KM6oorCdzqLSfs?autoplay=true&startTime=1679669513000)
+Here is a video of this step.
 
 ## Assembly
 
-The optional SMD components D4, E1, R28, and LED6 - LED10 are not mounted, so you don't need to apply solder paste to these pads.  If you do, it doesn't really matter.
+The optional SMT components D4, E1, R28, and LED6 - LED10 are not mounted, so you don't need to apply solder paste to these pads.  If you do, it doesn't really matter.
 
 ## Changes to the Board
 
@@ -50,11 +47,11 @@ You will need these tools:
 
 ## Assembly
 
-The best way to do SMD soldering is to use solder paste with a stencil and run the board through a reflow oven.  The instructions here will cover this approach.
+The best way to do SMT soldering is to use solder paste with a stencil and run the board through a reflow oven.  The instructions here will cover this approach.
 
 ## Stencil
 
-Start with your SMD stencil setup.  You will need three blank PCBs of the same thickness, a backing board, the metal stencil, and some tape to secure it all together:
+Start with your SMT stencil setup.  You will need three blank PCBs of the same thickness, a backing board, the metal stencil, and some tape to secure it all together:
 
 ![IMG_6479](https://user-images.githubusercontent.com/25288070/213921700-38cea650-30fc-4468-9cd2-64ebf6f6d630.jpeg)
 
@@ -155,4 +152,4 @@ Here is the board after running through the reflow oven:
 
 After the reflow oven, the board is ready to have the through hole components installed.
 
-The next step is the [Pico PCB Through Hole Soldering in V2 Pico SMD 2](V2-Pico-SMD-2)
+The next step is the [Pico PCB Through Hole Soldering in V2 STEM Payload SMT 2](V2-STEM-Payload-SMT-2)
