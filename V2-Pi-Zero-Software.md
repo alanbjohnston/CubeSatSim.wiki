@@ -9,15 +9,20 @@ Here is a [video of this step.](https://villanova.zoom.us/rec/play/pkRaLOhVt7UtO
 ### Software installation
 
 You will need:
-* Raspberry Pi Pico or Pico W microcontroller
+* Raspberry Pi Zero W
 * micro USB cable to connect to your computer
 * Computer with Arduino IDE running
+* micro SD card
 
 Here are the steps to install the software image:
 
 ## Installation Script Option Steps
 
 You can start with any version of Raspberry Pi OS (Desktop or Lite), although a Pi Zero or Pi Zero W should only run Lite.  Your Pi will need to have internet access to update settings and install packages.
+
+Pi Imager Steps
+
+(TBD)
 
 To get the software follow these steps:
 
