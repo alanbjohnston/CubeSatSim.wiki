@@ -174,13 +174,60 @@ Plug the Pico into the PCB with the micro USB towards the edge of the PCB and co
 
 ![IMG_6063 copy](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/67498558-2872-4ccf-a906-31cc7423492b)
 
-On your computer, run the Arduino IDE.  Plug the USB cable into your computer, and select the Serial Monitor in the Arduino software.
+The green LED on the Pico should blink once a second.
 
-You should see messages displaying such as:
+The software continuously writes a log file to the serial port.  You can view it on a Computer with the Arduino IDE by running the Serial Monitor.
+
+The board selected doesn't really matter. It could be the Raspberry Pi Pico or Pico W if you have it installed.  If you don't, you could  just select the Arduino Uno board.
+
+You will need to select the Port after you plug the Pico in with the micro USB cable to your computer.
+
+Click on the Serial Monitor icon to open it.  You should set the baud rate to 115200 using the drop down menu.
+
+Here's what you will see from the start when the Pico boots up not plugged into anything (the version number may be slightly different):
+
+<img width="841" alt="Screen Shot 2023-08-17 at 1 27 26 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/197ffe72-4726-4252-8dcf-e2c61479ac07">
 
 
+   
+    OK BME280 26.15 991.59 181.94 31.96 MPU6050 -0.07 0.00 0.04 -0.00 -0.06 0.98 XS2 0.0000 0.0000 0.00 MQ 170
+    Squelch: 1
+    OK BME280 26.15 991.62 181.65 31.87 MPU6050 -0.07 -0.33 0.04 0.00 -0.06 0.99 XS2 0.0000 0.0000 0.00 MQ 170
+    Squelch: 1
+    OK BME280 26.15 991.63 181.56 31.83 MPU6050 0.16 -0.18 0.02 0.00 -0.06 0.99 XS2 0.0000 0.0000 0.00 MQ 170
+    Squelch: 1
 
-## Pico and Pi Zero Testing
+## Finish Through Hole Soldering
+
+You will next solder the BME280 and MPU6050 sensors and the female sockets J4 and J5:
+
+![IMG_6092](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/9f563b6b-03b0-4080-8508-08065bfb439a)
+
+Insert J4 and J5 and hold in place with blue putty.  
+
+![IMG_6093](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/f7f7d588-b86d-4a93-a23d-46213fc39a8c)
+
+Solder one pin on each and check to make sure it is fully inserted and straight.
+
+For example, from the side:
+
+![IMG_6097](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5e71a778-a413-4126-97ec-7bec5177a708)
+
+Solder the remaining pins. Then insert the male pin headers into each socket and place the sensor board on top. The blue MPU6050 sensor will have all the components on top.  The purple BME280 will have the sensor module (silver square) on the top.  The hole should be on the left side as shown:
+
+![IMG_6098](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/27236146-ab57-4077-95d4-d4ba7e279a31)
+
+Make sure the board sits horizontal, using blue putty to hold it while soldering.
+
+Finally, solder the two LEDs, the JST connector, and the Qwiic connector and the 1x4 male pin header:
+
+![IMG_6099](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/55f3ea9d-6f42-43e8-be05-f3a07b201331)
+
+Here's how the board looks when complete:
+
+![IMG_6100](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8b101808-afd1-49a3-b470-d01ffcf70a57)
+
+## Full Board Test with Pico and Pi Zero
 
 For this test, you will need the PCB, the Raspberry Pi Pico which has been programmed and the Pi Zero W with the SD card which has also been programmed.  If your Pico or Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
 
@@ -190,9 +237,85 @@ Plug the Pi Zero W into the bottom of the PCB and plug the Pico in the top with 
 
 The red LED should immediately illuminate, followed by the green LED, then the blue LED should go on and off.  The Pico green LED should blink about once every second.
 
+The `OK` is the status response.  The four numbers after the `BME280` are the temperature in Celsius, pressure in hPa, altitude in meters, and humidity in percentage read from the purple BME280 sensor.  The six numbers after the `MPU6050` are the X, Y, and Z axis angular rotation in degrees per second and the X, Y, and Z axis acceleration in g.  If you get a series of zeros after a sensor, it means it was not successfully read by the Pro Micro.  The three numbers after `XS` are extension sensor fields that you can set in the code by setting the Sensor1, Sensor2, and Sensor 3 variables.
+
+If you get all zeros for a sensor, you need to determine if it is a hardware or software problem.  Running an I2C bus scanner program will tell you if the sensor can be accessed on the I2C bus.  
+
+The blue MPU6050 should be at address 0x68 while the purple BME280 should be at address 0x76. If neither device is present on the I2C bus, make sure resistors R1 and R2 are soldered in and are 4.7k in value. If one sensor shows up but not the other, it might be due to soldering on the sensor pins or due to a bad sensor board.
+
+If both sensors show up on the I2C bus but you get zeros in the Serial Monitor, this indicate a software problem.
 
 
-Retest all functionality after this.
+### Complete Payload Test
+
+When the Pi Zero is plugged into the STEM Payload board, the Pi will read the sensor data over the UART and report the data in telemetry.  Connect the USB-C power cable into the STEM Payload Board and remove the RBF plug to power it up.
+
+(TBD photo showing Pi Zero plugged into the bottom of the STEM Payload board powered through the USB-C cable)
+
+
+When the CubeSatSim software is running, you should see the built-in LED on the Pico blink once, then twice, then repeat.
+
+In APRS (AFSK 1200) mode, the sensor string will be added to the end of the data.
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/payload-aprs.JPG)
+
+In FoxTelem, in DUV/FSK mode, under the CubeSatSim-FSK tab Health tab, Experiment box, you should see STEM Payload OK and numbers for the other fields.  In addition, the rotation and acceleration will also be displayed under the +X, +Y, and +Z boxes.
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-FSK.JPG)
+
+Using the pushbutton, you can switch the CubeSatSim to BPSK mode by pressing and holding the push button until it blinks rapidly three times.  Then, if you run FoxTelem in BPSK mode, you can look under the CubeSatSim-BPSK tab and see:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-BPSK.JPG)
+
+On the spinning turntable, you should see 7-10 degrees per second of rotation and the blue LED on the STEM Payload board illuminated.  If the CubeSatSim is accelerated greater than 1.2g, the green LED will illuminate on the STEM Payload board.
+
+## Payload Serial Connection Troubleshooting
+
+If you get the right output from typing a ? the Serial Monitor in the Arduino IDE, but you don't see the payload data in the APRS packet or FoxTelem says STEM Payload FAIL, here are some things you can check.
+
+Login to your Pi and type these commands:
+
+`cd`
+
+`CubeSatSim/log | grep ayload`
+
+The use of `ayload` instead of `payload` will give you the log entries for `Payload` and `payload`.  
+
+You can also send commands over the serial port like you did with the Arduino IDE using these commands:
+
+`sudo apt-get install -y minicom`
+
+`sudo systemctl stop cubesatsim`
+
+`minicom -b 115200 -o -D /dev/serial0`
+
+Now you should see the same output you saw in the Arduino Serial Monitor.
+
+To exit, you have to type `Control-A` then `z` then `x` then hit Return.
+
+## Adding Additional Sensors
+
+Here's how to [add more sensors to your STEM Payload board](1.3.2-Adding-New-Sensors-to-STEM-Payload-Board).
+
+## Additional Sensor Info
+
+The BME-280 Temperature Humidity Barometric Pressure Sensor (small purple board):
+
+https://lastminuteengineers.com/bme280-arduino-tutorial/
+
+Here is some code that displays all the values:
+
+https://github.com/alanbjohnston/CubeSatSim/tree/master/stempayload/bme280test
+
+The MPU-6050 (GY-521) 3-Axis Accelerometer and Gyro (larger blue board with green LED):
+
+https://howtomechatronics.com/tutorials/arduino/arduino-and-mpu6050-accelerometer-and-gyroscope-tutorial/
+
+Here is some code that displays all the values:
+
+https://github.com/alanbjohnston/CubeSatSim/tree/master/stempayload/GetAllData
+
+
 
 ## Antenna Installation
 
