@@ -25,27 +25,35 @@ Here is a video of this step.
 
 ## Testing Battery and STEM Payload Boards
 
-First, test the Battery and STEM Payload boards together.  
+First, test the Battery and STEM Payload boards together.  You will need the Pi Zero, Battery Board with JST jumper, and STEM Payload Board with RBF pin inserted, USB-C charging cable, and a GPIO stacking header
 
-Flip the Battery board upside down.
+![IMG_6248](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1cea803a-4260-4ad2-b601-6ddd9ee55f72)
 
-Plug the Pi Zero into the bottom of the Battery board
+Flip the Battery board upside down and plug the Pi Zero into the bottom of the Battery board
 
-Flip the Battery board right side up.
+![IMG_6249](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d0b1d483-bbb8-4f40-814d-c6eea3d73f5c)
 
-Plug a 20x2 pin GPIO stacking header on top of the Battery board
+Flip the Battery board right side up. Plug a 20x2 pin GPIO stacking header on top of the Battery board
 
-Plug the STEM Payload board on top of the Battery board.
+![IMG_6273](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/517827bf-4be5-4c2a-a946-298d5d319ee5)
 
-Make sure the RBF plug is inserted in the STEM Payload board.
+![IMG_6250](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/994a8544-4c24-4239-8548-519527d2cc58)
 
-Plug a JST jumper cable between the Battery Board and the STEM Payload Board.
+Plug the STEM Payload board on top of the Battery board.  Make sure the RBF plug is inserted in the STEM Payload board.  Plug a JST jumper cable between the Battery Board and the STEM Payload Board.
 
-Plug the USB-C charger into the wall and into the USB-C connector on the Pico board. 
+![IMG_6252](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1db5870d-157a-44e0-a1d2-934933d9b519)
 
-Remove the RBF pin and Pi Zero should power up.  Log into the Pi Zero after 30 seconds.
+Here's the board stack looks from the side with the Pi Zero, Battery, Stacking header, the STEM Payload Board:
 
-Type a `CubeSatSim/config -v` and return in the Serial Monitor and you should see the battery charging with a slightly larger negative current.
+![IMG_6253](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/cfd0ebbf-dc52-422a-9a4d-47a23d5c0381)
+
+Plug the USB-C charger into the wall and into the USB-C connector on the Pico board. The red Charging LED will illuminate.  Remove the RBF pin and Pi Zero should power up. The green Power LED should come on after 10 seconds.  The blue Transmit LED should start to blink after about 30 seconds:
+
+![IMG_6256](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/44de0bc6-cf7e-49ab-8d28-67f0374dd5e6)
+
+Log into the Pi Zero after 30 seconds.
+
+Type a `CubeSatSim/config -v` and return and you should see the battery charging with a slightly larger negative current.
 
     CubeSatSim v1.3.2 configuration tool
     
@@ -64,16 +72,13 @@ Type a `CubeSatSim/config -v` and return in the Serial Monitor and you should se
     Bat |  4.47 V  -807 mA 
     Bus |  0.00 V     0 mA 
     
-
-Verify that the voltages and currents in the Ground Station in FoxTelem in the Health tab agree with the Serial Monitor voltages and currents.
+The "ERROR: 3 bus has a problem Check I2C wiring and pullup resistors" is an expected error since the Solar Board isn't plugged in yet.  Your battery voltage and current will be different, but the battery voltage should be greater than 4 V and the battery current negative and in the hundreds of milliAmps.
 
 Remove the USB-C cable and the Pi Zero should keep running but the red LED will go out.
 
-The Battery should show a lower voltage and a positive current indicating that the CubeSatSim is running on battery.
+![IMG_6259](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/13ed7466-7c54-4235-a8a5-9fc5d7256b6b)
 
-Log into the Pi Zero.
-
-Type a `CubeSatSim/config -v` then return and look for this output showing the sensors.
+The Battery should show a lower voltage and a positive current indicating that the CubeSatSim is running on battery. You should still be logged into the Pi.  Type `CubeSatSim/config -v` again then return and look for this output showing the sensors.
 
     CubeSatSim v1.3.2 configuration tool
     
@@ -92,16 +97,7 @@ Type a `CubeSatSim/config -v` then return and look for this output showing the s
     Bat |  3.88 V   285 mA 
     Bus |  0.00 V     0 mA 
 
-Open FoxTelem in your Ground Station and verify that you are receiving packets. I would recommend putting both the CubeSatSim and FoxTelem in BPSK mode 3 (three blinks).  
-
-![image](https://user-images.githubusercontent.com/25288070/233700950-e033f098-b8a0-4430-ab7f-dcd1ffa3ee07.png)
-
-If you don't see a signal in FoxTelem after the morse code, try plugging the Solar Board underneath the Pico board without any ribbon cables.  If the signal appears in FoxTelem, the issue is with the ribbon cables and not your boards.  If still no signal, try unplugging the Solar Board so only the Processor Board is powered up.  
-
-Verify that the voltages and currents in the Health tab agree with the Serial Monitor voltages and currents.
-
-![image](https://user-images.githubusercontent.com/25288070/233700978-e51e972c-8d3d-4d9f-96a6-657239bfd59c.png)
-
+If you get this, congrats: your CubeSatSim is now running on its own power!  
 
 In the Pi Zero, type the command `sudo shutdown now` to shutdown the Pi Zero.  After 30 seconds, plug in the RBF pin.
 
@@ -111,17 +107,21 @@ Next we will test the STEM Payload, Solar, and Battery Boards together.
 
 Make sure the RBF is plugged in and the Pi Zero, Battery Board, and STEM Payload board are all plugged in from the previous test.
 
-Unplug the JST jumper on the STEM Payload board from the Battery Board.
+Unplug the JST jumper on the STEM Payload board from the Battery Board.  Plug another JST jumper onto the STEM Payload board:
+
+![IMG_6267](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/6351b702-f2c9-4fde-b50c-0a5123340d0b)
 
 Plug a stacking GPIO header into the STEM Payload Board.
 
-Plug another JST jumper into the STEM Payload Board.
-
-Plug a stacking GPIO header on the top of the STEM Payload Board.
+![IMG_6269](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d9187926-3866-48dd-b1b9-837fa5797a8c)
 
 Plug the Solar Board on top of the STEM Payload Board.
 
+![IMG_6270](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5785c547-0742-4d5e-8aa0-19e4c323742e)
+
 Plug the other ends of both of the JST jumpers to the Solar Board (one is from the Battery Board, the other is from the STEM Payload Board)
+
+![IMG_6272](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/76307c66-1481-42b0-bee6-133186c8aba6)
 
 Remove the RBF plug and after 30 seconds log back into the Pi
 
@@ -144,13 +144,17 @@ Type a `CubeSatSim/config -v` and return in the Pi Zero and you should see the c
 
 Verify you also see this in FoxTelem.
 
-Next, unplug the USB cable from your computer.  The red LED should stay on if the USB-C charger is plugged in and switched on.
+Open FoxTelem in your Ground Station and verify that you are receiving packets. I would recommend putting both the CubeSatSim and FoxTelem in BPSK mode 3 (three blinks).  
 
-Next, remove the RBF plug and the red LED should turn off.
+![image](https://user-images.githubusercontent.com/25288070/233700950-e033f098-b8a0-4430-ab7f-dcd1ffa3ee07.png)
 
-In FoxTelem on your Ground Station, verify you are still getting a signal and decoding frames in the Health tab.  
+If you don't see a signal in FoxTelem after the morse code, try plugging the Solar Board underneath the Pico board without any ribbon cables.  If the signal appears in FoxTelem, the issue is with the ribbon cables and not your boards.  If still no signal, try unplugging the Solar Board so only the Processor Board is powered up.  
 
-The CubeSatSim is now running on its own power!  Using the Ground Station, you can verify the telemetry in FoxTelem.  The battery current will be positive indicating that it is powering the CubeSatSim.
+Verify that the voltages and currents in the Health tab agree with the Serial Monitor voltages and currents.
+
+![image](https://user-images.githubusercontent.com/25288070/233700978-e51e972c-8d3d-4d9f-96a6-657239bfd59c.png)
+
+Using the Ground Station, you can verify the telemetry in FoxTelem.  The battery current will be positive indicating that it is powering the CubeSatSim.
 
 Next, insert the RBF plug and all the LEDs should turn off and the CubeSatSim should power down.  No signal will be received by FoxTelem.
 
