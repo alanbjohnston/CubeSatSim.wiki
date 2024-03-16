@@ -69,8 +69,8 @@ You are now ready to test the sensors.
 
 Unplug the Pico USB cable to your computer.
 
-Now take a 4.7k resistor and plug one side into GND and the other into SDA.
-Take the other 4.7k resistor and plug one side into GND and the other into SCL.
+Now take a 4.7k resistor and plug one side into 3V3 and the other into SDA.
+Take the other 4.7k resistor and plug one side into 3V3 and the other into SCL.
 
 Now wire up the BME280 sensor by plugging it into the breadboard and wiring the labeled pin on the sensor to the breadboard:
 
