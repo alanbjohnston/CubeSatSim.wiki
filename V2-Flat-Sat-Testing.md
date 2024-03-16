@@ -139,7 +139,7 @@ Type a `CubeSatSim/config -v` and return in the Pi Zero and you should see the c
     -X  |  0.95 V     0 mA 
     -Y  |  0.97 V     0 mA 
     -Z  |  0.94 V     0 mA 
-    Bat |  3.82 V   285 mA 
+    Bat |  3.69 V   285 mA 
     Bus |  0.00 V     0 mA 
 
 Verify you also see this in FoxTelem.
