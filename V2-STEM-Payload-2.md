@@ -134,6 +134,12 @@ After waiting 30 seconds for the Pi Zero to shut down, plug in the RBF switch pl
 
 Unplug the USB-C cable and Pi Zero W to continue soldering.
 
+Assemble the Remove Before Flight (RBF) plug by screwing the black cap onto the 3.5mm plug and inserting the split ring of the RBF tag into the cap:
+
+![image](https://user-images.githubusercontent.com/25288070/233649637-bc2ec4a8-41b4-4cdf-af65-3b2507e83199.png)
+
+![image](https://user-images.githubusercontent.com/25288070/233649709-7a4ea3e9-e612-40df-ba93-6ce09cb94541.png)
+
 ## Finish Through Hole Soldering
 
 Then solder the rest of the through hole components including:
