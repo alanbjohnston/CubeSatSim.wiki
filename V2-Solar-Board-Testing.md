@@ -7,7 +7,7 @@ Here are the parts you need:
 * Fully built Solar Board
 * Raspberry Pi Pico or Pico W
 * Micro USB Cable for programming Pico
-* Jumper wires (female to male or female to female)
+* Jumper wires (female to male)
 * Solar Panel with connector
 * LED lamp
 
@@ -25,7 +25,7 @@ In this step, you will look at the output of the Pico to verify correct operatio
 
 Here is a map of the Pico pins as viewed from the top: https://pico.pinout.xyz/
 
-Make these jumper connections between the Pico and the Solar Board:
+Make these jumper connections between the Pico and the Solar Board. You will need to make the connections on the bottom of the Solar Board connector:
 
     Connect the pico pin 3V3 (pin 36) to the Solar Board pin 1
     Connect the pico pin GP4 (pin 6) to the Solar Board pin 3
