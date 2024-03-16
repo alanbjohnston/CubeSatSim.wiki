@@ -90,12 +90,6 @@ In the Pi Zero, type the command `sudo shutdown now` to shutdown the Pi Zero.  A
 
 Next we will test the STEM Payload, Solar, and Battery Boards together.
 
-Assemble the Remove Before Flight (RBF) plug by screwing the black cap onto the 3.5mm plug and inserting the split ring of the RBF tag into the cap:
-
-![image](https://user-images.githubusercontent.com/25288070/233649637-bc2ec4a8-41b4-4cdf-af65-3b2507e83199.png)
-
-![image](https://user-images.githubusercontent.com/25288070/233649709-7a4ea3e9-e612-40df-ba93-6ce09cb94541.png)
-
 Make sure the RBF is plugged in.
 
 Plug a stacking GPIO header into the STEM Payload Board.
