@@ -82,7 +82,7 @@ The CubeSatSim software runs as a systemd service called cubesatsim.service. The
 
 ### Changing the hostname
 
-If you want to change the hostname from `cubesatsim`, you can run raspi-config by typing this command:
+You should change the hostname by adding your group letter to the hostname.  For example, if you are Group A, change the hostname from `cubesatsim` to `cubesatsimA`.  You can run raspi-config by typing this command:
 
 `sudo raspi-config`
 
@@ -102,7 +102,7 @@ Hit the Enter key to continue:
 
 ![raspi-config](https://countingfromzero.net/amsat/raspi-config/hostname4.JPG)
 
-Now enter your chosen hostname then hit Enter or use the down arrow to select the OK button then hit Enter.
+Now add your Group letter to the hostname then hit Enter or use the down arrow to select the OK button then hit Enter.
 
 ![raspi-config](https://countingfromzero.net/amsat/raspi-config/hostname5.JPG)
 
@@ -112,9 +112,17 @@ Use the right arrow to select the Finish button then hit Enter:
 
 Hit Enter to select Yes to reboot.  When the Pi reboots in about 30 seconds, you will need to ssh using your new hostname.
 
+From now on, you will need to use this new hostname to SSH into your Pi Zero.
+
 ## Configure Transmit Frequency
 
 Use CubeSatSim/config -F to set the frequency so it won't interfere with another CubeSatSim in the room.
+
+Set the Callsign
+
+Set the latitude and longitude
+
+
 
 
 
