@@ -48,7 +48,7 @@ Start by connecting six pins on the Pico to the solder less bread board.  Use th
 
 Here is how this should look.
 
-![IMG_0252](https://user-images.githubusercontent.com/25288070/229009953-ba99325c-bdc5-440a-b2e2-3d9421fd8ec6.jpeg)
+![229009953-ba99325c-bdc5-440a-b2e2-3d9421fd8ec6](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1df1ca8b-d697-4601-83d8-fd470d1f5f43)
 
 Now connect the micro USB cable to the Pico board and plug it into your computer running the Arduino IDE.  The Serial Monitor will show this:
 
