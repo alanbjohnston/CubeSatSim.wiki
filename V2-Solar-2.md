@@ -2,7 +2,7 @@
 
 These are the instructions for building the Solar board v1.3.2 with SMT Components. 
 
-These are the Through Hole instructions after the Solar SMD components have been installed and reflowed.
+These are the Through Hole instructions after the Solar SMT components have been installed and reflowed.
 
 Here is the Solar PCB v1.3.2:
 
@@ -33,7 +33,7 @@ Other tools that are helpful:
 
 Here is a video
 
-### Solar Board SMD Through Hole Soldering
+### Solar Board Through Hole Soldering
 
 You will need:
 - Stacking GPIO header J1 (mounted on the bottom of the PCB)
