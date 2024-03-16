@@ -115,4 +115,4 @@ Here is the board after running through the reflow oven:
 
 After the reflow oven, the board is ready to have the through hole components installed.
 
-The next step is the [STEM Payload PCB Through Hole Soldering in V2 STEM Payload SMT 2](V2-STEM-Payload-SMT-2)
+The next step is the [STEM Payload PCB Through Hole Soldering in V2 STEM Payload SMT 2](V2-STEM-Payload-2)
