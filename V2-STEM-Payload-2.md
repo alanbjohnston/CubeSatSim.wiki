@@ -243,47 +243,60 @@ Here's how the board looks when complete:
 
 There are two options for the antenna - either an SMA antenna or a tape measure antenna.
 
-## SMA Antenna
+## SMA Antennas
+ 
+To connect antennas using SMA connectors, you just need to solder two SMA connectors onto the STEM Payload board. 
 
-For the SMA antenna, install the SMA connector X11 in the top left corner
+![IMG_4179](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/52668443-8ba5-4a9b-868d-acbee0bf9e6a)
 
-![IMG_0175](https://user-images.githubusercontent.com/25288070/228096465-cd438dd3-84f0-456f-b2c7-954dd9744bf0.jpeg)
+This part takes a lot of heat, so make sure your iron is set to high heat.  You might also want to apply liquid flux to the pins to help solder it.
 
-Use some liquid flux to solder the pins of the connector, as it will take a lot of heat and solder to solder it.
+![IMG_4184](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/7679218f-3893-4baf-ad1e-f7743157fae6)
 
-Then screw the antenna onto the connector for now.  
+![IMG_4183](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/2e7c2296-3e00-49d1-ac92-415c30cbe0e5)
 
-![IMG_0178](https://user-images.githubusercontent.com/25288070/228096546-09364324-7ad4-45a1-b4c5-925dade98d89.jpeg)
+Which gives this:
 
-A short SMA cable will later be used to connect the antenna to the frame.
+![IMG_4180](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/889f038f-083b-4f8f-a0e6-52fb8bc5e203)
 
-![SMA Antenna](https://countingfromzero.net/amsat/v1.2/288.jpg)
+You will connect SMA coax cable and a rubber duck antenna to each SMA connector when you put the frame together.  
+
+![IMG_4182](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a1914f1a-008c-4b74-bf21-c071e00ca32a)
 
 ## Tape Measure Dipole Antenna
 
-For the tape measure antenna, you need two sections of tape measure, a screw and a nut:
-
-![228096641-f092cc29-be11-466d-97a0-5304028a7f42](https://user-images.githubusercontent.com/25288070/232321518-b53ff487-2400-4ba1-9560-e72498b67173.jpeg)
+Alternatively, you can make a tape measure dipole or monopole (vertical) using these parts:
 
 - 1/4" Tape measure (3/8" and larger ones work too)
 
-- Metal screw (nylon will not make electrical contact) 
+- Two metal M2.5 screws (nylon will not make electrical contact)
 
-- Nut, nylon or metal since it is just a spacer 
+- Two M2.5 nuts, nylon or metal since it is just a spacer to keep the tape measure from touching the PCB.
 
 Extend all the tape out of the measure before cutting or the remaining tape will retract inside and you will need to break open the case.  Be careful of sharp edges, and put electrical tape over the cut edges immediately.
 
-![SMA Antenna](https://countingfromzero.net/amsat/v1.2/287.jpg)
+![SMA Antenna](http://countingfromzero.net/amsat/v1.2/287.jpg)
 
 For the dipole antenna, you will need two 1/4 wavelength lengths of tape measure, each with a hole drilled in it.  Drilling the hole can be tricky, so drill the hole first, then cut the tape to length.  Also, using a punch or small screwdriver to dent the tape in the middle can help prevent the drill from moving around.  Also, start with the smallest drill bit you have, ending up with a 3/32" drill bit.  It doesn't matter if the hole is slightly off center.  Using sand paper or emery cloth, remove the paint from the tape around the hole on the bottom (no numbers) side of the tape measure.  Cut to length after you have successfully made the holes, approximately 6.5 inches:
 
-![SMA Antenna](https://countingfromzero.net/amsat/antenna/tape3a.jpg)
+![IMG_4185](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/56cf78ba-dc99-41b8-923b-6ebf54474c38)
 
-On the top of the board, put the screw through the tape measure, install the nut, then screw the screw into the X11 connector.  The screw will cut threads and tighten.
+Put the screw through the hole in one of the tape lengths. Then screw the nut onto the screw but don't tighten it all the way.  
 
-On the bottom of the board, the other tape measure will be held in by the standoffs when the boards are stacked.
+![IMG_4186](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b3551502-d0bf-44d7-9bed-bc1018d0cdda)
 
-![228096821-77f97fac-f018-4e75-bfd3-4fb6e9876dfe](https://user-images.githubusercontent.com/25288070/232321296-506e369f-2ab2-479a-97f4-e6950661d4f6.jpeg)
+Press down with the screwdriver as you screw the screw into the PCB and the screw will cut threads into the center hole of the antenna connector as shown. It can be easier to start the screw in the hole without the tape measure at first to begin cutting the threads. 
+
+![IMG_4190](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/4c64cbd6-150a-4d25-a023-bfe2e94c0277)
+
+![IMG_4191](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/34c481be-d773-4550-b52f-168440f0ab39)
+
+![IMG_4188](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/e1383a6c-1738-4721-b45f-d11288780075)
+
+The two tape measure antennas will go through the gap between the solar panels in the frame.
+
+![IMG_4192](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/66706647-4242-40d9-a99e-749120403930)
+
 
 The Pico board is now ready for the next step [V2 Pico Testing](V2-Pico-Testing)
 
