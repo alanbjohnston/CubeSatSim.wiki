@@ -160,9 +160,50 @@ Next, insert the RBF plug and all the LEDs should turn off and the CubeSatSim sh
 
 Remove the RBF plug and the CubeSatSim should power up and run.  Using the Ground Station, verify the telemetry in FoxTelem and the battery voltage and current.
 
-Plug a solar panel into one of the +X panels.  Type a `CubeSatSim/config -v` and return in the Pi Zero and verify that you see a change in voltage for +X. You should also see the change in voltage in FoxTelem.  Plug in the LED lamp and shine it on the solar panel.   Type a `CubeSatSim/config -v` and return in Pi Zero and verify that you see an increase in voltage for +X on the Pi Zero and checking the voltage in FoxTelem. 
+Plug a solar panel into one of the +X connectors on the Solar board.  
 
-In FoxTelem on your Ground Station, you should see a voltage greater than 1V on the +X solar panel.  If you shine the LED lamp directly on the panel, you should see a small current of a few milliamps.  If the panel is illuminated by sunlight, you will see more current.
+![IMG_6275](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b3abba70-a42e-43fe-95ae-bfb615cb319d)
+
+Type a `CubeSatSim/config -v` and return in the Pi Zero and verify that you see an increase in the voltage for +X to be greater than 1 V. 
+
+    CubeSatSim v1.3.2 configuration tool
+    
+    Real-time output from the INA219 voltage and current sensors:
+    
+    CubeSatSim v1.3 INA219 Voltage and Current Telemetry
+     
+    +X  |  1.44 V     0 mA 
+    +Y  |  0.96 V     0 mA 
+    +Z  |  0.97 V     0 mA 
+    -X  |  0.95 V     0 mA 
+    -Y  |  0.97 V     0 mA 
+    -Z  |  0.94 V     0 mA 
+    Bat |  3.68 V   282 mA 
+    Bus |  0.00 V     0 mA 
+
+
+You should also see the change in voltage in FoxTelem.  Plug in the LED lamp and shine it on the solar panel.   
+
+![IMG_6279](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d6d26d90-44db-4cd0-af47-5b63a64fcddb)
+
+Type `CubeSatSim/config -v` and return in Pi Zero and verify that you see an increase in voltage for +X and a small current of a few milliAmps.
+
+    CubeSatSim v1.3.2 configuration tool
+    
+    Real-time output from the INA219 voltage and current sensors:
+    
+    CubeSatSim v1.3 INA219 Voltage and Current Telemetry
+     
+    +X  |  3.82 V     4 mA  
+    +Y  |  0.96 V     0 mA 
+    +Z  |  0.97 V     0 mA 
+    -X  |  0.95 V     0 mA 
+    -Y  |  0.97 V     0 mA 
+    -Z  |  0.94 V     0 mA 
+    Bat |  3.67 V   293 mA 
+    Bus |  0.00 V     0 mA 
+
+If you can place the solar panel in sunlight, you will see a current for +X of more than 50 mA.
 
 Type `sudo shutdown now` on the Pi to shut everything down.  After 30 seconds, insert the RBF pin.
 
