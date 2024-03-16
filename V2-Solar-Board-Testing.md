@@ -47,13 +47,15 @@ Run the Arduino IDE on your computer and open the Serial Monitor.
 
 Type a v in the Serial Monitor then return and look for this output showing the sensors.
 
-Read INA219 voltage and current
-Querying INA219 voltage and current sensors
-+X   (1 0x40) Voltage:  0.95V  Current: -0.05 mA
-+Y   (1 0x41) Voltage:  0.99V  Current: 0.10 mA
-+Bat (1 0x44) Voltage:  1.02V  Current: 0.20 mA
+    Read INA219 voltage and current
+    Querying INA219 voltage and current sensors
+    +X   (1 0x40) Voltage:  0.95V  Current: -0.05 mA
+    +Y   (1 0x41) Voltage:  0.99V  Current: 0.10 mA
+    +Bat (1 0x44) Voltage:  1.02V  Current: 0.20 mA
 
 You can then plug a Solar Panel into the +X connector on the Solar Board and type a v again to see the voltage.
+
+![230094463-6314f261-eee6-4a0e-8220-3589c74de9b9](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8b556cc6-3e81-42ff-ae83-38af4b9d6866)
 
 Do the same thing for a Solar Panel in the +Y connector on the Solar Board and see the voltage.
 
@@ -63,6 +65,8 @@ Next, move two of the jumpers on the Solar Board:
 
 Connect the pico pin GP2 (pin 4) to the Solar Board pin 16
 Connect the pico pin GP3 (pin 5) to the Solar Board pin 18
+
+![230101222-a8327ce7-15d4-423b-a47e-0e9c1dab2bb4](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/66d20941-4688-4d81-90fc-c96b4ab642c0)
 
 Plug the USB cable back into your computer to power up the Solar Board.
 
@@ -102,13 +106,14 @@ Read INA219 voltage and current
 
 Querying INA219 voltage and current sensors
 
-+X   (1 0x40) Voltage:  0.95V  Current: -0.05 mA
-+Y   (1 0x41) Voltage:  0.99V  Current: 0.10 mA
-+Bat (1 0x44) Voltage:  1.02V  Current: 0.20 mA
-+Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA
--X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA
--Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA
--Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA
+    +X   (1 0x40) Voltage:  0.95V  Current: -0.05 mA
+    +Y   (1 0x41) Voltage:  0.99V  Current: 0.10 mA
+    +Bat (1 0x44) Voltage:  1.02V  Current: 0.20 mA
+    +Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA
+    -X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA
+    -Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA
+    -Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA
+
 Just as before, plug a Solar Panel into each of the +Z, -X, -Y, and -Z connectors on the Solar Board and verify you see the voltage.
 
 The Solar Board has now been tested and is ready for the Flat Sat Testing!
