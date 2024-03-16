@@ -43,8 +43,6 @@ Plug a JST jumper cable between the Battery Board and the STEM Payload Board.
 
 Plug the USB-C charger into the wall and into the USB-C connector on the Pico board. 
 
-![IMG_0271](https://user-images.githubusercontent.com/25288070/229136171-54af2527-1056-4a4b-b586-573ae7bba507.jpeg)
-
 Remove the RBF pin and Pi Zero should power up.  Log into the Pi Zero after 30 seconds.
 
 Type a `CubeSatSim/config -v` and return in the Serial Monitor and you should see the battery charging with a slightly larger negative current.
@@ -101,8 +99,6 @@ Plug the other ends of both of the JST jumpers to the Solar Board (one is from t
 
 With the RBF plug still plugged in, plug the USB cable back into your computer.
 
-![IMG_0270](https://user-images.githubusercontent.com/25288070/229135876-247fcf85-9086-47fa-9512-6defa0962f36.jpeg)
-
 Type a `CubeSatSim/config -v` and return in the Pi Zero and you should see the correct battery voltage and the battery charging with a negative current.
 
     Read INA219 voltage and current
@@ -123,8 +119,6 @@ Next, unplug the USB cable from your computer.  The red LED should stay on if th
 Next, remove the RBF plug and the red LED should turn off.
 
 In FoxTelem on your Ground Station, verify you are still getting a signal and decoding frames in the Health tab.  
-
-![IMG_0268](https://user-images.githubusercontent.com/25288070/229137624-2fb85246-3126-4a1a-a0af-499079106a57.jpeg)
 
 The CubeSatSim is now running on its own power!  Using the Ground Station, you can verify the telemetry in FoxTelem.  The battery current will be positive indicating that it is powering the CubeSatSim.
 
