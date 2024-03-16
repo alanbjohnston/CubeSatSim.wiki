@@ -152,9 +152,9 @@ If you don't see a signal in FoxTelem after the morse code, try plugging the Sol
 
 Verify that the voltages and currents in the Health tab agree with the Serial Monitor voltages and currents.
 
-![image](https://user-images.githubusercontent.com/25288070/233700978-e51e972c-8d3d-4d9f-96a6-657239bfd59c.png)
+![233700978-e51e972c-8d3d-4d9f-96a6-657239bfd59c](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c2ba209b-3af8-435a-b36a-a007f30e2bda)
 
-Using the Ground Station, you can verify the telemetry in FoxTelem.  The battery current will be positive indicating that it is powering the CubeSatSim.
+The battery current will be positive indicating that it is powering the CubeSatSim.
 
 Next, insert the RBF plug and all the LEDs should turn off and the CubeSatSim should power down.  No signal will be received by FoxTelem.
 
