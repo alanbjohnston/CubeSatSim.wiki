@@ -5,14 +5,15 @@ For this test, you will need a computer with the Arduino IDE software installed 
 Here are the parts you need:
 
 * Fully built Solar Board
-* Raspberry Pi Zero W with SD card programmed
-* Micro USB Cable to power Pi Zero W
+* Raspberry Pi Pico or Pico W
+* Micro USB Cable for programming Pico
+* Jumper wires (female to male or female to female)
 * Solar Panel with connector
 * LED lamp
 
 ![IMG_0348](https://user-images.githubusercontent.com/25288070/230094137-f09a3330-6aef-4729-8767-182935ac48fd.jpg)
 
-You will need the programmed Raspberry Pi Zero W powered via micro USB cable to a USB power plug or a computer.  If your Pi Zero hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).  You will need to SSH into your Pi Zero (or connect a HDMI monitor and keyboard) so that you can verify the operation of the solar panel sensors.
+You will need the programmed Raspberry Pi Pico processor connected via micro USB cable to your computer running the Arduino IDE. If the Pico is programmed, when you power it up, after about twenty seconds, the green LED on the Pico should flash a Morse Code message. If your Pico hasn't been programmed yet, follow theses instructions first [V2 Pico Software](https://github.com/alanbjohnston/CubeSatSim/wiki/V2-Solar-Board-Testing/V2-Pico-Software).
 
 ## Video
 
