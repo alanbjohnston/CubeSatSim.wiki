@@ -203,6 +203,8 @@ Type `CubeSatSim/config -v` and return in Pi Zero and verify that you see an inc
 
 If you can place the solar panel in sunlight, you will see a current for +X of more than 50 mA.
 
+Move the solar panel connector to +Y, +Z, -X, -Y, and -Z positions, verifying that each of them gives a reading.
+
 Type `sudo shutdown now` on the Pi to shut everything down.  After 30 seconds, insert the RBF pin.
 
 Carefully unplug each of the boards.  You can leave the stacking GPIO headers - it doesn't matter which board they are attached to.
