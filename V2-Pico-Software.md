@@ -60,6 +60,10 @@ Here is the code (sketch) that runs on the Pico:
 
 https://github.com/alanbjohnston/CubeSatSim/blob/beta/stempayload/Payload_BME280_MPU6050_XS/Payload_BME280_MPU6050_XS.ino
 
+https://github.com/alanbjohnston/CubeSatSim/tree/beta/stempayload/Payload_BME280_MPU6050_XS
+
+You will need to download both files (Payload_BME280_MPU6050_XS.ino and payload_extension.cpp and put them both in a folder named Payload_BME280_MPU6050_XS).  Open the Payload_BME280_MPU6050_XS.ino in the Arduino IDE software.
+
 This code requires several libraries which you will need to install.  If you forget to install one or more libraries, you will get error messages saying "No such file or directory" when you Verify or Upload the code.
 
 Open Tools/Manage Libraries and the Library Manager will open after a few moments.  In the search box, type `bme280` then return and you will see the Adafruit BME280 library.  When you mouse over it, it will give a version pulldown menu and an Install button.  Select version 1.1.0 and click on Install to install it. You will be prompted to install a few other library dependencies as well - select Install All.  It should look like this when it completes:
@@ -76,11 +80,15 @@ If you get an error saying "No such file or directory", go back to the Library M
 
 Once it is done uploading (indicated by the Done Uploading) message at the bottom of the window, open the Serial Monitor by clicking on the magnifier icon in the top right of the window. You should get a response displayed similar to this updated every second or so:
 
+`OK BME280 0.0 0.0 0.0 0.0 MPU6050 0.0 0.0 0.0 0.0 0.0 0.0 GPS 0.0 0.0 0.0 TMP 0.0`
+
+If your sensors are wired up to the Pico, you should see non-zero data such as this:
+
 `OK BME280 24.89 1003.96 77.61 21.13 MPU6050 -0.85 -2.48 -1.09 0.19 -0.15 1.02 GPS 0.0 0.0 0.0 TMP 22.3`
 
 The `OK` is the status response.  The four numbers after the `BME280` are the temperature in Celsius, pressure in hPa, altitude in meters, and humidity in percentage read from the purple BME280 sensor.  The six numbers after the `MPU6050` are the X, Y, and Z axis angular rotation in degrees per second and the X, Y, and Z axis acceleration in g.  If you get a series of zeros after a sensor, it means it was not successfully read by the Pico.  The three numbers after `GPS` are GPS latitude, longitude, and altitude which will be zero unless you have connected a GPS module to your board. After the `TMP` is the temperature estimated from the diode D3.
 
-On the Raspberry Pi, you can also use the `CubeSatSim/config -p` command to see the sensor data from the Pico.
+If your Raspberry Pi is also connected, you can also use the `CubeSatSim/config -p` command to see the sensor data from the Pico.
 
 If you get all zeros for a sensor, you need to determine if it is a hardware or software problem.  Running an I2C bus scanner program will tell you if the sensor can be accessed on the I2C bus.  The program is:
 
