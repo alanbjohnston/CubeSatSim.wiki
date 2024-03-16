@@ -17,8 +17,6 @@ You will need:
 * LED lamp
 * Ground Station with FoxTelem and SSTV software
 
-![IMG_0289](https://user-images.githubusercontent.com/25288070/229262142-7bd59aaa-dcc2-43d0-ad44-9ebdc6a407bf.jpeg)
-
 ## Video
 
 Here is a video of this step.
