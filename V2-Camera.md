@@ -66,4 +66,35 @@ Here is what the Pi Zero W and the Pi Camera look like:
 
 Note that the LED on the Pi Camera will blink once when the Pi Zero boots up and whenever it takes a photo.  
 
-The Camera is now ready to be tested with the Pico Board in [V2 Pico Testing](V2-Pico-Testing)
+
+## Testing the Pi Camera
+
+
+To test the camera, log into your Pi Zero. If you can connect the mini HDMI output from the Pi Zero to a HDMI monitor, that is helpful.
+
+Type this command:
+
+
+`cd`
+
+`libcamera-still -o test.jpg`
+
+If you have an HDMI monitor setup, you should see the photo flash on the screen.
+
+The image should be stored as test.jpg.  To  see the image, type:
+
+ls -all test.jpg
+
+The size should be non-zero.
+
+To view the image on your computer, you will need to get your computer on the same WiFi as the Pi Zero (CubeSatSim is the default WiFi  SSID) then do a file transfer from your computer.
+
+You will need to bring up a command prompt then type this on your computer (this assumes Group A - put your Group's letter after `cubesatsim` in this command):
+
+`scp pi@cubesatsimA:/home/pi/test.jpg .`
+
+You will be prompted for the password of your Pi (raspberry) then the file should transfer.  Click on the test.jpg image and you should see it on your computer.
+
+
+
+
