@@ -298,7 +298,7 @@ The two tape measure antennas will go through the gap between the solar panels i
 ![IMG_4192](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/66706647-4242-40d9-a99e-749120403930)
 
 
-The Pico board is now ready for the next step [V2 Pico Testing](V2-Pico-Testing)
+The Pico board is now ready for the next step [V2 Pico Testing](V2-STEM-Payload-Testing)
 
 
 
