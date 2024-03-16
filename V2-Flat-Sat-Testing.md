@@ -2,12 +2,12 @@
 
 Once the three boards are complete and tested, you are ready to do Flat Sat testing.  The three boards plus the Pi Zero are shown here:
 
-![221390480-304f6e49-53f8-4d0c-b4dd-313e3c7018d5](https://user-images.githubusercontent.com/25288070/229123841-42296810-32de-4da8-abb8-1918ccfc0387.jpeg)
+![CubeSatSim Board Stack v1.3](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/cc721ca9-ae91-4263-bfa5-4b26efd656b3)
 
 You will need:
 
 * STEM Payload Board with Sensors nd antenna fully assembled and tested
-* Pi Zero WH with Pi Camera plugged in fully tested
+* Pi Zero with Pi Camera plugged in fully tested
 * Solar Board fully assembled and tested
 * Battery Board fully assembled and tested
 * Remove Before Flight plug with RBF tag
@@ -27,7 +27,11 @@ Here is a video of this step.
 
 First, test the Battery and STEM Payload boards together.  
 
+Flip the Battery board upside down.
+
 Plug the Pi Zero into the bottom of the Battery board
+
+Flip the Battery board right side up.
 
 Plug a 20x2 pin GPIO stacking header on top of the Battery board
 
@@ -60,7 +64,7 @@ Type a `CubeSatSim/config -v` then return and look for this output showing the s
     Querying INA219 voltage and current sensors
     +X   (1 0x40) Voltage:  0V  Current: -0.05 mA
     +Y   (1 0x41) Voltage:  0V  Current: 0.10 mA
-    +Bat (1 0x44) Voltage:  4.40V  Current: 0.20 mA
+    +Bat (1 0x44) Voltage:  4.10V  Current: 260.0 mA
     +Z   (2 0x40) Voltage:  0V  Current: -0.30 mA
     -X   (2 0x41) Voltage:  0V  Current: -0.10 mA
     -Y   (2 0x44) Voltage:  0V  Current: -0.10 mA
@@ -76,13 +80,16 @@ Verify that the voltages and currents in the Health tab agree with the Serial Mo
 
 ![image](https://user-images.githubusercontent.com/25288070/233700978-e51e972c-8d3d-4d9f-96a6-657239bfd59c.png)
 
+
 In the Pi Zero, type the command `sudo shutdown now` to shutdown the Pi Zero.  After 30 seconds, plug in the RBF pin.
 
 ## Testing STEM Payload, Solar, and Battery Boards
 
 Next we will test the STEM Payload, Solar, and Battery Boards together.
 
-Make sure the RBF is plugged in.
+Make sure the RBF is plugged in and the Pi Zero, Battery Board, and STEM Payload board are all plugged in from the previous test.
+
+Unplug the JST jumper on the STEM Payload board from the Battery Board.
 
 Plug a stacking GPIO header into the STEM Payload Board.
 
@@ -90,7 +97,7 @@ Plug another JST jumper into the STEM Payload Board.
 
 Plug the Solar Board on top of the STEM Payload Board.
 
-Plug the other end of the JST jumper to the Solar Board.
+Plug the other ends of both of the JST jumpers to the Solar Board (one is from the Battery Board, the other is from the STEM Payload Board)
 
 With the RBF plug still plugged in, plug the USB cable back into your computer.
 
@@ -110,7 +117,6 @@ Type a `CubeSatSim/config -v` and return in the Pi Zero and you should see the c
     -Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA
 
 Verify you also see this in FoxTelem.
-
 
 Next, unplug the USB cable from your computer.  The red LED should stay on if the USB-C charger is plugged in and switched on.
 
