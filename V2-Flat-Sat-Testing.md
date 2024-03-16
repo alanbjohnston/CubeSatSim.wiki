@@ -1,16 +1,16 @@
 ## Flat Sat Testing
 
-Once the three boards are complete and tested, you are ready to do Flat Sat testing.  The three boards are shown here:
+Once the three boards are complete and tested, you are ready to do Flat Sat testing.  The three boards plus the Pi Zero are shown here:
 
 ![221390480-304f6e49-53f8-4d0c-b4dd-313e3c7018d5](https://user-images.githubusercontent.com/25288070/229123841-42296810-32de-4da8-abb8-1918ccfc0387.jpeg)
 
 You will need:
 
-* Processor Board with Sensors and Cameras and antenna fully assembled and tested
+* STEM Payload Board with Sensors nd antenna fully assembled and tested
+* Pi Zero WH with Pi Camera plugged in fully tested
 * Solar Board fully assembled and tested
 * Battery Board fully assembled and tested
 * Remove Before Flight plug with RBF tag
-* Two 2x20 pin M-F ribbon cables
 * micro USB cable to your computer running Arduino IDE software
 * USB-C charger
 * A solar panel with connector soldered on
@@ -21,13 +21,13 @@ You will need:
 
 ## Video
 
-Here is a [video of this step.](https://villanova.zoom.us/rec/play/F3U_hN0hAW-4CJAz4yK8wrXNVn-8qncBBv3ZC8mHwy7Nf0w1dnyUnG4Dc-XU4ewrPXGsfyEu0OI9xeA3.LaiS3KYnuP4yPhEX?autoplay=true&startTime=1680276260000)
+Here is a video of this step.
 
 ## Testing Battery and STEM Payload Boards
 
 First, test the Battery and STEM Payload boards together.  
 
-Plug the Pi Zero W into the bottom of the Battery board
+Plug the Pi Zero into the bottom of the Battery board
 
 Plug a 20x2 pin GPIO stacking header on top of the Battery board
 
@@ -50,12 +50,6 @@ Verify that the voltages and currents in the Ground Station in FoxTelem in the H
 Remove the USB-C cable and the Pi Zero should keep running but the red LED will go out.
 
 The Battery should show a lower voltage and a positive current indicating that the CubeSatSim is running on battery.
-
-Connect the boards via the ribbon cable, being very careful not to rotate the boards, which would change the pins and could possibly damage the boards.   Here's how the ribbon cable plugs into the Pico board:
-
-![IMG_0281](https://user-images.githubusercontent.com/25288070/229262174-0fb941dc-3571-4042-9afd-22b713b4de7f.jpeg)
-
-Note that the white connector housing is bigger than female GPIO connector, so it is possible to insert it offset by one row of pins.  This could damage both boards.  So double check to make sure that the connector is centered in the white housing before powering the boards.
 
 Log into the Pi Zero.
 
