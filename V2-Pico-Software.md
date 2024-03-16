@@ -28,7 +28,19 @@ Close the Boards Manager. Now open the Blink example code under the menu File/Ex
 
 Go under the Tools menu and select Board and select Raspberry Pi RP2040 Boards. You also need to select the correct version of the board. Select the Raspberry Pi Pico W (this will work even if you have a Raspberry Pi Pico without WiFi). If your Pico has never been programmed, you won't need to select the Port.  Instead, you will notice a USB flash drive called RPI-RP2 that has mounted on your computer.  
 
-Click the Verify icon (check symbol) at the top to Compile the code.  If that works, click the Upload icon (arrow pointing right) to upload it to the Pico.  You may get a popup about a drive being unplugged - just ignore this, it is normal.  If all goes well, the built-in LED in your Pico should be blinking on and off!
+Click the Verify icon (check symbol) at the top to Compile the code.  If that works, you are ready to try uploading your code to the Raspberry Pi Pico microcontroller.
+
+You will need a Raspberry Pi Pico W (a Pico works as well but doesn't have WiFi for future features) and either a micro USB cable:
+
+![IMG_3874](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/60a2c792-2cfc-4d07-ad4d-f5e473ba4e93)
+
+Or a USB-C cable with a micro USB adapter:
+
+![IMG_3867](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/72a5493e-cba9-4c0a-b709-27cea321bea9)
+
+Plug the other end of the USB cable into your computer.
+
+If you are doing this for the firs time, you should be able to just click the Upload icon (arrow pointing right) to upload it to the Pico.  You may get a popup about a drive being unplugged - just ignore this, it is normal.  If all goes well, the built-in LED in your Pico should be blinking on and off!
 
 <img width="530" alt="Screenshot 2024-01-06 at 6 10 41 AM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/99d540bd-fa09-4b4c-af0f-eac121f877b4">
 
@@ -42,9 +54,11 @@ If you have difficulty programming your Pico, see the notes here: https://github
 
 ### Payload Sensor Testing
 
-You can now test that the Pico can communicate with the two sensor boards.  Here is the code (sketch) that runs on the Pico:
+You can now test that the Pico can communicate with the two sensor boards.  Even if the boards aren't wired up yet, you can install the libraries and code so that you are ready to test them.
 
-https://github.com/alanbjohnston/CubeSatSim/blob/beta-payload/stempayload/Payload_BME280_MPU6050_XS/Payload_BME280_MPU6050_XS.ino
+Here is the code (sketch) that runs on the Pico:
+
+https://github.com/alanbjohnston/CubeSatSim/blob/beta/stempayload/Payload_BME280_MPU6050_XS/Payload_BME280_MPU6050_XS.ino
 
 This code requires several libraries which you will need to install.  If you forget to install one or more libraries, you will get error messages saying "No such file or directory" when you Verify or Upload the code.
 
@@ -88,7 +102,7 @@ Click on the tab "payload_extension.cpp" and you will see where you add the code
 
 <img width="533" alt="Screenshot 2024-01-06 at 6 35 29 AM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/07c551c7-6bc8-42ea-99c5-6b54bfa3976a">
 
-There is an example in [Payload_BME280_MPU6050_XS_Extended](https://github.com/alanbjohnston/CubeSatSim/tree/beta-payload/stempayload/Payload_BME280_MPU6050_XS_Extended) that you can use as a template.
+There is an example in [Payload_BME280_MPU6050_XS_Extended](https://github.com/alanbjohnston/CubeSatSim/tree/beta/stempayload/Payload_BME280_MPU6050_XS_Extended) that you can use as a template.
 
 Once you have added your code, simply compile and Upload to your Pico.  You should see the new sensor at the end of the string in the Serial Monitor and in the APRS packet when it is decoded.
 
