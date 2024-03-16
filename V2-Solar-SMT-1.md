@@ -1,4 +1,4 @@
-## Building the CubeSatSim Solar SMD PCB
+## Building the CubeSatSim Solar SMT PCB
 
 These are the instructions for building the Solar board with SMT Components.
 
@@ -74,4 +74,4 @@ Here's all the components before going through the reflow oven:
 
 After the reflow oven, the board is ready to have the Through Hole components installed
 
-The next step is the [Solar PCB Through Hole Instructions V2 Solar SMD 2](V2-Solar-SMD-2)
+The next step is the [Solar PCB Through Hole Instructions V2 Solar 2](V2-Solar-2)
