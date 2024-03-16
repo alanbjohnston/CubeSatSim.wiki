@@ -47,6 +47,24 @@ Remove the RBF pin and Pi Zero should power up.  Log into the Pi Zero after 30 s
 
 Type a `CubeSatSim/config -v` and return in the Serial Monitor and you should see the battery charging with a slightly larger negative current.
 
+    CubeSatSim v1.3.2 configuration tool
+    
+    Real-time output from the INA219 voltage and current sensors:
+    
+    CubeSatSim v1.3 INA219 Voltage and Current Telemetry
+    ERROR: 3 bus has a problem 
+      Check I2C wiring and pullup resistors 
+    
+    +X  |  0.00 V     0 mA 
+    +Y  |  0.00 V     0 mA 
+    +Z  |  0.00 V     0 mA 
+    -X  |  0.00 V     0 mA 
+    -Y  |  0.00 V     0 mA 
+    -Z  |  0.00 V     0 mA 
+    Bat |  4.47 V  -807 mA 
+    Bus |  0.00 V     0 mA 
+    
+
 Verify that the voltages and currents in the Ground Station in FoxTelem in the Health tab agree with the Serial Monitor voltages and currents.
 
 Remove the USB-C cable and the Pi Zero should keep running but the red LED will go out.
@@ -57,16 +75,22 @@ Log into the Pi Zero.
 
 Type a `CubeSatSim/config -v` then return and look for this output showing the sensors.
 
-    Read INA219 voltage and current
-
-    Querying INA219 voltage and current sensors
-    +X   (1 0x40) Voltage:  0V  Current: -0.05 mA
-    +Y   (1 0x41) Voltage:  0V  Current: 0.10 mA
-    +Bat (1 0x44) Voltage:  4.10V  Current: 260.0 mA
-    +Z   (2 0x40) Voltage:  0V  Current: -0.30 mA
-    -X   (2 0x41) Voltage:  0V  Current: -0.10 mA
-    -Y   (2 0x44) Voltage:  0V  Current: -0.10 mA
-    -Z   (2 0x45) Voltage:  0.V  Current: -0.10 mA
+    CubeSatSim v1.3.2 configuration tool
+    
+    Real-time output from the INA219 voltage and current sensors:
+    
+    CubeSatSim v1.3 INA219 Voltage and Current Telemetry
+    ERROR: 3 bus has a problem 
+      Check I2C wiring and pullup resistors 
+    
+    +X  |  0.00 V     0 mA 
+    +Y  |  0.00 V     0 mA 
+    +Z  |  0.00 V     0 mA 
+    -X  |  0.00 V     0 mA 
+    -Y  |  0.00 V     0 mA 
+    -Z  |  0.00 V     0 mA 
+    Bat |  3.88 V   285 mA 
+    Bus |  0.00 V     0 mA 
 
 Open FoxTelem in your Ground Station and verify that you are receiving packets. I would recommend putting both the CubeSatSim and FoxTelem in BPSK mode 3 (three blinks).  
 
@@ -93,24 +117,30 @@ Plug a stacking GPIO header into the STEM Payload Board.
 
 Plug another JST jumper into the STEM Payload Board.
 
+Plug a stacking GPIO header on the top of the STEM Payload Board.
+
 Plug the Solar Board on top of the STEM Payload Board.
 
 Plug the other ends of both of the JST jumpers to the Solar Board (one is from the Battery Board, the other is from the STEM Payload Board)
 
-With the RBF plug still plugged in, plug the USB cable back into your computer.
+Remove the RBF plug and after 30 seconds log back into the Pi
 
 Type a `CubeSatSim/config -v` and return in the Pi Zero and you should see the correct battery voltage and the battery charging with a negative current.
 
-    Read INA219 voltage and current
-
-    Querying INA219 voltage and current sensors
-    +X   (1 0x40) Voltage:  1.05V  Current: -0.05 mA
-    +Y   (1 0x41) Voltage:  0.95V  Current: 0.10 mA
-    +Bat (1 0x44) Voltage:  3.89V  Current: -304.70 mA
-    +Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA
-    -X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA
-    -Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA
-    -Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA
+    CubeSatSim v1.3.2 configuration tool
+    
+    Real-time output from the INA219 voltage and current sensors:
+    
+    CubeSatSim v1.3 INA219 Voltage and Current Telemetry
+     
+    +X  |  0.95 V     0 mA 
+    +Y  |  0.96 V     0 mA 
+    +Z  |  0.97 V     0 mA 
+    -X  |  0.95 V     0 mA 
+    -Y  |  0.97 V     0 mA 
+    -Z  |  0.94 V     0 mA 
+    Bat |  3.82 V   285 mA 
+    Bus |  0.00 V     0 mA 
 
 Verify you also see this in FoxTelem.
 
