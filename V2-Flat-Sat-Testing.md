@@ -130,4 +130,8 @@ Plug a solar panel into one of the +X panels.  Type a `CubeSatSim/config -v` and
 
 In FoxTelem on your Ground Station, you should see a voltage greater than 1V on the +X solar panel.  If you shine the LED lamp directly on the panel, you should see a small current of a few milliamps.  If the panel is illuminated by sunlight, you will see more current.
 
+Type `sudo shutdown now` on the Pi to shut everything down.  After 30 seconds, insert the RBF pin.
+
+Carefully unplug each of the boards.  You can leave the stacking GPIO headers - it doesn't matter which board they are attached to.
+
 The Flat Sat testing is complete - you are ready to stack and mount the boards in [V2 Stacking](V2-Stacking)
