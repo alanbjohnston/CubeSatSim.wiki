@@ -20,39 +20,51 @@ A video of this step.
 
 ## Testing Solar Board
 
-In this step, you will look at the output of the Pi Zero to verify correct operation.
+In this step, you will look at the output of the Pico to verify correct operation.
 
-Now plug the Pi Zero W into the bottom of the Solar board and plug the micro USB cable into the Pi Zero W and into your computer or a power plug to power the board.
+Here is a map of the Pico pins as viewed from the top: https://pico.pinout.xyz/
 
-Log into your Pi Zero.
+Make these jumper connections between the Pico and the Solar Board:
 
-Type a `CubeSatSim/config -v`  return and look for this output showing the sensors.
+Connect the pico pin 3V3 (pin 36) to the Solar Board pin 1
+Connect the pico pin GP4 (pin 6) to the Solar Board pin 3
+Connect the pico pin GP5 (pin 7) to the Solar Board pin 5
+Connect the pico pin GND (pin 38) to the Solar Board pin 9
 
-    +X   (1 0x40) Voltage:  0.95V  Current: -0.05 mA
-    +Y   (1 0x41) Voltage:  0.99V  Current: 0.10 mA
-    +Bat (1 0x44) Voltage:  1.02V  Current: 0.20 mA
-    +Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA
-    -X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA
-    -Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA
-    -Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA
+Here is how this should look.
 
-You can then plug a Solar Panel into the +X connector on the Solar Board and type a `CubeSatSim/config -v`` again to see the voltage.
+![230798182-ad1d0727-ba94-4c54-b4d2-d141a024ca99](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/ba5e7fc6-aafd-4ac8-b8b2-435cf4bc14af)
 
-![IMG_0340](https://user-images.githubusercontent.com/25288070/230094463-6314f261-eee6-4a0e-8220-3589c74de9b9.jpg)
+![230094277-e50c2e94-293b-4d35-9957-35c52e771e97](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/ce21a069-97b2-48d5-bc67-bf8b5f4fcfc3)
+
+![230094298-60eec0a9-216d-4d59-a454-40eb41f795da](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/da5cadbb-28be-429e-801b-ecc313b6a7cb)
+
+Now plug the micro USB cable to the Pico into your computer to power the board.
+
+The Pico board should power up normally.
+
+Run the Arduino IDE on your computer and open the Serial Monitor.
+
+Type a v in the Serial Monitor then return and look for this output showing the sensors.
+
+Read INA219 voltage and current
+Querying INA219 voltage and current sensors
++X   (1 0x40) Voltage:  0.95V  Current: -0.05 mA
++Y   (1 0x41) Voltage:  0.99V  Current: 0.10 mA
++Bat (1 0x44) Voltage:  1.02V  Current: 0.20 mA
+
+You can then plug a Solar Panel into the +X connector on the Solar Board and type a v again to see the voltage.
 
 Do the same thing for a Solar Panel in the +Y connector on the Solar Board and see the voltage.
 
-    Read INA219 voltage and current
+Unplug the USB cable to the computer to power down the Pico and the Solar Board.
 
-    Querying INA219 voltage and current sensors
+Next, move two of the jumpers on the Solar Board:
 
-    +X   (1 0x40) Voltage:  0.95V  Current: -0.05 mA
-    +Y   (1 0x41) Voltage:  0.99V  Current: 0.10 mA
-    +Bat (1 0x44) Voltage:  1.02V  Current: 0.20 mA
-    +Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA
-    -X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA
-    -Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA
-    -Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA
+Connect the pico pin GP2 (pin 4) to the Solar Board pin 16
+Connect the pico pin GP3 (pin 5) to the Solar Board pin 18
+
+Plug the USB cable back into your computer to power up the Solar Board.
 
 Just as before, plug a Solar Panel into each of the +Z, -X, -Y, and -Z connectors on the Solar Board and verify you see the voltage.
 
@@ -82,7 +94,26 @@ With a Solar Panel plugged into the +X connector under direct LED lamp illuminat
     -Y   (2 0x44) Voltage:  0.98V  Current: 0.20 mA
     -Z   (2 0x45) Voltage:  0.97V  Current: -0.10 mA
 
-Shutdown the Pi Zero by typing `sudo shutdown now`
+Run the Arduino IDE on your computer and open the Serial Monitor.
+
+Type a v in the Serial Monitor then return and look for this output showing the sensors.
+
+Read INA219 voltage and current
+
+Querying INA219 voltage and current sensors
+
++X   (1 0x40) Voltage:  0.95V  Current: -0.05 mA
++Y   (1 0x41) Voltage:  0.99V  Current: 0.10 mA
++Bat (1 0x44) Voltage:  1.02V  Current: 0.20 mA
++Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA
+-X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA
+-Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA
+-Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA
+Just as before, plug a Solar Panel into each of the +Z, -X, -Y, and -Z connectors on the Solar Board and verify you see the voltage.
+
+The Solar Board has now been tested and is ready for the Flat Sat Testing!
+
+
 
 If you get these results, the Solar Board is fully tested and ready for [Flat Sat Testing](V2-Flat-Sat-Testing)!
 
