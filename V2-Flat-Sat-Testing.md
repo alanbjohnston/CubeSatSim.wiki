@@ -76,8 +76,6 @@ Verify that the voltages and currents in the Health tab agree with the Serial Mo
 
 ![image](https://user-images.githubusercontent.com/25288070/233700978-e51e972c-8d3d-4d9f-96a6-657239bfd59c.png)
 
-Plug a solar panel into one of the +X panels.  Type a `CubeSatSim/config -v` and return in the Pi Zero and verify that you see a change in voltage for +X. You should also see the change in voltage in FoxTelem.  Plug in the LED lamp and shine it on the solar panel.   Type a `CubeSatSim/config -v` and return in Pi Zero and verify that you see an increase in voltage for +X on the Pi Zero and checking the voltage in FoxTelem. 
-
 In the Pi Zero, type the command `sudo shutdown now` to shutdown the Pi Zero.  After 30 seconds, plug in the RBF pin.
 
 ## Testing STEM Payload, Solar, and Battery Boards
@@ -128,9 +126,7 @@ Next, insert the RBF plug and all the LEDs should turn off and the CubeSatSim sh
 
 Remove the RBF plug and the CubeSatSim should power up and run.  Using the Ground Station, verify the telemetry in FoxTelem and the battery voltage and current.
 
-Plug a solar panel into +X:  
-
-![IMG_0276](https://user-images.githubusercontent.com/25288070/229138015-b5918def-cd2b-41b9-bbf8-94dd89c68ae2.jpeg)
+Plug a solar panel into one of the +X panels.  Type a `CubeSatSim/config -v` and return in the Pi Zero and verify that you see a change in voltage for +X. You should also see the change in voltage in FoxTelem.  Plug in the LED lamp and shine it on the solar panel.   Type a `CubeSatSim/config -v` and return in Pi Zero and verify that you see an increase in voltage for +X on the Pi Zero and checking the voltage in FoxTelem. 
 
 In FoxTelem on your Ground Station, you should see a voltage greater than 1V on the +X solar panel.  If you shine the LED lamp directly on the panel, you should see a small current of a few milliamps.  If the panel is illuminated by sunlight, you will see more current.
 
