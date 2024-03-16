@@ -90,28 +90,4 @@ The `OK` is the status response.  The four numbers after the `BME280` are the te
 
 If your Raspberry Pi is also connected, you can also use the `CubeSatSim/config -p` command to see the sensor data from the Pico.
 
-If you get all zeros for a sensor, you need to determine if it is a hardware or software problem.  Running an I2C bus scanner program will tell you if the sensor can be accessed on the I2C bus.  The program is:
 
-https://github.com/alanbjohnston/CubeSatSim/tree/master/stempayload/i2c_scanner
-
-Upload this to your Pico and then open the Serial Monitor.  You should see:
-
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/i2c_scanner.JPG)
-
-The blue MPU6050 should be at address 0x68 while the purple BME280 should be at address 0x76. If neither device is present on the I2C bus, make sure resistors R23 and R24 are soldered in and are 4.7k Ohms in value. If one sensor shows up but not the other, it might be due to soldering on the sensor pins or due to a bad sensor board.
-
-If both sensors show up on the I2C bus but you get zeros in the Serial Monitor, this indicate a software problem.
-
-## Adding Sensors
-
-You are now ready to start adding sensors to the code.
-
-Click on the tab "payload_extension.cpp" and you will see where you add the code for your sensor:
-
-<img width="533" alt="Screenshot 2024-01-06 at 6 35 29 AM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/07c551c7-6bc8-42ea-99c5-6b54bfa3976a">
-
-There is an example in [Payload_BME280_MPU6050_XS_Extended](https://github.com/alanbjohnston/CubeSatSim/tree/beta/stempayload/Payload_BME280_MPU6050_XS_Extended) that you can use as a template.
-
-Once you have added your code, simply compile and Upload to your Pico.  You should see the new sensor at the end of the string in the Serial Monitor and in the APRS packet when it is decoded.
-
-On the Raspberry Pi, you can also use the `CubeSatSim/config -p` command to see the sensor data from the Pico.
