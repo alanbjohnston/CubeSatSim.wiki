@@ -4,7 +4,7 @@ If the [V2 Flat Sat Testing](V2-Flat-Sat-Testing) has completed successfully, yo
 
 ## Video
 
-Here is a [video of this step.](https://villanova.zoom.us/rec/play/eGJ2vn1m5GbB0hyGKlWO7AyqMDr4M1jjNdpObXVxOvqZqlxYxkGSV3W7cc2Yf5yj8WX_73lYFIsnp6aV.d5SDB49FOYO8xaZx?autoplay=true&startTime=1680353692000)
+Here is a [video of this step.](https://villanova.zoom.us/rec/play/F2iXMHBw13v_vNGuKRW70vCXWkIE-bwqV7SU4lSzsVs3EYsGWZlnkdz0KeEil56TXHBLTDGrZm8IdXWv.3dYuihJN1WP2NMx3?autoplay=true&startTime=1707682275000)
 
 You will need:
 
