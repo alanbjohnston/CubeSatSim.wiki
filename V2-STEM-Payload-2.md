@@ -106,7 +106,7 @@ For this test, you will need the PCB, the USB-C charging cable, the Raspberry Pi
 ![IMG_6034](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5e9cebed-0047-4e03-a124-b038a0b177ad)
 
 
-To do these tests, the Raspberry Pi Zero needs to have the software already installed.  If your Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
+To do these tests, the Raspberry Pi Zero needs to have the software already installed.  If your Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Pi Zero Software](V2-Pi-Zero-Software).
 
 Plug in the Pi Zero W into the bottom of the PCB
 
@@ -178,7 +178,7 @@ Carefully solder the remaining pins, being careful not to bridge any pins:
 
 ## Pico Testing
 
-For this test, you will need the PCB, the Raspberry Pi Pico which has been programmed, and a micro USB cable plugged into your computer with the Arduino IDE software installed.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
+For this test, you will need the PCB, the Raspberry Pi Pico which has been programmed, and a micro USB cable plugged into your computer with the Arduino IDE software installed.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Pi Zero Software](V2-Pi-Zero-Software).
 
 Plug the Pico into the PCB with the micro USB towards the edge of the PCB and connect the micro USB cable
 
