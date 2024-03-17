@@ -7,7 +7,7 @@ You will need:
 
 ## Video
 
-A video of [this step is available
+A video of [this step is available](https://villanova.zoom.us/rec/play/LdkgtsyjOpDn15pW68ttbLsNNSVbhu3_VaL7eeFSZy39_VaUWICW8cn1LCbcq1iFijgWoNWMG7hPWrQ.5xbQyurD4pF_Lhuq?autoplay=true&startTime=1703097553000).
 
 
 The Board Stack is now ready to go into the Frame.  
