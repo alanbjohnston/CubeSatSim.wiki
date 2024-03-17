@@ -1,18 +1,22 @@
-## STEM Payload Board Test with Pi Zero, Sensors, and Ground Station
+## STEM Payload Board Test with Pico, Sensors, Pi Zero, and Ground Station
 
-For this test, you will need the PCB, the Raspberry Pi Pico which has been programmed and the Pi Zero W with the SD card which has also been programmed.  If your Pico or Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
+For this test, you will need the STEM Payload PCB, the Raspberry Pi Pico which has been programmed, and the Pi Zero with the SD card which has also been programmed.  If your Pico or Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Pico Software](V2-Pico-Software) and [V2 Pi Zero Software](V2-Pi-Zero-Software).
 
 ## Video
 
 A video of [this step is here.](https://villanova.zoom.us/rec/play/LXEEu715NTCUAcli53LE2qjWSu2cHlpn-sc-rWA1rn2HTsqJ_YCgs306EbtATmYzHSjCJVCie7F5zxvC.YsriRaKugM2-1LK8?autoplay=true&startTime=1705785044000)
 
-## Testing
+## Pico Testing
 
-Plug the Pi Zero W into the bottom of the PCB and plug the Pico in the top with the micro USB facing the edge of the PCB.  Plug in the USB-C power cable:
+You can now test that the Raspberry Pi Pico can communicate with the two sensor boards. 
 
-![IMG_6064](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/80689841-112e-4bbb-89ff-3dc5cc4456c7)
+You will connect a micro USB to the Pico and to your computer which has the Arduino IDE installed.  A green LED on the MPU sensor will illuminate and the LED on the Pico will blink once per second.
 
-The red LED should immediately illuminate, followed by the green LED, then the blue LED should go on and off.  The Pico green LED should blink about once every second.
+![Stem Testing](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d8d50c48-bb45-4eb9-8876-8e3782e0706f)
+
+In the Arduino software, open the Serial Monitor by clicking on the magnifier icon in the top right of the window.  In the Serial Monitor window, make sure 9600 baud is set in the lower right.  You should see a response displayed similar to this, updated about once per second:
+
+`OK BME280 24.89 1003.96 77.61 21.13 MPU6050 -0.85 -2.48 -1.09 0.19 -0.15 1.02 GPS 0.0 0.0 0.0 TMP 21.0`
 
 The `OK` is the status response.  The four numbers after the `BME280` are the temperature in Celsius, pressure in hPa, altitude in meters, and humidity in percentage read from the purple BME280 sensor.  The six numbers after the `MPU6050` are the X, Y, and Z axis angular rotation in degrees per second and the X, Y, and Z axis acceleration in g.  If you get a series of zeros after a sensor, it means it was not successfully read by the Pro Micro.  The three numbers after `XS` are extension sensor fields that you can set in the code by setting the Sensor1, Sensor2, and Sensor 3 variables.
 
@@ -23,32 +27,43 @@ The blue MPU6050 should be at address 0x68 while the purple BME280 should be at 
 If both sensors show up on the I2C bus but you get zeros in the Serial Monitor, this indicate a software problem.
 
 
-### Complete Payload Test
+## Pi Zero Testing
 
-When the Pi Zero is plugged into the STEM Payload board, the Pi will read the sensor data over the UART and report the data in telemetry.  Connect the USB-C power cable into the STEM Payload Board and remove the RBF plug to power it up.
+Plug the Pi Zero W into the bottom of the PCB and plug the Pico in the top with the micro USB facing the edge of the PCB.  Plug in the USB-C power cable and remove the RBF plug to power it up:
 
-(TBD photo showing Pi Zero plugged into the bottom of the STEM Payload board powered through the USB-C cable)
+![IMG_6064](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/80689841-112e-4bbb-89ff-3dc5cc4456c7)
 
+The red LED should immediately illuminate, followed by the green LED, then the blue LED should go on and off.  The Pico green LED should blink about once every second.
 
-When the CubeSatSim software is running, you should see the built-in LED on the Pico blink once, then twice, then repeat.
+When the Pi Zero is plugged into the STEM Payload board, the Pi will read the sensor data over the UART and report the data in telemetry. 
 
-In APRS (AFSK 1200) mode, the sensor string will be added to the end of the data.
+Put the CubeSatSim into APRS mode by pressing and holding the push button until the green power LED blinks once, then release it.  Or, you can log into the Pi Zero and enter the command `CubeSatSim/config -a` then return.  The CubeSatSim will reboot and start up in APRS mode.  Set your Ground Station to decode APRS, either by using Direwolf or the Web SDR set to Digital Packet mode.  You should decode an APRS packet every 30 seconds, and you should see the sensor string added to the end of the data.
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/payload-aprs.JPG)
 
-In FoxTelem, in DUV/FSK mode, under the CubeSatSim-FSK tab Health tab, Experiment box, you should see STEM Payload OK and numbers for the other fields.  In addition, the rotation and acceleration will also be displayed under the +X, +Y, and +Z boxes.
+Put the CubeSatSim into FSK mode by pressing and holding the push button until the green power LED blinks twice, then release it.  Or, you can log into the Pi Zero and enter the command `CubeSatSim/config -f` then return.  The CubeSatSim will reboot and start up in FSK mode.
+
+Run FoxTelem in your Ground Station in DUV/FSK mode and you should see the signal.  Once payloads are received, look under the CubeSatSim-FSK tab Health tab, Experiment box, you should see STEM Payload OK and numbers for the other fields.  In addition, the rotation and acceleration will also be displayed under the +X, +Y, and +Z boxes.
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-FSK.JPG)
 
-Using the pushbutton, you can switch the CubeSatSim to BPSK mode by pressing and holding the push button until it blinks rapidly three times.  Then, if you run FoxTelem in BPSK mode, you can look under the CubeSatSim-BPSK tab and see:
+Using the pushbutton, you can switch the CubeSatSim to BPSK mode by pressing and holding the push button until it blinks rapidly three times. Or, you can log into the Pi Zero and enter the command `CubeSatSim/config -b` then return.  The CubeSatSim will reboot and start up in BPSK mode.  Then, if you run FoxTelem in BPSK mode, you can look under the CubeSatSim-BPSK tab and see:
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-BPSK.JPG)
 
 On the spinning turntable, you should see 7-10 degrees per second of rotation and the blue LED on the STEM Payload board illuminated.  If the CubeSatSim is accelerated greater than 1.2g, the green LED will illuminate on the STEM Payload board.
 
+## Camera Testing
+
+Put the CubeSatSim into SSTV mode by pressing and holding the push button until the green power LED blinks four times, then release it.  Or, you can log into the Pi Zero and enter the command `CubeSatSim/config -s` then return.  The CubeSatSim will reboot and start up in SSTV mode.
+
+Set your Ground Station to SSTV mode by running either QSSTV on a Raspberry Pi or MMSSTV on Windows.  Select the frequency for your CubeSatSim and you should be able to decode the Scottie 2 image.
+
+The first image will be a stored image, but the second and images after that will be Pi Camera photos.
+
 ## Payload Serial Connection Troubleshooting
 
-If you get the right output from typing a ? the Serial Monitor in the Arduino IDE, but you don't see the payload data in the APRS packet or FoxTelem says STEM Payload FAIL, here are some things you can check.
+If you get the right output in the Serial Monitor in the Arduino IDE, but you don't see the payload data in the APRS packet or FoxTelem says STEM Payload FAIL, here are some things you can check.
 
 Login to your Pi and type these commands:
 
