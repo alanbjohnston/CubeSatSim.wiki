@@ -4,7 +4,7 @@ For this test, you will need the PCB, the Raspberry Pi Pico which has been progr
 
 ## Video
 
-A video of [this step is here.](https://villanova.zoom.us/rec/play/F2iXMHBw13v_vNGuKRW70vCXWkIE-bwqV7SU4lSzsVs3EYsGWZlnkdz0KeEil56TXHBLTDGrZm8IdXWv.3dYuihJN1WP2NMx3?autoplay=true&startTime=1707682275000)
+A video of [this step is here.](https://villanova.zoom.us/rec/play/LXEEu715NTCUAcli53LE2qjWSu2cHlpn-sc-rWA1rn2HTsqJ_YCgs306EbtATmYzHSjCJVCie7F5zxvC.YsriRaKugM2-1LK8?autoplay=true&startTime=1705785044000)
 
 ## Testing
 
