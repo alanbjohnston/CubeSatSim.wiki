@@ -2,6 +2,12 @@
 
 For this test, you will need the PCB, the Raspberry Pi Pico which has been programmed and the Pi Zero W with the SD card which has also been programmed.  If your Pico or Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Software](V2-Software).
 
+## Video
+
+A video of [this step is here.](https://villanova.zoom.us/rec/play/F2iXMHBw13v_vNGuKRW70vCXWkIE-bwqV7SU4lSzsVs3EYsGWZlnkdz0KeEil56TXHBLTDGrZm8IdXWv.3dYuihJN1WP2NMx3?autoplay=true&startTime=1707682275000)
+
+## Testing
+
 Plug the Pi Zero W into the bottom of the PCB and plug the Pico in the top with the micro USB facing the edge of the PCB.  Plug in the USB-C power cable:
 
 ![IMG_6064](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/80689841-112e-4bbb-89ff-3dc5cc4456c7)
