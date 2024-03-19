@@ -8,9 +8,13 @@
 
 4. Unzip the sdrpp_windows_x64.zip file
 
+Download and copy this file into the sdrpp_windows_x64 folder [frequency_manager_config.json](https://github.com/alanbjohnston/CubeSatSim/files/14655134/frequency_manager_config.json)
+
 5. Run sdrpp application
 
-6. In the Sources menu, it says "Airspy".  Use the drop down menu to select "RTL-SDR USB"
+6. In the Sources menu,
+
+ it says "Airspy".  Use the drop down menu to select "RTL-SDR USB"
 
 7. Click on the Play button (triangle at the top left).  You should hear static and see movement in the waterfall.  if you have any kind of antenna plugged into the RTL-SDR, you should see some FM stations.
 
