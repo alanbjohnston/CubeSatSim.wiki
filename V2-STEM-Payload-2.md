@@ -122,11 +122,9 @@ To see the green LED on the Pi Zero, you have to look underneath
 
 When the blue LED is illuminated, the board is transmitting radio signals.  If you have a radio or SDR tuned to 434.9 MHz, you will hear the signal.
 
-Next, test out the pushbutton by pressing and holding the pushbutton until it blinks slowly, 
+Next, test out the pushbutton by pressing and holding the pushbutton until it blinks slowly, then release the pushbutton, as shown in this video: https://countingfromzero.net/amsat/BlinkSequence.MOV
 
 ![IMG_6046](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/9dce08e7-2d3d-4b69-8219-da47061e531d)
-
-As shown on this video: https://countingfromzero.net/amsat/BlinkSequence.MOV
 
 After waiting 30 seconds for the Pi Zero to shut down, plug in the RBF switch plug into the board, and all the LEDs should go out except for the red LED.
 
