@@ -14,7 +14,7 @@ You will connect a micro USB to the Pico and to your computer which has the Ardu
 
 ![Stem Testing](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d8d50c48-bb45-4eb9-8876-8e3782e0706f)
 
-In the Arduino software, open the Serial Monitor by clicking on the magnifier icon in the top right of the window.  In the Serial Monitor window, make sure 9600 baud is set in the lower right.  You should see a response displayed similar to this, updated about once per second:
+In the Arduino software, open the Serial Monitor by clicking on the magnifier icon in the top right of the window.  In the Serial Monitor window, make sure 115200 baud is set in the lower right.  You should see a response displayed similar to this, updated about once per second:
 
 `OK BME280 24.89 1003.96 77.61 21.13 MPU6050 -0.85 -2.48 -1.09 0.19 -0.15 1.02 GPS 0.0 0.0 0.0 TMP 21.0`
 
