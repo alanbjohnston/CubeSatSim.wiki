@@ -37,6 +37,19 @@ The red LED should immediately illuminate, followed by the green LED, then the b
 
 When the Pi Zero is plugged into the STEM Payload board, the Pi will read the sensor data over the UART and report the data in telemetry. 
 
+## Push Button Test 
+
+When the push button is pressed and held, the green LED should blink rapidly in this sequence:  1 quick blink, 2 quick blinks, 3 quick blinks, 4 quick blinks, 3 slow blinks. Releasing the button after one of the quick blink sequences will put the CubeSatSim in that mode, and the green LED will stop blinking. For example, in this video, the push button is released after the 3 blinks, so the CubeSatSim is in Mode 3.  http://countingfromzero.net/amsat/v1/blink.MOV  The modes are: 1: APRS, 2: FSK, 3: BPSK, 4: SSTV, 5:CW.
+* When pressed and immediately released, the Pi should reboot after about 30 seconds.  
+* When pressed and held until the green LED starts to blink slowly (see above for the LED blink sequence), the green LED will then blink slowly three times, then the Pi will shutdown (the green Power and blue Transmit LEDs will go out, then the tiny green LED on the Pi will flash rapidly for about 10 seconds then go out).  You can release the button as soon as the LED starts blinking slowly.  This video shows the button shutting down the Pi: http://countingfromzero.net/amsat/v1/shutdown.MOV
+After the Pi is shutdown (no LEDs are on or blinking), you can safely insert the Remove Before Flight plug to power the CubeSatSim off.
+
+If the green Power LED doesn’t blink, there might be a problem with the push button switch S1 or with the pi-power-button software.
+
+If you don't hear anything or see anything for the FM modes (APRS, SSTV, and CW), try listening on 450.000 MHz for the signal.  If you hear the signal there, it means the FM Transceiver module hasn't had its frequency set to 434.9 MHz by the Pi Zero software.  Try powering down everything and then powering up again.
+
+
+
 Put the CubeSatSim into APRS mode by pressing and holding the push button until the green power LED blinks once, then release it.  Or, you can log into the Pi Zero and enter the command `CubeSatSim/config -a` then return.  The CubeSatSim will reboot and start up in APRS mode.  Set your Ground Station to decode APRS, either by using Direwolf or the Web SDR set to Digital Packet mode.  You should decode an APRS packet every 30 seconds, and you should see the sensor string added to the end of the data.
 
 ![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/payload-aprs.JPG)
