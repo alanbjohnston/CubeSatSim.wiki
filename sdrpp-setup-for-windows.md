@@ -14,10 +14,12 @@ Download and copy this file into the sdrpp_windows_x64 folder [frequency_manager
 
 6. In the Sources menu,
 
- it says "Airspy".  Use the drop down menu to select "RTL-SDR USB"
+ it says "Airspy".  Use the drop down menu to select "RTL-SDR"
 
 7. Click on the Play button (triangle at the top left).  You should hear static and see movement in the waterfall.  if you have any kind of antenna plugged into the RTL-SDR, you should see some FM stations.
 
 8. Move the Gain slider to about three quarters - the FM signals should get much bigger.
 
 9. Set the frequency to 434.9 MHz and the mode to NFM and you should see and hear your CubeSatSim if it is transmitting.  You can use the top slider on the right side of the screen to zoom in.  Click to center the signal.
+
+10. Scroll down on the left side to find the Frequency Manager.  You will see various frequencies listed.  If you double click on them, it will tune this frequency and set the correct mode.
