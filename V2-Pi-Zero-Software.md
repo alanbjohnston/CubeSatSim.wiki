@@ -79,17 +79,17 @@ You are now ready to install the software.
 
 `./install`
 
-You will be prompted for your amateur radio callsign.  If you don't have one or just hit Return, the default AMSAT will be used.  The Callsign is transmitted as a CW ID (Morse code) each time the CubeSatSim software starts up.
+You will be prompted for your amateur radio callsign.  Check your Wiki to see what to enter. If you don't have one or just hit Return, the default AMSAT will be used.  The Callsign is transmitted as a CW ID (Morse code) each time the CubeSatSim software starts up.
 
-The installation script will run for quite a while.  It will prompt you if you want to modify /boot/config.txt file.  Type a `y` and the script will complete.  You will need to reboot.
+You will also be prompted for your latitude and longitude - look it up and enter it for the APRS data packets.
+
+After you enter the information, the installation script will run for quite a while.  It will prompt you if you want to modify /boot/config.txt file.  Type a `y` and the script will complete.  You will need to reboot.  After the reboot, you will have to login again using SSH.
 
 ## Configure Transmit Frequency
 
-Use CubeSatSim/config -F to set the frequency so it won't interfere with another CubeSatSim in the room.
+Check your Wiki to see if you need to change the default transmit frequency so it won't interfere with another CubeSatSim in the room. If you do, you will type the command `CubeSatSim/config -F `to change the transmit frequency from the default 434900 kHz.   
 
-Set the Callsign
 
-Set the latitude and longitude
 
 
 
