@@ -3,10 +3,10 @@
 Pi Camera Instructions
 
 Here are the parts you need for the Pi Camera:
-* Side frame with camera mount
-* Two small 80mm x 35mm solar panels (or 57mm x 28mm), wired in parallel
 * Pi Camera
 * 6.3 inch (16 mm) Camera cable for the Pi Zero W
+* Pi Zero W with programmed micro SD card and micro USB power cable
+* Computer to log into the Pi Zero and test the camera
 
 ### Video
 
@@ -91,7 +91,7 @@ To view the image on your computer, you will need to get your computer on the sa
 
 You will need to bring up a command prompt then type this on your computer (this assumes Group A - put your Group's letter after `cubesatsim` in this command):
 
-`scp pi@cubesatsimA:/home/pi/test.jpg .`
+`scp pi@cubesatsima:/home/pi/test.jpg .`
 
 You will be prompted for the password of your Pi (raspberry) then the file should transfer.  Click on the test.jpg image and you should see it on your computer.
 
