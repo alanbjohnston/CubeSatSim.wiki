@@ -13,6 +13,7 @@ You will need:
 * micro USB cable to connect to your computer
 * Computer with Arduino IDE running
 * micro SD card
+* Computer with micro SD card reader or USB adapter
 
 Here are the steps to install the software image:
 
@@ -22,9 +23,17 @@ You can start with any version of Raspberry Pi OS (Desktop or Lite), although a 
 
 Pi Imager Steps
 
-(TBD)
+First, you will need to download and install the Pi Imager software onto your computer https://www.raspberrypi.com/software/
 
-To get the software follow these steps:
+You will then insert the micro SD card into the SD card reader on your computer.
+
+Then, run the Pi Imager and select the Pi Zero as the computer and the Pi OS Lite as the operating system.  You need to create the user pi and password raspberry.  You will select the WiFi country to US and the SSID to CubeSatSim and the password to amsatao7 (note it is the letter O not the number zero in this password).
+
+After Pi Imager is complete, insert the micro SD card in the Pi Zero and power the Pi Zero with a micro USB cable and it will boot up.
+
+Run SSH to connect to the Pi and login using username pi and password raspberry.
+
+To get the software, type these commands (or cut and paste):
 
 `sudo apt-get update && sudo apt-get dist-upgrade -y`
 
