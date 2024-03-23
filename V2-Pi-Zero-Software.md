@@ -13,13 +13,9 @@ You will need:
 * micro USB cable to connect to your computer
 * Computer with Arduino IDE running
 * micro SD card
-* Computer with micro SD card reader or USB adapter
+* Computer with micro SD card reader or USB adapter 
 
 Here are the steps to install the software image:
-
-## Installation Script Option Steps
-
-You can start with any version of Raspberry Pi OS (Desktop or Lite), although a Pi Zero or Pi Zero W should only run Lite.  Your Pi will need to have internet access to update settings and install packages.
 
 ### Pi Imager Steps
 
@@ -27,7 +23,7 @@ First, you will need to download and install the Pi Imager software onto your co
 
 You will then insert the micro SD card into the SD card reader on your computer.
 
-Then, run the Pi Imager and select the Pi Zero as the computer and the Pi OS Lite as the operating system.  You need to create the user `pi` and password `raspberry`.  You will select the WiFi country to `US` and the SSID to `CubeSatSim` and the password to `amsatao7` (note it is the letter O not the number zero in this password).  Set the hostname to cubesatsim plus letter of your group.  For instance, if you are Group A, set the hostname to `cubesatsima`
+Then, run the Pi Imager and under `Choose Device` select the `Raspberry Pi Zero` as the computer and for `Choose OS` choose `Raspberry Pi OS (other)` and then select `Raspberry Pi OS (Legacy, 32-bit) Lite` as the operating system.  Under `Choose Storage` select your micro SD card that you inserted, then select `Next`.  You need to create the user `pi` and password `raspberry`.  You will select the WiFi country to `US` and the SSID to `CubeSatSim` and the password to `amsatao7` (note it is the letter O not the number zero in this password).  Set the hostname to cubesatsim plus letter of your group.  For instance, if you are Group A, set the hostname to `cubesatsima`
 
 After Pi Imager is complete, remove the micro SD card from your computer and insert it in the Pi Zero and power the Pi Zero with a micro USB cable and it will boot up.
 
