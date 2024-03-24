@@ -33,33 +33,22 @@ After Pi Imager is complete, remove the micro SD card from your computer and ins
 
 You can customize your software by logging into the Pi.  If you put in the WiFi information in the Pi Imager, the Pi Zero should automatically join the CubeSatSim WiFi network.  You will need your computer to also join this WiFi network using the same SSID and password.
 
-If you have an HDMI monitor (and mini HDMI adapter or cable) and a USB keyboard (and micro USB to USB adapter or OTG cable), you can access the console directly.
-
-If not, you can access your Pi from a computer using just a USB cable.  This Ethernet over USB service is known as RNDIS on Windows and USB Gadget on Linux. 
-
-On Mac or Linux, you don't need to install any software to use this.  On Windows, you need the mDNS discovery program Bonjour.  If you already have iTunes installed, you should have it.  If not, you can download it from Apple here:
-
-https://support.apple.com/kb/dl999?locale=en_US
-
-Note that it is called Bonjour Printer Services, since that is the most common standalone use for the application. Run the installer and reboot. 
-
-On your Pi Zero, connect a micro USB cable to the inner micro USB connector which is labeled "USB", not the one on the edge labeled PWR IN (Power In).
-
-When you connect the other end of the USB cable to your computer, it will power up the Pi.  After a few moments, you will have network connectivity to your Pi.  For example, in the Terminal Window or Windows Command Prompt, you can type (if you are Group A):
+After it finished booting up, you will have network connectivity to your Pi Zero.  For example, in the Terminal Window or Windows Command Prompt, you can type (if you are Group A and your hostname is `cubesatsima`):
 
 `ssh pi@cubesatsima.local`
 
 and you can login using the default password `raspberry`.  
 
-Sometimes, this doesn't work on Windows - if you are unable to connect after installing the software, try the steps described here: https://fredricraab.wordpress.com/cubesat-simulators/raspberrypi-zero-windows-10-rndis- driver-problems/
-
-Alternatively, you can use a free application such as PuTTY on Windows. Download it here https://www.putty.org/ and open it, setting the Host Name to `cubesatsim.local` and then click Open to connect:
+Alternatively, you can use a free application such as PuTTY on Windows. Download it here https://www.putty.org/ and open it, setting the Host Name to `cubesatsima.local` and then click Open to connect:
 
 ![Pi SSH Login](http://countingfromzero.net/amsat/image/PuTTY.JPG)
 
  Here is how it looks when you login on Windows using PuTTY after entering the default username `pi` and password `raspberry`
 
 ![Pi SSH Login](http://countingfromzero.net/amsat/vb7/pi_ssh_login.JPG)
+
+
+## Software Installation Steps
 
 To install the software, type these commands (or cut and paste to avoid typos):
 
@@ -86,6 +75,30 @@ After you enter the information, the installation script will run for quite a wh
 ## Configure Transmit Frequency
 
 Check your Wiki to see if you need to change the default transmit frequency so it won't interfere with another CubeSatSim in the room. If you do, you will type the command `CubeSatSim/config -F `to change the transmit frequency from the default 434900 kHz.   
+
+## Other Options to access Pi Zero
+
+If you have an HDMI monitor (and mini HDMI adapter or cable) and a USB keyboard (and micro USB to USB adapter or OTG cable), you can access the console directly.
+
+If not, you can access your Pi from a computer using just a USB cable.  This Ethernet over USB service is known as RNDIS on Windows and USB Gadget on Linux. 
+
+On Mac or Linux, you don't need to install any software to use this.  On Windows, you need the mDNS discovery program Bonjour.  If you already have iTunes installed, you should have it.  If not, you can download it from Apple here:
+
+https://support.apple.com/kb/dl999?locale=en_US
+
+Note that it is called Bonjour Printer Services, since that is the most common standalone use for the application. Run the installer and reboot. 
+
+On your Pi Zero, connect a micro USB cable to the inner micro USB connector which is labeled "USB", not the one on the edge labeled PWR IN (Power In).
+
+When you connect the other end of the USB cable to your computer, it will power up the Pi and should be accessible by your computer to SSH into.
+
+After it finished booting up, you will have network connectivity to your Pi Zero.  For example, in the Terminal Window or Windows Command Prompt, you can type (if you are Group A and your hostname is `cubesatsima`):
+
+`ssh pi@cubesatsima.local`
+
+and you can login using the default password `raspberry`.  
+
+Sometimes, this doesn't work on Windows - if you are unable to connect after installing the software, try the steps described here: https://fredricraab.wordpress.com/cubesat-simulators/raspberrypi-zero-windows-10-rndis- driver-problems/
 
 
 
