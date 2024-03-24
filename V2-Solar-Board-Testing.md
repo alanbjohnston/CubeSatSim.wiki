@@ -1,4 +1,4 @@
-## Solar Board Testing
+# Step 6c: Solar Board Testing
 
 For this test, you will need a computer with the Arduino IDE software installed and the setup used to test the sensors with the solderless breadboard.
 
