@@ -1,3 +1,5 @@
+Step 2a: Pi Zero Software Install
+
 These instructions are for the CubeSatSim software for the Raspberry Pi Pico processor.
 
 They include how to install the software, check the software log, and do various debugging.
@@ -6,10 +8,9 @@ They include how to install the software, check the software log, and do various
 
 You will need:
 * Raspberry Pi Zero W
-* micro USB cable to connect to your computer
-* Computer with Arduino IDE running
-* micro SD card
-* Computer with micro SD card reader or USB adapter 
+* micro USB cable to power the Pi Zero
+* micro SD card storage for the Pi Zero
+* Computer with micro SD card writer or USB adapter to remotely log into the Pi Zero
 
 Here are the steps to install the software image:
 
