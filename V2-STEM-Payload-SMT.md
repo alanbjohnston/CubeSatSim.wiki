@@ -1,4 +1,4 @@
-# Building the CubeSatSim STEM Payload SMT Part 1
+# Step 1: Building the CubeSatSim STEM Payload SMT Part 1
 
 These are the instructions for building the STEM Payload Board and Solar Board as full Surface Mount Device (SMD) Boards
 
