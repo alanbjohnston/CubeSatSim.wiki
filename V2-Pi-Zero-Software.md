@@ -13,9 +13,9 @@ You will need:
 
 Here are the steps to install the software image:
 
-## Pi Imager Steps
+## Raspberry Pi Imager Steps
 
-First, you will need to download and install the Pi Imager software onto your computer https://www.raspberrypi.com/software/
+First, you will need to download and install the Raspberry Pi Imager software onto your computer https://www.raspberrypi.com/software/
 
 You will then insert the micro SD card into the SD card reader on your computer.
 
