@@ -237,7 +237,7 @@ Here's how the board looks when complete:
 
 
 
-## Antenna Installation
+# Step 8b: Antenna Installation
 
 There are two options for the antenna - either an SMA antenna or a tape measure antenna.
 
