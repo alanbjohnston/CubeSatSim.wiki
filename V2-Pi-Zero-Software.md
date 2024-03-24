@@ -1,4 +1,4 @@
-Step 2a: Pi Zero Software Install
+# Step 2a: Pi Zero Software Install
 
 These instructions are for the CubeSatSim software for the Raspberry Pi Pico processor.
 
