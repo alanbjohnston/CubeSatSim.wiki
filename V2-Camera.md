@@ -1,6 +1,8 @@
-## Camera for CubeSatSim V2
+# Step 7c: Pi Camera for Raspberry Pi Zero
 
-Pi Camera Instructions
+In this step, you will assemble and test the Pi Camera with the Pi Zero.
+
+## Pi Camera Instructions
 
 Here are the parts you need for the Pi Camera:
 * Pi Camera
