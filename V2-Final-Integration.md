@@ -1,3 +1,5 @@
+# Step 8: Final Integration
+
 If you have completed all three boards, Flat Sat testing, and Stacking, you are ready for Final Integration
 
 You will need:
