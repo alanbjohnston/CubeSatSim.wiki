@@ -1,3 +1,7 @@
+# Step 7b: Frame Print and Partial Assembly
+
+In this step, you will 3D print the CubeSatSim frame and partially assemble it.
+
 ## Frame Print
 
 Here are the v2 Frame STL files: https://github.com/alanbjohnston/CubeSatSim/tree/beta/hardware/frame/v1.3.2
