@@ -1,4 +1,4 @@
-# CubeSatSim Test Plan
+# Step 9: CubeSatSim Testing
 
 ## Using the CubeSatSim
 
