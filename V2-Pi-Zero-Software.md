@@ -72,9 +72,27 @@ You will also be prompted for your latitude and longitude - look it up and enter
 
 After you enter the information, the installation script will run for quite a while.  It will prompt you if you want to modify /boot/config.txt file.  Type a `y` and the script will complete.  You will need to reboot.  After the reboot, you will have to login again using SSH.
 
+When it reboots, you will need to SSH to log back into your Pi Zero and do the configuration that follows.
+
 ## Configure Transmit Frequency
 
 Check your Wiki to see if you need to change the default transmit frequency so it won't interfere with another CubeSatSim in the room. If you do, you will type the command `CubeSatSim/config -F `to change the transmit frequency from the default 434900 kHz.   
+
+## Looking at Configuration and Logs
+
+You can see all the settings for your Pi Zero by typing `CubeSatSim/config`
+
+To see all the commands and options of your Pi Zero by type `CubeSatSim/config -h`
+
+To see the complete second-by-second log output, which will be very useful later to debug your hardware, type `CubeSatSim/log
+
+To see the transmitter log, type `CubeSatSim/log -r`
+
+## Shutting Down your Pi Zero
+
+You have completed the software installation steps.  You should not just suddenly remove power from the Pi Zero or the micro SD storage may become corrupted and you would need to redo all these steps.  Instead, you can shut it down gracefully by typing a command, or by using the pushbutton when the STEM Payload Board is plugged into the Pi Zero.
+
+To shutdown, type `sudo shutdown now` and after about 30 seconds, the Pi will have shutdown and you can unplug the power from it.
 
 ## Other Options to access Pi Zero
 
