@@ -2,10 +2,6 @@ These instructions are for the CubeSatSim software for the Raspberry Pi Pico pro
 
 They include how to install the software, check the software log, and do various debugging.
 
-## Video
-
-Here is a [video of this step.](https://villanova.zoom.us/rec/play/pkRaLOhVt7UtOx_pVWrADokj6eF4wynQ8r6GzR7WiWpFuARf9__RyNq9Ycu1V-9twrJhF3V-2dXteKUU.dWDcDTxSqbp3Bd3A?autoplay=true&startTime=1680193028000)
-
 ### Software installation
 
 You will need:
