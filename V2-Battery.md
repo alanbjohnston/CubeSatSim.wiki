@@ -1,4 +1,4 @@
-# 5. Battery Board 
+# Step 5: Battery Board 
 
 These instructions are to build and test the Battery board version v1.3.2.1.
 
