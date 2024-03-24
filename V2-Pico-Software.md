@@ -1,3 +1,5 @@
+# Step 2a: Raspberry Pi Pico Software Install
+
 ## Installing Arduino Software
 
 First, you will need to install the Arduino IDE software so you can compile the STEM Payload code that runs on the Raspberry Pi Pico microcontroller.
