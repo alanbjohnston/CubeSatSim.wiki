@@ -1,3 +1,5 @@
+# Step 3: Ground Station Setup
+
 The CubeSatSim transmits telemetry in five different modes.  Windows software will allow you to decode all the modes.
 
 These instructions are for configuring a Windows Ground Station. 
