@@ -1,4 +1,4 @@
-# Building the CubeSatSim SMT PCB Part 2
+# Step 4a: Building the CubeSatSim SMT PCB Part 2
 
 These are Part 2 of the instructions for building the STEM Payload Board.
 
