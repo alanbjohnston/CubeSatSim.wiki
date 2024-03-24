@@ -1,4 +1,4 @@
-## Solar Panels
+# Step 7a: Solar Panels
 
 These instructions are for soldering, testing, and trial mounting on the space frame.
 
