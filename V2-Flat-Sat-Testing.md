@@ -1,7 +1,7 @@
-## Flat Sat Testing
+# Step 8: Flat Sat Testing
 
 Once the three boards are complete and tested, you are ready to do Flat Sat testing.  The three boards plus the Pi Zero are shown here:
-
+ 
 ![CubeSatSim Board Stack v1.3](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/cc721ca9-ae91-4263-bfa5-4b26efd656b3)
 
 You will need:
