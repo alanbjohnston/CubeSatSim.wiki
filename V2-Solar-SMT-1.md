@@ -1,4 +1,4 @@
-## Building the CubeSatSim Solar SMT PCB
+# Step 6a: Building the CubeSatSim Solar SMT PCB
 
 These are the instructions for building the Solar board with SMT Components.
 
