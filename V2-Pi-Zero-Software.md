@@ -20,13 +20,29 @@ First, you will need to download and install the Raspberry Pi Imager software on
 
 You will then insert the micro SD card into the SD card reader on your computer.
 
-Then, run the Pi Imager and under `Choose Device` select the `Raspberry Pi Zero` as the computer and for `Choose OS` choose `Raspberry Pi OS (other)` and then select `Raspberry Pi OS (Legacy, 32-bit) Lite` as the operating system.  Under `Choose Storage` select your micro SD card that you inserted, then select `Next`.  
+Then, run the Pi Imager 
 
-(TBD)
+<img width="682" alt="image001-2" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/0ae4bd30-b889-41b2-9bd8-41b1ec23776f">
 
-You need to create the user `pi` and password `raspberry`.  You will select the WiFi country to `US` and the SSID to `CubeSatSim` and the password to `amsatao7` (note it is the letter O not the number zero in this password).  Set the hostname to cubesatsim plus letter of your group.  For instance, if you are Group A, set the hostname to `cubesatsima`
+Under `Choose Device` select the `Raspberry Pi Zero` as the computer and for `Choose OS` choose `Raspberry Pi OS (other)` and then select `Raspberry Pi OS (Legacy, 32-bit) Lite` as the operating system.  Under `Choose Storage` select your micro SD card that you inserted.  If nothing shows here, check your micro SD card and your reader by unplugging and plugging in again:
 
-(TBD)
+<img width="682" alt="image002" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a4c1cfab-25b2-403b-b043-852586b9f476">
+
+When you select `Next`, you will be prompted about applying custom OS settings.  Select `Yes`.
+
+<img width="682" alt="image003" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b7aba15a-75de-4887-9076-633b461eb95f">
+
+Under the `General` tab, you need to create the user `pi` and password `raspberry`.  You will select the WiFi country to `US` and the SSID to `CubeSatSim` and the password to `amsatao7` (note it is the letter O not the number zero in this password).  Set the hostname to cubesatsim plus letter of your group.  For instance, if you are Group A, set the hostname to `cubesatsima`
+
+<img width="541" alt="image004" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/e466e42d-3146-494d-8e7e-bbaba59d6565">
+
+Select `Save` then under `Services`, make sure you enable SSH login with password authentication:
+
+<img width="541" alt="image005" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5c604f6e-f387-4460-8013-5890c2726828">
+
+Select Next, then you will be warned that the data on the SD card will be erased.  Select Yes and the write will begin:
+
+<img width="682" alt="image006" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/4d536793-faaf-4be3-820d-8e8100dac348">
 
 After Pi Imager is complete, remove the micro SD card from your computer and insert it in the Pi Zero and power the Pi Zero with a micro USB cable and it will boot up.
 
