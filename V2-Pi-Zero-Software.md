@@ -69,6 +69,12 @@ Alternatively, you can use a free application such as PuTTY on Windows. Download
 
 Once you have used SSH to log into your Pi Zero, you are ready to install the CubeSatSim software.
 
+Verify that your Pi Zero is connected to the Internet by typing:
+
+`timeout 10 ping amazon.com`
+
+If you see messages such as "64 bytes received" then you are online.  If not, check your Wi-Fi hub.
+
 To install the software, type these commands (or cut and paste to avoid typos):
 
 `sudo apt-get update && sudo apt-get dist-upgrade -y`
