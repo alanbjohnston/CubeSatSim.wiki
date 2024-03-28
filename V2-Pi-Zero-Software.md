@@ -67,6 +67,8 @@ Alternatively, you can use a free application such as PuTTY on Windows. Download
 
 ## Software Installation Steps
 
+Once you have used SSH to log into your Pi Zero, you are ready to install the CubeSatSim software.
+
 To install the software, type these commands (or cut and paste to avoid typos):
 
 `sudo apt-get update && sudo apt-get dist-upgrade -y`
@@ -101,7 +103,7 @@ You can see all the settings for your Pi Zero by typing `CubeSatSim/config`
 
 To see all the commands and options of your Pi Zero by type `CubeSatSim/config -h`
 
-To see the complete second-by-second log output, which will be very useful later to debug your hardware, type `CubeSatSim/log
+To see the complete second-by-second log output, which will be very useful later to debug your hardware, type `CubeSatSim/log`
 
 To see the transmitter log, type `CubeSatSim/log -r`
 
