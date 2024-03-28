@@ -99,6 +99,34 @@ To shutdown, type `sudo shutdown now` and after about 30 seconds, the Pi will ha
 
 If you have an HDMI monitor (and mini HDMI adapter or cable) and a USB keyboard (and micro USB to USB adapter or OTG cable), you can access the console directly.
 
+### Wi-Fi login
+
+You will need to connect your Pi Zero to your Wi-Fi so it can update the code from GitHub.  
+
+To get it on your Wi-Fi, follow these steps.  First type this command:
+
+`sudo raspi-config`
+
+Then select `System Options` by hitting `Return`, then select W`ireless LAN `by hitting `Return` again.  Then put your Wi-Fi name in the `SSID` field then hit `Return`, then type the Wi-Fi password then `Return` again.   Hit the `Tab` key twice until `Finish` is highlighted, then hit `Return`.   You may need to reboot.  You can tell if you have Internet by typing:
+
+`timeout 10 ping amazon.com`
+
+If you see messages such as "64 bytes received" then you are online.
+
+You can now update the Pi Zero software by typing:
+
+`cd`
+
+`CubeSatSim/update`
+
+You can also login remotely from your PC if it is on the same Wi-Fi as the Pi Zero. For example, in the Terminal Window or Windows Command Prompt, you can type:
+
+`ssh pi@cubesatsim.local`
+
+and you should be prompted for the password to login.
+
+### Ethernet over USB
+
 If not, you can access your Pi from a computer using just a USB cable.  This Ethernet over USB service is known as RNDIS on Windows and USB Gadget on Linux. 
 
 On Mac or Linux, you don't need to install any software to use this.  On Windows, you need the mDNS discovery program Bonjour.  If you already have iTunes installed, you should have it.  If not, you can download it from Apple here:
