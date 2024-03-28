@@ -40,7 +40,7 @@ Select `Save` then under `Services`, make sure you enable SSH login with passwor
 
 <img width="541" alt="image005" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5c604f6e-f387-4460-8013-5890c2726828">
 
-Select Next, then you will be warned that the data on the SD card will be erased.  Select Yes and the write will begin:
+Select `Save` then select `Next`, then you will be warned that the data on the SD card will be erased.  Select Yes and the write will begin:
 
 <img width="682" alt="image006" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/4d536793-faaf-4be3-820d-8e8100dac348">
 
