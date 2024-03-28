@@ -28,7 +28,7 @@ Under `Choose Device` select the `Raspberry Pi Zero` as the computer and for `Ch
 
 <img width="682" alt="image002" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a4c1cfab-25b2-403b-b043-852586b9f476">
 
-When you select `Next`, you will be prompted about applying custom OS settings.  Select `Yes`.
+When you select `Next`, you will be prompted about applying custom OS settings.  Select `Edit Settings`.
 
 <img width="682" alt="image003" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b7aba15a-75de-4887-9076-633b461eb95f">
 
