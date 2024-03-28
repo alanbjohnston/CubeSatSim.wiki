@@ -32,7 +32,7 @@ When you select `Next`, you will be prompted about applying custom OS settings. 
 
 <img width="682" alt="image003" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b7aba15a-75de-4887-9076-633b461eb95f">
 
-Under the `General` tab, set the hostname to `cubesatsim` plus the letter of your group. You need to create the user `pi` and password `raspberry`.  You will select the WiFi country to `US` and the SSID to `CubeSatSim` and the password to `amsatao7` (note it is the letter O not the number zero in this password).  Set the hostname to cubesatsim plus letter of your group.  For instance, if you are Group A, set the hostname to `cubesatsima`
+Under the `General` tab, set the hostname to `cubesatsim` plus the letter of your group. You need to set the username `pi` and password `raspberry`.  You will select the WiFi country to `US` and the SSID to `CubeSatSim` and the password to `amsatao7` (note it is the letter O not the number zero in this password).  Set the hostname to cubesatsim plus letter of your group.  For instance, if you are Group A, set the hostname to `cubesatsima`
 
 <img width="541" alt="image004" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/e466e42d-3146-494d-8e7e-bbaba59d6565">
 
