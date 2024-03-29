@@ -2,13 +2,17 @@
 
 You are now ready to start adding sensors to the code.  
 
-For your sensor, look for example code on the Sparkfun website.  You will most likely have to install some libraries.
+For your sensor, look for example code on the Sparkfun website.  You will most likely have to install some libraries in the Arduino IDE.
+
+If you haven't already installed the Arduino IDE on your computer, install it now by following these steps https://github.com/alanbjohnston/CubeSatSim/wiki/V2-Pico-Software#installing-arduino-software
+
+To install a new Arduino library, open Tools/Manage Libraries and the Library Manager will open after a few moments. In the search box, type the name of the library or the sensor then return and you will see some libraries listed. When you mouse over it, it will give an Install button. Click on Install to install it.
+
+Once the library is installed, there will often be example code for you to try.  Look under the menu File/Examples then scroll down to the bottom where Examples Custom Libraries are listed.  First try compiling the example code by checking the Verify button (checkmark).  This will verify that you have all the required libraries.  If you don't get errors and you have connected the Qwiic connector from your sensor to the STEM Payload board, you can try to Upload the code by clicking the Right Arrow icon.
 
 First, you will need to wire the sensor to your Pico and try the example code for the sensor.
 
-If your STEM Payload board is built, you can plug the sensor into the Qwiic connector.  If it isn't, you will need to test it using jumper wires on the breadboard.  The Qwiic connector to jumper wires will allow you to connect to the sensor.
-
-After you have tested the example code and verified then sensor works, you are ready to add the new sensor.
+After you have tested the example code and verified then sensor works, you are ready to add the new sensor code.
 
 ## Adding the New Sensor
 
