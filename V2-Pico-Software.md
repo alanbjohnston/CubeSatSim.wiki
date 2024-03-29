@@ -64,7 +64,7 @@ https://github.com/alanbjohnston/CubeSatSim/blob/beta/stempayload/Payload_BME280
 
 https://github.com/alanbjohnston/CubeSatSim/tree/beta/stempayload/Payload_BME280_MPU6050_XS
 
-You will need to download both files (Payload_BME280_MPU6050_XS.ino and payload_extension.cpp and put them both in a folder named Payload_BME280_MPU6050_XS).  Open the Payload_BME280_MPU6050_XS.ino in the Arduino IDE software.
+You will need to download both files (`Payload_BME280_MPU6050_XS.ino` and `payload_extension.cpp` and put them both in a folder named `Payload_BME280_MPU6050_XS`).  Open the `Payload_BME280_MPU6050_XS.ino` in the Arduino IDE software.
 
 This code requires several libraries which you will need to install.  If you forget to install one or more libraries, you will get error messages saying "No such file or directory" when you Verify or Upload the code.
 
