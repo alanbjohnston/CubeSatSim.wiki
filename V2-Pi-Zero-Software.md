@@ -50,7 +50,7 @@ After Pi Imager is complete, remove the micro SD card from your computer and ins
 
 You can customize your software by logging into the Pi.  If you put in the WiFi information in the Pi Imager, the Pi Zero should automatically join the CubeSatSim WiFi network.  You will need your computer to also join this WiFi network using the same SSID and password.
 
-After it finished booting up, you will have network connectivity to your Pi Zero.  For example, in the Terminal Window or Windows Command Prompt, you can type (if you are Group A and your hostname is `cubesatsima`):
+After it finished booting up, you will have network connectivity to your Pi Zero.  For example, in the Terminal Window or Windows Command Prompt, you can type (if you are Group A and your hostname is `cubesatsima`)
 
 `ssh pi@cubesatsima.local`
 
