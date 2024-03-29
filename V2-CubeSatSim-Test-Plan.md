@@ -130,7 +130,7 @@ Complete the Quick Test above then these tests:
 
 :white_square_button: Your CubeSatSim will normally be sending real telemetry, as indicated by the `Simulated Telemetry OFF` setting.  It can be configured to generate and send simulated telemetry using the Raspberry Pi `CubeSatSim/config -t` command then typing `y` for yes.  If I2C Bus 2 shows as `FAIL`, the CubeSatSim will automatically switch to simulated telemetry.  
  
-:white_square_button: Under `Computer Software`, `Normal Mode` should be `OK`, unless the battery voltage is below 3.5 V when it will show `FAIL` to indicate Safe Mode.
+:white_square_button: Under `Computer Software`, `Safe Mode` should be `OFF`, unless the battery voltage is below 3.6 V when it will show `ON` to indicate Safe Mode.
 
 :white_square_button: Under `Battery`, the battery voltage will be in the range 3.5 V to 4.5 V.  
 
