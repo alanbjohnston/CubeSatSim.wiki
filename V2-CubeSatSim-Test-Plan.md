@@ -132,6 +132,8 @@ Complete the Quick Test above then these tests:
  
 :white_square_button: Under `Computer Software`, `Safe Mode` should be `OFF`, unless the battery voltage is below 3.6 V when it will show `ON` to indicate Safe Mode.
 
+:white_square_button: You can force Safe Mode (or Battery Saver mode) using the Raspberry Pi `CubeSatSim/config -B` command then typing `y` for yes.  After reboot, in FoxTelem, under `Computer Software`, `Safe Mode` should be `ON`.  In FM modes, the FM transceiver will not be used.
+
 :white_square_button: Under `Battery`, the battery voltage will be in the range 3.5 V to 4.5 V.  
 
 :white_square_button: When running under batter power, the battery current will be in the range of 200 - 350 mA and will vary between samples.  
