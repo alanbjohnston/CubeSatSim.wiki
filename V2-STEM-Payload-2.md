@@ -8,19 +8,19 @@ These instructions are for the through hole components after the all the SMT com
 
 These are the instructions for building the STEM Payload board with SMT Components. 
 
-Here's the v1.3.2b PCB:
+Here's the v1.3.2.1 PCB:
 
-![cubesatsim-STEM-b1 3 2b_top](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1151bf12-03a0-42d4-aaca-912c095218bc)
+![cubesatsim-STEM-b1 3 2b_top](https://github.com/alanbjohnston/CubeSatSim/blob/beta/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2.1_top.png?raw=true)
 
-![cubesatsim-STEM-b1 3 2b_bottom](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/94e232db-622b-4a85-88e8-6eb565c4c4b9)
+![cubesatsim-STEM-b1 3 2b_bottom](https://github.com/alanbjohnston/CubeSatSim/blob/beta/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2.1_bottom.png?raw=true)
 
 ## Schematic
 
-Here's the schematic for the v1.3.2 STEM Payload board for reference:
+Here's the schematic for the v1.3.2.1 STEM Payload board for reference:
 
-<img width="1088" alt="Screen Shot 2023-09-24 at 9 01 13 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/4f45ba39-092f-4420-a57b-9217db91b455">
+<img width="1013" alt="Screenshot 2024-03-29 at 2 28 03 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/48740f10-acb8-4c58-bb6b-ee1195b2759a">
 
-https://github.com/alanbjohnston/CubeSatSim/blob/2fb3b02f10ab5b119891897827e346d461e7886e/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2b_schematic.pdf
+https://github.com/alanbjohnston/CubeSatSim/blob/1879cfcc7c7107f493e8788ce71393240aeb0311/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2.1_schematic.pdf
 
 ## Video
 
