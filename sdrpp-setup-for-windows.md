@@ -16,7 +16,7 @@
 
 7. Run the SDR++ (sdrpp) application
 
-8. In the Sources menu, it says `Airspy`.  Use the dropdown menu to select `RTL-SDR` or `RTL-SDR USB`
+8. In the Source menu, it says `Airspy`.  Use the dropdown menu to select `RTL-SDR` or `RTL-SDR USB`
 
 <img width="568" alt="SDR++ with Source and Play highlighted" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1552cdfd-edb8-48b2-94d7-4d0d7350d7a2">
 
