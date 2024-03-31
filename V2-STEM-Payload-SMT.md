@@ -30,7 +30,7 @@ Here is a video of this step.
 
 ## Assembly
 
-The optional SMT component D6 is not mounted, so you don't need to apply solder paste to these pads.  If you do, it doesn't really matter.
+The optional SMT component D11 is not mounted, so you don't need to apply solder paste to these pads.  If you do, it doesn't really matter.
 
 You will need these tools:
 
@@ -83,7 +83,7 @@ Here's how it looks mounted on the PCB:
 
 ![IMG_6489](https://user-images.githubusercontent.com/25288070/213922313-3c551d8a-8ee9-481f-a67b-863033371308.jpeg)
 
-The polarity of diodes D2 and D5 is indicated by a white line on the component:
+The polarity of diodes D5 and D6 is indicated by a white line on the component:
 
 ![IMG_6490](https://user-images.githubusercontent.com/25288070/213921951-a7a7325d-b432-419c-8373-5da89a1b59fb.jpeg)
 
