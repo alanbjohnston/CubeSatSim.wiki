@@ -86,9 +86,7 @@ Insert it on the bottom as shown:
 
 Flip the PCB to the top.  Solder one pin on either side, using the pad next to each pin to heat both the pin and the pad.
 
-Make sure the GPIO header is fully inserted and straight and on the correct side:
-
-![IMG_5670](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/46882d76-f198-4279-930d-99a519d37c26)
+Make sure the GPIO header is fully inserted and straight and on the correct side.
 
 Only solder six pins on either side, as shown in the next photo.  
 
@@ -99,12 +97,6 @@ On the top of the PCB, mount the battery holder BT1 and battery holder BT2:
 ![298787589-76c0a8c9-bb2c-481f-8d56-80dff97b3a0d](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/279f7136-4fc9-4e11-87e1-0f5dfc50f886)
 
 There is a small tab on the bottom of the battery holders that fits in a hole in the PCB - make sure it is inserted so the battery polarity is correct and the holder is flat against the PCB.
-
-Also, the dual battery holder BT2 is a little close to the standoff hole on the bottom left of the PCB, as this photo shows:
-
-![IMG_5648](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/084af3e8-6cb2-4a19-9bf5-c89e8f791500)
-
-![IMG_5696](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8e773dda-36d0-44dc-b100-03f04e234904)
 
 Here's how it looks with both battery holders soldered in:
 
@@ -119,10 +111,6 @@ Make sure the slot is facing the edge of the PCB and hold in place with blue put
 ![IMG_5673](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/3bb679af-099e-44e5-a54d-c1e96e4c29ba)
 
 Solder the pins on the other side.
-
-Here's how it looks from the side:
-
-![IMG_5676](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/aef78a72-ee7c-493f-a684-eca1ce1637e1)
 
 Insert the batteries, paying attention to the polarity as marked on the battery holders.
 
@@ -145,11 +133,10 @@ Close the zip ties, tighten, and cut off the excess:
 
 Here's how it looks on the bottom:
 
-![IMG_5680](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/19dd9972-4dd2-439f-9e6d-c6992b2749c3)
-
+![298791177-19dd9972-4dd2-439f-9e6d-c6992b2749c3-2](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/44dff871-2c00-462c-aca1-462a22fdb543)
 
 Here's how the completed board looks with the JST jumper wire connected to the JST connector:
 
 ![IMG_5695](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c4410a8e-09fc-4c3a-948d-28c0afd5b497)
 
-The next step is to [assemble the Solar Board](v1.3.2-6.-Solar-Board).
+The battery board is complete and ready for Flat Sat Testing.
