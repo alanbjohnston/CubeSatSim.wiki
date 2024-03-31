@@ -79,13 +79,11 @@ Type this command:
 
 `cd`
 
-`libcamera-still -o test.jpg`
+`raspistill -o test.jpg`
 
-If you have an HDMI monitor setup, you should see the photo flash on the screen.
+After about 30 seconds, the image should be stored as test.jpg.  To see the image file, type:
 
-The image should be stored as test.jpg.  To  see the image, type:
-
-ls -all test.jpg
+`ls -all test.jpg`
 
 The size should be non-zero.
 
@@ -95,7 +93,7 @@ You will need to bring up a command prompt then type this on your computer (this
 
 `scp pi@cubesatsima:/home/pi/test.jpg .`
 
-You will be prompted for the password of your Pi (raspberry) then the file should transfer.  Click on the test.jpg image and you should see it on your computer.
+You will be prompted for the password of your Pi (raspberry) then the file should transfer.  Double click on the test.jpg on your computer image and you should see it on your computer.
 
 
 
