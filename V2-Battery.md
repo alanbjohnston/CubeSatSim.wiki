@@ -92,7 +92,7 @@ Only solder six pins on either side, as shown in the next photo.
 
 ![IMG_6721](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/522dd28a-f201-4a57-8bd6-f7bfb7a6274f)
 
-On the top of the PCB, mount the battery holder BT1 and battery holder BT2:
+On the top of the PCB, place a drop of liquid flux on the pads for the two battery holders.  Then place the battery holders BT1 and battery holder BT2:
 
 ![298787589-76c0a8c9-bb2c-481f-8d56-80dff97b3a0d](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/279f7136-4fc9-4e11-87e1-0f5dfc50f886)
 
@@ -101,6 +101,8 @@ There is a small tab on the bottom of the battery holders that fits in a hole in
 Here's how it looks with both battery holders soldered in:
 
 ![IMG_5655](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d777d776-aea7-4633-b4d3-a907515634cf)
+
+Put another drop of liquid flux on each of the pads, then solder the pads.  Keep downward pressure on the part and keep applying solder until it flows over the whole pad.
 
 Next, on the top of the PCB, insert the JST connector JP1. 
 
