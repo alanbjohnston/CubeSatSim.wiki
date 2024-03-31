@@ -54,7 +54,7 @@ The diodes have a bar to indicate polarity:
 
 Here's how they look installed with correct polarity:
 
-![IMG_6627](https://user-images.githubusercontent.com/25288070/213924319-ac8b97bf-bcd1-4eb5-b63b-f81306d8f961.jpeg)
+![IMG_6105](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/93ffac76-aa79-4a78-a86f-211eb48817bb)
 
 The INA219 ICs have a bar to indicate the side with pin 1:
 
@@ -62,15 +62,13 @@ The INA219 ICs have a bar to indicate the side with pin 1:
 
 The PCB also has a bar to indicate pin 1, and all the ICs face the same way with the bar at the top.
 
-![213924523-9c87bc6e-2bb3-4eca-9f7b-5eb32252059f-2](https://user-images.githubusercontent.com/25288070/230890876-cf5b2d8d-5dab-47dd-9f31-53eecbf2f837.jpeg)
+![IMG_6104](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d7ba9355-8f4c-46f4-a879-7c118e8853e6)
 
 Here's how all the ICs look installed:
 
-![213924539-66e72cdd-4768-4624-baac-0de93c7f3460](https://user-images.githubusercontent.com/25288070/230890418-11a2c993-fbee-4e72-b87f-89fa2e545646.jpeg)
+![IMG_6103](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/96660037-9d55-4a70-9518-1ccc7a256da1)
 
-Here's all the components before going through the reflow oven:
-
-![213924561-361746a8-6ace-4985-b453-0de72541f920](https://user-images.githubusercontent.com/25288070/230890482-42226c14-79c5-4e2b-a3b7-3b8c0eac5498.jpeg)
+The PCB is ready for the reflow oven.
 
 After the reflow oven, the board is ready to have the Through Hole components installed
 
