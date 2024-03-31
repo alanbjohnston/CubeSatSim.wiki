@@ -71,6 +71,7 @@ You will need the following parts to make the Battery board as described in the 
 - JST 2.0 jumper cable
 - JST 2.0 connector JP1
 - Two small zip ties
+- Liquid flux for soldering the battery holders
 
 The parts are shown here:
 
