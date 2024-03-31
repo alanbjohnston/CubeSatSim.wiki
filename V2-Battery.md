@@ -34,9 +34,9 @@ Other tools that are helpful:
 
 The BOM has a sheet "By Steps" which lists the parts needed for each step in order. https://docs.google.com/spreadsheets/d/1Ta5UaJcinGozcheROrkfwXdGSDUZrXvQ1_nbIBdIIOY/edit?usp=sharing If you have a Google account, you can make a copy of this spreadsheet ("File" then "Make a Copy") and check off each part as you install it.
 
-For example, here is the checklist for this step:
+For example, here is the checklist of the through hole parts for this step:
 
-![BOM Checklist](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/62c512fd-9211-4f0b-8740-caf6f04b5348)
+![299086503-62c512fd-9211-4f0b-8740-caf6f04b5348](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/ac5b7d86-b32b-4e5e-bae8-76357290ba87)
 
 # Battery Board Instructions
 
@@ -54,6 +54,8 @@ Start by mounting U2, R1, and C1 SMT components.
 
 Apply solder paste using the stencil, then mount the components with tweezers.  Note the orientation of U2, with the pin one strip facing up.
 
+![IMG_6722](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/2ec94eb5-5458-4f3f-b759-b2c6a2108e6b)
+
 Run the board through the Reflow Oven on Wave 2.
 
 After it cools down, continue with the Through Hole Steps.
@@ -62,7 +64,7 @@ After it cools down, continue with the Through Hole Steps.
 
 You will need the following parts to make the Battery board as described in the BOM https://cubesatsim.org/bom-beta:
 
-- Battery PCB
+- Battery PCB with SMT parts installed
 - Stacking GPIO header J1
 - Three Nickel Metal Hydride (NiMH) cells (AA size) 
 - Battery holders (AA size) BT1 and BT2
@@ -72,19 +74,17 @@ You will need the following parts to make the Battery board as described in the 
 
 The parts are shown here:
 
-![IMG_5644](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d94a38ba-1dd8-4a4b-ac13-038caddb45e5)
+![298787369-d94a38ba-1dd8-4a4b-ac13-038caddb45e5](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/35f59425-e4c5-48c8-a281-d834e1da6e81)
 
 Flip the PCB upside down and mount the stacking GPIO header J1 on the bottom of the PCB:
 
-![IMG_5666](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/929d9d40-20b9-4fa2-95b8-5d4c7c8a0299)
+![IMG_6727](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/4225e6e1-871c-46f4-bbef-c95caadcbb72)
 
 Insert it on the bottom as shown:
 
-![IMG_5667](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8ddea39d-3b5b-4c78-8a75-af677b6c05b7)
+![IMG_6728](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/0d58f8b6-1c75-464a-b9e3-46947baa75ec)
 
-Flip the PCB to the top.  Solder one pin on either side, using the pad next to each pin to heat both the pin and the pad:
-
-![IMG_5669](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/47e41805-9d1b-4859-bad7-157cd4e39151)
+Flip the PCB to the top.  Solder one pin on either side, using the pad next to each pin to heat both the pin and the pad.
 
 Make sure the GPIO header is fully inserted and straight and on the correct side:
 
@@ -92,10 +92,11 @@ Make sure the GPIO header is fully inserted and straight and on the correct side
 
 Only solder six pins on either side, as shown in the next photo.  
 
+![IMG_6721](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/522dd28a-f201-4a57-8bd6-f7bfb7a6274f)
 
-On the top of the PCB, first mount the battery holder BT1 and battery holder BT2:
+On the top of the PCB, mount the battery holder BT1 and battery holder BT2:
 
-![IMG_5696](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/76c0a8c9-bb2c-481f-8d56-80dff97b3a0d)
+![298787589-76c0a8c9-bb2c-481f-8d56-80dff97b3a0d](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/279f7136-4fc9-4e11-87e1-0f5dfc50f886)
 
 There is a small tab on the bottom of the battery holders that fits in a hole in the PCB - make sure it is inserted so the battery polarity is correct and the holder is flat against the PCB.
 
@@ -117,9 +118,7 @@ Make sure the slot is facing the edge of the PCB and hold in place with blue put
 
 ![IMG_5673](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/3bb679af-099e-44e5-a54d-c1e96e4c29ba)
 
-Solder the pins on the other side:
-
-![IMG_5674](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/098162e0-4b55-4817-a5e0-dfd421293b03)
+Solder the pins on the other side.
 
 Here's how it looks from the side:
 
