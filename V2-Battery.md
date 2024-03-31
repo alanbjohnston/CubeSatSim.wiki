@@ -98,11 +98,11 @@ On the top of the PCB, place a drop of liquid flux on the pads for the two batte
 
 There is a small tab on the bottom of the battery holders that fits in a hole in the PCB - make sure it is inserted so the battery polarity is correct and the holder is flat against the PCB.
 
+Put another drop of liquid flux on each of the pads, then solder the pads.  Keep downward pressure on the part and keep applying solder until it flows over the whole pad.
+
 Here's how it looks with both battery holders soldered in:
 
 ![IMG_5655](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d777d776-aea7-4633-b4d3-a907515634cf)
-
-Put another drop of liquid flux on each of the pads, then solder the pads.  Keep downward pressure on the part and keep applying solder until it flows over the whole pad.
 
 Next, on the top of the PCB, insert the JST connector JP1. 
 
