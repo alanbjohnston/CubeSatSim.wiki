@@ -29,29 +29,33 @@ Other tools that are helpful:
 
 *  [Blue mounting putty](https://www.amazon.com/Loctite-Fun-Tak-Mounting-2-Ounce-1087306/dp/B001F57ZPW/ref=sr_1_5_pp?crid=16JRC8JX6P0SD&keywords=blue%2Bputty&qid=1704722289&sprefix=blue%2B%2Caps%2C1090&sr=8-5&th=1)(to hold components in place while soldering) 
 
-## Video
-
-Here is a video
-
 ### Solar Board Through Hole Soldering
 
 You will need:
 - Stacking GPIO header J1 (mounted on the bottom of the PCB)
 - JST 2.0 connectors JP1 - JP6, JP10 - JP15 
 - Soldering iron, solder
-- Super glue
+- Qwiic connector and 1x4 pin male header
 
-![IMG_6646](https://user-images.githubusercontent.com/25288070/213924708-67c8c7f5-dae2-492b-861d-05a04786b4e8.jpg)
+![IMG_6113](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/530988cb-034d-40e9-a771-2efc03ec0713)
 
-Start by mounting the stacking GPIO header on the bottom of the Solar PCB:
+Start by mounting the GPIO header J1 on the bottom of the Solar PCB:
 
-Flip the board over and solder the pins on the top.
+![IMG_6114](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/838fbd14-9e56-4829-9fd5-9c748a07549c)
 
-Next, you will solder the JST 2.0 connectors.  Make sure you have the correct alignment of the connectors:
+Flip the board over and solder one pin on either side on the top.
 
-Place a tiny drop of super glue on each connector before you insert it to give it extra strength.
+![IMG_6115](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b6ef265c-3d6e-419f-95be-e5c8f4dcb46c)
+
+Check to make sure the header is fully inserted and straight:
+
+![IMG_6117](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/694afadb-baa8-4c91-9899-259c497ad3a3)
+
+Next, you will solder the JST 2.0 connectors.  Make sure you have the correct alignment of the connectors.  The slot should always face the edge of the PCB.
 
 Solder the pins on the bottom.
+
+Next, insert the 1x4 pin male header and place the Qwiic connector on top.  Hold in place with blue putty then solder pins on both sides.
 
 Here's how the board looks finished:
 
