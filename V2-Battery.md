@@ -2,7 +2,7 @@
 
 These instructions are to build and test the Battery board version v1.3.2.1.
 
-![IMG_5695](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c4410a8e-09fc-4c3a-948d-28c0afd5b497)
+![298787060-c4410a8e-09fc-4c3a-948d-28c0afd5b497](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/687253d6-2b5a-4f27-9cfc-086588c79b4f)
 
 Here is the PCB top and bottom:
 
