@@ -6,7 +6,7 @@ In this step, you will 3D print the CubeSatSim frame and partially assemble it.
 
 Here are the v2 Frame STL files: https://github.com/alanbjohnston/CubeSatSim/tree/beta/hardware/frame/v1.3.2
 
-You need to print two of each.  
+You need to print two of the top/bottom part and one of each side part.  
 
 ## Frame Test Assembly with Solar Panels
 
