@@ -82,7 +82,9 @@ If you get an error saying "No such file or directory", go back to the Library M
 
 Once it is done uploading (indicated by the Done Uploading) message at the bottom of the window, open the Serial Monitor by clicking on the magnifier icon in the top right of the window. You should get a response displayed similar to this updated every second or so:
 
-`OK BME280 0.0 0.0 0.0 0.0 MPU6050 0.0 0.0 0.0 0.0 0.0 0.0 GPS 0.0 0.0 0.0 TMP 0.0`
+`OK BME280 0.0 0.0 0.0 0.0 MPU6050 -0.02 -0.02 -0.02 -0.00 -0.00 -0.00 GPS 0.0000 0.0000 0.00 TMP -34.50 `
+
+`Squelch: 1`
 
 If your sensors are wired up to the Pico, you should see non-zero data such as this:
 
