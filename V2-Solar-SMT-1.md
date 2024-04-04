@@ -27,10 +27,6 @@ Other tools that are helpful:
 
 *  [Blue mounting putty](https://www.amazon.com/Loctite-Fun-Tak-Mounting-2-Ounce-1087306/dp/B001F57ZPW/ref=sr_1_5_pp?crid=16JRC8JX6P0SD&keywords=blue%2Bputty&qid=1704722289&sprefix=blue%2B%2Caps%2C1090&sr=8-5&th=1)(to hold components in place while soldering) 
 
-### Video
-
-Here is a video of this step
-
 ## SMT Assembly
 
 The best way to do SMT soldering is to use solder paste with a stencil and run the board through a reflow oven.  The instructions here will cover this approach.
