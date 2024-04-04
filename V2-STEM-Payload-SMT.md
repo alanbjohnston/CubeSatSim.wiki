@@ -95,7 +95,7 @@ The capacitor C7 has a polarity indicated by a bar on the component which is the
 
 The PCB has a + labeled, so the plus side with bar should be down:
 
-<img width="852" alt="Screen Shot 2023-04-02 at 11 28 09 AM" src="https://user-images.githubusercontent.com/25288070/229362855-587738de-4431-46e8-919b-3975237667f2.png">
+<img width="852" alt="229362855-587738de-4431-46e8-919b-3975237667f2" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/9d9802b9-abe8-4223-baa7-7ce38488e235">
 
 The SR_FRS FM Module U6 is difficult to handle since it is too large for tweezers.  Also, try to align the pins with the pads.  When mounted, it looks like:
 
