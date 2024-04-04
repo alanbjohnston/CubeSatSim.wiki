@@ -24,10 +24,6 @@ Here's the schematic for the v1.3.2.1 STEM Payload board for reference:
 
 https://github.com/alanbjohnston/CubeSatSim/blob/1879cfcc7c7107f493e8788ce71393240aeb0311/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2.1_schematic.pdf
 
-## Video
-
-Here is a video of this step.
-
 ## Assembly
 
 The optional SMT component D11 is not mounted, so you don't need to apply solder paste to these pads.  If you do, it doesn't really matter.
