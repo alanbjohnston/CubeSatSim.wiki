@@ -48,6 +48,10 @@ Here is how this should look.
 
 <img width="1457" alt="image" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5a6308dd-aa3b-4e8d-baa4-938ab9a748f0">
 
+There are five columns of holes.  If you plug the BME280 into the first column, plug the four wires into the 2nd column, leave the 3rd column empty, then use the 4th and 5th columns for the 4.7k resistors.  
+
+<img width="2016" alt="image" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/cb2f1dd8-d00d-4be6-9d38-9ed1679223df">
+
 Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.  Here is what you should see:
 
     Reading mode
