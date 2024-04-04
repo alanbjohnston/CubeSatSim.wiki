@@ -37,47 +37,16 @@ Here is a map of the Pico pins as viewed from the top: https://pico.pinout.xyz
 
 Start by connecting six pins on the Pico to the solder less bread board.  Use the male to female pins which will plug into the bottom of the Pico:
 
-* Connect the pico pin GP4 (pin 6) to the breadboard. Call this SDA
-* Connect the pico pin GP5 (pin 7) to the breadboard. Call this SCL
-* Connect the pico pin 3V3 (pin 36) to the breadboard. Call this 3V3
-* Connect the pico pin GND (pin 38) to the breadboard. Call this GND
+* Connect the pico pin GP4 (pin 6) to the BME pin SDA
+* Connect the pico pin GP5 (pin 7) to the BME pin SCL
+* Connect the pico pin 3V3 (pin 36) to the BME pin VIN
+* Connect the pico pin GND (pin 38) to the GME pin GND
+* Connect a 4.7k resistor between the BME pin SDA and the BME pin VIN
+* Connect a 4.7k resistor between the BME pin SCL and the BME pin VIN
 
 Here is how this should look.
 
-![229009953-ba99325c-bdc5-440a-b2e2-3d9421fd8ec6](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1df1ca8b-d697-4601-83d8-fd470d1f5f43)
-
-Now connect the micro USB cable to the Pico board and plug it into your computer running the Arduino IDE.  The Serial Monitor will show this:
-
-    Reading mode
-    CubeSatSim Pico v0.40 starting...
- 
-    Pico W detected!
-    Pi 3.3V: 1
-    Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!
-
-    Could not find a valid BME280 sensor, check wiring!
-    Could not find a valid MPU6050 sensor, check wiring!
-    No payload sensors detected
-
-    OK BME280 0.0 0.0 0.0 0.0 XS -10.14 0
-
-You are now ready to test the sensors.
-
-Unplug the Pico USB cable to your computer.
-
-Now take a 4.7k resistor and plug one side into 3V3 and the other into SDA.
-Take the other 4.7k resistor and plug one side into 3V3 and the other into SCL.
-
-Now wire up the BME280 sensor by plugging it into the breadboard and wiring the labeled pin on the sensor to the breadboard:
-
-* A jumper wire from VIN to 3V3
-* A jumper wire from GND to GND
-* A jumper wire from SCL to SCL
-* A jumper wire from SDA to SDA
-
-This is how it should look:
-
-![IMG_0243](https://user-images.githubusercontent.com/25288070/229011066-bdcb46cf-bf1f-451f-877f-123d566bd263.jpeg)
+<img width="1457" alt="image" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5a6308dd-aa3b-4e8d-baa4-938ab9a748f0">
 
 Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.  Here is what you should see:
 
@@ -90,7 +59,7 @@ Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Ardui
     Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!
     Could not find a valid MPU6050 sensor, check wiring!
 
-    OK BME280 26.20 1009.15 34.17 16.58 MPU6050 0.0 0.0 0.0 0.0 0.0 0.0 GPS 0.0 0.0 0.0 TMP 0.0
+    OK BME280 26.20 1009.15 34.17 16.58 MPU6050 -0.0 0.1 0.0 -0.0 -0.0 0.0 GPS 0.0 0.0 0.0 TMP 0.0
 
 The `OK` is the status response.  The four numbers after the `BME280` are the temperature in Celsius, pressure in hPa, altitude in meters, and humidity in percentage read from the purple BME280 sensor.
 
@@ -110,7 +79,7 @@ If the sensor shows up on the I2C bus but you get zeros in the Serial Monitor, t
 
 Unplug the Pico USB cable to your computer.
 
-Now wire up the MPU6050 sensor by wiring:
+Now wire up the MPU6050 sensor by wiring, using male to male jumper wires:
 
 * A jump wire from VCC on the MPU6050 to VIN on the BME280
 * A jump wire from GND on the MPU6050 to GND on the BME280
@@ -119,11 +88,6 @@ Now wire up the MPU6050 sensor by wiring:
 
 Here's how it should look:
 
-![IMG_0241](https://user-images.githubusercontent.com/25288070/229011421-bf82c078-07cd-4898-8180-f5db8c17ae44.jpeg)
-
-Here is a closeup of the BME and MPU wiring:
-
-![IMG_0239](https://user-images.githubusercontent.com/25288070/229011432-05889bb5-179c-4600-b42f-dc8841c8c6d0.jpeg)
 
 Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.  You should see:
 
