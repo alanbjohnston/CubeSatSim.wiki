@@ -60,11 +60,11 @@ You can now test that the Pico can communicate with the two sensor boards.  Even
 
 Here is the code (sketch) that runs on the Pico:
 
-https://github.com/alanbjohnston/CubeSatSim/blob/beta/stempayload/Payload_BME280_MPU6050_XS/Payload_BME280_MPU6050_XS.ino
-
 https://github.com/alanbjohnston/CubeSatSim/tree/beta/stempayload/Payload_BME280_MPU6050_XS
 
-You will need to download both files (`Payload_BME280_MPU6050_XS.ino` and `payload_extension.cpp` and put them both in a folder named `Payload_BME280_MPU6050_XS`).  Open the `Payload_BME280_MPU6050_XS.ino` in the Arduino IDE software.
+You will need to click on each of the two files, then select `download raw file` to download both files (`Payload_BME280_MPU6050_XS.ino` and `payload_extension.cpp`) and put them both in a folder named `Payload_BME280_MPU6050_XS`.  Open the `Payload_BME280_MPU6050_XS.ino` in the Arduino IDE software.  It should look like this:
+
+<img width="291" alt="image" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d0a67651-d69a-4a24-86d2-8cffbd731f8e">
 
 This code requires several libraries which you will need to install.  If you forget to install one or more libraries, you will get error messages saying "No such file or directory" when you Verify or Upload the code.
 
