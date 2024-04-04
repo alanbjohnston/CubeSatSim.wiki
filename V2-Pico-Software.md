@@ -42,7 +42,7 @@ Or a USB-C cable with a micro USB adapter:
 
 Plug the other end of the USB cable into your computer.
 
-If you are doing this for the firs time, you should be able to just click the Upload icon (arrow pointing right) to upload it to the Pico.  You may get a popup about a drive being unplugged - just ignore this, it is normal.  If all goes well, the built-in LED in your Pico should be blinking on and off!
+If you are doing this for the first time, you should be able to just click the Upload icon (arrow pointing right) to upload it to the Pico.  You may get a popup about a drive being unplugged - just ignore this, it is normal.  If all goes well, the built-in LED in your Pico should be blinking on and off!
 
 <img width="530" alt="Screenshot 2024-01-06 at 6 10 41 AM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/99d540bd-fa09-4b4c-af0f-eac121f877b4">
 
