@@ -33,7 +33,7 @@ Other tools that are helpful:
 
 You will need:
 - Stacking GPIO header J1 (mounted on the bottom of the PCB)
-- JST 2.0 connectors JP1 - JP6, JP10 - JP15 
+- 14 JST 2.0 connectors JP1 - JP6, JP10 - JP15 
 - Soldering iron, solder
 - Qwiic connector and 1x4 pin male header
 
