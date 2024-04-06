@@ -30,6 +30,29 @@ When you are logged into your Pi Zero, type a `CubeSatSim/config -v` then return
 
     CubeSatSim v1.3 INA219 Voltage and Current Telemetry
 
+    +X  |  0.91 V     0 mA 
+    +Y  |  0.93 V     0 mA 
+    +Z  |  0.93 V     0 mA 
+    -X  |  0.94 V     0 mA 
+    -Y  |  0.93 V     0 mA 
+    -Z  |  0.92 V     0 mA 
+    Bat |  0.00 V     0 mA 
+    Bus |  0.00 V     0 mA 
+
+The voltages for +X, +Y, +Z, -X, -Y, and -Z will typically be less than 1V - these voltages are actually zero, but since they are unconnected ("floating"), they have this reading.
+
+The voltages of 0.00 for Bat (Battery) and Bus are correct since there is no sensor for them.
+
+If any other one reads 0.00 it means there is a problem with your Solar Board or if you see an error message about the I2C bus.
+
+You can then plug a Solar Panel into the +X connector on the Solar Board and type `CubeSatSim/config -v` then return again (or type the up arrow to get the previous command, then return) to see the voltages again.
+
+    CubeSatSim v1.3.2 configuration tool
+    
+    Real-time output from the INA219 voltage and current sensors:
+
+    CubeSatSim v1.3 INA219 Voltage and Current Telemetry
+
     +X  |  1.48 V     0 mA 
     +Y  |  0.93 V     0 mA 
     +Z  |  0.93 V     0 mA 
@@ -39,13 +62,11 @@ When you are logged into your Pi Zero, type a `CubeSatSim/config -v` then return
     Bat |  0.00 V     0 mA 
     Bus |  0.00 V     0 mA 
 
-You can then plug a Solar Panel into the +X connector on the Solar Board and type a v again to see the voltage.
+For the voltage of the +X solar panel, you should get something between 1V and 2V in normal room illumination.  
 
-![230094463-6314f261-eee6-4a0e-8220-3589c74de9b9](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8b556cc6-3e81-42ff-ae83-38af4b9d6866)
+Take a JST connector wire like the ones on the solar panels and solder the red and black wires together to make a short circuit wire.  Illuminate the Solar Panel with a LED lamp and you will see something like this when you input a `CubeSatSim/config -v`:
 
-Do the same thing for a Solar Panel in the +Y connector on the Solar Board and see the voltage.
-
-With a Solar Panel plugged into the +X connector under direct LED lamp illumination, you will see something like this when you input a `v`:
+![IMG_6808](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/35b7394a-1bba-4084-88df-1fe6831ecbef)
 
     CubeSatSim v1.3.2 configuration tool
     
@@ -62,25 +83,34 @@ With a Solar Panel plugged into the +X connector under direct LED lamp illuminat
     Bat |  0.00 V     0 mA 
     Bus |  0.00 V     0 mA 
 
-Run the Arduino IDE on your computer and open the Serial Monitor.
+The +X solar panel under open circuit conditions and illuminated should give a voltage greater than 5 V.
 
-Type a `v` in the Serial Monitor then return and look for this output showing the sensors.
+Now plug the JST short circuit wire into the STEM or Battery JST connector:
 
-    Read INA219 voltage and current
+![IMG_6809](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a99c1304-3f80-4019-97e2-43dd4cf3b9cd)
+
+Type a `CubeSatSim/config -v` then return and look for this output showing the sensors.
+
+    CubeSatSim v1.3.2 configuration tool
     
-    Querying INA219 voltage and current sensors
-    
-    +X   (1 0x40) Voltage:  0.95V  Current: -0.05 mA
-    +Y   (1 0x41) Voltage:  0.99V  Current: 0.10 mA
-    +Bat (1 0x44) Voltage:  1.02V  Current: 0.20 mA
-    +Z   (2 0x40) Voltage:  0.95V  Current: -0.30 mA
-    -X   (2 0x41) Voltage:  0.95V  Current: -0.10 mA
-    -Y   (2 0x44) Voltage:  0.95V  Current: -0.10 mA
-    -Z   (2 0x45) Voltage:  0.94V  Current: -0.10 mA
+    Real-time output from the INA219 voltage and current sensors:
 
-Just as before, plug a Solar Panel into each of the +Z, -X, -Y, and -Z connectors on the Solar Board and verify you see the voltage.
+    CubeSatSim v1.3 INA219 Voltage and Current Telemetry
 
-When you are finished 
+    +X  |  0.02 V     3 mA 
+    +Y  |  0.93 V     0 mA 
+    +Z  |  0.93 V     0 mA 
+    -X  |  0.94 V     0 mA 
+    -Y  |  0.93 V     0 mA 
+    -Z  |  0.92 V     0 mA 
+    Bat |  0.00 V     0 mA 
+    Bus |  0.00 V     0 mA 
+
+You should see a current of a few mA for +X and a voltage close to zero due to the short circuit.  If you have a halogen lamp or sunlight, you can do this again and you will see a larger current of tens of mA.
+
+Move the Solar Panel into each of the +Y, +Z, -X, -Y, and -Z connectors on the Solar Board and verify you see a few mA each time.  This tests out the circuit including the diodes.
+
+When you are finished type `sudo shutdown now` and after 30 seconds you can power off and unplug the Pi Zero.
 
 The Solar Board has now been tested and is ready for the [Flat Sat Testing](V2-Flat-Sat-Testing)!
 
