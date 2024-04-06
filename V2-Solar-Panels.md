@@ -2,10 +2,6 @@
 
 These instructions are for soldering, testing, and trial mounting on the space frame.
 
-## Video
-
-Here is a [video of this step.](https://villanova.zoom.us/rec/play/_B9VFj6EpKJnsAuHRDn5pQx4TMIe23A41Q3ejD9-OI94fu8YUG0pxH6csMrciFTz7yI8PokYqBBlKZ0U.wNl2zkZEcuJ4_jXs?autoplay=true&startTime=1680354909000)
-
 Any solar panel that is 5V - 6V and less than 90mm (45mm if two panels are used) in length will work.  For side with the camera and the side with the pushbutton, USB-C charging port, and the LEDs, the longest dimension of the solar panel is 45mm.
 
 The recommended solar panels are 72mm x 45mm, and there are two mounted on each side, except the top and bottom that have just one.  (You can also mount two solar panels on the top and bottom, although the solar panels are commonly sold in batches of 10.
@@ -45,5 +41,7 @@ Short circuit testing measures the maximum current output from the solar panel. 
 Test each panel to make sure they work.  
 
 Note down the maximum voltage for each size of solar panel.
+
+If your Solar PCB is ready to test, you can do [the Solar Board Testing](V2-Solar-Board-Testing).
 
 The Solar Panels are now ready for the next step [V2 Frame](V2-Frame)
