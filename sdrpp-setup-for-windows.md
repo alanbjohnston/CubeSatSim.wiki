@@ -4,6 +4,8 @@
 
 2. You will need to have an RTL-SDR USB dongle to plug in to do the next two steps. Run Zadig.  Do not click randomly in this application or things might stop working on your computer!  Look for the digits `2838` in the `USB ID` field.  If you see this, go to the next step.  If not, go under `Options` and make sure `List All Devices` is checked. If you still don't see the digits `2838` in the `USB ID` field, in the dropdown menu, select `Bulk-In, Interface (Interface 0)`.  Now you should see the digits `2838` in the `USB ID` field. 
 
+<img width="425" alt="image" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/359774c4-450d-4047-812f-ac1d54c3badf">
+
 3. Look at the field to the right of the green arrow.  It should say `WinUSB`.  If it does, click once the `Replace Driver` button and wait 30 seconds.  You may get a warning from Windows.  Once it is done, the button will change to `Reinstall Driver` You can close Zadig as you no longer need it.
 
 <img width="431" alt="Zadig after driver is installed" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/f1afc3b3-112a-4626-a9a8-145b62290806">
