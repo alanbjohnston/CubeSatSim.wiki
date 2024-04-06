@@ -53,12 +53,16 @@ Check to make sure the header is fully inserted and straight:
 
 Next, you will solder the JST 2.0 connectors.  Make sure you have the correct alignment of the connectors.  The slot should always face the edge of the PCB.
 
+![IMG_6802](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/89f2c240-9f09-4ee3-9cf6-9d9f96f584f5)
+
 Solder the pins on the bottom.
 
 Next, insert the 1x4 pin male header and place the Qwiic connector on top.  Hold in place with blue putty then solder pins on both sides.
 
+![IMG_6798](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d2928a95-b7f4-449d-8b13-37a425757708)
+
 Here's how the board looks finished:
 
-![IMG_6648](https://user-images.githubusercontent.com/25288070/213924803-69d46e40-c5da-4cf1-af87-896ffb378831.jpg)
+![IMG_6799](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/911ce2ec-da94-4ad1-9d43-923268690e23)
 
 The next step is [V2 Solar Board Testing](V2-Solar-Board-Testing)
