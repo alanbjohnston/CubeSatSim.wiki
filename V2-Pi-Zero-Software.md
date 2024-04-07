@@ -54,7 +54,7 @@ After it finished booting up, you will have network connectivity to your Pi Zero
 
 `ssh pi@cubesatsima.local`
 
-and you can login using the default password `raspberry`.  
+The first time you log in on your computer, you will be asked about the fingerprint.  Type yes to continue the login. At the password prompt, type `raspberry` but note that the characters will not display as you type them. 
 
 Alternatively, you can use a free application such as PuTTY on Windows. Download it here https://www.putty.org/ and open it, setting the Host Name to `cubesatsima.local` and then click Open to connect:
 
