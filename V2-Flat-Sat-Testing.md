@@ -17,10 +17,6 @@ You will need:
 * LED lamp
 * Ground Station with FoxTelem and SSTV software
 
-## Video
-
-Here is a video of this step.
-
 ## Testing Battery and STEM Payload Boards
 
 First, test the Battery and STEM Payload boards together.  You will need the Pi Zero, Battery Board with JST jumper, and STEM Payload Board with RBF pin inserted, USB-C charging cable, and a GPIO stacking header
