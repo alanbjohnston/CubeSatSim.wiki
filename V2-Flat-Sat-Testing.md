@@ -10,6 +10,7 @@ You will need:
 * Pi Zero with Pi Camera plugged in fully tested
 * Solar Board fully assembled and tested
 * Battery Board fully assembled and tested
+* Two stacking GPIO headers
 * Remove Before Flight plug with RBF tag
 * micro USB cable to your computer running Arduino IDE software
 * USB-C charger
