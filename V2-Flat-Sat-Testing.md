@@ -143,8 +143,6 @@ Open FoxTelem in your Ground Station and verify that you are receiving packets. 
 
 ![image](https://user-images.githubusercontent.com/25288070/233700950-e033f098-b8a0-4430-ab7f-dcd1ffa3ee07.png)
 
-If you don't see a signal in FoxTelem after the morse code, try plugging the Solar Board underneath the Pico board without any ribbon cables.  If the signal appears in FoxTelem, the issue is with the ribbon cables and not your boards.  If still no signal, try unplugging the Solar Board so only the Processor Board is powered up.  
-
 Verify that the voltages and currents in the Health tab agree with the Serial Monitor voltages and currents.
 
 ![233700978-e51e972c-8d3d-4d9f-96a6-657239bfd59c](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c2ba209b-3af8-435a-b36a-a007f30e2bda)
