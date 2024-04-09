@@ -64,7 +64,7 @@ You can then plug a Solar Panel into the +X connector on the Solar Board and typ
 
 For the voltage of the +X solar panel, you should get something between 1V and 2V in normal room illumination.  
 
-Take a JST connector wire like the ones on the solar panels and solder the red and black wires together to make a short circuit wire.  Illuminate the Solar Panel with a LED lamp and you will see something like this when you input a `CubeSatSim/config -v`:
+Take a JST connector wire like the ones on the solar panels and solder the red and black wires together to make a short circuit wire.  Illuminate the Solar Panel with a LED lamp and you will see something like this when you type `CubeSatSim/config -v`:
 
 ![IMG_6808](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/35b7394a-1bba-4084-88df-1fe6831ecbef)
 
