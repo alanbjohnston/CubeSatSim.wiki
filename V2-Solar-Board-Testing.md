@@ -22,7 +22,7 @@ When you power the Pi Zero up, the green LED on the Pi Zero should flash.
 
 You will need to login to your Pi Zero using SSH by following these directions: https://github.com/alanbjohnston/CubeSatSim/wiki/V2-Pi-Zero-Software#logging-into-your-raspberry-pi
 
-When you are logged into your Pi Zero, type a `CubeSatSim/config -v` then return and look for this output showing the sensors.
+When you are logged into your Pi Zero, type the command `CubeSatSim/config -v` then return and look for this output showing the sensors.
 
     CubeSatSim v1.3.2 configuration tool
     
