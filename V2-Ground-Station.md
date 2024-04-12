@@ -24,7 +24,9 @@ Here are the steps to get it running on your computer:
 
 * Download the ZIP file from https://www.amsat.org/foxtelem-software-for-windows-mac-linux/  Unzip all the files.
 
-* Plug your RTL-SDR into your computer.  Make sure no other SDR software is running such as sdrpp or SDR#, then run FoxTelem.exe and follow the directions here https://www.amsat.org/foxtelem-software-for-windows-mac-linux/ 
+* Plug your RTL-SDR into your computer.  Make sure no other SDR software is running such as sdrpp or SDR#.  If you haven't used the RTL-SDR on your computer, you will need to follow the first three steps here: https://github.com/alanbjohnston/CubeSatSim/wiki/sdrpp-setup-for-windows involving Zadig.
+
+* Run FoxTelem.exe and follow the directions here https://www.amsat.org/foxtelem-software-for-windows-mac-linux/ 
 
 * The first time you run it, you will get this prompt - you can just click Continue.
 
