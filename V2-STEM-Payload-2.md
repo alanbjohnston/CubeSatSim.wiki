@@ -231,6 +231,12 @@ Finally, solder the two LEDs, the JST connector, and the Qwiic connector and the
 
 ![IMG_6099](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/55f3ea9d-6f42-43e8-be05-f3a07b201331)
 
+First insert the 1x4 male pin header into the top of the PCB:
+
+![IMG_6931](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/03fbb35f-530f-4e16-87b6-5f8f28b7a643)
+
+Solder the four pins on the bottom of the PCB.  Then on the top of the PCB, place the red Qwiic connector on top of the pin header and solder the pins.
+
 Here's how the board looks when complete:
 
 ![IMG_6100](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8b101808-afd1-49a3-b470-d01ffcf70a57)
