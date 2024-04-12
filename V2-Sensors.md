@@ -82,6 +82,7 @@ Now wire up the MPU6050 sensor by wiring, using male to male jumper wires:
 
 Here's how it should look:
 
+![sensors](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5966f6cf-93c0-4a9c-a88b-b468d6db11d0)
 
 Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.  You should see:
 
