@@ -26,7 +26,9 @@ Here are the steps to get it running on your computer:
 
 * Plug your RTL-SDR into your computer.  Make sure no other SDR software is running such as sdrpp or SDR#, then run FoxTelem.exe and follow the directions here https://www.amsat.org/foxtelem-software-for-windows-mac-linux/ 
 
-* The first time you run it, you will need to follow the prompts to add spacecraft.  You should say yes to the two CubeSat Simulator spacecraft.  You can say no to the others - it doesn't really matter.
+* The first time you run it, you will need to follow the prompts to add spacecraft.  You should say yes to the two CubeSat Simulator spacecraft.  You can say no to the others - it doesn't really matter.  If you are not prompted to add any spacecraft, you will need to do it manually.  Go under the Spacecraft menu then select Add then select CubeSatSim-FSK.  Do the same for CubeSatSim-BPSK.  You should see both of those Spacecraft in FoxTelem like this:
+
+<img width="212" alt="image" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8660dd34-8c18-4056-af74-d2bfcb726b16">
 
 * At the `Select audio source here then press start` drop down menu, select `RTL SDR`.  In the `Center Frequency` box, type `434840`. 
 
