@@ -67,19 +67,9 @@ Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Ardui
 
 The `OK` is the status response.  The four numbers after the `BME280` are the temperature in Celsius, pressure in hPa, altitude in meters, and humidity in percentage read from the purple BME280 sensor.
 
-If you still get four zeros after the BME280, then there is a problem with the sensor.
+If you still get four zeros after the BME280, then there is a problem with the sensor.  Go to the Sensor Troubleshooting section later in this page.
 
-If you get all zeros for a sensor, you need to determine if it is a hardware or software problem.  Running an I2C bus scanner program will tell you if the sensor can be accessed on the I2C bus.  The program is:
 
-https://github.com/alanbjohnston/CubeSatSim/tree/master/stempayload/i2c_scanner
-
-Download this code, open it in the Arduino IDE, then upload this to your Pico and then open the Serial Monitor.  You should see:
-
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/i2c_scanner.JPG)
-
-The purple BME280 should be at address 0x76. If the address is not present on the I2C bus, make sure the resistors are plugged in correctly and are 4.7k Ohms in value. If the sensor doesn't show up, it might be due to soldering on the sensor pins or due to a bad sensor board.
-
-If the sensor shows up on the I2C bus but you get zeros in the Serial Monitor, this indicate a software problem.
 
 Unplug the Pico USB cable to your computer.
 
@@ -128,17 +118,7 @@ Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Ardui
 
 The six numbers after the `MPU6050` are the X, Y, and Z axis angular rotation in degrees per second and the X, Y, and Z axis acceleration in g. 
 
-If you get all zeros for the MPU sensor, you need to determine if it is a hardware or software problem.  Running an I2C bus scanner program will tell you if the sensor can be accessed on the I2C bus.  The program is:
-
-https://github.com/alanbjohnston/CubeSatSim/tree/master/stempayload/i2c_scanner
-
-Download this code, open it in the Arduino IDE, then upload this to your Pico and then open the Serial Monitor.  You should see:
-
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/i2c_scanner.JPG)
-
-The blue MPU6050 should be at address 0x68 while the purple BME280 should be at address 0x76. If neither device is present on the I2C bus, make sure resistors are plugged in correctly and 4.7k Ohms in value. If one sensor shows up but not the other, it might be due to soldering on the sensor pins or due to a bad sensor board.
-
-If both sensors show up on the I2C bus but you get zeros in the Serial Monitor, this indicate a software problem.
+If you get all zeros for the MPU sensor, you need to determine if it is a hardware or software problem.  See the section on Sensor Troubleshooting at the end.
 
 You can verify the BME data changes by breathing on the purple BME280 sensor then looking at the output.  If you uncheck the Autoscroll box in Serial Monitor, the data won't scroll off screen.  You should see an increase in temperature and humidity.
 
@@ -157,6 +137,21 @@ You should see the same OK and payload data.
 If a Ground Station is available, you can verify the sensor data in packets received in FoxTelem.
 
 The Sensors are now ready to be installed in the Pico Board and tested in the next step TBD
+
+## Sensor Troubleshooting
+
+If you get all zeros for a sensor, you need to determine if it is a hardware or software problem.  Running an I2C bus scanner program will tell you if the sensor can be accessed on the I2C bus.  The program is:
+
+https://github.com/alanbjohnston/CubeSatSim/tree/master/stempayload/i2c_scanner
+
+Download this code, open it in the Arduino IDE, then upload this to your Pico and then open the Serial Monitor.  You should see:
+
+![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/i2c_scanner.JPG)
+
+The blue MPU6050 should be at address 0x68 while the purple BME280 should be at address 0x76. If neither device is present on the I2C bus, make sure resistors are plugged in correctly and 4.7k Ohms in value. If one sensor shows up but not the other, it might be due to soldering on the sensor pins or due to a bad sensor board.
+
+If the sensor shows up on the I2C bus but you get zeros in the Serial Monitor, this indicates a software problem.
+
 
 
 
