@@ -57,7 +57,11 @@ Next, you will solder the JST 2.0 connectors.  Make sure you have the correct al
 
 Solder the pins on the bottom.
 
-Next, insert the 1x4 pin male header and place the Qwiic connector on top.  Hold in place with blue putty then solder pins on both sides.
+Next, insert the 1x4 pin male header into the top of the PCB:
+
+![IMG_6930](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d972c0e2-937d-428a-8498-2eb6f7f4f314)
+
+Flip the PCB over and solder the four pins.  Then flip the PCB to the top and place the Qwiic connector.  Hold in place with blue putty then solder pins on both sides.
 
 ![IMG_6798](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d2928a95-b7f4-449d-8b13-37a425757708)
 
