@@ -49,7 +49,7 @@ Flip the PCB over and bend the leads slightly so they are held in position
 
 Solder one pin on each component
 
-![IMG_6019](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a093e869-685b-4387-9ef5-1fc79c2a4ce9)
+![IMG_6019](http://github.com/alanbjohnston/CubeSatSim/assets/25288070/a093e869-685b-4387-9ef5-1fc79c2a4ce9)
 
 Flip the PCB over and make sure the LEDs are fully inserted and straight.  If they aren't, apply gentle pressure to the LED lens as you reheat the pin.
 
