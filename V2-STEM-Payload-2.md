@@ -4,6 +4,8 @@ These are Part 2 of the instructions for building the STEM Payload Board.
 
 These instructions are for the through hole components after the all the SMT components have been installed and reflowed.
 
+* If images fail to load, download this PDF of the page with all images * http://cubesatsim.org/pages/beta/V2%20STEM%20Payload%202.pdf
+
 # STEM Payload Board PCB
 
 These are the instructions for building the STEM Payload board with SMT Components. 
