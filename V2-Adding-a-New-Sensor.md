@@ -10,7 +10,36 @@ To install a new Arduino library, open Tools/Manage Libraries and the Library Ma
 
 Once the library is installed, there will often be example code for you to try.  Look under the menu File/Examples then scroll down to the bottom where Examples Custom Libraries are listed.  First try compiling the example code by checking the Verify button (checkmark).  This will verify that you have all the required libraries.  If you don't get errors and you have connected the Qwiic connector from your sensor to the STEM Payload board, you can try to Upload the code by clicking the Right Arrow icon.
 
-First, you will need to wire the sensor to your Pico and try the example code for the sensor.
+First, you will need to wire the sensor to your Pico and try the example code for the sensor.  
+
+Find a Qwiic cable that has female connectors on it that you can plug directly onto the Pico pins.
+
+Wire it up as follows:
+
+* Connect the pico pin GP4 (pin 6) to the Qwiic pin SDA (Blue wire)
+* Connect the pico pin GP5 (pin 7) to the Qwiic pin SCL (Yellow wire)
+* Connect the pico pin 3V3 (pin 36) to the Qwiic pin VIN 3.3V (Red wire)
+* Connect the pico pin GND (pin 38) to the Qwiic pin GND (Black wire)
+
+Plug the Qwiic cable into your Sparkfun sensor.
+
+![IMG_7004](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d24a74d5-f94b-42c7-8c22-7d2709fc1f78)
+
+Open the Example code.
+
+Add this line to the first line after void setup() inside the { 
+
+`delay(10000);`
+
+So it is begins:
+
+`void setup()`
+
+`{`
+
+  `     delay(10000);`
+
+Look for the output in the Serial Monitor.  It may take up to 30 seconds for your sensor to start functioning.
 
 After you have tested the example code and verified then sensor works, you are ready to add the new sensor code.
 
