@@ -1,5 +1,7 @@
 # Step 7b: Frame Print and Partial Assembly
 
+**If the images fail to load, download this PDF with all the images.** http://cubesatsim.org/pages/beta/V2%20Frame.pdf
+
 In this step, you will 3D print the CubeSatSim frame and partially assemble it.
 
 ## Frame Print
