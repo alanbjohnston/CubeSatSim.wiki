@@ -1,5 +1,7 @@
 # Step 8: Final Integration
 
+* If the images fail to load, download this PDF with all the images * http://cubesatsim.org/pages/beta/V2%20Final%20Integration.pdf
+
 If you have completed all three boards, Flat Sat testing, and Stacking, you are ready for Final Integration
 
 You will need:
