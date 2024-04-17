@@ -1,5 +1,7 @@
 ### Stacking the Boards
 
+**If the images fail to load, download this PDF with all the images** http://cubesatsim.org/pages/beta/V2%20Stacking.pdf
+
 If the [V2 Flat Sat Testing](V2-Flat-Sat-Testing) has completed successfully, you can stack the boards.
 
 ## Video
