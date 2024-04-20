@@ -6,22 +6,22 @@ This page will have information about the CubeSatSim Kits.
 
 ## Kit contents ##
 
-> A JST wires to be soldered onto the solar panels (10x)
-> B Solar panels (10x)
-> C Double stick tape for attaching solar panels to the frame
-> D MPU6050 IMU/gyro sensor and 1x6 male pin header 
-> E BME280 Pressure, temperature, altitude, and humidity sensor and 1x4 male pin header
-> F Frame, 4 parts: top/bottom (2x), side, and side with camera
-> G Digikey parts containing standoffs, nylon screws and nuts, SMA coax and antennas, etc
-> H Pi Camera and ribbon cable
-> I Rechargeable batteries (3x NiMH AA cells)
-> J USB-C cable and plug
-> K zip ties to hold batteries in place (2x)
-> L Raspberry Pi Zero WH with programmed micro SD card plugged in
-> M Fully assembled Battery board
-> N Fully assembled STEM Payload board with fully programmed Raspberry Pi Pico plugged in
-> O Fully assembled Solar board
-> P AMSAT Remove Before Flight tag for RBF switch
+* A JST wires to be soldered onto the solar panels (10x)
+* B Solar panels (10x)
+* C Double stick tape for attaching solar panels to the frame
+* D MPU6050 IMU/gyro sensor and 1x6 male pin header 
+* E BME280 Pressure, temperature, altitude, and humidity sensor and 1x4 male pin header
+* F Frame, 4 parts: top/bottom (2x), side, and side with camera
+* G Digikey parts containing standoffs, nylon screws and nuts, SMA coax and antennas, etc
+* H Pi Camera and ribbon cable
+* I Rechargeable batteries (3x NiMH AA cells)
+* J USB-C cable and plug
+* K zip ties to hold batteries in place (2x)
+* L Raspberry Pi Zero WH with programmed micro SD card plugged in
+* M Fully assembled Battery board
+* N Fully assembled STEM Payload board with fully programmed Raspberry Pi Pico plugged in
+* O Fully assembled Solar board
+* P AMSAT Remove Before Flight tag for RBF switch
 
 ## Kit Instructions ##
 
