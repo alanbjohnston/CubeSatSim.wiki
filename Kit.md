@@ -23,7 +23,7 @@ This page will have information about the CubeSatSim Kits.
 * O: Fully assembled Solar board
 * P: AMSAT Remove Before Flight tag for RBF switch
 
-Here are the Digikey parts:
+Here are the Digikey parts (G):
 
 <img width="401" alt="image" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b0703bd0-ebce-410e-bda6-fa39959981f8">
 
