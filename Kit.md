@@ -2,7 +2,7 @@
 
 This page will have information about the CubeSatSim Kits.
 
-![image](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/78c4a644-f2f5-4256-b496-d16b9a95398b)
+![image](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a630dea0-6e14-429b-8092-3b110d7f307f)
 
 ## Kit contents ##
 
@@ -16,11 +16,12 @@ G Digikey parts containing standoffs, nylon screws and nuts, SMA coax and antenn
 H Pi Camera and ribbon cable
 I Rechargeable batteries (3x NiMH AA cells)
 J USB-C cable and plug
-K Raspberry Pi Zero WH with programmed micro SD card plugged in
-L Fully assembled Battery board
-M Fully assembled STEM Payload board with fully programmed Raspberry Pi Pico plugged in
-N Fully assembled Solar board
-O AMSAT Remove Before Flight tag for RBF switch
+K zip ties to hold batteries in place (2x)
+L Raspberry Pi Zero WH with programmed micro SD card plugged in
+M Fully assembled Battery board
+N Fully assembled STEM Payload board with fully programmed Raspberry Pi Pico plugged in
+O Fully assembled Solar board
+P AMSAT Remove Before Flight tag for RBF switch
 
 ## Kit Instructions ##
 
@@ -28,7 +29,7 @@ You will need to solder the pin headers on the MPU6050 (D) and BME280 (E) sensor
 
 Plug them into the sockets on the STEM Payload Board.
 
-Plug the AA batteries (I) into the Battery board (L) paying attention to the polarity.  Secure with the zip tie if you want.
+Plug the AA batteries (I) into the Battery board (M) paying attention to the polarity.  Secure with the zip ties (K) if you want.
 
 
 Then do Step 7 using parts A, B, C, F, H, and K (Note that you don't need to 3D print the frame as you have all four parts):
