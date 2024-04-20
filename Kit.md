@@ -2,29 +2,40 @@
 
 This page will have information about the CubeSatSim Kits.
 
-![image](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/783fe009-811c-4857-8e61-de4b647cbbcf)
+![image](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/78c4a644-f2f5-4256-b496-d16b9a95398b)
 
 ## Kit contents ##
 
-Three PCBs (STEM Payload, Solar, and Battery Boards) fully assembled and tested with all components soldered in
-* Raspberry Pi Zero WH with a fully programmed micro SD card and a fully programmed Raspberry Pi Pico WH
-* AMSAT logo Remove Before Flight tag switch
-* Four piece 3D printed frame and nylon screws and nuts, ready for you to assemble
-* Pi Camera, ribbon cable, and nylon screws and nuts ready for you to plug into the Pi Zero WH and attach to the frame
-* Metal standoffs, stacking headers, and JST jumpers ready for you to stack the PCBs and the Pi Zero WH into the board stack
-* 10 solar panels, JST connectors, and mounting tape, ready for you to solder the JST wires to the panels and mount them using the tape on the frame
-* BME280 pressure, temperature, altitude, and humidity sensor, and MPU6050 IMU/gyro ready for you to solder the male pin headers so you can plug them into the sockets on the STEM Payload Board
-* Three Nickel Metal Hydride rechargeable AA batteries and zip ties ready for you to plug into the Battery PCB
-* Two 6" SMA coax cables and two SMA antennas for you to connect to the STEM Payload board and the frame
-* Instruction sheet with parts inventory and link to the online instructions.
+A JST wires to be soldered onto the solar panels (10x)
+B Solar panels (10x)
+C Double stick tape for attaching solar panels to the frame
+D MPU6050 IMU/gyro sensor and 1x6 male pin header 
+E BME280 Pressure, temperature, altitude, and humidity sensor and 1x4 male pin header
+F Frame, 4 parts: top/bottom (2x), side, and side with camera
+G Digikey parts containing standoffs, nylon screws and nuts, SMA coax and antennas, etc
+H Pi Camera and ribbon cable
+I Rechargeable batteries (3x NiMH AA cells)
+J USB-C cable and plug
+K Raspberry Pi Zero WH with programmed micro SD card plugged in
+L Fully assembled Battery board
+M Fully assembled STEM Payload board with fully programmed Raspberry Pi Pico plugged in
+N Fully assembled Solar board
+O AMSAT Remove Before Flight tag for RBF switch
 
 ## Kit Instructions ##
 
-You will need to solder the pin headers on the BME280 and MPU6050 sensors.
+You will need to solder the pin headers on the MPU6050 (D) and BME280 (E) sensors.
 
-Then do Steps 7 and 8:
+Plug them into the sockets on the STEM Payload Board.
+
+Plug the AA batteries (I) into the Battery board (L) paying attention to the polarity.  Secure with the zip tie if you want.
+
+
+Then do Step 7 using parts A, B, C, F, H, and K (Note that you don't need to 3D print the frame as you have all four parts):
 
 https://github.com/alanbjohnston/CubeSatSim/wiki/v1.3.2-7.-Solar-Panels-and-Frame
+
+Then do Step 8 using parts F, G, K, L, M, N, and O  (Note that you don't need to solder the SMA connector for the SMA antenna, just connect the SMA coax cables to the STEM Payload board and to the frame and SMA antenna)
 
 https://github.com/alanbjohnston/CubeSatSim/wiki/v1.3.2-8.-Board-Stack
 
