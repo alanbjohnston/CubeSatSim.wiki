@@ -2,6 +2,8 @@
 
 This page will have information about the CubeSatSim Kits.
 
+![image](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/783fe009-811c-4857-8e61-de4b647cbbcf)
+
 ## Kit contents ##
 
 Three PCBs (STEM Payload, Solar, and Battery Boards) fully assembled and tested with all components soldered in
