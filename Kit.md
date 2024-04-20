@@ -12,7 +12,7 @@ This page will have information about the CubeSatSim Kits.
 * D: MPU6050 IMU/gyro sensor and 1x6 male pin header 
 * E: BME280 Pressure, temperature, altitude, and humidity sensor and 1x4 male pin header
 * F: Frame, 4 parts: top/bottom (2x), side, and side with camera
-* G: Digikey parts containing standoffs, nylon screws and nuts, SMA coax and antennas, etc
+* G: Digikey parts containing standoffs, nylon screws and nuts, SMA coax and antennas, etc (see below for list)
 * H: Pi Camera and ribbon cable
 * I: Rechargeable batteries (3x NiMH AA cells)
 * J: USB-C cable and plug
