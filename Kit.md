@@ -1,6 +1,6 @@
 # CubeSatSim Kit Information #
 
-This page will have information about the CubeSatSim Kits.
+This page has information about the CubeSatSim Kits.
 
 ![image](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a630dea0-6e14-429b-8092-3b110d7f307f)
 
