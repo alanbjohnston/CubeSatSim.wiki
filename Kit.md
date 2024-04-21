@@ -39,7 +39,7 @@ Then do Step 7 using parts A, B, C, F, H, and L (Note that you don't need to 3D 
 
 https://github.com/alanbjohnston/CubeSatSim/wiki/v1.3.2-7.-Solar-Panels-and-Frame
 
-Then do Step 8 using the parts the previous step plus parts G, L, M, N, O, and P (Note that you don't need to solder the SMA connector for the SMA antenna, just connect the SMA coax cables to the STEM Payload board and to the frame and SMA antenna)
+Then do Step 8 using the parts from the previous step plus parts G, L, M, N, O, and P (Note that you don't need to solder the SMA connector for the SMA antenna, just connect the SMA coax cables to the STEM Payload board and to the frame and SMA antenna)
 
 https://github.com/alanbjohnston/CubeSatSim/wiki/v1.3.2-8.-Board-Stack
 
