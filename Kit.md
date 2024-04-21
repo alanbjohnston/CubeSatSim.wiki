@@ -9,7 +9,7 @@ This page has information about the CubeSatSim Kits.
 * A: JST wires to be soldered onto the solar panels (10x)
 * B: Solar panels (10x)
 * C: Double stick tape for attaching solar panels to the frame
-* D: MPU6050 IMU/gyro sensor and 1x6 male pin header 
+* D: MPU6050 IMU/gyro sensor and 1x6 male pin header (the right angle pin header is not used)
 * E: BME280 Pressure, temperature, altitude, and humidity sensor and 1x4 male pin header
 * F: Frame, 4 parts: top/bottom (2x), side, and side with camera
 * G: Digikey parts containing standoffs, nylon screws and nuts, SMA coax and antennas, etc (see below for list)
