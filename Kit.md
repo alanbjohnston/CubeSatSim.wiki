@@ -15,7 +15,7 @@ This page has information about the CubeSatSim Kits.
 * G: Digikey parts containing standoffs, nylon screws and nuts, SMA coax and antennas, etc (see below for list)
 * H: Pi Camera and ribbon cable
 * I: Rechargeable batteries (3x NiMH AA cells)
-* J: USB-C cable and plug
+* J: USB-C cable and power plug
 * K: zip ties to hold batteries in place (2x)
 * L: Raspberry Pi Zero WH with programmed micro SD card plugged in
 * M: Fully assembled Battery board
