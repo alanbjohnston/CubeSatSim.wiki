@@ -51,6 +51,16 @@ In the Arduino IDE, open the Payload_BME280_MPU6050_XS.ino code and click on the
 
 There is an example in [Payload_BME280_MPU6050_XS_Extended](https://github.com/alanbjohnston/CubeSatSim/tree/beta/stempayload/Payload_BME280_MPU6050_XS_Extended) that you can use as a template.
 
+VERY IMPORTANT: Some example code has this in setup():
+
+    //Initialize sensor
+    if (mySensor.begin() == false)
+  {
+      Serial.println(F("Sensor not detected. Check connections. Freezing..."));
+      while (1)
+        ; // Do nothing more
+    }
+
 Once you have added your code, simply compile and Upload to your Pico.  You should see the new sensor at the end of the string in the Serial Monitor and in the APRS packet when it is decoded.
 
 On the Raspberry Pi, you can also use the `CubeSatSim/config -p` command to see the sensor data from the Pico.
