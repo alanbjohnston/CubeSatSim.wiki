@@ -60,6 +60,8 @@ VERY IMPORTANT: Some example code has this in setup():
         ; // Do nothing more
     }
 
+DO NOT include code like this in the `payload_extension.cpp` file or it will freeze the rest of the Pico code and prevent any of the sensors from working.  Instead, just print the error message but do not do the `while (1) ; `statement.
+
 Once you have added your code, simply compile and Upload to your Pico.  You should see the new sensor at the end of the string in the Serial Monitor and in the APRS packet when it is decoded.
 
 On the Raspberry Pi, you can also use the `CubeSatSim/config -p` command to see the sensor data from the Pico.
