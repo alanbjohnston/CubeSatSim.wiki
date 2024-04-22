@@ -33,11 +33,10 @@ Add this line to the first line after void setup() inside the {
 
 So it is begins:
 
-`void setup()`
-
-`{`
-
-  `     delay(10000);`
+    void setup()
+    
+    {
+         delay(10000);
 
 Look for the output in the Serial Monitor.  It may take up to 30 seconds for your sensor to start functioning.
 
@@ -55,9 +54,9 @@ VERY IMPORTANT: Some example code has this in setup():
 
     //Initialize sensor
     if (mySensor.begin() == false)
-  {
-      Serial.println(F("Sensor not detected. Check connections. Freezing..."));
-      while (1)
+    {
+       Serial.println(F("Sensor not detected. Check connections. Freezing..."));
+       while (1)
         ; // Do nothing more
     }
 
