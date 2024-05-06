@@ -25,7 +25,9 @@ Note: Parts A, B, C, D, and F are in a zip lock bag.
 
 Here are the Digikey parts (H):
 
-<img width="401" alt="image" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b0703bd0-ebce-410e-bda6-fa39959981f8">
+<img width="405" alt="Screenshot 2024-05-06 at 6 29 15 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c6207f10-2471-4425-bff9-ba3784839fc1">
+
+There are 
 
 ## Kit Instructions ##
 
