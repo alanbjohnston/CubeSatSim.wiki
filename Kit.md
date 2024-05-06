@@ -12,20 +12,16 @@ This page has information about the CubeSatSim Kits.
 * D: Double stick tape for attaching solar panels to the frame
 * E: Solar panels (10x)
 * F: Small philips screw driver
+* G: Frame, 4 parts: top/bottom (2x), side, and side with camera
+* H: Digikey parts containing standoffs, nylon screws and nuts, SMA coax and antennas, etc (see below for list)
+* I: USB-C cable and power plug
+* J: Fully assembled Solar board
+* K: Fully assembled STEM Payload board with fully programmed Raspberry Pi Pico plugged in
+* L: Fully assembled Battery board
+* M: Raspberry Pi Zero WH with programmed micro SD card plugged in
+* N: AMSAT Remove Before Flight tag for RBF switch
 
-* F: Frame, 4 parts: top/bottom (2x), side, and side with camera
-* G: Digikey parts containing standoffs, nylon screws and nuts, SMA coax and antennas, etc (see below for list)
-* H: Pi Camera and ribbon cable
-* I: Rechargeable batteries (3x NiMH AA cells)
-* J: USB-C cable and power plug
-* K: zip ties to hold batteries in place (2x)
-* L: Raspberry Pi Zero WH with programmed micro SD card plugged in
-* M: Fully assembled Battery board
-* N: Fully assembled STEM Payload board with fully programmed Raspberry Pi Pico plugged in
-* O: Fully assembled Solar board
-* P: AMSAT Remove Before Flight tag for RBF switch
-
-Here are the Digikey parts (G):
+Here are the Digikey parts (H):
 
 <img width="401" alt="image" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b0703bd0-ebce-410e-bda6-fa39959981f8">
 
