@@ -27,7 +27,7 @@ Here are the Digikey parts (H):
 
 <img width="405" alt="Screenshot 2024-05-06 at 6 29 15 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c6207f10-2471-4425-bff9-ba3784839fc1">
 
-There are 
+There are 11 bags.  One bag contains both items 6 and 7, and item 11 is already assembled as the RBF switch.
 
 ## Kit Instructions ##
 
