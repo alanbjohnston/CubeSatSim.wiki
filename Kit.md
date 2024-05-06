@@ -31,15 +31,37 @@ There are 11 bags.  One bag contains both items 6 and 7, and item 11 is already 
 
 ## Kit Instructions ##
 
+You will need these tools:
+
+- Safety glasses (to protect eyes while soldering or trimming leads) 
+- Soldering iron and solder (I use lead-free solder, but leaded solder is easier to work with)
+- Small Philips screw driver (included in kit)
+
+## Video
+
+Here is a [video of this step](https://villanova.zoom.us/rec/play/9nas282r50jAfQ1tT_z-ugPWNFYy-SNrU6T8kGukzWkKaCEzofkaAz7sLdA7vyeYGsWlmURno_y5bDgW.qNGpHVAf5M5lDpl2?autoplay=true&startTime=1702834124000) 
+
+## Steps
+
 You will need to solder the pin headers on the MPU6050 (A) and BME280 (B) sensors.
 
 Plug them into the sockets on the STEM Payload Board.
 
 Then do the step below (Step 7) using parts C and E (Note you don't need to install the Pi Camera as it is already installed):
 
-https://github.com/alanbjohnston/CubeSatSim/wiki/v1.3.2-7.-Solar-Panels-and-Frame
+The 10 solar panels (E) need to have the JST 2.0 connectors (C) soldered on:
 
-Then do Step 8 using the parts from the previous step plus the rest of the parts (Note that you don't need to solder the SMA connector for the SMA antenna, just connect the SMA coax cables to the STEM Payload board and to the frame and SMA antenna)
+![IMG_6954](https://user-images.githubusercontent.com/25288070/221390966-00cf4dce-36ae-4146-8301-1430d372fafa.jpeg)
+
+Some liquid flux can be applied to each pad of the solar panels to make soldering easier.  Also, hot glue can be used to stick the insulation of the wires to the panel to provide extra strength.
+
+![IMG_6955](https://user-images.githubusercontent.com/25288070/221390998-13524770-cdf4-483d-9a36-1ecdf8da08d4.jpeg)
+
+Here's how the panels look after the protective film is removed:
+
+![IMG_6956](https://user-images.githubusercontent.com/25288070/221391009-f9acb34d-fad1-4cba-8474-730e5e3d14ec.jpeg)
+
+Then do the final step in the CubeSatSim assembly using the parts from the previous step plus the rest of the parts (Note that you don't need to solder the SMA connector for the SMA antenna, just connect the SMA coax cables to the STEM Payload board and to the frame and SMA antenna)
 
 https://github.com/alanbjohnston/CubeSatSim/wiki/v1.3.2-8.-Board-Stack
 
