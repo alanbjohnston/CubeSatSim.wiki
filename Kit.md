@@ -45,11 +45,13 @@ Here is a [video of this step](https://villanova.zoom.us/rec/play/9nas282r50jAfQ
 
 You will need to solder the pin headers on the MPU6050 (A) and BME280 (B) sensors.
 
+<img width="1118" alt="Screenshot 2024-05-06 at 6 41 32 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/2e4078b0-dd8b-4379-ba25-5d3959194936">
+
 Plug them into the sockets on the STEM Payload Board.
 
-Then do the step below (Step 7) using parts C and E (Note you don't need to install the Pi Camera as it is already installed):
+![IMG_3956 2](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b5d05043-2856-435d-87d0-d92917cb4101)
 
-The 10 solar panels (E) need to have the JST 2.0 connectors (C) soldered on:
+Then, the 10 solar panels (E) need to have the JST 2.0 connectors (C) soldered on:
 
 ![IMG_6954](https://user-images.githubusercontent.com/25288070/221390966-00cf4dce-36ae-4146-8301-1430d372fafa.jpeg)
 
