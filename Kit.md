@@ -18,8 +18,10 @@ This page has information about the CubeSatSim Kits.
 * J: Fully assembled Solar board
 * K: Fully assembled STEM Payload board with fully programmed Raspberry Pi Pico plugged in
 * L: Fully assembled Battery board
-* M: Raspberry Pi Zero WH with programmed micro SD card plugged in
-* N: AMSAT Remove Before Flight tag for RBF switch
+* M: Raspberry Pi Zero WH withprogrammed micro SD card plugged in and Pi Camera
+* N: AMSAT Remove Before Flight plug for RBF switch
+
+Note: Parts A, B, C, D, and F are in a zip lock bag.
 
 Here are the Digikey parts (H):
 
@@ -27,17 +29,15 @@ Here are the Digikey parts (H):
 
 ## Kit Instructions ##
 
-You will need to solder the pin headers on the MPU6050 (D) and BME280 (E) sensors.
+You will need to solder the pin headers on the MPU6050 (A) and BME280 (B) sensors.
 
 Plug them into the sockets on the STEM Payload Board.
 
-Plug the AA batteries (I) into the Battery board (M) paying attention to the polarity.  Secure with the zip ties (K) if you want.
-
-Then do Step 7 using parts A, B, C, F, H, and L (Note that you don't need to 3D print the frame as you have all four parts):
+Then do the step below (Step 7) using parts C and E (Note you don't need to install the Pi Camera as it is already installed):
 
 https://github.com/alanbjohnston/CubeSatSim/wiki/v1.3.2-7.-Solar-Panels-and-Frame
 
-Then do Step 8 using the parts from the previous step plus parts G, L, M, N, O, and P (Note that you don't need to solder the SMA connector for the SMA antenna, just connect the SMA coax cables to the STEM Payload board and to the frame and SMA antenna)
+Then do Step 8 using the parts from the previous step plus the rest of the parts (Note that you don't need to solder the SMA connector for the SMA antenna, just connect the SMA coax cables to the STEM Payload board and to the frame and SMA antenna)
 
 https://github.com/alanbjohnston/CubeSatSim/wiki/v1.3.2-8.-Board-Stack
 
