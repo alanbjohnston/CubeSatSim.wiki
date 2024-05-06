@@ -2,15 +2,17 @@
 
 This page has information about the CubeSatSim Kits.
 
-![image](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a630dea0-6e14-429b-8092-3b110d7f307f)
+![kit_parts_labels](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/340910de-e8db-44e5-841f-8572e73c536a)
 
 ## Kit contents ##
 
-* A: JST wires to be soldered onto the solar panels (10x)
-* B: Solar panels (10x)
-* C: Double stick tape for attaching solar panels to the frame
-* D: MPU6050 IMU/gyro blue sensor and 1x6 male pin header (the right angle pin header is not used)
-* E: BME280 Pressure, temperature, altitude, and humidity purple sensor and 1x4 male pin header
+* A: MPU6050 IMU/gyro blue sensor and 1x6 male pin header (the right angle pin header is not used)
+* B: BME280 Pressure, temperature, altitude, and humidity purple sensor and 1x4 male pin header
+* C: JST wires to be soldered onto the solar panels (10x)
+* D: Double stick tape for attaching solar panels to the frame
+* E: Solar panels (10x)
+* F: Small philips screw driver
+
 * F: Frame, 4 parts: top/bottom (2x), side, and side with camera
 * G: Digikey parts containing standoffs, nylon screws and nuts, SMA coax and antennas, etc (see below for list)
 * H: Pi Camera and ribbon cable
