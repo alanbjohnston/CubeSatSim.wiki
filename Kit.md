@@ -36,6 +36,7 @@ You will need these tools:
 - Safety glasses (to protect eyes while soldering or trimming leads) 
 - Soldering iron and solder (I use lead-free solder, but leaded solder is easier to work with)
 - Small Phillips screw driver (included in kit F)
+- Scissors to cut double stick tape 
 
 ## Video
 
@@ -45,11 +46,11 @@ Here is a [video of this step](https://villanova.zoom.us/rec/play/9nas282r50jAfQ
 
 You will need to solder the pin headers on the MPU6050 (A) and BME280 (B) sensors.  Pay careful attention to make sure the top of the boards are facing up.
 
-<img width="1118" alt="Screenshot 2024-05-06 at 6 41 32 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/2e4078b0-dd8b-4379-ba25-5d3959194936">
+![sensor details](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/268f8fe5-2e2d-4866-8962-c22448bbb57d)
 
 Plug them into the sockets on the STEM Payload Board.
 
-![IMG_3956 2](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b5d05043-2856-435d-87d0-d92917cb4101)
+![with sensors plugged in](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c747cb3a-7f20-4495-a5ff-98e7030b12fe)
 
 Then, the 10 solar panels (E) need to have the JST 2.0 wires (C) soldered on:
 
