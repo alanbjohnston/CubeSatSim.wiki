@@ -6,7 +6,7 @@ This page has information about the CubeSatSim Kits.
 
 ## Kit contents ##
 
-* A: MPU6050 IMU/gyro blue sensor and 6 pin male header (the right angle pin header is not used)
+* A: MPU6050 IMU/gyro blue sensor and 8 pin male header (the right angle pin header is not used)
 * B: BME280 Pressure, temperature, altitude, and humidity purple sensor and 4 pin male header
 * C: JST wires to be soldered onto the solar panels (10x)
 * D: Double stick tape for attaching solar panels to the frame
