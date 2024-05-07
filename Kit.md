@@ -6,19 +6,19 @@ This page has information about the CubeSatSim Kits.
 
 ## Kit contents ##
 
-* A: MPU6050 IMU/gyro blue sensor and 1x6 male pin header (the right angle pin header is not used)
-* B: BME280 Pressure, temperature, altitude, and humidity purple sensor and 1x4 male pin header
+* A: MPU6050 IMU/gyro blue sensor and 6 pin male header (the right angle pin header is not used)
+* B: BME280 Pressure, temperature, altitude, and humidity purple sensor and 4 pin male header
 * C: JST wires to be soldered onto the solar panels (10x)
 * D: Double stick tape for attaching solar panels to the frame
 * E: Solar panels (10x)
-* F: Small philips screw driver
+* F: Small Phillips screw driver for frame hardware
 * G: Frame, 4 parts: top/bottom (2x), side, and side with camera
 * H: Digikey parts containing standoffs, nylon screws and nuts, SMA coax and antennas, etc (see below for list)
 * I: USB-C cable and power plug
 * J: Fully assembled Solar board
-* K: Fully assembled STEM Payload board with fully programmed Raspberry Pi Pico plugged in
-* L: Fully assembled Battery board
-* M: Raspberry Pi Zero WH withprogrammed micro SD card plugged in and Pi Camera
+* K: Fully assembled STEM Payload board with fully programmed Raspberry Pi Pico plugged in and JST jumper
+* L: Fully assembled Battery board with JST jumper
+* M: Raspberry Pi Zero WH with programmed micro SD card plugged in and Pi Camera
 * N: AMSAT Remove Before Flight plug for RBF switch
 
 Note: Parts A, B, C, D, and F are in a zip lock bag.
@@ -27,7 +27,7 @@ Here are the Digikey parts (H):
 
 <img width="405" alt="Screenshot 2024-05-06 at 6 29 15 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c6207f10-2471-4425-bff9-ba3784839fc1">
 
-There are 11 bags.  One bag contains both items 6 and 7, and item 11 is already assembled as the RBF switch.
+They are packaged in 11 small bags.  One bag contains both items 6 and 7, and item 11 is already assembled as the RBF switch so it is not included.
 
 ## Kit Instructions ##
 
@@ -35,7 +35,7 @@ You will need these tools:
 
 - Safety glasses (to protect eyes while soldering or trimming leads) 
 - Soldering iron and solder (I use lead-free solder, but leaded solder is easier to work with)
-- Small Philips screw driver (included in kit)
+- Small Phillips screw driver (included in kit F)
 
 ## Video
 
@@ -43,7 +43,7 @@ Here is a [video of this step](https://villanova.zoom.us/rec/play/9nas282r50jAfQ
 
 ## Steps
 
-You will need to solder the pin headers on the MPU6050 (A) and BME280 (B) sensors.
+You will need to solder the pin headers on the MPU6050 (A) and BME280 (B) sensors.  Pay careful attention to make sure the top of the boards are facing up.
 
 <img width="1118" alt="Screenshot 2024-05-06 at 6 41 32 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/2e4078b0-dd8b-4379-ba25-5d3959194936">
 
@@ -51,7 +51,7 @@ Plug them into the sockets on the STEM Payload Board.
 
 ![IMG_3956 2](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b5d05043-2856-435d-87d0-d92917cb4101)
 
-Then, the 10 solar panels (E) need to have the JST 2.0 connectors (C) soldered on:
+Then, the 10 solar panels (E) need to have the JST 2.0 wires (C) soldered on:
 
 ![IMG_6954](https://user-images.githubusercontent.com/25288070/221390966-00cf4dce-36ae-4146-8301-1430d372fafa.jpeg)
 
