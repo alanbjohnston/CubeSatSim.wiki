@@ -56,7 +56,7 @@ Then, the 10 solar panels (E) need to have the JST 2.0 wires (C) soldered on. Re
 
 ![solar panels ](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a60b53db-ae30-4e3e-ab59-d3df7da9e260)
 
-Then do the final step in the CubeSatSim assembly using the parts from the previous step plus the rest of the parts (Note that you don't need to solder the SMA connector for the SMA antenna, just connect the SMA coax cables to the STEM Payload board and to the frame and SMA antenna)
+Then do the final step in the CubeSatSim assembly using the parts from the previous step plus the rest of the parts:
 
 https://github.com/alanbjohnston/CubeSatSim/wiki/v1.3.2-8.-Board-Stack
 
