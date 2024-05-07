@@ -52,13 +52,9 @@ Plug them into the sockets on the STEM Payload Board.
 
 ![with sensors plugged in](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/c747cb3a-7f20-4495-a5ff-98e7030b12fe)
 
-Then, the 10 solar panels (E) need to have the JST 2.0 wires (C) soldered on:
+Then, the 10 solar panels (E) need to have the JST 2.0 wires (C) soldered on. Hot glue can be used to stick the insulation of the wires to the panel to provide extra strength.
 
-![IMG_6954](https://user-images.githubusercontent.com/25288070/221390966-00cf4dce-36ae-4146-8301-1430d372fafa.jpeg)
-
-Some liquid flux can be applied to each pad of the solar panels to make soldering easier.  Also, hot glue can be used to stick the insulation of the wires to the panel to provide extra strength.
-
-![IMG_6955](https://user-images.githubusercontent.com/25288070/221390998-13524770-cdf4-483d-9a36-1ecdf8da08d4.jpeg)
+![solar panels ](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a60b53db-ae30-4e3e-ab59-d3df7da9e260)
 
 Here's how the panels look after the protective film is removed:
 
