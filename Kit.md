@@ -44,7 +44,7 @@ Here is a [video of this step](https://villanova.zoom.us/rec/play/9nas282r50jAfQ
 
 ## Steps
 
-You will need to solder the pin headers on the MPU6050 (A) and BME280 (B) sensors.  Pay careful attention to make sure the top of the boards are facing up.
+You will need to solder the pin headers on the MPU6050 (A) and BME280 (B) sensors so they can be plugged into the STEM Payload PCB (K).  Pay careful attention to make sure the top of the boards are facing up.
 
 ![sensor details](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/268f8fe5-2e2d-4866-8962-c22448bbb57d)
 
