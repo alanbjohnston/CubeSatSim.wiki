@@ -4,9 +4,9 @@ This page has information about the CubeSatSim Kits.
 
 ![CubeSatSim Kit in Box](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/7ac1efd3-7c1e-4306-8b00-81fd0ef4dbec)
 
-![CubeSatSim Kit Parts](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/340910de-e8db-44e5-841f-8572e73c536a)
-
 ## Kit contents ##
+
+![CubeSatSim Kit Parts](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/340910de-e8db-44e5-841f-8572e73c536a)
 
 * A: MPU6050 IMU/gyro blue sensor and 8 pin male header (the right angle pin header is not used)
 * B: BME280 Pressure, temperature, altitude, and humidity purple sensor and 4 pin male header
