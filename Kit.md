@@ -2,7 +2,9 @@
 
 This page has information about the CubeSatSim Kits.
 
-![kit_parts_labels](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/340910de-e8db-44e5-841f-8572e73c536a)
+![CubeSatSim Kit in Box](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/fd4af814-097f-4c4a-96c2-9c2289036bd6)
+
+![CubeSatSim Kit Parts](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/340910de-e8db-44e5-841f-8572e73c536a)
 
 ## Kit contents ##
 
