@@ -31,6 +31,8 @@ Here are the Digikey parts (H):
 
 They are packaged in 11 small bags.  One bag contains both items 6 and 7, and item 11 is already assembled as the RBF switch so it is not included.
 
+Here is an [unboxing video](https://www.youtube.com/watch?v=4J2zyMjdnfg&list=PL-pgyk1pc4_NHkYGsLkrWVGTN95-8cbkP)
+
 ## Kit Instructions ##
 
 You will need these tools:
