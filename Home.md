@@ -1,6 +1,6 @@
 # Welcome to the AMSAT® CubeSatSim Project Wiki, the CubeSat Simulator
 
-There is beta release for the new CubeSatSim hardware and software.  
+There is beta release for the new CubeSatSim hardware and software.  If your PCBs are blue, then you need to follow the beta instructions.
 
 ### The beta wiki instructions are here: 
 https://CubeSatSim.org/wiki-beta
@@ -20,7 +20,7 @@ The CubeSatSim is a low cost satellite emulator that runs on solar panels and ba
 
 Here you will find documentation about this project and detailed install instructions.
 
-This is the new version of the CubeSatSim.  If you have an older version of the CubeSat Simulator, you might be looking for [these instructions](vB3-Home).
+These instructions are for the v1.2 PCBs which are white in color.  If your PCBs are blue, then you need to follow the beta instructions linked above.
 
 The CubeSatSim has the following features:
 
