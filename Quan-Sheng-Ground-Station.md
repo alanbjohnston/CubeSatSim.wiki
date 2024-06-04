@@ -15,8 +15,15 @@ With a Quad Sheng radio refreshed with CEC 0.3Q firmware can also:
 * Decode BPSK telemetry with SSB mode
 * Transmit experiment command and control APRS messages
 
-You will need a programming cable such as this one: 
+You will need a programming cable such as this one: https://www.amazon.com/gp/product/B07JVW4MSM/
 
-You will also need an audio cable such as this one:
+You will also need an audio cable such as this one: https://www.amazon.com/gp/product/B01LMIBAZW/r
+
+Here is the firmware I use: https://github.com/phdlee/uvk5cec/releases/tag/v0.3q
+
+Here is the firmware updating software for Windows: http://qsfj.com/support/downloads/3002
+
+
+
 
 
