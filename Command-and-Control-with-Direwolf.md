@@ -28,11 +28,11 @@ DTMF commands are sent by transmitting (pressing and holding the PTT) on the RX 
 
 Here are the commands:
 
-To select APRS mode, transmit DTMF `1#` or `Mode=a`
-To select FSK mode, transmit DTMF `2#` or `Mode=f`
-To select BPSK mode, transmit DTMF `3#` or `Mode=b`
-To select SSTV mode, transmit DTMF `4#` or `Mode=s`
-To select CW mode, transmit DTMF `5#` or `Mode=m`
-To turn transmission of telemetry on or off, transmit DTMF `10#` or `Mode=o` where o is the Letter O.
+     To select APRS mode, transmit DTMF `1#` or `Mode=a`
+     To select FSK mode, transmit DTMF `2#` or `Mode=f`
+     To select BPSK mode, transmit DTMF `3#` or `Mode=b`
+     To select SSTV mode, transmit DTMF `4#` or `Mode=s`
+     To select CW mode, transmit DTMF `5#` or `Mode=m`
+     To turn transmission of telemetry on or off, transmit DTMF `10#` or `Mode=o` where o is the Letter O.
 
 
