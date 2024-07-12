@@ -4,16 +4,16 @@ With a cable, you can connect it to the headphone jack of your computer to use i
 
 Also, you can use it to transmit Command and Control radio messages.
 
-Any UHF (430 MHz) radio, not just a Quad Sheng, can be used to:
+Any UHF (430 MHz) radio, not just a Quan Sheng, can be used to:
 
 * Decode APRS and SSTV on your computer with decoding software
-* Transmit basic command and control (Squelch)
-* Transmit experimental command and control DTMF
+* Transmit basic command and control (Squelch) including PL tones
+* Transmit experimental command and control DTMF including PL tones
 
-With a Quad Sheng radio refreshed with CEC 0.3Q firmware can also:
+With a Quan Sheng radio refreshed with CEC 0.3Q firmware can also:
 
 * Decode BPSK telemetry with SSB mode
-* Transmit experiment command and control APRS messages
+* Transmit experimental command and control APRS messages
 
 You will need a programming cable such as this one: https://www.amazon.com/gp/product/B07JVW4MSM/
 
@@ -51,7 +51,21 @@ Click on the `Update` button and the progress bar will move and the white LED wi
 
 You can close the application by clicking the X in the top right corner and unplug the radio.
 
+Here's the Menu settings I use on my radio:
 
+     Step 5 KHz
+     U.Info CALLSIGN
+     U.Info AprsMsg MODE=a
+     TxPwr LOW
+     W/N Narrow
+     ChSave APRS MSG 435
+     RxMode Main Only
+
+Note that U.Info has multiple entries - you need to scroll through them to set them.
+
+To transmit command and control Carrier or DTMF, just set the frequency to 435 and transmit.
+
+To transmit command and control APRS packets, use T.APRS MSG
 
 
 
