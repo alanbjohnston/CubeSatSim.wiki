@@ -35,4 +35,5 @@ Here are the commands:
      To select CW mode, transmit DTMF `5#` or `Mode=m`
      To turn transmission of telemetry on or off, transmit DTMF `10#` or `Mode=o` where o is the Letter O.
 
+One way to transmit packet command and control is to use Quan Sheng with updated firmware.
 
