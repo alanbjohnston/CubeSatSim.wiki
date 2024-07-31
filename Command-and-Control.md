@@ -2,15 +2,17 @@ The Beta v1.3.2 CubeSatSim can support DTMF and APRS packet command and control 
 
 This is built into the latest beta release, but it needs some extra hardware:
 
-* USB sound card that plugs into the Pi Zero
-* OTG cable that plugs into the micro USB on the Pi Zero and the sound card plugs into it
-* 3.5mm connector (just like the RBF) which has two wires that connect to the GPIO header on the Solar PCB.
+* USB sound card that plugs into the Pi Zero https://www.amazon.com/dp/B00IRVQ0F8/
+* OTG cable that plugs into the micro USB on the Pi Zero and the sound card plugs into it https://www.amazon.com/dp/B0BX9FSCFH/
+* 2.5mm to 3.5mm jumper https://www.amazon.com/dp/B07QLFNKTF/
+
+The 2.5mm jumper plugs into J13 on the v1.3.2.3 STEM Payload board.  If you have an earlier version of the PCB, you can still add this capability with a 3.5mm plug soldered onto the Solar PCB.
 
 ![usb](https://github.com/user-attachments/assets/3dcdb408-d785-404a-8cb0-b20a40ea5847)
 
 The v1.3.2.3 STEM Payload PCB also has a 2.5mm jack for the audio signal. To use this, this additional part is needed:
 
-* 2.5mm to 3.5mm jumper https://www.amazon.com/dp/B07QLFNKTF/
+
 
 When these are connected, Command and Control can be turned on by using the Pi Zero command:
 
