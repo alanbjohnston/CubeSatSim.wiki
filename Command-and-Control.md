@@ -1,3 +1,5 @@
+Command and Control# 
+
 The Beta v1.3.2 CubeSatSim can support DTMF and APRS packet command and control by running Direwolf on the Pi Zero.
 
 This is built into the latest beta release, but it needs some extra hardware:
@@ -86,63 +88,61 @@ Here is an example log output (CubeSatSim/log -c) showing both APRS and DTMF com
      Jul 31 09:19:46 cubesatsim2 command[250]: Waiting 20 seconds for USB
      Jul 31 09:20:06 cubesatsim2 command[250]: Starting Direwolf DTMF and APRS Command and Control
      Jul 31 09:20:06 cubesatsim2 command[516]: Dire Wolf version 1.5
-Jul 31 09:20:06 cubesatsim2 command[516]: Reading config file /home/pi/CubeSatSim/direwolf-cc.conf
-Jul 31 09:20:06 cubesatsim2 command[516]: Audio input device for receive: hw:CARD=Device,DEV=0  (channel 0)
-Jul 31 09:20:06 cubesatsim2 command[516]: Audio out device for transmit: default  (channel 0)
-Jul 31 09:20:06 cubesatsim2 command[516]: Channel 0: 1200 baud, AFSK 1200 & 2200 Hz, E+, 44100 sample rate / 3, DTMF decoder enabled.
-Jul 31 09:20:06 cubesatsim2 command[516]: Note: PTT not configured for channel 0. (Ignore this if using VOX.)
-Jul 31 09:20:06 cubesatsim2 command[516]: Ready to accept KISS TCP client application 0 on port 8001 ...
-Jul 31 09:20:06 cubesatsim2 command[516]: Ready to accept AGW client application 0 on port 8000 ...
-Jul 31 09:23:51 cubesatsim2 command[516]: AMSAT-11 audio level = 169(80/40)   [NONE]   __|||||||
-Jul 31 09:23:51 cubesatsim2 command[516]: Audio input level is too high.  Reduce so most stations are around 50.
-Jul 31 09:23:51 cubesatsim2 command[516]: [0.5] AMSAT-11>APCSS:=3901.40N\07704.39WShi hi MODE=o<0x0a>
-Jul 31 09:23:51 cubesatsim2 command[595]: Beacon Mode toggle!!
-Jul 31 09:23:51 cubesatsim2 command[516]: Position, Satellite/Pacsat, Cellular applications
-Jul 31 09:23:51 cubesatsim2 command[516]: N 39 01.4000, W 077 04.3900
-Jul 31 09:23:51 cubesatsim2 command[516]: hi hi MODE=o
-Jul 31 09:23:51 cubesatsim2 command[596]: Beacon Mode toggle!!
-Jul 31 09:23:51 cubesatsim2 sudo[598]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/systemctl stop rpitx
-Jul 31 09:23:51 cubesatsim2 sudo[598]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
-Jul 31 09:23:51 cubesatsim2 sudo[598]: pam_unix(sudo:session): session closed for user root
-Jul 31 09:23:51 cubesatsim2 command[601]: CubeSatSim v1.3.2 configuration tool
-Jul 31 09:23:51 cubesatsim2 sudo[602]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/sbin/modprobe snd-aloop
-Jul 31 09:23:51 cubesatsim2 sudo[602]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
-Jul 31 09:23:51 cubesatsim2 sudo[602]: pam_unix(sudo:session): session closed for user root
-Jul 31 09:23:51 cubesatsim2 command[601]: Change telemetry beacon transmit state
-Jul 31 09:23:51 cubesatsim2 command[601]: Transmit beacon telemetry is off
-Jul 31 09:23:51 cubesatsim2 command[601]: Turn beacon telemetry ON
-Jul 31 09:23:51 cubesatsim2 sudo[605]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/rm /home/pi/CubeSatSim/beacon_off
-Jul 31 09:23:51 cubesatsim2 sudo[605]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
-Jul 31 09:23:51 cubesatsim2 sudo[605]: pam_unix(sudo:session): session closed for user root
-Jul 31 09:23:51 cubesatsim2 sudo[607]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/systemctl restart rpitx
-Jul 31 09:23:51 cubesatsim2 sudo[607]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
-Jul 31 09:23:51 cubesatsim2 sudo[607]: pam_unix(sudo:session): session closed for user root
-Jul 31 09:26:37 cubesatsim2 command[516]: DTMF audio level = 189  tt
-Jul 31 09:26:37 cubesatsim2 command[516]: Audio input level is too high.  Reduce so most stations are around 50.
-Jul 31 09:26:37 cubesatsim2 command[516]: [0.dtmf] DTMF>APDW15:t1#
-Jul 31 09:26:37 cubesatsim2 command[653]: APRS Mode!!
-Jul 31 09:26:38 cubesatsim2 sudo[655]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/systemctl stop rpitx
-Jul 31 09:26:38 cubesatsim2 sudo[655]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
-Jul 31 09:26:38 cubesatsim2 sudo[655]: pam_unix(sudo:session): session closed for user root
-Jul 31 09:26:38 cubesatsim2 command[658]: CubeSatSim v1.3.2 configuration tool
-Jul 31 09:26:38 cubesatsim2 sudo[659]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/sbin/modprobe snd-aloop
-Jul 31 09:26:38 cubesatsim2 sudo[659]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
-Jul 31 09:26:38 cubesatsim2 sudo[659]: pam_unix(sudo:session): session closed for user root
-Jul 31 09:26:38 cubesatsim2 command[658]: changing CubeSatSim to AFSK mode
-Jul 31 09:26:38 cubesatsim2 sudo[662]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/echo a
-Jul 31 09:26:38 cubesatsim2 sudo[662]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
-Jul 31 09:26:38 cubesatsim2 sudo[662]: pam_unix(sudo:session): session closed for user root
-Jul 31 09:26:38 cubesatsim2 command[658]: Restarting
-Jul 31 09:26:38 cubesatsim2 sudo[664]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/systemctl restart cubesatsim
-Jul 31 09:26:38 cubesatsim2 sudo[664]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
-Jul 31 09:26:38 cubesatsim2 sudo[664]: pam_unix(sudo:session): session closed for user root
-Jul 31 09:26:38 cubesatsim2 sudo[672]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/systemctl restart rpitx
-Jul 31 09:26:38 cubesatsim2 sudo[672]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
-Jul 31 09:26:38 cubesatsim2 sudo[672]: pam_unix(sudo:session): session closed for user root
+     Jul 31 09:20:06 cubesatsim2 command[516]: Reading config file /home/pi/CubeSatSim/direwolf-cc.conf
+     Jul 31 09:20:06 cubesatsim2 command[516]: Audio input device for receive: hw:CARD=Device,DEV=0  (channel 0)
+     Jul 31 09:20:06 cubesatsim2 command[516]: Audio out device for transmit: default  (channel 0)
+     Jul 31 09:20:06 cubesatsim2 command[516]: Channel 0: 1200 baud, AFSK 1200 & 2200 Hz, E+, 44100 sample rate / 3, DTMF decoder enabled.
+     Jul 31 09:20:06 cubesatsim2 command[516]: Note: PTT not configured for channel 0. (Ignore this if using VOX.)
+     Jul 31 09:20:06 cubesatsim2 command[516]: Ready to accept KISS TCP client application 0 on port 8001 ...
+     Jul 31 09:20:06 cubesatsim2 command[516]: Ready to accept AGW client application 0 on port 8000 ...
+     Jul 31 09:23:51 cubesatsim2 command[516]: AMSAT-11 audio level = 169(80/40)   [NONE]   __|||||||
+     Jul 31 09:23:51 cubesatsim2 command[516]: Audio input level is too high.  Reduce so most stations are around 50.
+     Jul 31 09:23:51 cubesatsim2 command[516]: [0.5] AMSAT-11>APCSS:=3901.40N\07704.39WShi hi MODE=o<0x0a>
+     Jul 31 09:23:51 cubesatsim2 command[595]: Beacon Mode toggle!!
+     Jul 31 09:23:51 cubesatsim2 command[516]: Position, Satellite/Pacsat, Cellular applications
+     Jul 31 09:23:51 cubesatsim2 command[516]: N 39 01.4000, W 077 04.3900
+     Jul 31 09:23:51 cubesatsim2 command[516]: hi hi MODE=o
+     Jul 31 09:23:51 cubesatsim2 command[596]: Beacon Mode toggle!!
+     Jul 31 09:23:51 cubesatsim2 sudo[598]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/systemctl stop rpitx
+     Jul 31 09:23:51 cubesatsim2 sudo[598]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+     Jul 31 09:23:51 cubesatsim2 sudo[598]: pam_unix(sudo:session): session closed for user root
+     Jul 31 09:23:51 cubesatsim2 command[601]: CubeSatSim v1.3.2 configuration tool
+     Jul 31 09:23:51 cubesatsim2 sudo[602]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/sbin/modprobe snd-aloop
+     Jul 31 09:23:51 cubesatsim2 sudo[602]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+     Jul 31 09:23:51 cubesatsim2 sudo[602]: pam_unix(sudo:session): session closed for user root
+     Jul 31 09:23:51 cubesatsim2 command[601]: Change telemetry beacon transmit state
+     Jul 31 09:23:51 cubesatsim2 command[601]: Transmit beacon telemetry is off
+     Jul 31 09:23:51 cubesatsim2 command[601]: Turn beacon telemetry ON
+     Jul 31 09:23:51 cubesatsim2 sudo[605]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/rm /home/pi/CubeSatSim/beacon_off
+     Jul 31 09:23:51 cubesatsim2 sudo[605]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+     Jul 31 09:23:51 cubesatsim2 sudo[605]: pam_unix(sudo:session): session closed for user root
+     Jul 31 09:23:51 cubesatsim2 sudo[607]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/systemctl restart rpitx
+     Jul 31 09:23:51 cubesatsim2 sudo[607]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+     Jul 31 09:23:51 cubesatsim2 sudo[607]: pam_unix(sudo:session): session closed for user root
+     Jul 31 09:26:37 cubesatsim2 command[516]: DTMF audio level = 189  tt
+     Jul 31 09:26:37 cubesatsim2 command[516]: Audio input level is too high.  Reduce so most stations are around 50.
+     Jul 31 09:26:37 cubesatsim2 command[516]: [0.dtmf] DTMF>APDW15:t1#
+     Jul 31 09:26:37 cubesatsim2 command[653]: APRS Mode!!
+     Jul 31 09:26:38 cubesatsim2 sudo[655]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/systemctl stop rpitx
+     Jul 31 09:26:38 cubesatsim2 sudo[655]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+     Jul 31 09:26:38 cubesatsim2 sudo[655]: pam_unix(sudo:session): session closed for user root
+     Jul 31 09:26:38 cubesatsim2 command[658]: CubeSatSim v1.3.2 configuration tool
+     Jul 31 09:26:38 cubesatsim2 sudo[659]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/sbin/modprobe snd-aloop
+     Jul 31 09:26:38 cubesatsim2 sudo[659]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+     Jul 31 09:26:38 cubesatsim2 sudo[659]: pam_unix(sudo:session): session closed for user root
+     Jul 31 09:26:38 cubesatsim2 command[658]: changing CubeSatSim to AFSK mode
+     Jul 31 09:26:38 cubesatsim2 sudo[662]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/echo a
+     Jul 31 09:26:38 cubesatsim2 sudo[662]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+     Jul 31 09:26:38 cubesatsim2 sudo[662]: pam_unix(sudo:session): session closed for user root
+     Jul 31 09:26:38 cubesatsim2 command[658]: Restarting
+     Jul 31 09:26:38 cubesatsim2 sudo[664]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/systemctl restart cubesatsim
+     Jul 31 09:26:38 cubesatsim2 sudo[664]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+     Jul 31 09:26:38 cubesatsim2 sudo[664]: pam_unix(sudo:session): session closed for user root
+     Jul 31 09:26:38 cubesatsim2 sudo[672]:     root : PWD=/home/pi/CubeSatSim ; USER=root ; COMMAND=/usr/bin/systemctl restart rpitx
+     Jul 31 09:26:38 cubesatsim2 sudo[672]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
+     Jul 31 09:26:38 cubesatsim2 sudo[672]: pam_unix(sudo:session): session closed for user root
 
-
-
-One way to transmit packet command and control is to use Quan Sheng with updated firmware.
+One way to transmit packet command and control is to use [Quan Sheng](Quan-Sheng-Ground-Station) with updated firmware.
 
 ### Direwolf C&C Mode:
 
