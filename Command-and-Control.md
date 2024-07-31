@@ -51,7 +51,7 @@ Once running, you can check the Command and Control logs with this command:
 
 DTMF commands are sent by transmitting (pressing and holding the PTT on your radio) on the RX frequency, then pressing a number (1 - 5 for the five modes) and then '#' - you will hear two tones transmitted.  
 
-    To select APRS mode, transmit DTMF 1#
+     To select APRS mode, transmit DTMF 1#
 
      To select FSK mode, transmit DTMF 2#
 
