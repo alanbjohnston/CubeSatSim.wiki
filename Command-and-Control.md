@@ -10,9 +10,9 @@ The 2.5mm jumper plugs into J13 on the v1.3.2.3 STEM Payload board.  If you have
 
 ![usb](https://github.com/user-attachments/assets/3dcdb408-d785-404a-8cb0-b20a40ea5847)
 
-The v1.3.2.3 STEM Payload PCB also has a 2.5mm jack for the audio signal. To use this, this additional part is needed:
+You will likely need to update your CubeSatSim software on the Pi Zero to the latest version by logging and typing this command:
 
-
+      CubeSatSim/update
 
 When these are connected, Command and Control can be turned on by using the Pi Zero command:
 
