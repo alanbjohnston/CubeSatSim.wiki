@@ -73,11 +73,11 @@ Here are the APRS commands:
 
      To select FSK mode, transmit an APRS packet with `Mode=f` somewhere in it
 
-     To select BPSK mode, transmit an APRS packet with  `Mode=b` somewhere in it
+     To select BPSK mode, transmit an APRS packet with `Mode=b` somewhere in it
 
-     To select SSTV mode, transmit an APRS packet with  `Mode=s` somewhere in it
+     To select SSTV mode, transmit an APRS packet with `Mode=s` somewhere in it
 
-     To select CW mode, transmit an APRS packet with  `Mode=m` somewhere in it
+     To select CW mode, transmit an APRS packet with `Mode=m` somewhere in it
 
      To turn transmission of telemetry on or off, transmit an APRS packet with `Mode=o` somewhere in it where o is the Letter O.
 
