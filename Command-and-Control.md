@@ -8,7 +8,7 @@ This is built into the latest beta release, but it needs some extra hardware:
 
 The 2.5mm jumper plugs into J13 on the v1.3.2.3 STEM Payload board.  If you have an earlier version of the PCB, you can still add this capability with a 3.5mm plug soldered onto the Solar PCB.
 
-![usb](https://github.com/user-attachments/assets/3dcdb408-d785-404a-8cb0-b20a40ea5847)
+![usb](https://github.com/user-attachments/assets/54682b43-3eac-4350-b093-1a3493e32abf)
 
 Plug the USB sound card into the USB side of the OTG cable.  Plug the 3.5mm side of the jumper cable into the Microphone connector (pink connector).  Plug the micro USB side of the OTG cable into the Pi Zero micro USB connector (NOT the Power micro USB connector!)
 
