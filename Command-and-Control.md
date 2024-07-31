@@ -26,7 +26,14 @@ Command and Control is off by default.  It can be turned on by using the Pi Zero
 
       CubeSatSim/config -T
 
-This will default to the Carrier (squelch) command and control.  Any carrier signal at the receive frequency (set by the CubeSatSim/config -F command) will result in the CubeSatSim switching to the next mode (e.g. mode 2 will change to mode 3).
+This will default to the Carrier (squelch) command and control.  Any carrier signal at the receive frequency (set by the CubeSatSim/config -F command) will result in the CubeSatSim switching to the next mode (e.g. mode 2 will change to mode 3).  Here is the sequence:
+
+APRS -> FSK -> BPSK -> SSTV -> CW -> APRS
+
+IMPORTANT NOTE: Command and Control messages can only be received when the CubeSatSim is not transmitting FM.  Here's what that means for these modes:
+
+APRS, SSTV, and CW modes: if the blue transmit LED is on or you can hear the signal on a radio, 
+FSK or BPSK modes: since these modes aren't FM, 
 
 To change to the DTMF or APRS command and control, use this command:
 
