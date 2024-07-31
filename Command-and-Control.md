@@ -10,6 +10,14 @@ The 2.5mm jumper plugs into J13 on the v1.3.2.3 STEM Payload board.  If you have
 
 ![usb](https://github.com/user-attachments/assets/3dcdb408-d785-404a-8cb0-b20a40ea5847)
 
+Plug the USB sound card into the USB side of the OTG cable.  Plug the 3.5mm side of the jumper cable into the Microphone connector (pink connector).  Plug the micro USB side of the OTG cable into the Pi Zero micro USB connector (NOT the Power micro USB connector!)
+
+![pi zero plugged in](https://github.com/user-attachments/assets/ff238068-7783-4aaa-b4b9-cb7df44bf043)
+
+Plug the 2.5mm side of the jumper cable into the jack on the STEM Payload PCB:
+
+![plugged into pcb](https://github.com/user-attachments/assets/88c4c5ae-c4c8-45dc-9c2c-101f13b96378)
+
 You will likely need to update your CubeSatSim software on the Pi Zero to the latest version by logging and typing this command:
 
       CubeSatSim/update
