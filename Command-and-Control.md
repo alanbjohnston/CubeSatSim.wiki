@@ -22,35 +22,55 @@ You will likely need to update your CubeSatSim software on the Pi Zero to the la
 
       CubeSatSim/update
 
-When these are connected, Command and Control can be turned on by using the Pi Zero command:
+Command and Control is off by default.  It can be turned on by using the Pi Zero command:
 
       CubeSatSim/config -T
 
-This will default to the Carrier (squelch) command and control.  To select the DTMF or APRS command and control, use this command:
+This will default to the Carrier (squelch) command and control.  Any carrier signal at the receive frequency (set by the CubeSatSim/config -F command) will result in the CubeSatSim switching to the next mode (e.g. mode 2 will change to mode 3).
+
+To change to the DTMF or APRS command and control, use this command:
 
      CubeSatSim/config -d
 
-Note that if no USB sound card is detected, this mode will not run.
+Note that if no USB sound card is detected, this mode will not run unless an RTL-SDR dongle is plugged into the Pi Zero.
 
-Once running, you can check the Command and Control logs with:
+Once running, you can check the Command and Control logs with this command:
 
      CubeSatSim/log -c
 
-DTMF commands are sent by transmitting (pressing and holding the PTT) on the RX frequency, then pressing a number (1 - 5 for the five modes) and then '#' - you will hear two tones transmitted.  For APRS packet commands, anywhere in the packet should be the message Mode=x where x is either a, f, b, s, m for the five modes, or o to turn telemetry on or off.
+### DTMF Commands
 
-Here are the commands:
+DTMF commands are sent by transmitting (pressing and holding the PTT on your radio) on the RX frequency, then pressing a number (1 - 5 for the five modes) and then '#' - you will hear two tones transmitted.  
 
-     To select APRS mode, transmit DTMF `1#` or `Mode=a`
+    To select APRS mode, transmit DTMF 1#
 
-     To select FSK mode, transmit DTMF `2#` or `Mode=f`
+     To select FSK mode, transmit DTMF 2#
 
-     To select BPSK mode, transmit DTMF `3#` or `Mode=b`
+     To select BPSK mode, transmit DTMF 3#
 
-     To select SSTV mode, transmit DTMF `4#` or `Mode=s`
+     To select SSTV mode, transmit DTMF 4#
 
-     To select CW mode, transmit DTMF `5#` or `Mode=m`
+     To select CW mode, transmit DTMF 5#
 
-     To turn transmission of telemetry on or off, transmit DTMF `10#` or `Mode=o` where o is the Letter O.
+     To turn transmission of telemetry on or off, transmit DTMF 10#
+
+### APRS Commands
+
+For APRS packet commands, anywhere in the packet should be the message Mode=x where x is either a, f, b, s, m for the five modes, or o to turn telemetry on or off.
+
+Here are the APRS commands:
+
+     To select APRS mode, transmit an APRS packet with `Mode=a` somewhere in it
+
+     To select FSK mode, transmit an APRS packet with `Mode=f` somewhere in it
+
+     To select BPSK mode, transmit an APRS packet with  `Mode=b` somewhere in it
+
+     To select SSTV mode, transmit an APRS packet with  `Mode=s` somewhere in it
+
+     To select CW mode, transmit an APRS packet with  `Mode=m` somewhere in it
+
+     To turn transmission of telemetry on or off, transmit an APRS packet with `Mode=o` somewhere in it where o is the Letter O.
 
 One way to transmit packet command and control is to use Quan Sheng with updated firmware.
 
