@@ -20,7 +20,10 @@ Then you will need these three parts:
 
 The 2.5mm jumper plugs into J13 on the v1.3.2.3 STEM Payload board.  
 
-If you have an earlier version of the PCB, you can still add this capability with a 3.5mm plug soldered onto the Solar PCB. You won't need the 2.5mm to 3.5mm jumper, but instead will make a 3.5mm plug out of a JST wire:
+If you have an earlier version of the PCB, you can still add this capability with a 3.5mm plug soldered onto the Solar PCB. You won't need the 2.5mm to 3.5mm jumper, but instead will make a 3.5mm plug out of a JST wire with these parts:
+
+* 3.5mm plug (same as the RBF plug) https://www.digikey.com/product-detail/en/cui-devices/MP-3502/102-4775-ND/9486669
+* JST jumper wire (same as the ones soldered on the solar panels), although any pair of wires will work.
 
 ![IMG_8555](https://github.com/user-attachments/assets/2c68dd5b-f209-411e-af80-96a0c5fa73d9)
 ![IMG_8556](https://github.com/user-attachments/assets/4fa6dbb4-c66a-48df-a032-f09c8ad845a1)
