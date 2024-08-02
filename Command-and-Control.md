@@ -2,7 +2,7 @@
 
 The Beta v1.3.2 CubeSatSim can support DTMF and APRS packet command and control by running Direwolf on the Pi Zero.
 
-This is built into the latest beta release, but it needs some extra hardware and updated software
+This is built into the latest beta release, but it needs some extra hardware and updated software.
 
 ## Hardware
 
@@ -18,7 +18,7 @@ Then you will need these three parts:
 
 ![usb](https://github.com/user-attachments/assets/0d975a4f-925c-4201-a5b4-ba7900ce6bfd)
 
-The 2.5mm jumper plugs into J13 on the v1.3.2.3 STEM Payload board.  
+The 2.5mm jumper plugs into J13 (mislabeled as J3) on the v1.3.2.3 STEM Payload board.  
 
 If you have an earlier version of the PCB, you can still add this capability with a 3.5mm plug soldered onto the Solar PCB. You won't need the 2.5mm to 3.5mm jumper, but instead will make a 3.5mm plug out of a JST wire with these parts:
 
@@ -26,14 +26,20 @@ If you have an earlier version of the PCB, you can still add this capability wit
 * JST jumper wire (same as the ones soldered on the solar panels), although any pair of wires will work.
 
 ![IMG_8555](https://github.com/user-attachments/assets/2c68dd5b-f209-411e-af80-96a0c5fa73d9)
+
+Cut off the JST connector and discard.
+
 ![IMG_8556](https://github.com/user-attachments/assets/4fa6dbb4-c66a-48df-a032-f09c8ad845a1)
+
+Solder the red wire to the center of the plug and the black wire to the outside of the plug.
+
 ![IMG_8560](https://github.com/user-attachments/assets/3c85818e-84b5-4490-bb5c-8b93efa01572)
 
-On the Solar PCB, solder the red wire to GPIO pin 24 and the black wire to GPIO pin 20:
+On the top of the Solar PCB, solder the red wire to GPIO pin 24 and the black wire to GPIO pin 20:
 
 ![IMG_8549](https://github.com/user-attachments/assets/d6673c58-fdcd-481f-9cc4-95344a08abe3)
 
-Use this 3.5mm plug instead of the 2.5mm to 3.5mm jumper.
+This 3.5mm plug is plugged into the Microphone jack of the USB sound card (pink connector).
 
 Plug the USB sound card into the USB side of the OTG cable.  Plug the 3.5mm side of the jumper cable into the Microphone connector (pink connector).  Plug the micro USB side of the OTG cable into the Pi Zero micro USB connector (NOT the Power micro USB connector!)
 
@@ -57,11 +63,11 @@ If you have the older STEM Payload board, it will look like this:
 
 ## Software
 
-You will likely need to update your CubeSatSim software on the Pi Zero to the latest version by logging and typing this command:
+You will likely need to update your CubeSatSim software on the Pi Zero to the latest version by logging in and typing this command:
 
       CubeSatSim/update
 
-Alternatively, if you download the v1.3.2.4 Raspberry Pi image, it will have the software: http://cubesatsim.org/download/cubesatsim-v1.3.2.4.iso.zip
+Alternatively, if you download the v1.3.2.4 Raspberry Pi image, it will have the software already installed: http://cubesatsim.org/download/cubesatsim-v1.3.2.4.iso.zip
 
 Command and Control is off by default.  It can be turned on by using the Pi Zero command:
 
@@ -69,26 +75,30 @@ Command and Control is off by default.  It can be turned on by using the Pi Zero
 
 This will default to the Carrier (squelch) command and control.  Any carrier signal at the receive frequency (set by the `CubeSatSim/config -F` command) will result in the CubeSatSim switching to the next mode (e.g. mode 2 will change to mode 3).  Here is the sequence:
 
-APRS -> FSK -> BPSK -> SSTV -> CW -> APRS
+APRS (mode 1) -> FSK (mode 2) -> BPSK (mode 3) -> SSTV (mode 4) -> CW (mode 5) -> APRS (mode 1)
 
-IMPORTANT NOTE: Command and Control messages can only be received when the CubeSatSim is not transmitting FM.  Here's what that means for these modes:
+IMPORTANT NOTE: Command and Control messages can only be received when the CubeSatSim is not transmitting FM.  Here's what that means for these modes.  You can transmit Command and Control when:
 
-APRS, SSTV, and CW modes: if the blue transmit LED is on or you can hear the signal on a radio, 
-FSK or BPSK modes: since these modes aren't FM, 
+* If the blue transmit LED is of or you can't hear the signal on a radio in APRS, SSTV, and CW modes.
+* Anytime in FSK or BPSK modes since these modes aren't FM.
 
 To change to the DTMF or APRS command and control, use this command:
 
      CubeSatSim/config -d
 
-Note that if no USB sound card is detected, this mode will not run unless an RTL-SDR dongle is plugged into the Pi Zero.
+Note that if no USB sound card is detected, the code will check if an RTL-SDR dongle is plugged into the Pi Zero.  If it is, it will use the RTL-SDR.  If not, there is no Command and Control.
 
 Once running, you can check the Command and Control logs with this command:
 
      CubeSatSim/log -c
 
+## Radio Commands
+
+Here are the commands in DTMF and APRS.
+
 ### DTMF Commands
 
-DTMF commands are sent by transmitting (pressing and holding the PTT on your radio) on the RX frequency, then pressing a number (1 - 5 for the five modes) and then '#' - you will hear two tones transmitted.  
+DTMF commands are sent by transmitting FM (pressing and holding the PTT on your radio) on the receive frequency, then pressing a number (1 - 5 for the five modes) and then '#' (pound) - you will hear two tones transmitted.  
 
      To select APRS mode, transmit DTMF 1#
 
@@ -108,17 +118,17 @@ For APRS packet commands, anywhere in the packet should be the message Mode=x wh
 
 Here are the APRS commands:
 
-     To select APRS mode, transmit an APRS packet with `Mode=a` somewhere in it
+     To select APRS mode, transmit an APRS packet with `MODE=a` somewhere in it
 
-     To select FSK mode, transmit an APRS packet with `Mode=f` somewhere in it
+     To select FSK mode, transmit an APRS packet with `MODE=f` somewhere in it
 
-     To select BPSK mode, transmit an APRS packet with `Mode=b` somewhere in it
+     To select BPSK mode, transmit an APRS packet with `MODE=b` somewhere in it
 
-     To select SSTV mode, transmit an APRS packet with `Mode=s` somewhere in it
+     To select SSTV mode, transmit an APRS packet with `MODE=s` somewhere in it
 
-     To select CW mode, transmit an APRS packet with `Mode=m` somewhere in it
+     To select CW mode, transmit an APRS packet with `MODE=m` somewhere in it
 
-     To turn transmission of telemetry on or off, transmit an APRS packet with `Mode=o` somewhere in it where o is the Letter O.
+     To turn transmission of telemetry on or off, transmit an APRS packet with `MODE=o` somewhere in it where o is the Letter O.
 
 Here is an example log output (`CubeSatSim/log -c`) showing both APRS and DTMF commands received:
 
@@ -181,9 +191,9 @@ Here is an example log output (`CubeSatSim/log -c`) showing both APRS and DTMF c
      Jul 31 09:26:38 cubesatsim2 sudo[672]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=0)
      Jul 31 09:26:38 cubesatsim2 sudo[672]: pam_unix(sudo:session): session closed for user root
 
-One way to transmit packet command and control is to use [Quan Sheng](Quan-Sheng-Ground-Station) with updated firmware.
+One way to transmit packet command and control is to use a [Quan Sheng radio](Quan-Sheng-Ground-Station) with updated firmware.
 
-### Direwolf C&C Mode:
+### Direwolf Command and Control Mode:
 
 In Direwolf mode (set by `CubeSatSim/config -d`), if a USB Sound Card is plugged in, that will be used.  If no USB Sound Card is plugged in, an RTL-SDR will be used if plugged in.  If no RTL-SDR, then there will be no command and control.
 
@@ -193,15 +203,15 @@ To see the Command and Control log, type:
 
 ### Transmit Beacon on/off:
 
-Using the command `CubeSatSim/config -o` you can turn the beacon transmission on or off. SSTV and FSK have the fastest on/off cycle of just a few seconds.  Sometimes there are delays with APRS and CW modes.  BPSK typically transmits just a carrier for a few seconds, so it seems longer.  
+Using the command `CubeSatSim/config -o` you can turn the beacon transmission on or off. The transmission should start or stop within a few seconds. 
 
-You can turn beacon on/off using an APRS packet with MODE=o where o is the lower case letter O.  You can also do it with DTMF by 10#.  I want to reserve modes 6-9 for additional telemetry modes, such as FunCube mode, etc so the numbers will line up with the pushbutton.  This is why this is 10 instead of 6.
+You can turn transmission on/off using an APRS packet with `MODE=o` where o is the lower case letter O.  You can also do it with DTMF by `10#`.  
 
 ### Transmit Commands Mode:
 
-You can set the new Transmit Commands Mode with the command `CubeSatSim/config -n`  The CubeSatSim will not transmit any telemetry in this mode and the green LED will be out (sometimes it turns on - this is a bug).  In this mode, changing modes either using the push button or by typing config commands will not change the mode, but will instead transmit the Command and Control message.  The default is APRS, but you can use `CubeSatSim/config -D` to select DTMF mode which will transmit DTMF instead of APRS.  Note that right now, a v1.2 CubeSatSim (or Lite) will transmit the APRS command, but it doesn't seem strong enough to be received by a v1.3 CubeSatSim.  
+You can set the new Transmit Commands Mode with the command `CubeSatSim/config -n`  The CubeSatSim will not transmit any telemetry in this mode and the green LED will be off. In this mode, changing modes either using the push button or by typing config commands will not change the mode, but will instead transmit the Command and Control message.  The default is APRS, but you can use `CubeSatSim/config -D` to select DTMF mode which will transmit DTMF instead of APRS.  
 
-The blue Transmit LED will go on when a command is being transmitted, and the green LED will blink for a moment.  Beacon on/off with `CubeSatSim/config -o` also will transmit the command for this.
+The blue Transmit LED will go on when a command is being transmitted. Transmission on/off with `CubeSatSim/config -o` also will transmit the command for this.
 
 Note that receiving commands via command and control is still enabled, but a received command will cause the CubeSatSim to retransmit that command.  So in theory, if the transmit and receive frequencies were set correctly, you could chain 3 or more CubeSatSim so that commands were relayed until the last one acted upon it.  You could also have multiple CubeSatSims listening on the same frequency, so one command transmitted could cause multiple CubeSatSims to change mode or turn a beacon on or off.
 
@@ -221,3 +231,29 @@ You can change the microphone record level by typing:
 
 And then entering 50 for 50%.  Note recommended value is around 45.
 
+## Private Line (PL) for Transmit and Receive
+
+If you check the configuration by typing:
+
+     CubeSatSim/config
+
+you should see in the list:
+
+     RX PL code is: 0
+     TX PL code is: 0
+
+0 means no PL so Command and Control should work as normal and not require any PL code to be set.
+
+Next, try setting the CubeSatSim RX and TX CTCSS (Continuous Tone-Coded Squelch System) to 67 Hz by setting the RX and TX and PL code to 1 with this command where you enter 1 twice.
+
+     CubeSatSim/config -P
+
+One you have done this, after the reboot, you should find Command and Control doesn't work until you set your HT transmit PL to 67 Hz.  Then, it should work again.
+
+You can set values of 1-38 for CTCSS, but double check the frequency since the numbers might be off by 1 between your HT and the CubeSatSim due to the 69.3 Hz being code 122 but on my Quan Sheng UV-K5, it is code 2, which results in 71.9 Hz being code 3 on my HT but a value of 2 on the CubeSatSim.
+
+If you enter a PL value in the `CubeSatSim/config -P` command in the range 39 - 121 you will set a DCS (Digital-Coded Squelch) number 1 - 83.  For example, entering 39 will give you DCS number 1 which is code 23.  However, the numbering seems to also be off for my HT, so check the DCS code value.  For instance, DCS number 17 or code 116 is actually set with number 19 on my HT.
+
+If you enable CTCSS or CDCSS on your HT receiver, you can verify that the CubeSatSim is transmitting the tone, but you need to be in APRS, SSTV, or CW modes and not in Safe Mode (battery saver) since FSK and BPSK modes do not have CTCSS support right now. 
+
+Don't forget to set the PL codes to 0 when you are finished to turn them off! 
