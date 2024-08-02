@@ -14,7 +14,7 @@ Then you will need these three parts:
 * OTG cable that plugs into the micro USB on the Pi Zero and the sound card plugs into it https://www.amazon.com/dp/B0BX9FSCFH/
 * 2.5mm to 3.5mm jumper https://www.amazon.com/dp/B07QLFNKTF/
 
-[usb](https://github.com/user-attachments/assets/54682b43-3eac-4350-b093-1a3493e32abf)
+![usb](https://github.com/user-attachments/assets/0d975a4f-925c-4201-a5b4-ba7900ce6bfd)
 
 The 2.5mm jumper plugs into J13 on the v1.3.2.3 STEM Payload board.  
 
