@@ -14,6 +14,8 @@ Then you will need these three parts:
 * OTG cable that plugs into the micro USB on the Pi Zero and the sound card plugs into it https://www.amazon.com/dp/B0BX9FSCFH/
 * 2.5mm to 3.5mm jumper https://www.amazon.com/dp/B07QLFNKTF/
 
+[usb](https://github.com/user-attachments/assets/54682b43-3eac-4350-b093-1a3493e32abf)
+
 The 2.5mm jumper plugs into J13 on the v1.3.2.3 STEM Payload board.  
 
 If you have an earlier version of the PCB, you can still add this capability with a 3.5mm plug soldered onto the Solar PCB. You won't need the 2.5mm to 3.5mm jumper, but instead will make a 3.5mm plug out of a JST wire:
@@ -24,10 +26,6 @@ If you have an earlier version of the PCB, you can still add this capability wit
 ![IMG_8549](https://github.com/user-attachments/assets/d6673c58-fdcd-481f-9cc4-95344a08abe3)
 
 Use this 3.5mm plug instead of the 2.5mm to 3.5mm jumper.
-
-Here are the parts connected to the Pi Zero 2:
-
-![usb](https://github.com/user-attachments/assets/54682b43-3eac-4350-b093-1a3493e32abf)
 
 Plug the USB sound card into the USB side of the OTG cable.  Plug the 3.5mm side of the jumper cable into the Microphone connector (pink connector).  Plug the micro USB side of the OTG cable into the Pi Zero micro USB connector (NOT the Power micro USB connector!)
 
