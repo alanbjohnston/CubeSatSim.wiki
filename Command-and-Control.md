@@ -6,9 +6,9 @@ This is built into the latest beta release, but it needs some extra hardware.
 
 If you have the STEM Payload v1.3.2.3 PCB which looks like this:
 
-![STEM Payload v1.3.2.3 PCB](https://github.com/alanbjohnston/CubeSatSim/blob/2e44844116334b3568dc1119f530416c7e920110/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2.3_top.png)
+<img width="305" src="https://github.com/alanbjohnston/CubeSatSim/blob/2e44844116334b3568dc1119f530416c7e920110/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2.3_top.png">
 
-Then you will need thee parts:
+Then you will need these three parts:
 
 * USB sound card that plugs into the Pi Zero https://www.amazon.com/dp/B00IRVQ0F8/
 * OTG cable that plugs into the micro USB on the Pi Zero and the sound card plugs into it https://www.amazon.com/dp/B0BX9FSCFH/
