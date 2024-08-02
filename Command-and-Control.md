@@ -258,4 +258,4 @@ If you enable CTCSS or CDCSS on your HT receiver, you can verify that the CubeSa
 
 Don't forget to set the PL codes to 0 when you are finished to turn them off! 
 
-Here are tables of CTCC (https://www.hitechwireless.com/ctcss-codes/) and CDCSS (https://www.buytwowayradios.com/blog/2022/11/chart-of-standard-dcs-codes.html) codes and frequencies.
+Here are tables of CTCSS (https://www.hitechwireless.com/ctcss-codes/) and DCS (https://www.buytwowayradios.com/blog/2022/11/chart-of-standard-dcs-codes.html) codes and frequencies.
