@@ -2,13 +2,27 @@ Command and Control#
 
 The Beta v1.3.2 CubeSatSim can support DTMF and APRS packet command and control by running Direwolf on the Pi Zero.
 
-This is built into the latest beta release, but it needs some extra hardware:
+This is built into the latest beta release, but it needs some extra hardware.
+
+If you have the STEM Payload v1.3.2.3 PCB which looks like this:
+
+![STEM Payload v1.3.2.3 PCB](https://github.com/alanbjohnston/CubeSatSim/blob/2e44844116334b3568dc1119f530416c7e920110/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2.3_top.png)
+
+Then you will need thee parts:
 
 * USB sound card that plugs into the Pi Zero https://www.amazon.com/dp/B00IRVQ0F8/
 * OTG cable that plugs into the micro USB on the Pi Zero and the sound card plugs into it https://www.amazon.com/dp/B0BX9FSCFH/
 * 2.5mm to 3.5mm jumper https://www.amazon.com/dp/B07QLFNKTF/
 
-The 2.5mm jumper plugs into J13 on the v1.3.2.3 STEM Payload board.  If you have an earlier version of the PCB, you can still add this capability with a 3.5mm plug soldered onto the Solar PCB.
+The 2.5mm jumper plugs into J13 on the v1.3.2.3 STEM Payload board.  
+
+If you have an earlier version of the PCB, you can still add this capability with a 3.5mm plug soldered onto the Solar PCB. You won't need the 2.5mm to 3.5mm jumper, but instead will make a 3.5mm plug out of a JST wire:
+
+![IMG_8555](https://github.com/user-attachments/assets/2c68dd5b-f209-411e-af80-96a0c5fa73d9)
+![IMG_8556](https://github.com/user-attachments/assets/4fa6dbb4-c66a-48df-a032-f09c8ad845a1)
+![IMG_8560](https://github.com/user-attachments/assets/3c85818e-84b5-4490-bb5c-8b93efa01572)
+![IMG_8549](https://github.com/user-attachments/assets/d6673c58-fdcd-481f-9cc4-95344a08abe3)
+
 
 ![usb](https://github.com/user-attachments/assets/54682b43-3eac-4350-b093-1a3493e32abf)
 
