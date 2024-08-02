@@ -2,7 +2,9 @@ Command and Control#
 
 The Beta v1.3.2 CubeSatSim can support DTMF and APRS packet command and control by running Direwolf on the Pi Zero.
 
-This is built into the latest beta release, but it needs some extra hardware.
+This is built into the latest beta release, but it needs some extra hardware and updated software
+
+## Hardware
 
 If you have the STEM Payload v1.3.2.3 PCB which looks like this:
 
@@ -35,7 +37,6 @@ Plug the 2.5mm side of the jumper cable into the jack on the STEM Payload PCB:
 
 ![plugged into pcb](https://github.com/user-attachments/assets/88c4c5ae-c4c8-45dc-9c2c-101f13b96378)
 
-
 Here's how it looks on the bottom of the board stack:
 
 ![IMG_8572](https://github.com/user-attachments/assets/4c992029-e72b-45cd-bad3-d820460b2541)
@@ -44,10 +45,17 @@ And the top of the board stack:
 
 ![IMG_8571](https://github.com/user-attachments/assets/321fca6e-c62b-4fca-8c7e-c51cd9ba7df1)
 
+If you have the older STEM Payload board, it will look like this:
+
+![IMG_8570](https://github.com/user-attachments/assets/379e988c-e78d-4f9c-9033-4eb4ce075cf4)
+
+## Software
 
 You will likely need to update your CubeSatSim software on the Pi Zero to the latest version by logging and typing this command:
 
       CubeSatSim/update
+
+Alternatively, if you download the v1.3.2.4 Raspberry Pi image, it will have the software: http://cubesatsim.org/download/cubesatsim-v1.3.2.4.iso.zip
 
 Command and Control is off by default.  It can be turned on by using the Pi Zero command:
 
