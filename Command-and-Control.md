@@ -28,6 +28,9 @@ If you have an earlier version of the PCB, you can still add this capability wit
 ![IMG_8555](https://github.com/user-attachments/assets/2c68dd5b-f209-411e-af80-96a0c5fa73d9)
 ![IMG_8556](https://github.com/user-attachments/assets/4fa6dbb4-c66a-48df-a032-f09c8ad845a1)
 ![IMG_8560](https://github.com/user-attachments/assets/3c85818e-84b5-4490-bb5c-8b93efa01572)
+
+On the Solar PCB, solder the red wire to GPIO pin 24 and the black wire to GPIO pin 20:
+
 ![IMG_8549](https://github.com/user-attachments/assets/d6673c58-fdcd-481f-9cc4-95344a08abe3)
 
 Use this 3.5mm plug instead of the 2.5mm to 3.5mm jumper.
