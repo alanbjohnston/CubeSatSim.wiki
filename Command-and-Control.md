@@ -1,4 +1,4 @@
-Command and Control# 
+# CubeSatSim Command and Control 
 
 The Beta v1.3.2 CubeSatSim can support DTMF and APRS packet command and control by running Direwolf on the Pi Zero.
 
