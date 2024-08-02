@@ -257,3 +257,5 @@ If you enter a PL value in the `CubeSatSim/config -P` command in the range 39 - 
 If you enable CTCSS or CDCSS on your HT receiver, you can verify that the CubeSatSim is transmitting the tone, but you need to be in APRS, SSTV, or CW modes and not in Safe Mode (battery saver) since FSK and BPSK modes do not have CTCSS support right now. 
 
 Don't forget to set the PL codes to 0 when you are finished to turn them off! 
+
+Here are tables of CTCC (https://www.hitechwireless.com/ctcss-codes/) and CDCSS (https://www.buytwowayradios.com/blog/2022/11/chart-of-standard-dcs-codes.html) codes and frequencies.
