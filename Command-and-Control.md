@@ -20,6 +20,16 @@ Plug the 2.5mm side of the jumper cable into the jack on the STEM Payload PCB:
 
 ![plugged into pcb](https://github.com/user-attachments/assets/88c4c5ae-c4c8-45dc-9c2c-101f13b96378)
 
+
+Here's how it looks on the bottom of the board stack:
+
+![IMG_8572](https://github.com/user-attachments/assets/4c992029-e72b-45cd-bad3-d820460b2541)
+
+And the top of the board stack:
+
+![IMG_8571](https://github.com/user-attachments/assets/321fca6e-c62b-4fca-8c7e-c51cd9ba7df1)
+
+
 You will likely need to update your CubeSatSim software on the Pi Zero to the latest version by logging and typing this command:
 
       CubeSatSim/update
