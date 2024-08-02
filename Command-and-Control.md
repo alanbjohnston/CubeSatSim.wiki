@@ -23,6 +23,9 @@ If you have an earlier version of the PCB, you can still add this capability wit
 ![IMG_8560](https://github.com/user-attachments/assets/3c85818e-84b5-4490-bb5c-8b93efa01572)
 ![IMG_8549](https://github.com/user-attachments/assets/d6673c58-fdcd-481f-9cc4-95344a08abe3)
 
+Use this 3.5mm plug instead of the 2.5mm to 3.5mm jumper.
+
+Here are the parts connected to the Pi Zero 2:
 
 ![usb](https://github.com/user-attachments/assets/54682b43-3eac-4350-b093-1a3493e32abf)
 
