@@ -1,6 +1,10 @@
 # CubeSatSim Command and Control 
 
-The Beta v1.3.2 CubeSatSim can support DTMF and APRS packet command and control by running Direwolf on the Pi Zero.
+Satellite Command and Control refers to the ability to connect, usually over radio, with a satellite and upload commands, settings, schedule operations and experiments, and other functions.  For demonstrations, the CubeSatSim has a pushbutton that can be used to change modes or shut down.  
+
+The Beta v1.3.2 CubeSatSim can now support radio Command and Control using a FM transmitter in the UHF band, sending either a carrier signal, or DTMF tones or APRS packets.
+
+Carrier (or squelch) Command and Control does not require any additional hardware, as it uses the squelch pin on the FM transceiver to detect a command. 
 
 This is built into the latest beta release, but it needs some extra hardware and updated software.
 
