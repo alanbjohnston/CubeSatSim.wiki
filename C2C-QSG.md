@@ -31,17 +31,17 @@ When turned on, Command and Control has three modes:
 
 - DTMF Command and Control.  In this mode, the CubeSatSim is listening for DTMF key presses followed by the pound (hash) sign #.  The DTMF number corresponds to the mode number. The Green Power LED will blink with the number of the mode and then restart. The set of commands is listed below:
 
- To select APRS mode, transmit DTMF 1#
+<b id="docs-internal-guid-21d5bf2e-7fff-d9c1-219f-55597ed640a4" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
+DTMF Command | Result
+-- | --
+1# | Change to APRS Mode
+2# | Change to FSK Mode
+3# | Change to BPSK Mode
+4# | Change to SSTV Mode
+5# | Change to CW Mode
+10# | Turn transmission of telemetry on or off
 
- To select FSK mode, transmit DTMF 2#
-
- To select BPSK mode, transmit DTMF 3#
-
- To select SSTV mode, transmit DTMF 4#
-
- To select CW mode, transmit DTMF 5#
-
- To turn transmission of telemetry on or off, transmit DTMF 10#
+</div></b>
 
 - APRS Command and Control. In this mode, the CubeSatSim is waiting for an APRS packet containing the string MODE= followed by a letter of the new mode. The Green Power LED will blink with the number of the mode and then restart. The set of commands is listed below:
 
