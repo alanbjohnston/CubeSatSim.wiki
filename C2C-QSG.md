@@ -45,18 +45,17 @@ DTMF Command | Result
 
 - APRS Command and Control. In this mode, the CubeSatSim is waiting for an APRS packet containing the string MODE= followed by a letter of the new mode. The Green Power LED will blink with the number of the mode and then restart. The set of commands is listed below:
 
- To select APRS mode, transmit an APRS packet with `MODE=a` somewhere in it
+<b id="docs-internal-guid-6b0fe6ed-7fff-3113-e2a4-da72f3ae9794" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
+APRS Command | Result
+-- | --
+MODE=a | Change to APRS Mode
+MODE=f | Change to FSK Mode
+MODE=b | Change to BPSK Mode
+MODE=s | Change to SSTV Mode
+MODE=m | Change to CW Mode
+MODE=o | Turn transmission of telemetry on or off
 
- To select FSK mode, transmit an APRS packet with `MODE=f` somewhere in it
-
- To select BPSK mode, transmit an APRS packet with `MODE=b` somewhere in it
-
- To select SSTV mode, transmit an APRS packet with `MODE=s` somewhere in it
-
- To select CW mode, transmit an APRS packet with `MODE=m` somewhere in it
-
- To turn transmission of telemetry on or off, transmit an APRS packet with `MODE=o` somewhere in it where o is the Letter O.
-
+</div></b>
 
 When Command and Control is turned on the first time, the default mode is Carrier (Squelch).  To change it to DTMF or APRS mode, log into your Raspberry Pi and enter the command CubeSatSim/config -d
 
