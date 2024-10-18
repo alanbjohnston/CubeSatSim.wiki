@@ -2,7 +2,7 @@ This page describes how to add new sensors to the Main Board.
 
 First, you will need to wire your sensor to the Pico on the Main board.  Most sensors are I2C, and the easiest way to add them is to use one with a Qwiic connector on it.  The Main board has a Qwiic connector, so you will just need a Qwiic sensor and cable such as these: https://www.sparkfun.com/qwiic Alternatively, you can wire it up manually.
 
-Secondly, you will need to install the Arduino IDE software so you can compile the STEM Payload code that runs on the Raspberry Pi Pico microcontroller.
+Secondly, you will need to install the Arduino IDE software so you can compile the Payload code that runs on the Raspberry Pi Pico microcontroller.
 
 ### Blink Test
 
