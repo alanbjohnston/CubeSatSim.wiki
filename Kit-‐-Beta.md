@@ -1,6 +1,8 @@
 # CubeSatSim Kit Information #
 
-This page has information about the CubeSatSim Kits.
+This page has information about the Beta CubeSatSim Kits from early 2024.
+
+If you have a v2.0 Kit, [here are the Kit instructions](Kit)
 
 ![CubeSatSim Kit in Box](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/7ac1efd3-7c1e-4306-8b00-81fd0ef4dbec)
 
