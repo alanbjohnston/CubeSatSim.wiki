@@ -6,7 +6,7 @@ This page has information about the CubeSatSim Kits.
 
 ## Kit contents ##
 
-![CubeSatSim Kit Parts](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/340910de-e8db-44e5-841f-8572e73c536a)
+![CubeSatSim Kit Parts](https://github.com/user-attachments/assets/d8edec1b-b069-4ac9-a7e5-f1c23db6932a)
 
 * A: Solar Panels (10x) with JST connectors
 * B: Frame, 4 parts: top/bottom (2x), side, and side with camera
