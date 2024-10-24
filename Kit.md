@@ -4,6 +4,8 @@ This page has information about the CubeSatSim Kits.
 
 ![CubeSatSim Kit in Box](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/7ac1efd3-7c1e-4306-8b00-81fd0ef4dbec)
 
+Here is the PDF instructions: http://cubesatsim.org/download/kit-instructions.pdf
+
 ## Kit contents ##
 
 ![CubeSatSim Kit Parts](https://github.com/user-attachments/assets/d8edec1b-b069-4ac9-a7e5-f1c23db6932a)
