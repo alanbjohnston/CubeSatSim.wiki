@@ -13,7 +13,7 @@ This page has information about the CubeSatSim Kits.
 * C: Zip lock bag with: double stick tape for attaching solar panels to the frame, velcro, small Phillips screw driver for frame hardware
 * D: Digikey parts containing standoffs, nylon screws and nuts, SMA coax and antennas, etc (see below for list)
 * E: USB-C cable and power plug
-* F: Raspberry Pi Zero WH with programmed micro SD card plugged in and Pi Camera and USB OTG cable plugged in
+* F: Raspberry Pi Zero 2 with programmed micro SD card plugged in and Pi Camera and USB OTG cable plugged in
 * G: Fully assembled Battery board with JST jumper
 * H: Fully assembled Main board (labeled STEM Payload Board) with fully programmed Raspberry Pi Pico W plugged in and JST jumper and USB sound card plugged in and AMSAT Remove Before Flight plug for RBF switch
 * I: Fully assembled Solar board with JST jumper
