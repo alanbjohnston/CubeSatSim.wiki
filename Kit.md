@@ -21,7 +21,7 @@ This page has information about the CubeSatSim Kits.
 
 Here are the Digikey parts (D):
 
-<img width="373" alt="Digikey Parts" src="https://github.com/user-attachments/assets/900e2c1e-890b-4ae4-b57e-b014bdda30b1">
+<img width="508" alt="Digikey Parts" src="https://github.com/user-attachments/assets/871df861-6b9e-43e1-895e-1ee4841709b5">
 
 Here is an [unboxing video](https://www.youtube.com/watch?v=4J2zyMjdnfg&list=PL-pgyk1pc4_NHkYGsLkrWVGTN95-8cbkP)
 
