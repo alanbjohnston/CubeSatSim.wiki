@@ -12,7 +12,7 @@ If you have the beta v1.3 hardware (blue PCBs), the v2.0 instructions are almost
 
 The Bill of Materials (BOM) is here:
 
-https://cubesatsim.org/bom-v2.
+https://cubesatsim.org/bom
 
 NOTE: If you use the Octopart links in the BOM, the Digikey parts will have the step and identifier information printed on them.
 
@@ -60,7 +60,7 @@ Here is a block diagram of the design:
 
 ![CubeSatSim Block Diagram](https://github.com/user-attachments/assets/a09086b9-2a05-4b4e-91a7-f8360718b6ce)
 
-Parts List Bill of Materials (BOM) to build the CubeSatSim is available here.  Make a copy of this spreadsheet: https://CubeSatSim.org/bom-v2
+Parts List Bill of Materials (BOM) to build the CubeSatSim is available here.  Make a copy of this spreadsheet: https://CubeSatSim.org/bom
 
 Here is a photo of a kit of parts.  Boxed in red are the parts from Digikey, yellow parts from Amazon, blue parts from AMSAT, green parts from various places (use rpilocator.com to find in stock Pi Zero WH), and pink is the 3D parts you print yourself:
 
