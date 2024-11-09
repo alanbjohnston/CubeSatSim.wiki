@@ -44,7 +44,7 @@ If you have difficulty programming your Pico, see the notes here: https://github
 
 You can now test that the Pico can communicate with the two sensor boards.  Here is the code (sketch) that runs on the Pico:
 
-https://github.com/alanbjohnston/CubeSatSim/blob/beta/stempayload/Payload_BME280_MPU6050_XS/Payload_BME280_MPU6050_XS.ino
+https://github.com/alanbjohnston/CubeSatSim/blob/master/stempayload/Payload_BME280_MPU6050_XS/Payload_BME280_MPU6050_XS.ino
 
 This code requires several libraries which you will need to install.  If you forget to install one or more libraries, you will get error messages saying "No such file or directory" when you Verify or Upload the code.
 
@@ -88,7 +88,7 @@ Click on the tab "payload_extension.cpp" and you will see where you add the code
 
 <img width="533" alt="Screenshot 2024-01-06 at 6 35 29 AM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/07c551c7-6bc8-42ea-99c5-6b54bfa3976a">
 
-There is an example in [Payload_BME280_MPU6050_XS_Extended](https://github.com/alanbjohnston/CubeSatSim/tree/beta/stempayload/Payload_BME280_MPU6050_XS_Extended) that you can use as a template.
+There is an example in [Payload_BME280_MPU6050_XS_Extended](https://github.com/alanbjohnston/CubeSatSim/tree/master/stempayload/Payload_BME280_MPU6050_XS_Extended) that you can use as a template.
 
 Once you have added your code, simply compile and Upload to your Pico.  You should see the new sensor at the end of the string in the Serial Monitor and in the APRS packet when it is decoded.
 
