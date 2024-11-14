@@ -25,7 +25,7 @@ Here are the Digikey parts (D):
 
 <img width="508" alt="Digikey Parts" src="https://github.com/user-attachments/assets/871df861-6b9e-43e1-895e-1ee4841709b5">
 
-Here is an [unboxing video](https://www.youtube.com/watch?v=4J2zyMjdnfg&list=PL-pgyk1pc4_NHkYGsLkrWVGTN95-8cbkP)
+Here is an [unboxing video](https://youtu.be/JHuBBZD1KGM?si=xAHdItKz5lR385YX)
 
 ## Kit Instructions ##
 
