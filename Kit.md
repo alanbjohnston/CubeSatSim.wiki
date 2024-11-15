@@ -37,7 +37,7 @@ You will need these tools:
 
 ## Steps
 
-You will need to do the final step in the CubeSatSim assembly using the parts from the previous step plus the rest of the parts:
+You will need to do the final step in the CubeSatSim assembly stacking the boards and mounting the solar panels:
 
 https://github.com/alanbjohnston/CubeSatSim/wiki/8.-Board-Stack
 
