@@ -85,3 +85,5 @@ Here are the steps to build a CubeSatSim:
 [8. Put the Board Stack together and mount in the Frame](8.-Board-Stack)
 
 [9. Final Testing](9.-Final-Testing)
+
+Here is this [page in PDF](https://cubesatsim.org/pages/v2.0/Home%20·%20alanbjohnston-CubeSatSim%20Wiki.pdf)
