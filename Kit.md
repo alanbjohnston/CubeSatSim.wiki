@@ -37,6 +37,10 @@ You will need these tools:
 
 ## Steps
 
+I recommend you configure the CubeSatSim software on the Pi Zero 2 by following the instructions here: https://cubesatsim.org/download/cubesatsim-readme.pdf
+
+You can connect the Pi Zero to your WiFi so you can update software in the future, set your Callsign and Latitude and Longitude, and look at log files.
+
 You will need to do the final step in the CubeSatSim assembly stacking the boards and mounting the solar panels:
 
 https://github.com/alanbjohnston/CubeSatSim/wiki/8.-Board-Stack
