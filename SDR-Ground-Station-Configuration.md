@@ -12,6 +12,6 @@ Run SDR# (SDRSharp.exe).  Under "Source:" select "RTL-SDR (USB)". Click on the t
 
 To use SDR# for the first time, see this video https://youtu.be/YZqpQuk8Gzw 
 
-The next step is to [install software to decode the received telemetry](Decoding-Telemetry).
+The next step is to [install software to decode the received telemetry](Decoding-APRS-AFSK-Telemetry).
 
 Back to the [Ground Station page](Ground-Station).
