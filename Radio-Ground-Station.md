@@ -12,7 +12,7 @@ The following sections discuss a Ground Station for each of the modes.
 
 To receive APRS, you just need an FM radio receiver or scanner tuned to the right frequency.  You will need APRS software to decode the packets.   For best results, you will need an audio cable from your radio to the computer, although using the microphone audio input might work.
 
-For example, if you have UHF FM HT such as a Baofeng or a Quan Shang (see [Quan Sheng Ground Station](Quan-Sheng-Ground-Station) then a "K1" audio cable will directly connect your radio to your computer using the line-in microphone input.  For example, these cables: https://www.amazon.com/gp/product/B01LMIBAZW/ or https://www.amazon.com/gp/product/B0D2V1BVZ5
+For example, if you have UHF FM HT such as a Baofeng or a [Quan Sheng](Quan-Sheng-Ground-Station) then a "K1" audio cable will directly connect your radio to your computer using the line-in microphone input.  For example, these cables: https://www.amazon.com/gp/product/B01LMIBAZW/ or https://www.amazon.com/gp/product/B0D2V1BVZ5
 
 If you have a radio such as an ICOM IC-9700 that has a sound card interface, you will need a USB cable to connect your radio to your computer.  You will then select the audio input device.
 
