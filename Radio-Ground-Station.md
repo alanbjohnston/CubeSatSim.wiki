@@ -22,7 +22,7 @@ For APRS software, you can use Direwolf or AFSK 1200 Decoder.  Here is a good gu
 
 Although this Frequency Shift Keying (FSK) Data Under Voice (DUV) mode is associated with FM, in general, an FM radio will not work as a receiver.  This is because the FSK signal is transmitted at 200 Hz, and frequencies this low are usually filtered out by radios.  So unless your radio has a configuration for unfiltered FM audio output (such as a 9600 bps packet port), it will not work.
 
-However, if your radio has an "IF" Intermediate Frequency output option, such as the ICOM IC-9700, then you will be able to decode FSK telemetry. You will need a USB cable to connect your radio to your computer.  On your computer you will need FoxTelem installed. https://www.amsat.org/foxtelem-software-for-windows-mac-linux/  The Source will be set to the audio device from your radio, making sure the "IQ" radio box is checked.  You will then see the signal in the FFT spectrum.  Clicking on the signal peak should tune it and result in decoded frames.
+However, if your radio has an "IF" Intermediate Frequency output option, such as the ICOM IC-9700, then you will be able to decode FSK telemetry. In the IC-9700, set the "USB AF/IF Output" setting "Output Select" to "IF". You will need a USB cable to connect your radio to your computer.  On your computer you will need FoxTelem installed. https://www.amsat.org/foxtelem-software-for-windows-mac-linux/  The Source will be set to the audio device from your radio, making sure the "IQ" radio box is checked.  You will then see the signal in the FFT spectrum.  Clicking on the signal peak should tune it and result in decoded frames.
 
 ### BPSK - Mode 3
 
