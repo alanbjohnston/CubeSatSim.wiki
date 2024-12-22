@@ -131,9 +131,15 @@ The modification needed will depend on the exact version of your Beta STEM Paylo
 
 Here's what your PCB will look like:
 
-![cubesatsim-STEM-b1 3 2 1_top](https://github.com/user-attachments/assets/d92fe1a2-4f75-495a-8743-d53c1934071d) ![cubesatsim-STEM-b1 3 2 1_bottom](https://github.com/user-attachments/assets/1f818864-dcf7-4395-a65f-4e3b559e147a)
+<img width="305" src="https://cubesatsim.org/v2/top.png"> <img width="305" src="https://cubesatsim.org/v2/bottom.png">
 
-You will need to cut the trace JP4 on the bottom and install another 1N5817 diode D4 on the top.  This is what it will look like when you have finished:
+You will need to cut the trace JP4 on the bottom and install another 1N5817 diode D4 on the top.  
+
+You need to use a knife to cut the pad JP4.  It doesn't need to look pretty, as long as the trace is cut:
+
+![cut trace](https://cubesatsim.org/v2/diode-fix7.jpeg)
+
+This is what it will look like when you have finished:
 
 ![cut trace](https://cubesatsim.org/v2/diode-fix6.jpeg)
 
@@ -147,9 +153,6 @@ Here's how it looks on the bottom of the PCB:
 
 <img width="607" alt="Screenshot 2024-12-22 at 11 40 32 AM" src="https://github.com/user-attachments/assets/8b776156-96a0-4e1d-86a6-b92b0a5539dc" />
 
-You need to use a knife to cut the pad JP4.  It doesn't need to look pretty, as long as the trace is cut:
-
-![cut trace](https://cubesatsim.org/v2/diode-fix7.jpeg)
 
 Next, you need to cut the existing diode and solder another diode in series with it.  Here's how it looks when complete:
 
