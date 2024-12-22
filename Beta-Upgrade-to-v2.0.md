@@ -125,6 +125,17 @@ You will also need to upgrade the micro SD card or flash a new SD card as descri
 
 Beta v1.3.2 CubeSatSims had just one series charging diode.  By adding a second 1N5714 diode, you can improve the charging and battery reliability.
 
+The modification needed will depend on the exact version of your Beta STEM Payload PCB.
+
+# v1.3.2, v1.3.2.1 through v1.3.2.2
+
+Here's what your PCB will look like:
+
+![cubesatsim-STEM-b1 3 2 1_top](https://github.com/user-attachments/assets/d92fe1a2-4f75-495a-8743-d53c1934071d) ![cubesatsim-STEM-b1 3 2 1_bottom](https://github.com/user-attachments/assets/1f818864-dcf7-4395-a65f-4e3b559e147a)
+
+
+# v1.3.2.3 or v1.3.2.4
+
 First, find your charging diode D1.  It is next to the Remove Before Flight (RBF) switch.  It will look like this:
 
 ![IMG_3812](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/50614607-981f-4a1b-9d19-12e3f4e3ec05)
