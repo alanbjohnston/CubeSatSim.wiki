@@ -2,82 +2,23 @@
 
 Satellite Command and Control refers to the ability to connect, usually over radio, with a satellite and upload commands, settings, schedule operations and experiments, and other functions.  For demonstrations, the CubeSatSim has a pushbutton that can be used to change modes or shut down.  
 
-The Beta v1.3.2 CubeSatSim can now support radio Command and Control using a FM transmitter in the UHF band, sending either a carrier signal, or DTMF tones or APRS packets.
+The v2 CubeSatSim hardware and software supports this.  If you have a Beta v1.3.2 CubeSatSim only Carrier (or squelch) Command and Control is supported without modification.  A Beta v1.3.2 CubeSatSim can be upgraded to full Command and Control by following these steps: [Beta Upgrade to v2.0](Beta-Upgrade-to-v2.0)
 
-Carrier (or squelch) Command and Control does not require any additional hardware, as it uses the squelch pin on the FM transceiver to detect a command. 
+## Software Configuration
 
-This is built into the latest beta release, but it needs some extra hardware and updated software.
+Command and Control is off by default.  It can be turned on by using the pushbutton or by typing a Pi command.
 
-## Hardware
+To enable Command and Control using the pushbutton, press and hold the pushbutton and wait for it to go through its full cycle of blinks.  The cycle is this: one blink, two blinks, three blinks, four blinks, five blinks, three slow blinks, two slower blinks.  Anytime during or after the two slower blinks, you can release the pushbutton and Command and Control should now be enabled.
 
-If you have the STEM Payload v1.3.2.3 PCB which looks like this:
-
-<img width="305" src="https://github.com/alanbjohnston/CubeSatSim/blob/2e44844116334b3568dc1119f530416c7e920110/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2.3_top.png">
-
-Then you will need these three parts:
-
-* USB sound card that plugs into the Pi Zero https://www.amazon.com/dp/B00IRVQ0F8/
-* OTG cable that plugs into the micro USB on the Pi Zero and the sound card plugs into it https://www.amazon.com/dp/B0BX9FSCFH/
-* 2.5mm to 3.5mm jumper https://www.amazon.com/dp/B07QLFNKTF/
-
-![usb](https://github.com/user-attachments/assets/0d975a4f-925c-4201-a5b4-ba7900ce6bfd)
-
-The 2.5mm jumper plugs into J13 (mislabeled as J3) on the v1.3.2.3 STEM Payload board.  
-
-If you have an earlier version of the PCB, you can still add this capability with a 3.5mm plug soldered onto the Solar PCB. You won't need the 2.5mm to 3.5mm jumper, but instead will make a 3.5mm plug out of a JST wire with these parts:
-
-* 3.5mm plug (same as the RBF plug) https://www.digikey.com/product-detail/en/cui-devices/MP-3502/102-4775-ND/9486669
-* JST jumper wire (same as the ones soldered on the solar panels), although any pair of wires will work.
-
-![IMG_8555](https://github.com/user-attachments/assets/2c68dd5b-f209-411e-af80-96a0c5fa73d9)
-
-Cut off the JST connector and discard.
-
-![IMG_8556](https://github.com/user-attachments/assets/4fa6dbb4-c66a-48df-a032-f09c8ad845a1)
-
-Solder the red wire to the center of the plug and the black wire to the outside of the plug.
-
-![IMG_8560](https://github.com/user-attachments/assets/3c85818e-84b5-4490-bb5c-8b93efa01572)
-
-On the top of the Solar PCB, solder the red wire to GPIO pin 24 and the black wire to GPIO pin 20:
-
-![IMG_8549](https://github.com/user-attachments/assets/d6673c58-fdcd-481f-9cc4-95344a08abe3)
-
-This 3.5mm plug is plugged into the Microphone jack of the USB sound card (pink connector).
-
-Plug the USB sound card into the USB side of the OTG cable.  Plug the 3.5mm side of the jumper cable into the Microphone connector (pink connector).  Plug the micro USB side of the OTG cable into the Pi Zero micro USB connector (NOT the Power micro USB connector!)
-
-![pi zero plugged in](https://github.com/user-attachments/assets/ff238068-7783-4aaa-b4b9-cb7df44bf043)
-
-Plug the 2.5mm side of the jumper cable into the jack on the STEM Payload PCB:
-
-![plugged into pcb](https://github.com/user-attachments/assets/88c4c5ae-c4c8-45dc-9c2c-101f13b96378)
-
-Here's how it looks on the bottom of the board stack:
-
-![IMG_8572](https://github.com/user-attachments/assets/4c992029-e72b-45cd-bad3-d820460b2541)
-
-And the top of the board stack:
-
-![IMG_8571](https://github.com/user-attachments/assets/321fca6e-c62b-4fca-8c7e-c51cd9ba7df1)
-
-If you have the older STEM Payload board, it will look like this:
-
-![IMG_8570](https://github.com/user-attachments/assets/379e988c-e78d-4f9c-9033-4eb4ce075cf4)
-
-## Software
-
-You will likely need to update your CubeSatSim software on the Pi Zero to the latest version by logging in and typing this command:
-
-      CubeSatSim/update
-
-Alternatively, if you download the v1.3.2.4 Raspberry Pi image, it will have the software already installed: http://cubesatsim.org/download/cubesatsim-v1.3.2.4.iso.zip
-
-Command and Control is off by default.  It can be turned on by using the Pi Zero command:
+The Pi Zero command is:
 
       CubeSatSim/config -T
 
-This will default to the Carrier (squelch) command and control.  Any carrier signal at the receive frequency (set by the `CubeSatSim/config -F` command) will result in the CubeSatSim switching to the next mode (e.g. mode 2 will change to mode 3).  Here is the sequence:
+This will default to DTMF or APRS command and control.  To enable Carrier (squelch) command and control, type this command:
+
+     CubeSatSim/config -d
+
+In Carrier command and control, any carrier signal at the receive frequency (set by the `CubeSatSim/config -F` command) will result in the CubeSatSim switching to the next mode (e.g. mode 2 will change to mode 3).  Here is the sequence:
 
 APRS (mode 1) -> FSK (mode 2) -> BPSK (mode 3) -> SSTV (mode 4) -> CW (mode 5) -> APRS (mode 1)
 
@@ -90,7 +31,7 @@ To change to the DTMF or APRS command and control, use this command:
 
      CubeSatSim/config -d
 
-Note that if no USB sound card is detected, the code will check if an RTL-SDR dongle is plugged into the Pi Zero.  If it is, it will use the RTL-SDR.  If not, there is no Command and Control.
+Note that if no USB sound card is detected, there is no Command and Control.
 
 Once running, you can check the Command and Control logs with this command:
 
