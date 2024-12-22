@@ -133,7 +133,15 @@ Here's what your PCB will look like:
 
 <img width="305" src="https://cubesatsim.org/v2/top.png"> <img width="305" src="https://cubesatsim.org/v2/bottom.png">
 
-You will need to cut the trace JP4 on the bottom and install another 1N5817 diode D4 on the top.  
+First, find your charging diode D1.  It is next to the Remove Before Flight (RBF) switch.  It will look like this:
+
+![IMG_3812](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/50614607-981f-4a1b-9d19-12e3f4e3ec05)
+
+Here's how it looks on the bottom of the PCB:
+
+<img width="607" alt="Screenshot 2024-12-22 at 11 40 32 AM" src="https://github.com/user-attachments/assets/8b776156-96a0-4e1d-86a6-b92b0a5539dc" />
+
+You will need to cut the trace on pad JP4 on the bottom and install another 1N5817 diode D4 https://www.digikey.com/en/products/detail/on-semiconductor/1N5817RLG/807254 on the top.  
 
 You need to use a knife to cut the pad JP4.  It doesn't need to look pretty, as long as the trace is cut:
 
@@ -145,16 +153,7 @@ This is what it will look like when you have finished:
 
 # v1.3.2.3 or v1.3.2.4
 
-First, find your charging diode D1.  It is next to the Remove Before Flight (RBF) switch.  It will look like this:
-
-![IMG_3812](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/50614607-981f-4a1b-9d19-12e3f4e3ec05)
-
-Here's how it looks on the bottom of the PCB:
-
-<img width="607" alt="Screenshot 2024-12-22 at 11 40 32 AM" src="https://github.com/user-attachments/assets/8b776156-96a0-4e1d-86a6-b92b0a5539dc" />
-
-
-Next, you need to cut the existing diode and solder another diode in series with it.  Here's how it looks when complete:
+You need to cut the existing diode D1 and solder another diode in series with it.  Here's how it looks when complete:
 
 ![](https://cubesatsim.org/v2/diode-fix5.jpeg)
 
