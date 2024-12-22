@@ -133,6 +133,9 @@ Here's what your PCB will look like:
 
 ![cubesatsim-STEM-b1 3 2 1_top](https://github.com/user-attachments/assets/d92fe1a2-4f75-495a-8743-d53c1934071d) ![cubesatsim-STEM-b1 3 2 1_bottom](https://github.com/user-attachments/assets/1f818864-dcf7-4395-a65f-4e3b559e147a)
 
+You will need to cut the trace JP4 on the bottom and install another 1N5817 diode D4 on the top.  This is what it will look like when you have finished:
+
+![cut trace](https://cubesatsim.org/v2/diode-fix6.jpeg)
 
 # v1.3.2.3 or v1.3.2.4
 
