@@ -133,7 +133,31 @@ Here's how it looks on the bottom of the PCB:
 
 <img width="607" alt="Screenshot 2024-12-22 at 11 40 32 AM" src="https://github.com/user-attachments/assets/8b776156-96a0-4e1d-86a6-b92b0a5539dc" />
 
-You need to use a knife to cut the pad JP4.
+You need to use a knife to cut the pad JP4.  It doesn't need to look pretty, as long as the trace is cut:
 
-Then solder a new 1N5817 diode https://www.digikey.com/en/products/detail/on-semiconductor/1N5817RLG/807254 for D4
+![cut trace](https://cubesatsim.org/v2/diode-fix7.jpeg)
+
+Next, you need to cut the existing diode and solder another diode in series with it.  Here's how it looks when complete:
+
+![](https://cubesatsim.org/v2/diode-fix5.jpeg)
+
+Here's how to do it.  This board only shows the diode D1 for clarity:
+
+![diode before modification](https://cubesatsim.org/v2/diode-fix1.jpeg)
+
+Cut the diode lead at its highest point:
+
+![cut diode](https://cubesatsim.org/v2/diode-fix3.jpeg)
+
+Then cut a new 1N5817 diode https://www.digikey.com/en/products/detail/on-semiconductor/1N5817RLG/807254 for D4.  Keep the leads short:
+
+![extra diode](https://cubesatsim.org/v2/diode-fix4.jpeg)
+
+Hold this diode over the existing diode and solder it in series:
+
+![finished diode](https://cubesatsim.org/v2/diode-fix.jpeg)
+
+Now, you can safely trickle charge your battery for 8 hours or longer.  You will notice a longer battery life after a long trickle charge.
+
+
 
