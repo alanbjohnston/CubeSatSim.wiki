@@ -138,7 +138,7 @@ This is what it will look like when you have finished:
 
 Here's what your PCB will look like:
 
-<img width="305" src="https://cubesatsim.org/v2/cubesatsim-STEM-b1.3.2.3_top.png"> <img width="305" src="https://cubesatsim.org/v2/cubesatsim-STEM-b1.3.2.3_bottom.png">
+<img width="305" src="https://cubesatsim.org/v2/cubesatsim-STEM-b1.3.2.3_top.png"> <img width="305" src="https://cubesatsim.org/v2/cubesatsim-STEM-b1.3.2.3._bottom.png">
 
 Diode D1 is in the top right next to the Remove Before Flight switch (RBF).  You need to cut the existing diode D1 and solder another diode in series with it.  Here's how it looks when complete:
 
