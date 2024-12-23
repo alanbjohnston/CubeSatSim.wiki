@@ -108,7 +108,7 @@ Beta v1.3.2 CubeSatSims had just one series charging diode.  By adding a second 
 
 The modification needed will depend on the exact version of your Beta STEM Payload PCB.
 
-# v1.3.2, v1.3.2.1 through v1.3.2.2
+### v1.3.2, v1.3.2.1 through v1.3.2.2
 
 Here's what your PCB will look like:
 
@@ -132,7 +132,7 @@ This is what it will look like when you have finished:
 
 ![cut trace](https://cubesatsim.org/v2/diode-fix6.jpeg)
 
-# v1.3.2.3 or v1.3.2.4
+### v1.3.2.3 or v1.3.2.4
 
 Here's what your PCB will look like:
 
