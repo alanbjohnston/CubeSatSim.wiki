@@ -75,12 +75,10 @@ On the top of the Solar PCB, solder the red wire to GPIO pin 24 and the black wi
 
 ![IMG_8549](https://github.com/user-attachments/assets/d6673c58-fdcd-481f-9cc4-95344a08abe3)
 
-This 3.5mm plug is plugged into the Microphone jack of the USB sound card (pink connector).
-
 Plug the 3.5mm side of the jumper cable into the Microphone connector (pink connector) of the USB sound card.  Plug the micro USB side of the OTG cable into the Pi Zero micro USB connector (NOT the Power micro USB connector!)
 
-![OTG into Pi](https://cubesatsim.org/v2/usb-into-pi.jpg)
 ![Soundcard and OTG](https://cubesatsim.org/v2/connected.jpg)
+![OTG into Pi](https://cubesatsim.org/v2/usb-into-pi.jpg)
 
 Here's how it looks on the bottom of the board stack:
 
@@ -142,7 +140,7 @@ Here's what your PCB will look like:
 
 Diode D1 is in the top right next to the Remove Before Flight switch (RBF).  You need to cut the existing diode D1 and solder another diode in series with it.  Here's how it looks when complete:
 
-![](https://cubesatsim.org/v2/diode-fix5.jpeg)
+![](https://cubesatsim.org/v2/diode-fix11.jpeg)
 
 Here's how to do it.  This board only shows the diode D1 for clarity:
 
@@ -150,15 +148,15 @@ Here's how to do it.  This board only shows the diode D1 for clarity:
 
 Cut the diode lead at its highest point:
 
-![cut diode](https://cubesatsim.org/v2/diode-fix3.jpeg)
+![cut diode](https://cubesatsim.org/v2/diode-fix9.jpeg)
 
-Then cut a new 1N5817 diode https://www.digikey.com/en/products/detail/on-semiconductor/1N5817RLG/807254 for D4.  Keep the leads short:
+Solder a new 1N5817 diode https://www.digikey.com/en/products/detail/on-semiconductor/1N5817RLG/807254 upside down to the wire side:
 
-![extra diode](https://cubesatsim.org/v2/diode-fix4.jpeg)
+![extra diode](https://cubesatsim.org/v2/diode-fix12.jpeg)
 
-Hold this diode over the existing diode and solder it in series:
+Bend the wire over and trim next to the existing diode and solder:
 
-![finished diode](https://cubesatsim.org/v2/diode-fix.jpeg)
+![finished diode](https://cubesatsim.org/v2/diode-fix11.jpeg)
 
 Now, you can safely trickle charge your battery for 8 hours or longer.  You will notice a longer battery life after a long trickle charge.
 
