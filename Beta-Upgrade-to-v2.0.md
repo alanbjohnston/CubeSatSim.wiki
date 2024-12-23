@@ -42,36 +42,27 @@ After a series of updates, this should give you the latest software.  You can te
       
 And it should say v2.x at the start of the output.
 
-Sometimes, this upgrade doesn't work.  If you get errors or strange behaviors or things just seem to not be working correctly, you might still need to refresh the micro SD card.
+Sometimes, this upgrade doesn't work.  If you get errors or strange behaviors or things just seem to not be working correctly, you might still need to reflash the micro SD card.
 
 
 ## Command and Control Modifications
 
-Beta v1.3.2 CubeSatSims earlier than the v1.3.2.3 version (look for the version number printed on the PCB) only support Carrier Command and Control which uses the squelch level to detect a radio command message.  The detection of a FM carrier signal at the received frequency on the transceiver module squelch pin results in the mode being incremented and the CubeSatSim rebooted.
+Beta v1.3.2 CubeSatSims support Carrier Command and Control which uses the squelch level to detect a radio command message.  The detection of a FM carrier signal at the received frequency on the transceiver module squelch pin results in the mode being incremented and the CubeSatSim rebooted.
  
-The Beta v1.3.2.3 CubeSatSim and later supports radio Command and Control using a FM transmitter in the UHF band, sending either a carrier signal, or DTMF tones or APRS packets.  This allows switching to a specific telemetry mode, or the turning on or off of the telemetry beacon. 
+These hardware modifications to the Beta v1.3.2.3 CubeSatSim supports radio Command and Control using a FM transmitter in the UHF band, sending either a carrier signal, or DTMF tones or APRS packets.  This allows switching to a specific telemetry mode, or the turning on or off of the telemetry beacon. 
 
 ## Hardware
 
-If you have the STEM Payload v1.3.2.3 PCB which looks like this:
-
-<img width="305" src="https://github.com/alanbjohnston/CubeSatSim/blob/2e44844116334b3568dc1119f530416c7e920110/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2.3_top.png">
-
-Then you will need these three parts:
+Then you will need these parts:
 
 * USB sound card that plugs into the Pi Zero https://www.amazon.com/dp/B00IRVQ0F8/
 * OTG cable that plugs into the micro USB on the Pi Zero and the sound card plugs into it https://www.amazon.com/dp/B0BX9FSCFH/
-* 2.5mm to 3.5mm jumper https://www.amazon.com/dp/B07QLFNKTF/
-
-![usb](https://github.com/user-attachments/assets/0d975a4f-925c-4201-a5b4-ba7900ce6bfd)
-
-The 2.5mm jumper plugs into J13 (mislabeled as J3) on the v1.3.2.3 STEM Payload board.  
-
-If you have an earlier version of the PCB, you can still add this capability with a 3.5mm plug soldered onto the Solar PCB. You won't need the 2.5mm to 3.5mm jumper, but instead will make a 3.5mm plug out of a JST wire with these parts:
-
 * 3.5mm plug (same as the RBF plug) https://www.digikey.com/product-detail/en/cui-devices/MP-3502/102-4775-ND/9486669
-* JST jumper wire (same as the ones soldered on the solar panels), although any pair of wires will work.
+* JST jumper wire (same as the ones soldered on the solar panels), although any pair of wires will work since we will cut off the JST connector.
 
+First, make a 3.5mm two wire plug:
+
+![Soundcard and OTG](https://cubesatsim.org/v2/soundcard-otg-cable.jpg)
 ![IMG_8555](https://github.com/user-attachments/assets/2c68dd5b-f209-411e-af80-96a0c5fa73d9)
 
 Cut off the JST connector and discard.
@@ -90,11 +81,8 @@ This 3.5mm plug is plugged into the Microphone jack of the USB sound card (pink 
 
 Plug the USB sound card into the USB side of the OTG cable.  Plug the 3.5mm side of the jumper cable into the Microphone connector (pink connector).  Plug the micro USB side of the OTG cable into the Pi Zero micro USB connector (NOT the Power micro USB connector!)
 
-![pi zero plugged in](https://github.com/user-attachments/assets/ff238068-7783-4aaa-b4b9-cb7df44bf043)
-
-Plug the 2.5mm side of the jumper cable into the jack on the STEM Payload PCB:
-
-![plugged into pcb](https://github.com/user-attachments/assets/88c4c5ae-c4c8-45dc-9c2c-101f13b96378)
+![Soundcard and OTG](https://cubesatsim.org/v2/connected.jpg)
+![OTG into Pi](https://cubesatsim.org/v2/otg-into-pi.jpg)
 
 Here's how it looks on the bottom of the board stack:
 
@@ -102,14 +90,9 @@ Here's how it looks on the bottom of the board stack:
 
 And the top of the board stack:
 
-![IMG_8571](https://github.com/user-attachments/assets/321fca6e-c62b-4fca-8c7e-c51cd9ba7df1)
-
-If you have the older STEM Payload board, it will look like this:
-
 ![IMG_8570](https://github.com/user-attachments/assets/379e988c-e78d-4f9c-9033-4eb4ce075cf4)
 
 You can now try out Command and Control using https://github.com/alanbjohnston/CubeSatSim/wiki/Command-and-Control
-
 
 ## Pi Zero 2W Upgrade
 
