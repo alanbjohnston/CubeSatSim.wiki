@@ -79,7 +79,7 @@ This 3.5mm plug is plugged into the Microphone jack of the USB sound card (pink 
 
 Plug the 3.5mm side of the jumper cable into the Microphone connector (pink connector) of the USB sound card.  Plug the micro USB side of the OTG cable into the Pi Zero micro USB connector (NOT the Power micro USB connector!)
 
-![OTG into Pi](https://cubesatsim.org/v2/soundcard-otg-cable.jpg)
+![OTG into Pi](https://cubesatsim.org/v2/usb-into-pi.jpg)
 ![Soundcard and OTG](https://cubesatsim.org/v2/connected.jpg)
 
 Here's how it looks on the bottom of the board stack:
