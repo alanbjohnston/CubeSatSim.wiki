@@ -56,16 +56,14 @@ These hardware modifications to the Beta v1.3.2.3 CubeSatSim supports radio Comm
 Then you will need these parts:
 
 * USB sound card that plugs into the Pi Zero https://www.amazon.com/dp/B00IRVQ0F8/
-* OTG cable that plugs into the micro USB on the Pi Zero and the sound card plugs into it https://www.amazon.com/dp/B0BX9FSCFH/
+* OTG cable that plugs into the micro USB on the Pi Zero and the sound card plugs into it https://www.amazon.com/dp/B0BX9FSCFH/ 210mm length
 * 3.5mm plug (same as the RBF plug) https://www.digikey.com/product-detail/en/cui-devices/MP-3502/102-4775-ND/9486669
 * JST jumper wire (same as the ones soldered on the solar panels), although any pair of wires will work since we will cut off the JST connector.
-
-First, make a 3.5mm two wire plug:
 
 ![Soundcard and OTG](https://cubesatsim.org/v2/soundcard-otg-cable.jpg)
 ![IMG_8555](https://github.com/user-attachments/assets/2c68dd5b-f209-411e-af80-96a0c5fa73d9)
 
-Cut off the JST connector and discard.
+First, cut off the JST connector and discard.
 
 ![IMG_8556](https://github.com/user-attachments/assets/4fa6dbb4-c66a-48df-a032-f09c8ad845a1)
 
@@ -79,10 +77,10 @@ On the top of the Solar PCB, solder the red wire to GPIO pin 24 and the black wi
 
 This 3.5mm plug is plugged into the Microphone jack of the USB sound card (pink connector).
 
-Plug the USB sound card into the USB side of the OTG cable.  Plug the 3.5mm side of the jumper cable into the Microphone connector (pink connector).  Plug the micro USB side of the OTG cable into the Pi Zero micro USB connector (NOT the Power micro USB connector!)
+Plug the 3.5mm side of the jumper cable into the Microphone connector (pink connector) of the USB sound card.  Plug the micro USB side of the OTG cable into the Pi Zero micro USB connector (NOT the Power micro USB connector!)
 
+![OTG into Pi](https://cubesatsim.org/v2/soundcard-otg-cable.jpg)
 ![Soundcard and OTG](https://cubesatsim.org/v2/connected.jpg)
-![OTG into Pi](https://cubesatsim.org/v2/otg-into-pi.jpg)
 
 Here's how it looks on the bottom of the board stack:
 
@@ -91,6 +89,8 @@ Here's how it looks on the bottom of the board stack:
 And the top of the board stack:
 
 ![IMG_8570](https://github.com/user-attachments/assets/379e988c-e78d-4f9c-9033-4eb4ce075cf4)
+
+Refer to Step 8 for how to route the OTG cable and sound card in the frame. https://github.com/alanbjohnston/CubeSatSim/wiki/8.-Board-Stack
 
 You can now try out Command and Control using https://github.com/alanbjohnston/CubeSatSim/wiki/Command-and-Control
 
