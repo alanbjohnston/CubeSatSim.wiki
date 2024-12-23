@@ -44,11 +44,11 @@ However, if your radio does support SSB, then set it to USB (Upper Side Band) an
 
 If you have a low cost Quan Shang UV-K5 or UV-K6 or Retevis RA79 with the CEC_0.3QC firmware (see [Quan Sheng Ground Station](Quan-Sheng-Ground-Station) for instructions) and a "K1" audio cable, you can receive BPSK telemetry.  
 
-![Quan Sheng Firmware](https://cubesatsim.org/v2/quansheng1.png)
+
 
 Tune the radio to the signal and set "Demodu" to "SSB" to set the demodulation to Single Side Band (SSB) (It is actually Double Side Band (DSB) - you can tell this because you can tune either the upper or lower side band and it will work). 
 
-![Quan Sheng SSB](https://cubesatsim.org/v2/quansheng2.png)
+<img width="305" src="https://cubesatsim.org/v2/quansheng1.png"> <img width="305" src="https://cubesatsim.org/v2/quansheng2.png">
 
 Set the "Step" to "0.1kHz" so you can tune the signal. You will need a "K1" audio cable to directly connect your radio to your computer using the line-in microphone input. For example, these cables: https://www.amazon.com/gp/product/B01LMIBAZW/ or https://www.amazon.com/gp/product/B0D2V1BVZ5  On your computer you will need FoxTelem installed. https://www.amsat.org/foxtelem-software-for-windows-mac-linux/ The Source will be set to the audio device from your radio, making sure the "AF" radio box is checked.  You may need to tune the radio slightly to get the "eye" to open and frames to decode.
 
