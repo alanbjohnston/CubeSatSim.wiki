@@ -82,7 +82,7 @@ Plug the 3.5mm side of the jumper cable into the Microphone connector (pink conn
 
 Here's how it looks on the bottom of the board stack:
 
-![IMG_8572](https://github.com/user-attachments/assets/4c992029-e72b-45cd-bad3-d820460b2541)
+![OTG into Pi](https://cubesatsim.org/v2/pi-zero-plugged-in.jpg)
 
 And the top of the board stack:
 
