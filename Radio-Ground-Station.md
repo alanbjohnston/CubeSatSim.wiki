@@ -6,6 +6,14 @@ Alternatively, you can use a radio which can receive the signals at 434.9 MHz (o
 
 Your radio might also be useful for transmitting command and control signals.  For more info on this see [Command and Control](Command-and-Control)
 
+### Windows Sound Input
+
+Here is the settings in the Windows Control Panel for Sound:
+
+![Windows Sound](https://cubesatsim.org/v2/Control%20Panel%20Sound.png)
+
+When your radio is plugged into the audio input jack of your computer and the squelch is set to zero, you should see a green audio level in the Microphone device in the Recording tab.  If not, check your radio volume level and squelch. If you double click on the Microphone an select the Advanced tab, note the sampling rate (it will either be 44100 or 48000) and make sure the "Enable audio enhancements" option is unchecked.
+
 The following sections discuss a Ground Station for each of the modes.
 
 ### APRS - Mode 1 
@@ -28,7 +36,9 @@ However, if your radio has an "IF" Intermediate Frequency output option, such as
 
 Binary Phase Shift Keying (BPSK) requires Single Side Band (SSB) decoding which many UHF radios do not support.
 
-However, if your radio does support SSB, then set it to USB (Upper Side Band) and tune to the center of the signal.  You will need an audio cable or USB cable to connect your radio to your computer.  On your computer you will need FoxTelem installed. https://www.amsat.org/foxtelem-software-for-windows-mac-linux/ The Source will be set to the audio device from your radio, making sure the "AF" radio box is checked.  You may need to tune the radio slightly to get the "eye" to open and frames to decode.
+However, if your radio does support SSB, then set it to USB (Upper Side Band) and tune to the center of the signal.  You will need an audio cable or USB cable to connect your radio to your computer.  On your computer you will need FoxTelem installed. https://www.amsat.org/foxtelem-software-for-windows-mac-linux/ The Source will be set to the Microphone audio device from your radio, making sure the "AF" radio box is checked. Set the sampling rate to either 48000 or 44100, depending on your Microphone setting (see earlier Windows Sound Input). You may need to tune the radio slightly to get the "eye" to open and frames to decode.
+
+![FoxTelem BPSK Sound](https://cubesatsim.org/v2/foxtelem%20bpsk%20ssb.png)
 
 If you have a low cost Quan Shang V-K5 or UV-K6 or Retevis RA79 with the CEC_0.3QC firmware (see [Quan Sheng Ground Station](Quan-Sheng-Ground-Station) for instructions) and a "K1" audio cable, you can receive BPSK telemetry.  Tune the radio to the signal and set "Demodu" to SSB to se the Demodulation to Double Side Band (DSB). You will need a "K1" audio cable to directly connect your radio to your computer using the line-in microphone input. For example, these cables: https://www.amazon.com/gp/product/B01LMIBAZW/ or https://www.amazon.com/gp/product/B0D2V1BVZ5  On your computer you will need FoxTelem installed. https://www.amsat.org/foxtelem-software-for-windows-mac-linux/ The Source will be set to the audio device from your radio, making sure the "AF" radio box is checked.  You may need to tune the radio slightly to get the "eye" to open and frames to decode.
 
