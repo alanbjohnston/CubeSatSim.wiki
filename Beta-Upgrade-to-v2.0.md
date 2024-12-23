@@ -140,7 +140,7 @@ Here's what your PCB will look like:
 
 Diode D1 is in the top right next to the Remove Before Flight switch (RBF).  You need to cut the existing diode D1 and solder another diode in series with it.  Here's how it looks when complete:
 
-![](https://cubesatsim.org/v2/diode-fix11.jpeg)
+![](https://cubesatsim.org/v2/diode-fix5.jpeg)
 
 Here's how to do it.  This board only shows the diode D1 for clarity:
 
