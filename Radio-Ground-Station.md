@@ -38,7 +38,7 @@ However, if your radio has an "IF" Intermediate Frequency output option, such as
 
 You will need a USB cable to connect your radio to your computer.  On your computer you will need FoxTelem installed. https://www.amsat.org/foxtelem-software-for-windows-mac-linux/  The Source will be set to the audio device from your radio, making sure the "IQ" radio box is checked.  You will then see the signal in the FFT spectrum.  Clicking on the signal peak should tune it and result in decoded frames.
 
-<img width="405" src="https://cubesatsim.org/v2/icom-fsk.png">
+![FoxTelem IC-9700](https://cubesatsim.org/v2/icom-fsk.png)
 
 ### BPSK - Mode 3
 
