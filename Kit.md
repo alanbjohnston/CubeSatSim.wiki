@@ -45,4 +45,4 @@ You will need to do the final step in the CubeSatSim assembly stacking the board
 
 https://github.com/alanbjohnston/CubeSatSim/wiki/8.-Board-Stack
 
-
+One your CubeSatSim is complete, you will need a Ground Station to receive the signals. You can see the options and the steps in [Step 3](https://github.com/alanbjohnston/CubeSatSim/wiki/3.-Ground-Station) of the wiki.
