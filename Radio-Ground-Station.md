@@ -22,7 +22,7 @@ The following sections discuss setting up a Ground Station for each of the modes
 
 To receive APRS, you just need an FM radio receiver or scanner tuned to the right frequency.  You will need APRS software to decode the packets.   For best results, you will need an audio cable from your radio to the computer, although using the microphone audio input might work.
 
-For example, if you have UHF FM HT such as a Baofeng or a [Quan Sheng](Quan-Sheng-Ground-Station) then a "K1" audio cable will directly connect your radio to your computer using the line-in microphone input.  For example, these cables: https://www.amazon.com/gp/product/B01LMIBAZW/ or https://www.amazon.com/gp/product/B0D2V1BVZ5
+For example, if you have UHF FM HT such as a Baofeng or a [Quansheng](Quansheng-Ground-Station) then a "K1" audio cable will directly connect your radio to your computer using the line-in microphone input.  For example, these cables: https://www.amazon.com/gp/product/B01LMIBAZW/ or https://www.amazon.com/gp/product/B0D2V1BVZ5
 
 If you have a radio such as an ICOM IC-9700 that has a sound card interface, you will need a USB cable to connect your radio to your computer.  You will then select the audio input device.
 
@@ -48,7 +48,7 @@ However, if your radio does support SSB, then set it to USB (Upper Side Band) an
 
 ![FoxTelem BPSK Sound](https://cubesatsim.org/v2/foxtelem%20bpsk%20ssb.png)
 
-If you have a low cost Quan Shang UV-K5 or UV-K6 or Retevis RA79 with the CEC_0.3QC firmware (see [Quan Sheng Ground Station](Quan-Sheng-Ground-Station) for instructions) and a "K1" audio cable, you can receive BPSK telemetry.  Tune the radio to the signal and set "Demodu" to "SSB" to set the demodulation to Single Side Band (SSB) (It is actually Double Side Band (DSB) - you can tell this because you can tune either the upper or lower side band and it will work). 
+If you have a low cost Quan Shang UV-K5 or UV-K6 or Retevis RA79 with the CEC_0.3QC firmware (see [Quansheng Ground Station](Quansheng-Ground-Station) for instructions) and a "K1" audio cable, you can receive BPSK telemetry.  Tune the radio to the signal and set "Demodu" to "SSB" to set the demodulation to Single Side Band (SSB) (It is actually Double Side Band (DSB) - you can tell this because you can tune either the upper or lower side band and it will work). 
 
 <img width="305" src="https://cubesatsim.org/v2/quansheng1.png">      <img width="305" src="https://cubesatsim.org/v2/quansheng2.png">
 
