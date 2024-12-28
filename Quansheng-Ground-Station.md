@@ -17,7 +17,7 @@ With a Quansheng radio refreshed with CEC 0.3Q firmware can also:
 * Decode BPSK telemetry with SSB mode
 * Transmit experimental command and control APRS messages
 
-You will need a programming cable ($8) such as this one: https://www.amazon.com/gp/product/B07JVW4MSM/ (Retevis RA79 comes with this cable)  Some people have had trouble with these programming cables and Windows 11 and had to install a Windows 10 driver to make it work.
+You will need a programming cable ($8) such as this one: https://www.amazon.com/gp/product/B07JVW4MSM/ or https://www.amazon.com/dp/B078T5QGFK (Retevis RA79 comes with this cable)  Some people have had trouble with these programming cables with Windows 11 and had to install a Windows 10 driver to make it work.
 
 You will also need an audio cable ($23) such as this one: https://www.amazon.com/gp/product/B01LMIBAZW/
 
