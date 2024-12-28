@@ -1,4 +1,4 @@
-If you have a Quan Sheng radio ($27 on Amazon), such as a UV-K5 or UV-K6, you can use it with your CubeSatSim as a Ground Station
+If you have a Quansheng radio ($27 on Amazon), such as a UV-K5 or UV-K6, you can use it with your CubeSatSim as a Ground Station
 
 You can even use the cheaper Retevis RA79 ($18 on Amazon)
 
@@ -6,13 +6,13 @@ With a cable, you can connect it to the headphone jack of your computer to use i
 
 Also, you can use it to transmit Command and Control radio messages.
 
-Any UHF (430 MHz) radio, not just a Quan Sheng, can be used to:
+Any UHF (430 MHz) radio, not just a Quansheng, can be used to:
 
 * Decode APRS and SSTV on your computer with decoding software
 * Transmit basic command and control (Squelch) including PL tones
 * Transmit experimental command and control DTMF including PL tones
 
-With a Quan Sheng radio refreshed with CEC 0.3Q firmware can also:
+With a Quansheng radio refreshed with CEC 0.3Q firmware can also:
 
 * Decode BPSK telemetry with SSB mode
 * Transmit experimental command and control APRS messages
@@ -25,7 +25,7 @@ This cheaper audio cable ($10) also worked for me: https://www.amazon.com/gp/pro
 
 Here is the firmware I use: https://github.com/phdlee/uvk5cec/releases/tag/v0.3q  Click on Assets the download the file cec_0.3QC.packed.bin 
 
-Next go to the Downloads Center for the Quan Sheng UV-K5: http://qsfj.com/support/downloads/3002
+Next go to the Downloads Center for the Quansheng UV-K5: http://qsfj.com/support/downloads/3002
 
 Download the zip file labeled `UV-K5 Firmware` which you then should unzip and open.
 
