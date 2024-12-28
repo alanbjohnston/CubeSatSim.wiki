@@ -48,7 +48,7 @@ However, if your radio does support SSB, then set it to USB (Upper Side Band) an
 
 ![FoxTelem BPSK Sound](https://cubesatsim.org/v2/foxtelem%20bpsk%20ssb.png)
 
-If you have a low cost Quan Shang UV-K5 or UV-K6 or Retevis RA79 with the CEC_0.3QC firmware (see [Quansheng Ground Station](Quansheng-Ground-Station) for instructions) and a "K1" audio cable, you can receive BPSK telemetry.  Tune the radio to the signal and set "Demodu" to "SSB" to set the demodulation to Single Side Band (SSB) (It is actually Double Side Band (DSB) - you can tell this because you can tune either the upper or lower side band and it will work). 
+If you have a low cost Quansheng UV-K5 or UV-K6 or Retevis RA79 with the CEC_0.3QC firmware (see [Quansheng Ground Station](Quansheng-Ground-Station) for instructions) and a "K1" audio cable, you can receive BPSK telemetry.  Tune the radio to the signal and set "Demodu" to "SSB" to set the demodulation to Single Side Band (SSB) (It is actually Double Side Band (DSB) - you can tell this because you can tune either the upper or lower side band and it will work). 
 
 <img width="305" src="https://cubesatsim.org/v2/quansheng1.png">      <img width="305" src="https://cubesatsim.org/v2/quansheng2.png">
 
