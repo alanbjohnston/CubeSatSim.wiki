@@ -49,7 +49,7 @@ Sometimes, this upgrade doesn't work.  If you get errors or strange behaviors or
 
 Beta v1.3.2 CubeSatSims support Carrier Command and Control which uses the squelch level to detect a radio command message.  The detection of a FM carrier signal at the received frequency on the transceiver module squelch pin results in the mode being incremented and the CubeSatSim rebooted.
  
-These hardware modifications to the Beta v1.3.2.3 CubeSatSim supports radio Command and Control using a FM transmitter in the UHF band, sending either a carrier signal, or DTMF tones or APRS packets.  This allows switching to a specific telemetry mode, or the turning on or off of the telemetry beacon. 
+These hardware modifications to the Beta v1.3.2 through v1.3.2.3 CubeSatSim supports radio Command and Control using a FM transmitter in the UHF band, sending either a carrier signal, or DTMF tones or APRS packets.  This allows switching to a specific telemetry mode, or the turning on or off of the telemetry beacon. 
 
 ## Hardware
 
