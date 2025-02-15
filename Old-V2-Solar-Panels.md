@@ -42,6 +42,6 @@ Test each panel to make sure they work.
 
 Note down the maximum voltage for each size of solar panel.
 
-If your Solar PCB is ready to test, you can do [the Solar Board Testing](V2-Solar-Board-Testing).
+If your Solar PCB is ready to test, you can do [the Solar Board Testing](Old-V2-Solar-Board-Testing).
 
-The Solar Panels are now ready for the next step [V2 Frame](V2-Frame)
+The Solar Panels are now ready for the next step [V2 Frame](Old-V2-Frame)
