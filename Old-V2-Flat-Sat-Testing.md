@@ -8,7 +8,7 @@ Once the three boards are complete and tested, you are ready to do Flat Sat test
 
 You will need:
 
-* STEM Payload Board with Sensors nd antenna fully assembled and tested
+* Main Board with Sensors nd antenna fully assembled and tested
 * Pi Zero with Pi Camera plugged in fully tested
 * Solar Board fully assembled and tested
 * Battery Board fully assembled and tested
@@ -20,9 +20,9 @@ You will need:
 * LED lamp
 * Ground Station with FoxTelem and SSTV software
 
-## Testing Battery and STEM Payload Boards
+## Testing Battery and Main Boards
 
-First, test the Battery and STEM Payload boards together.  You will need the Pi Zero, Battery Board with JST jumper, and STEM Payload Board with RBF pin inserted, USB-C charging cable, and a GPIO stacking header
+First, test the Battery and Main boards together.  You will need the Pi Zero, Battery Board with JST jumper, and Main Board with RBF pin inserted, USB-C charging cable, and a GPIO stacking header
 
 ![IMG_6248](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1cea803a-4260-4ad2-b601-6ddd9ee55f72)
 
@@ -36,11 +36,11 @@ Flip the Battery board right side up. Plug a 20x2 pin GPIO stacking header on to
 
 ![IMG_6250](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/994a8544-4c24-4239-8548-519527d2cc58)
 
-Plug the STEM Payload board on top of the Battery board.  Make sure the RBF plug is inserted in the STEM Payload board.  Plug a JST jumper cable between the Battery Board and the STEM Payload Board.
+Plug the Main board on top of the Battery board.  Make sure the RBF plug is inserted in the Main board.  Plug a JST jumper cable between the Battery Board and the Main Board.
 
 ![IMG_6252](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1db5870d-157a-44e0-a1d2-934933d9b519)
 
-Here's the board stack looks from the side with the Pi Zero, Battery, Stacking header, the STEM Payload Board:
+Here's the board stack looks from the side with the Pi Zero, Battery, Stacking header, the Main Board:
 
 ![IMG_6253](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/cfd0ebbf-dc52-422a-9a4d-47a23d5c0381)
 
@@ -98,25 +98,25 @@ If you get this, congrats: your CubeSatSim is now running on its own power!
 
 In the Pi Zero, type the command `sudo shutdown now` to shutdown the Pi Zero.  After 30 seconds, plug in the RBF pin.
 
-## Testing STEM Payload, Solar, and Battery Boards
+## Testing Main, Solar, and Battery Boards
 
-Next we will test the STEM Payload, Solar, and Battery Boards together.
+Next we will test the Main, Solar, and Battery Boards together.
 
-Make sure the RBF is plugged in and the Pi Zero, Battery Board, and STEM Payload board are all plugged in from the previous test.
+Make sure the RBF is plugged in and the Pi Zero, Battery Board, and Main board are all plugged in from the previous test.
 
-Unplug the JST jumper on the STEM Payload board from the Battery Board.  Plug another JST jumper onto the STEM Payload board:
+Unplug the JST jumper on the Main board from the Battery Board.  Plug another JST jumper onto the Main board:
 
 ![IMG_6267](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/6351b702-f2c9-4fde-b50c-0a5123340d0b)
 
-Plug a stacking GPIO header into the STEM Payload Board.
+Plug a stacking GPIO header into the Main Board.
 
 ![IMG_6269](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d9187926-3866-48dd-b1b9-837fa5797a8c)
 
-Plug the Solar Board on top of the STEM Payload Board.
+Plug the Solar Board on top of the Main Board.
 
 ![IMG_6270](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5785c547-0742-4d5e-8aa0-19e4c323742e)
 
-Plug the other ends of both of the JST jumpers to the Solar Board (one is from the Battery Board, the other is from the STEM Payload Board)
+Plug the other ends of both of the JST jumpers to the Solar Board (one is from the Battery Board, the other is from the Main Board)
 
 ![IMG_6272](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/76307c66-1481-42b0-bee6-133186c8aba6)
 
@@ -206,4 +206,4 @@ Type `sudo shutdown now` on the Pi to shut everything down.  After 30 seconds, i
 
 Carefully unplug each of the boards.  You can leave the stacking GPIO headers - it doesn't matter which board they are attached to.
 
-The Flat Sat testing is complete - you are ready to stack and mount the boards in [V2 Stacking](V2-Stacking)
+The Flat Sat testing is complete - you are ready to stack and mount the boards in [V2 Stacking](Old-V2-Stacking)
