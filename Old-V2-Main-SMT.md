@@ -1,14 +1,14 @@
-# Step 1: Building the CubeSatSim STEM Payload SMT Part 1
+# Step 1: Building the CubeSatSim Main SMT Part 1
 
-These are the instructions for building the STEM Payload Board and Solar Board as full Surface Mount Device (SMD) Boards
+These are the instructions for building the Main Board and Solar Board as full Surface Mount Device (SMD) Boards
 
 Here's what the board looks like when finished:
 
 ![IMG_6100](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/8b101808-afd1-49a3-b470-d01ffcf70a57)
 
-# STEM Payload PCB
+# Main PCB
 
-These are the instructions for building the v1.3.2b STEM Payload board with SMT Components. 
+These are the instructions for building the Main board with SMT Components. 
 
 Here's the v1.3.2.1 PCB:
 
@@ -18,7 +18,7 @@ Here's the v1.3.2.1 PCB:
 
 ## Schematic
 
-Here's the schematic for the v1.3.2.1 STEM Payload board for reference:
+Here's the schematic for the v1.3.2.1 Main board for reference:
 
 <img width="1013" alt="Screenshot 2024-03-29 at 2 28 03 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/48740f10-acb8-4c58-bb6b-ee1195b2759a">
 
@@ -111,4 +111,4 @@ Here is the board after running through the reflow oven:
 
 After the reflow oven, the board is ready to have the through hole components installed.
 
-The next step is the [STEM Payload PCB Through Hole Soldering in V2 STEM Payload SMT 2](V2-STEM-Payload-2)
+The next step is the [Main PCB Through Hole Soldering in V2 Main SMT 2](Old-V2-Main-2)
