@@ -3,7 +3,7 @@
 * If the images fail to load, download this PDF with all the images * http://cubesatsim.org/pages/beta/V2%20STEM%20Payload%20Testing.pdf
 
 
-For this test, you will need the Main PCB, the Raspberry Pi Pico which has been programmed, and the Pi Zero with the SD card which has also been programmed.  If your Pico or Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Pico Software](V2-Pico-Software) and [V2 Pi Zero Software](V2-Pi-Zero-Software).
+For this test, you will need the Main PCB, the Raspberry Pi Pico which has been programmed, and the Pi Zero with the SD card which has also been programmed.  If your Pico or Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Pico Software](Old-V2-Pico-Software) and [V2 Pi Zero Software](Old-V2-Pi-Zero-Software).
 
 ## Video
 
