@@ -1,14 +1,14 @@
 # Step 4a: Building the CubeSatSim SMT PCB Part 2
 
-These are Part 2 of the instructions for building the STEM Payload Board.
+These are Part 2 of the instructions for building the MainBoard.
 
 These instructions are for the through hole components after the all the SMT components have been installed and reflowed.
 
 * If images fail to load, download this PDF of the page with all images * http://cubesatsim.org/pages/beta/V2%20STEM%20Payload%202.pdf
 
-# STEM Payload Board PCB
+# Main Board PCB
 
-These are the instructions for building the STEM Payload board with SMT Components. 
+These are the instructions for building the Main board with SMT Components. 
 
 Here's the v1.3.2.1 PCB:
 
@@ -18,7 +18,7 @@ Here's the v1.3.2.1 PCB:
 
 ## Schematic
 
-Here's the schematic for the v1.3.2.1 STEM Payload board for reference:
+Here's the schematic for the v1.3.2.1 Main board for reference:
 
 <img width="1013" alt="Screenshot 2024-03-29 at 2 28 03 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/48740f10-acb8-4c58-bb6b-ee1195b2759a">
 
@@ -251,7 +251,7 @@ There are two options for the antenna - either an SMA antenna or a tape measure 
 
 ## SMA Antennas
  
-To connect antennas using SMA connectors, you just need to solder two SMA connectors onto the STEM Payload board. 
+To connect antennas using SMA connectors, you just need to solder two SMA connectors onto the Main board. 
 
 ![IMG_4179](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/52668443-8ba5-4a9b-868d-acbee0bf9e6a)
 
@@ -304,7 +304,7 @@ The two tape measure antennas will go through the gap between the solar panels i
 ![IMG_4192](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/66706647-4242-40d9-a99e-749120403930)
 
 
-The STEM Payload board is now ready for the next step [V2 STEM Payload Testing](V2-STEM-Payload-Testing)
+The Main board is now ready for the next step [V2 Main Testing](V2-Main-Testing)
 
 
 
