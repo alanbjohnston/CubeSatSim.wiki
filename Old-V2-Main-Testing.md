@@ -1,9 +1,9 @@
-# Step 4b: STEM Payload Board Test with Pico, Sensors, Pi Zero, and Ground Station
+# Step 4b: Main Board Test with Pico, Sensors, Pi Zero, and Ground Station
 
 * If the images fail to load, download this PDF with all the images * http://cubesatsim.org/pages/beta/V2%20STEM%20Payload%20Testing.pdf
 
 
-For this test, you will need the STEM Payload PCB, the Raspberry Pi Pico which has been programmed, and the Pi Zero with the SD card which has also been programmed.  If your Pico or Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Pico Software](V2-Pico-Software) and [V2 Pi Zero Software](V2-Pi-Zero-Software).
+For this test, you will need the Main PCB, the Raspberry Pi Pico which has been programmed, and the Pi Zero with the SD card which has also been programmed.  If your Pico or Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Pico Software](V2-Pico-Software) and [V2 Pi Zero Software](V2-Pi-Zero-Software).
 
 ## Video
 
@@ -38,7 +38,7 @@ Plug the Pi Zero W into the bottom of the PCB and plug the Pico in the top with 
 
 The red LED should immediately illuminate, followed by the green LED, then the blue LED should go on and off.  The Pico green LED should blink about once every second.
 
-When the Pi Zero is plugged into the STEM Payload board, the Pi will read the sensor data over the UART and report the data in telemetry. 
+When the Pi Zero is plugged into the Main board, the Pi will read the sensor data over the UART and report the data in telemetry. 
 
 ## Push Button Test 
 
@@ -55,19 +55,19 @@ If you don't hear anything or see anything for the FM modes (APRS, SSTV, and CW)
 
 Put the CubeSatSim into APRS mode by pressing and holding the push button until the green power LED blinks once, then release it.  Or, you can log into the Pi Zero and enter the command `CubeSatSim/config -a` then return.  The CubeSatSim will reboot and start up in APRS mode.  Set your Ground Station to decode APRS, either by using Direwolf or the Web SDR set to Digital Packet mode.  You should decode an APRS packet every 30 seconds, and you should see the sensor string added to the end of the data.
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/payload-aprs.JPG)
+![Main PCB](https://countingfromzero.net/amsat/vb7/payload-aprs.JPG)
 
 Put the CubeSatSim into FSK mode by pressing and holding the push button until the green power LED blinks twice, then release it.  Or, you can log into the Pi Zero and enter the command `CubeSatSim/config -f` then return.  The CubeSatSim will reboot and start up in FSK mode.
 
 Run FoxTelem in your Ground Station in DUV/FSK mode and you should see the signal.  Once payloads are received, look under the CubeSatSim-FSK tab Health tab, Experiment box, you should see STEM Payload OK and numbers for the other fields.  In addition, the rotation and acceleration will also be displayed under the +X, +Y, and +Z boxes.
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-FSK.JPG)
+![Main PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-FSK.JPG)
 
 Using the pushbutton, you can switch the CubeSatSim to BPSK mode by pressing and holding the push button until it blinks rapidly three times. Or, you can log into the Pi Zero and enter the command `CubeSatSim/config -b` then return.  The CubeSatSim will reboot and start up in BPSK mode.  Then, if you run FoxTelem in BPSK mode, you can look under the CubeSatSim-BPSK tab and see:
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-BPSK.JPG)
+![Main PCB](https://countingfromzero.net/amsat/vb7/Payload-FoxTelem-BPSK.JPG)
 
-On the spinning turntable, you should see 7-10 degrees per second of rotation and the blue LED on the STEM Payload board illuminated.  If the CubeSatSim is accelerated greater than 1.2g, the green LED will illuminate on the STEM Payload board.
+On the spinning turntable, you should see 7-10 degrees per second of rotation and the yellow LED on the Main board illuminated.  If the CubeSatSim is accelerated greater than 1.2g, the white LED will illuminate on the Main board.
 
 ## Camera Testing
 
@@ -100,10 +100,6 @@ You can also send commands over the serial port like you did with the Arduino ID
 Now you should see the same output you saw in the Arduino Serial Monitor.
 
 To exit, you have to type `Control-A` then `z` then `x` then hit Return.
-
-## Adding Additional Sensors
-
-Here's how to [add more sensors to your STEM Payload board](1.3.2-Adding-New-Sensors-to-STEM-Payload-Board).
 
 ## Additional Sensor Info
 
