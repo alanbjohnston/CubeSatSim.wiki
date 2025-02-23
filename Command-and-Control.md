@@ -59,7 +59,7 @@ DTMF commands are sent by transmitting FM (pressing and holding the PTT on your 
 
 ### APRS Commands
 
-For APRS packet commands, anywhere in the packet should be the message Mode=x where x is either a, f, b, s, m for the five modes, or o to turn telemetry on or off.
+For APRS packet commands, anywhere in the packet should be the message MODE=x where x is either a, f, b, s, m for the five modes, or o to turn telemetry on or off.
 
 Here are the APRS commands:
 
