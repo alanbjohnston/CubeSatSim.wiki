@@ -9,24 +9,17 @@ These instructions are for the through hole components after the all the SMT com
 # Main Board PCB
 
 These are the instructions for building the Main board with SMT Components. 
+Here's the v2.0.1 PCB:
 
-Here's the v1.3.2.1 PCB:
+![cubesatsim Main top](https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/0922e4a275d8bac94336d9ad750f508eb7c8fac7/hardware/v2.0/cubesatsim-main-v2.0.1_top.png)
 
-![cubesatsim-STEM-b1 3 2b_top](https://github.com/alanbjohnston/CubeSatSim/blob/beta/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2.1_top.png?raw=true)
-
-![cubesatsim-STEM-b1 3 2b_bottom](https://github.com/alanbjohnston/CubeSatSim/blob/beta/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2.1_bottom.png?raw=true)
+![cubesatsim Main bottom](https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/0922e4a275d8bac94336d9ad750f508eb7c8fac7/hardware/v2.0/cubesatsim-main-v2.0.1_bottom.png)
 
 ## Schematic
 
-Here's the schematic for the v1.3.2.1 Main board for reference:
+Here's the schematic for the v2.0.1 Main board for reference:
 
-<img width="1013" alt="Screenshot 2024-03-29 at 2 28 03 PM" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/48740f10-acb8-4c58-bb6b-ee1195b2759a">
-
-https://github.com/alanbjohnston/CubeSatSim/blob/1879cfcc7c7107f493e8788ce71393240aeb0311/hardware/beta-v1.3.2/cubesatsim-STEM-b1.3.2.1_schematic.pdf
-
-## Video
-
-Here is a video of this step.
+https://github.com/alanbjohnston/CubeSatSim/blob/0922e4a275d8bac94336d9ad750f508eb7c8fac7/hardware/v2.0/cubesatsim-main-v2.0.1_schematic.pdf
 
 ## Installing the Through-Hole Components
 
