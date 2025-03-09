@@ -22,7 +22,7 @@ Note that the video and the photos here show velcro to attach the solar panels, 
 
 Here's the frame parts with the ten Solar panels, plastic screws and nuts, and tape/velcro to secure the panels to the frame:
 
-![IMG_4859](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/9d81c5be-0306-4bfe-8679-32db75ef21f7)
+![Stack and Solar Board](https://cubesatsim.org/v2/stacking/frame_parts.jpg)
 
 Here's the frame when it is put together:
 
