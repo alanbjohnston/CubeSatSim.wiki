@@ -8,21 +8,15 @@ In this step, you will 3D print the CubeSatSim frame and partially assemble it.
 
 Here are the v2 Frame STL files: https://github.com/alanbjohnston/CubeSatSim/tree/master/hardware/frame/v2.0
 
-You need to print two of the top/bottom part and one of each side part.  
+You need to print two of the top/bottom part and one of each side part and a RBF plug.  
 
 ## Frame Test Assembly with Solar Panels
 
 In this step, we will do a Frame test assembly and mount some of the Solar Panels on the Frame.
 
-## Video
-
-A video of [this step is available here.](https://villanova.zoom.us/rec/play/OG9frBdgA2RA0dOLK2X6tfLH1q1bGtPj7CTUXIFjljkmVIU9kkuN3sUoTpgie4PjPP9bGU0F6H4Vr9PM.CrPcEasxBYkkpmti?autoplay=true&startTime=1702835516000)
-
-Note that the video and the photos here show velcro to attach the solar panels, the new recommendation is to use clear double stick tape https://www.amazon.com/dp/B00004Z4BU It is easier to remove with velcro, but with the double stick tape, the solar panels are held more securely.
-
 Here's the frame parts with the ten Solar panels, plastic screws and nuts, and tape/velcro to secure the panels to the frame:
 
-![Stack and Solar Board](https://cubesatsim.org/v2/stacking/frame_parts.jpg)
+![Stack and Solar Board](http://cubesatsim.org/v2/stacking/frame_parts.jpg)
 
 Here's the frame when it is put together:
 
@@ -36,16 +30,11 @@ On the CubeSatSim, the **+Z side** is the top of the CubeSatSim, the **+X side**
 
 Start with the top and bottom of the frame (the +Z and -Z sides).  One solar panel is mounted on each.  Cut four strips of velcro or double stick tape. Peel the backing on one side and stick them on the ribs on the frame:
 
-![IMG_4856](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/2b56baab-3230-43cf-a358-9ee64af61cbb)
+![4](https://github.com/user-attachments/assets/5f37ad01-306e-4098-aa77-9cb44346fd41)
 
 Peel the backing on the other side and stick the solar panels onto the frame, making sure the JST connectors go to the inside of the frame. Here's how they look when mounted:
 
-![IMG_4852](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d4fdd2e6-e4fe-4c3b-a162-40dc258476e1)
-
-You can use a small amount of hot glue to mount the nuts in the top and bottom frame as you attach them.  This prevents the screws from falling out when you disassemble the frame later in this step.  However, be careful not to get glue in the threads.
-
-![IMG_0532](https://user-images.githubusercontent.com/25288070/232533521-326eb468-47a4-4668-8eb7-ca4263bb8791.jpg)
-![IMG_0530](https://user-images.githubusercontent.com/25288070/232533534-82e75f29-2df8-4597-b292-596ba50ace3d.jpg)
+![5](https://github.com/user-attachments/assets/38f85c11-3098-457a-af19-89bd88bc51d6)
 
 Attach the two sides to the frame bottom.  Don't tighten the four screws since you are going to be taking the frame a part at the end of this step.
 
