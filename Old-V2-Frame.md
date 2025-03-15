@@ -53,7 +53,7 @@ Then peel the other backing and attach the solar panels, again making sure the J
 
 Here's how the panels look if they are removed:
 
-![IMG_4846](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/af2511da-6a04-4301-a3ae-1336308d5398)
+![10](https://github.com/user-attachments/assets/297aaa9a-a89b-41cf-8b44-f964f4710eba)
 
 Now do the same for the +X side. Cut four velcro strips and attach to the frame.  Then attach the solar panels to the frame:  
 
