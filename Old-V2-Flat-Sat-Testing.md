@@ -24,17 +24,17 @@ You will need:
 
 First, test the Battery and Main boards together.  You will need the Pi Zero, Battery Board with JST jumper, and Main Board with RBF pin inserted, USB-C charging cable, and a GPIO stacking header
 
-![IMG_6248](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/1cea803a-4260-4ad2-b601-6ddd9ee55f72)
+![1](https://github.com/user-attachments/assets/4a6c148c-96b0-4e67-8c0d-c1665275d3a5)
 
 Flip the Battery board upside down and plug the Pi Zero into the bottom of the Battery board
 
-![IMG_6249](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/d0b1d483-bbb8-4f40-814d-c6eea3d73f5c)
+![2](https://github.com/user-attachments/assets/c5075f13-70c1-4e41-8c05-a2a6246d6a31)
 
 Flip the Battery board right side up. Plug a 20x2 pin GPIO stacking header on top of the Battery board
 
 ![IMG_6273](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/517827bf-4be5-4c2a-a946-298d5d319ee5)
 
-![IMG_6250](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/994a8544-4c24-4239-8548-519527d2cc58)
+![3](https://github.com/user-attachments/assets/e0665243-df03-4e24-8420-f13f7fa256de)
 
 Plug the Main board on top of the Battery board.  Make sure the RBF plug is inserted in the Main board.  Plug a JST jumper cable between the Battery Board and the Main Board.
 
