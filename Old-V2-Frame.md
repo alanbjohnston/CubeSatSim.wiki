@@ -38,16 +38,17 @@ Peel the backing on the other side and stick the solar panels onto the frame, ma
 
 Attach the two sides to the frame bottom.  Don't tighten the four screws since you are going to be taking the frame a part at the end of this step.
 
-![IMG_4865](http://github.com/alanbjohnston/CubeSatSim/assets/25288070/99aca11c-8289-41e6-a3eb-c178dd4cc271)
+![6](https://github.com/user-attachments/assets/6b8abf04-1316-43fb-9137-38a222b8ac53)
 
 We will start with the -X side.  Cut four pieces of velcro and peel one side of the backing and attach to the rows of the frame piece with the camera mount.  Don't stick to the frame bottom, just the side frame:
 
-![IMG_4849](http://github.com/alanbjohnston/CubeSatSim/assets/25288070/a981a41d-6c84-4d40-b699-a3b4fbe602fb)
-![IMG_4851](http://github.com/alanbjohnston/CubeSatSim/assets/25288070/b4bba8ae-1321-4410-89b3-a52a1f320452)
+![8](https://github.com/user-attachments/assets/bcb22827-c33f-402d-9d24-e5abb5dcfa0f)
+![7](https://github.com/user-attachments/assets/a5851a25-e7c0-4d47-8d16-a4050b2988b2)
 
 Then peel the other backing and attach the solar panels, again making sure the JST cables go the inside of the frame:
 
-![IMG_4844](http://github.com/alanbjohnston/CubeSatSim/assets/25288070/f2e27b90-528b-4c75-a5b0-9f3d8e9577af)
+![9](https://github.com/user-attachments/assets/eab52f4d-6b5e-4815-b908-a21a61fd6aca)
+
 ![IMG_4836](http://github.com/alanbjohnston/CubeSatSim/assets/25288070/9dea4ec9-6766-42b4-9da2-3ed1c4d491bd)
 
 Here's how the panels look if they are removed:
