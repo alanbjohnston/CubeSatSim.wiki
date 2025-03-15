@@ -206,4 +206,4 @@ Type `sudo shutdown now` on the Pi to shut everything down.  After 30 seconds, i
 
 Carefully unplug each of the boards.  You can leave the stacking GPIO headers - it doesn't matter which board they are attached to.
 
-The Flat Sat testing is complete - you are ready to stack and mount the boards in [V2 Stacking](Old-V2-Stacking)
+The Flat Sat testing is complete - you are ready to stack and mount the boards in [V2 Board Stack](8.-Board-Stack)
