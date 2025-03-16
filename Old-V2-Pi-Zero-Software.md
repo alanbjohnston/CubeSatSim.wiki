@@ -85,8 +85,6 @@ To install the software, type these commands (or cut and paste to avoid typos):
 
 `cd CubeSatSim`
 
-`git checkout beta`
-
 You are now ready to install the software.  
 
 `./install`
