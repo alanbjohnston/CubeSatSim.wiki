@@ -36,7 +36,7 @@ The BOM has a sheet "By Steps" which lists the parts needed for each step in ord
 
 For example, here is the checklist of the through hole parts for this step:
 
-![299086503-62c512fd-9211-4f0b-8740-caf6f04b5348](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/ac5b7d86-b32b-4e5e-bae8-76357290ba87)
+![list](https://github.com/user-attachments/assets/0081087a-79e0-4fd8-ad89-28675bd4795b)
 
 # Battery Board Instructions
 
