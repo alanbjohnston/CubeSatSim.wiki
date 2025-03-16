@@ -1,8 +1,8 @@
 # Step 5: Battery Board 
 
-These instructions are to build and test the Battery board version v1.3.2.1.
+These instructions are to build and test the Battery board version v2.
 
-![Battery Board Complete](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/687253d6-2b5a-4f27-9cfc-086588c79b4f)
+![battery-smd](https://github.com/user-attachments/assets/9fd818a4-f421-41d4-83e2-b6806a4d035b)
 
 Here is the PCB top and bottom:
 
@@ -140,6 +140,6 @@ Here's how it looks on the bottom:
 
 Here's how the completed board looks with the JST jumper wire connected to the JST connector:
 
-![Battery Board Complete](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/687253d6-2b5a-4f27-9cfc-086588c79b4f)
+![battery-smd](https://github.com/user-attachments/assets/a1dcd5cf-8b57-40c6-b624-e849e9fa4796)
 
 The battery board is complete and ready for Flat Sat Testing.
