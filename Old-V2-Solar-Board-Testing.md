@@ -1,6 +1,6 @@
 # Step 6c: Solar Board Testing
 
-For this test, you will need a fully built Solar Board and the Pi Zero with the CubeSatSim software installed.  If your Pi Zero is in use, there might be an extra one for you to test with.  If your Pi Zero hasn't been programmed yet, follow these instructions first [V2 Pi Zero Software](https://github.com/alanbjohnston/CubeSatSim/wiki/V2-Solar-Board-Testing/V2-Pi-Zero-Software).
+For this test, you will need a fully built Solar Board and the Pi Zero with the CubeSatSim software installed.  If your Pi Zero is in use, there might be an extra one for you to test with.  If your Pi Zero hasn't been programmed yet, follow these instructions first [V2 Pi Zero Software](https://github.com/alanbjohnston/CubeSatSim/wiki/Old-V2-Pi-Zero-Software).
 
 Here are the parts you need:
 
