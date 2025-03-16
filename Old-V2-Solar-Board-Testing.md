@@ -112,6 +112,6 @@ Move the Solar Panel into each of the +Y, +Z, -X, -Y, and -Z connectors on the S
 
 When you are finished type `sudo shutdown now` and after 30 seconds you can power off and unplug the Pi Zero.
 
-The Solar Board has now been tested and is ready for the [Flat Sat Testing](V2-Flat-Sat-Testing)!
+The Solar Board has now been tested and is ready for the [Flat Sat Testing](Old-V2-Flat-Sat-Testing)!
 
 
