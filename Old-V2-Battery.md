@@ -40,13 +40,9 @@ For example, here is the checklist of the through hole parts for this step:
 
 # Battery Board Instructions
 
-## Video
-
-Here is a [video of this step](https://villanova.zoom.us/rec/play/uGsTsKK9oBwnv5tTgicE2Hr9heWTZFQRsTdmqi6teJKdVNaeWxu746AqruP7Lp_2lBIF6BMKfvJuJ6yo.Ez0VckQXLCbhL7Oq?autoplay=true&startTime=1706199108000). 
-
 ## Assembly
 
-The Battery Board stacks on top of the Pi Zero and under the STEM Payload Board. 
+The Battery Board stacks on top of the Pi Zero and under the Main Board. 
 
 ## SMT Steps
 
