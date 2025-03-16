@@ -60,46 +60,42 @@ After it cools down, continue with the Through Hole Steps.
 
 You will need the following parts to make the Battery board as described in the BOM https://cubesatsim.org/bom:
 
-- Battery PCB with SMT parts installed
+- Battery PCB
 - Stacking GPIO header J1
 - Three Nickel Metal Hydride (NiMH) cells (AA size) 
 - Battery holders (AA size) BT1 and BT2
+- INA219 blue voltage and current sensor board U1
 - JST 2.0 jumper cable
 - JST 2.0 connector JP1
 - Two small zip ties
-- Liquid flux for soldering the battery holders
 
 The parts are shown here:
 
-![298787369-d94a38ba-1dd8-4a4b-ac13-038caddb45e5](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/35f59425-e4c5-48c8-a281-d834e1da6e81)
+![smd-parts](https://github.com/user-attachments/assets/61d347cb-4b80-4925-91d7-18b1b780a8ff)
 
-Flip the PCB upside down and mount the stacking GPIO header J1 on the bottom of the PCB:
+On the top of the PCB, apply liquid flux to the six pads for the battery holders:
 
-![IMG_6727](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/4225e6e1-871c-46f4-bbef-c95caadcbb72)
+![Battery](https://cubesatsim.org/v2/battery/IMG_0927.jpg)
 
-Insert it on the bottom as shown:
+Then mount the battery holder BT1. There is a small tab on the bottom of the battery holders that fits in a hole in the PCB - make sure it is inserted so the battery polarity is correct and the holder is flat against the PCB.  Apply more liquid flux on part:
 
-![IMG_6728](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/0d58f8b6-1c75-464a-b9e3-46947baa75ec)
+![Battery](https://cubesatsim.org/v2/battery/IMG_0928.jpg) 
 
-Flip the PCB to the top.  Solder one pin on either side, using the pad next to each pin to heat both the pin and the pad.
+When soldering, make sure you apply some heat to the PCB, not just the part.  This will ensure that the solder flows around and under the part
 
-Make sure the GPIO header is fully inserted and straight and on the correct side.
+![Battery](https://cubesatsim.org/v2/battery/IMG_0931.jpg)
 
-Only solder six pins on either side, as shown in the next photo.  
+Here's how it looks when the pad is soldered:
 
-![IMG_6721](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/522dd28a-f201-4a57-8bd6-f7bfb7a6274f)
+![Battery](https://cubesatsim.org/v2/battery/IMG_0934.jpg)
 
-On the top of the PCB, place a drop of liquid flux on the six pads for the two battery holders.  
+Solder the other pad (note this part is a little crooked):
 
-![IMG_6734 2](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/dbaf9d09-5085-44a6-a4cc-a0a4fea27bd9)
+![Battery](https://cubesatsim.org/v2/battery/IMG_0936.jpg)
 
-Then place the battery holders BT1 and battery holder BT2:
+Then mount battery holder BT2:
 
-![298787589-76c0a8c9-bb2c-481f-8d56-80dff97b3a0d](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/279f7136-4fc9-4e11-87e1-0f5dfc50f886)
-
-There is a small tab on the bottom of the battery holders that fits in a hole in the PCB - make sure it is inserted so the battery polarity is correct and the holder is flat against the PCB.
-
-Put another drop of liquid flux on each of the pads, then solder the pads.  Keep downward pressure on the part and keep applying solder until it flows over the whole pad.
+![Battery](https://cubesatsim.org/v2/battery/IMG_0938.jpg)
 
 Here's how it looks with both battery holders soldered in:
 
