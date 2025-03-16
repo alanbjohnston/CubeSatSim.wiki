@@ -97,7 +97,7 @@ For this test, you will need the PCB, the USB-C charging cable, the Raspberry Pi
 
 ![IMG_6034](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5e9cebed-0047-4e03-a124-b038a0b177ad)
 
-To do these tests, the Raspberry Pi Zero needs to have the software already installed.  If your Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Pi Zero Software](V2-Pi-Zero-Software).
+To do these tests, the Raspberry Pi Zero needs to have the software already installed.  If your Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Pi Zero Software](Old-V2-Pi-Zero-Software).
 
 Plug in the Pi Zero W into the bottom of the PCB
 
@@ -165,7 +165,7 @@ Carefully solder the remaining pins, being careful not to bridge any pins:
 
 ## Pico Testing
 
-For this test, you will need the PCB, the Raspberry Pi Pico which has been programmed, and a micro USB cable plugged into your computer with the Arduino IDE software installed.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Pi Zero Software](V2-Pi-Zero-Software).
+For this test, you will need the PCB, the Raspberry Pi Pico which has been programmed, and a micro USB cable plugged into your computer with the Arduino IDE software installed.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Pi Zero Software](Old-V2-Pi-Zero-Software).
 
 Plug the Pico into the PCB with the micro USB towards the edge of the PCB and connect the micro USB cable
 
@@ -291,7 +291,7 @@ The two tape measure antennas will go through the gap between the solar panels i
 ![IMG_4192](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/66706647-4242-40d9-a99e-749120403930)
 
 
-The Main board is now ready for the next step [V2 Main Testing](V2-Main-Testing)
+The Main board is now ready for the next step [V2 Main Testing](Old-V2-Main-Testing)
 
 
 
