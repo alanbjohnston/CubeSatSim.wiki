@@ -131,7 +131,7 @@ Secure the batteries with the clips.  The clips need to be pushed down quite har
 
 These clips are locked:
 
-![Battery](https://cubesatsim.org/v2/battery/IMG_0985.jpeg)
+![clips](https://github.com/user-attachments/assets/4e4d35f1-072a-4ebd-9a6f-b3c7200e252d)
 
 Here's how the completed board looks with the JST jumper wire connected to the JST connector:
 
