@@ -58,7 +58,7 @@ After it cools down, continue with the Through Hole Steps.
 
 ## Through Hole Steps
 
-You will need the following parts to make the Battery board as described in the BOM https://cubesatsim.org/bom-beta:
+You will need the following parts to make the Battery board as described in the BOM https://cubesatsim.org/bom:
 
 - Battery PCB with SMT parts installed
 - Stacking GPIO header J1
