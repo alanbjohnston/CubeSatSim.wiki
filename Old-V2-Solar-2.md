@@ -69,4 +69,4 @@ Here's how the board looks finished:
 
 ![IMG_6799](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/911ce2ec-da94-4ad1-9d43-923268690e23)
 
-The next step is [V2 Solar Board Testing](V2-Solar-Board-Testing)
+The next step is [V2 Solar Board Testing](Old-V2-Solar-Board-Testing)
