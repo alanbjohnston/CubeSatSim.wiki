@@ -5,10 +5,6 @@
 
 For this test, you will need the Main PCB, the Raspberry Pi Pico which has been programmed, and the Pi Zero with the SD card which has also been programmed.  If your Pico or Pi Zero W hasn't been programmed yet, follow theses instructions first [V2 Pico Software](Old-V2-Pico-Software) and [V2 Pi Zero Software](Old-V2-Pi-Zero-Software).
 
-## Video
-
-A video of [this step is here.](https://villanova.zoom.us/rec/play/LXEEu715NTCUAcli53LE2qjWSu2cHlpn-sc-rWA1rn2HTsqJ_YCgs306EbtATmYzHSjCJVCie7F5zxvC.YsriRaKugM2-1LK8?autoplay=true&startTime=1705785044000)
-
 ## Pico Testing
 
 You can now test that the Raspberry Pi Pico can communicate with the two sensor boards. 
