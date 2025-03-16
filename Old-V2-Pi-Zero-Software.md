@@ -89,7 +89,7 @@ You are now ready to install the software.
 
 `./install`
 
-You will be prompted for your amateur radio callsign.  Check your Wiki to see what to enter. If you don't have one or just hit Return, the default AMSAT will be used.  The Callsign is transmitted as a CW ID (Morse code) each time the CubeSatSim software starts up.
+You will be prompted for your amateur radio callsign.  Ask your instructor to see what to enter. If you don't have one or just hit Return, the default AMSAT will be used.  The Callsign is transmitted as a CW ID (Morse code) each time the CubeSatSim software starts up.
 
 You will also be prompted for your latitude and longitude - look it up and enter it for the APRS data packets.
 
@@ -99,7 +99,7 @@ When it reboots, you will need to SSH to log back into your Pi Zero and do the c
 
 ## Configure Transmit Frequency
 
-Check your Wiki to see if you need to change the default transmit frequency so it won't interfere with another CubeSatSim in the room. If you do, you will type the command `CubeSatSim/config -F `to change the transmit frequency from the default 434900 kHz.   
+Ask your instructor to see if you need to change the default transmit frequency so it won't interfere with another CubeSatSim in the room. If you do, you will type the command `CubeSatSim/config -F `to change the transmit frequency from the default 434900 kHz.   
 
 ## Looking at Configuration and Logs
 
