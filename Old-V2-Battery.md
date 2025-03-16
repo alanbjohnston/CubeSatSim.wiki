@@ -111,28 +111,27 @@ Make sure the slot is facing the edge of the PCB and hold in place with blue put
 
 Solder the pins on the other side.
 
-Insert the batteries, paying attention to the polarity as marked on the battery holders.
+The three NiMH batteries can be inserted and held in place with the clips or zip ties.
+
+![Battery](https://cubesatsim.org/v2/battery/IMG_0975.jpeg)
+
+First plug in the batteries, paying attention to the polarity:
+
+![Battery](https://cubesatsim.org/v2/battery/IMG_0976.jpeg)
 
 It is a good idea to test your battery polarity using a voltmeter.  Use the BAT+ (J1) and BAT- (J2) test points on the board, being very careful not to short them together:
 
-![IMG_5691](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/745f7f42-07aa-4718-adae-ef787ec02a04)
+![Battery](https://cubesatsim.org/v2/battery/IMG_0982.jpeg)
 
 If you read a positive voltage in the range 3V - 4.5V, your Battery board is "nominal" and ready to be used.  If you get a negative voltage, check that the red and black test leads are plugged into the positive and common inputs on your meter, or that your batteries aren't inserted backwards.
 
-The batteries can secured with zip ties:
+Secure the batteries with the clips.  The clips need to be pushed down quite hard to get them to lock.  This clip is not locked:
 
-![IMG_5677](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/e2af4b4d-2e60-42ef-bfd0-5d2ff71534e1)
+![Battery](https://cubesatsim.org/v2/battery/IMG_0983.jpeg)
 
-The two zip ties are inserted through the holes as shown:
+These clips are locked:
 
-![IMG_5678](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/682db57b-f21d-45e8-9096-a320e1916b0d)
-
-Close the zip ties, tighten, and cut off the excess:
-![IMG_5679](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/be313fa1-324f-4400-a546-2f7fafec85d5)
-
-Here's how it looks on the bottom:
-
-![298791177-19dd9972-4dd2-439f-9e6d-c6992b2749c3-2](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/44dff871-2c00-462c-aca1-462a22fdb543)
+![Battery](https://cubesatsim.org/v2/battery/IMG_0985.jpeg)
 
 Here's how the completed board looks with the JST jumper wire connected to the JST connector:
 
