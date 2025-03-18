@@ -60,7 +60,7 @@ You can now test that the Pico can communicate with the two sensor boards.  Even
 
 Here is the code (sketch) that runs on the Pico:
 
-https://github.com/alanbjohnston/CubeSatSim/tree/beta/stempayload/Payload_BME280_MPU6050_XS
+https://github.com/alanbjohnston/CubeSatSim/tree/master/stempayload/Payload_BME280_MPU6050_XS
 
 You will need to click on each of the two files, then select `download raw file` to download both files (`Payload_BME280_MPU6050_XS.ino` and `payload_extension.cpp`) and put them both in a folder named `Payload_BME280_MPU6050_XS`.  Open the `Payload_BME280_MPU6050_XS.ino` in the Arduino IDE software.  It should look like this:
 
