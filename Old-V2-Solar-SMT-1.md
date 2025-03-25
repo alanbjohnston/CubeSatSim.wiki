@@ -50,7 +50,7 @@ The diodes have a bar to indicate polarity:
 
 Here's how they look installed with correct polarity:
 
-![IMG_6105](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/93ffac76-aa79-4a78-a86f-211eb48817bb)
+![polarity](https://github.com/user-attachments/assets/79df9be4-4eef-4034-a532-3f84c4f95ff6)
 
 The INA219 ICs have a bar to indicate the side with pin 1:
 
