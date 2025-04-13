@@ -16,9 +16,6 @@
 
 6. Download and copy this file into the sdrpp_windows_x64 folder [frequency_manager_config.json](https://github.com/alanbjohnston/CubeSatSim/files/14655134/frequency_manager_config.json)
 
-Download [frequency_manager_config.json](https://raw.githubusercontent.com/alanbjohnston/CubeSatSim/refs/heads/master/groundstation/frequency_manager_config.json)
-
-
 7. Run the SDR++ (sdrpp) application
 
 8. In the Source menu, it says `Airspy`.  Use the dropdown menu to select `RTL-SDR` or `RTL-SDR USB`
