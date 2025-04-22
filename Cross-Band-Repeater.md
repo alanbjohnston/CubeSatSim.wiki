@@ -1,0 +1,15 @@
+Repeater Quick Start Guide
+
+The CubeSatSim v2.1 software has a Repeater mode that simulates a UHF up, VHF down FM satellite repeater often known as “Mode U/V” similar to AO-91 (RadFxSat / Fox-1B).
+
+To see if your CubeSatSim has this software, you can type this command CubeSatSim/config after logging into your Pi Zero and see if the version is v2.1.  If it is, you can try this mode by typing the command CubeSatSim/config -e.  Alternatively, if you press and hold the pushbutton, the v2.1 software cycles through seven operating modes instead of the five modes in the v2.0 and earlier software (modes 1 – 5 are APRS, FSK, BPSK, SSTV, and CW, while the additional two modes are FunCube and Repeater). If your pushbutton allows you to set mode 7, then you can try out Repeater mode by releasing the pushbutton during the 7 blinks.
+
+Once in Repeater mode, Command and Control (C2C) will be disabled.  The CubeSatSim will be in receive mode, listening to either the default frequency of 435 MHz, or another frequency set by the CubeSatSim/config -F command.  When the squelch is broken on that frequency, the CubeSatSim will retransmit the FM signal received at the default frequency of 146 MHz.  Or, if another transmit frequency is set by the CubeSatSim/config -F command, the transmit frequency will be the set frequency minus 288.9 MHz (e.g the default 434.9 MHz – 288.9 MHz gives the default 146 MHz).
+
+The blue transmit LED will illuminate as long as the squelch is broken.  There is about a one second timeout.
+
+You should initially listen for the repeated signal with no squelch on your receiver as the signal will be weak.  Also, there will be a small random frequency offset from expected value, so you may need to tune a few kHz either side of the expected frequency.  An SDR with a waterfall is helpful to find the signal.
+
+You can try different squelch level settings using the CubeSatSim/config -q command, 
+
+To prevent false triggers, you can set a CTCSS PL code on the CubeSatSim that will need to be set on the transmitting HT in order to break the squelch.  For example, you could set a 67 Hz CTCSS tone just like AO-91 (RadFxSat / Fox-1B).
