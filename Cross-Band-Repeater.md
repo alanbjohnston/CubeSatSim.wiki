@@ -21,9 +21,13 @@ If your pushbutton allows you to set mode 7, then you can try out Repeater mode 
 If you aren't running v2.1, you can update it by logging into your Pi Zero typing these commands:
 
 `cd`
+
 `cd CubeSatSim`
+
 `git pull`
+
 `git checkout fc`
+
 `./update`
 
 ## Repeater Mode
