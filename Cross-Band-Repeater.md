@@ -4,15 +4,17 @@ The CubeSatSim v2.1 software has a Repeater mode that simulates a UHF up, VHF do
 
 ## Software
 
-To see if your CubeSatSim has this software, you can type this command 
+To see if your CubeSatSim has this software, you can type this command after logging into your Pi Zero:
 
 `CubeSatSim/config` 
 
-after logging into your Pi Zero and see if the version is v2.1.  If it is, you can try this mode by typing the command
+and see if the version is v2.1.  If it is, you can try this mode by typing the command:
 
-`CubeSatSim/config -e`.  
+`CubeSatSim/config -e`  
 
-Alternatively, if you press and hold the pushbutton, the v2.1 software cycles through seven operating modes instead of the five modes in the v2.0 and earlier software (modes 1 – 5 are APRS, FSK, BPSK, SSTV, and CW, while the additional two modes are FunCube and Repeater). If your pushbutton allows you to set mode 7, then you can try out Repeater mode by releasing the pushbutton during the 7 blinks.
+Alternatively, if you press and hold the pushbutton, the v2.1 software cycles through seven operating modes instead of the five modes in the v2.0 and earlier software (modes 1 – 5 are APRS, FSK, BPSK, SSTV, and CW, while the additional two modes are FunCube and Repeater). 
+
+If your pushbutton allows you to set mode 7, then you can try out Repeater mode by releasing the pushbutton during the 7 blinks.
 
 ## Repeater Mode
 
