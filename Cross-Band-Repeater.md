@@ -30,6 +30,14 @@ If you aren't running v2.1, you can update it by logging into your Pi Zero typin
 
 `./update`
 
+If the update script does not automatically reboot, you can manually reboot by typing:
+
+`sudo reboot now`
+
+You can then switch to Repeater mode by logging back into the Pi Zero and typing:
+
+`CubeSatSim/config -e`
+
 ## Repeater Mode
 
 Once in Repeater mode, Command and Control (C2C) will be disabled.  The CubeSatSim will be in receive mode, listening to either the default frequency of 435 MHz, or another frequency set by the `CubeSatSim/config -F` command.  When the squelch is broken on that frequency, the CubeSatSim will retransmit the FM signal received at the default frequency of 146 MHz.  Or, if another transmit frequency is set by the `CubeSatSim/config -F` command, the transmit frequency will be the set frequency minus 288.9 MHz (e.g the default 434.9 MHz – 288.9 MHz gives the default 146 MHz).
