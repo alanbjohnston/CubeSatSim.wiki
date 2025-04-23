@@ -4,11 +4,19 @@ The CubeSatSim v2.1 software has a Repeater mode that simulates a UHF up, VHF do
 
 ## Software
 
-To see if your CubeSatSim has this software, you can type this command `CubeSatSim/config` after logging into your Pi Zero and see if the version is v2.1.  If it is, you can try this mode by typing the command `CubeSatSim/config -e`.  Alternatively, if you press and hold the pushbutton, the v2.1 software cycles through seven operating modes instead of the five modes in the v2.0 and earlier software (modes 1 – 5 are APRS, FSK, BPSK, SSTV, and CW, while the additional two modes are FunCube and Repeater). If your pushbutton allows you to set mode 7, then you can try out Repeater mode by releasing the pushbutton during the 7 blinks.
+To see if your CubeSatSim has this software, you can type this command 
+
+`CubeSatSim/config` 
+
+after logging into your Pi Zero and see if the version is v2.1.  If it is, you can try this mode by typing the command
+
+`CubeSatSim/config -e`.  
+
+Alternatively, if you press and hold the pushbutton, the v2.1 software cycles through seven operating modes instead of the five modes in the v2.0 and earlier software (modes 1 – 5 are APRS, FSK, BPSK, SSTV, and CW, while the additional two modes are FunCube and Repeater). If your pushbutton allows you to set mode 7, then you can try out Repeater mode by releasing the pushbutton during the 7 blinks.
 
 ## Repeater Mode
 
-Once in Repeater mode, Command and Control (C2C) will be disabled.  The CubeSatSim will be in receive mode, listening to either the default frequency of 435 MHz, or another frequency set by the `CubeSatSim/config -F` command.  When the squelch is broken on that frequency, the CubeSatSim will retransmit the FM signal received at the default frequency of 146 MHz.  Or, if another transmit frequency is set by the CubeSatSim/config -F command, the transmit frequency will be the set frequency minus 288.9 MHz (e.g the default 434.9 MHz – 288.9 MHz gives the default 146 MHz).
+Once in Repeater mode, Command and Control (C2C) will be disabled.  The CubeSatSim will be in receive mode, listening to either the default frequency of 435 MHz, or another frequency set by the `CubeSatSim/config -F` command.  When the squelch is broken on that frequency, the CubeSatSim will retransmit the FM signal received at the default frequency of 146 MHz.  Or, if another transmit frequency is set by the `CubeSatSim/config -F` command, the transmit frequency will be the set frequency minus 288.9 MHz (e.g the default 434.9 MHz – 288.9 MHz gives the default 146 MHz).
 
 The blue transmit LED will illuminate as long as the squelch is broken.  There is about a one second timeout.
 
