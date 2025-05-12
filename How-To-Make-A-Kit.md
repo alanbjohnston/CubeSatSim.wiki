@@ -32,7 +32,7 @@ You need to have all four frame parts printed.  Make sure all the screw holes ar
 
 7. Solar Panel Mounts
 
-You need to have a piece of velcro or double sided tape to attach the solar panels.
+You need to have a piece of velcro or double sided tape to attach the solar panels.  I cut the velcro into 6" (15cm) lengths.
 
 8. Tools
 
