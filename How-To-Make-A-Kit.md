@@ -6,6 +6,10 @@ These instructions allow you to make your own kit so you can then just follow th
 
 ![CubeSatSim Kit Parts](https://github.com/user-attachments/assets/d8edec1b-b069-4ac9-a7e5-f1c23db6932a)
 
+### Video
+
+Here is a [video of this](https://youtu.be/OgzoKDy2N9o).
+
 Here are the parts you need to put together:
 
 ### Parts
