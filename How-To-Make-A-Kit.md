@@ -44,7 +44,7 @@ The instruction sheet is printed in color on double sided sheet of glossy paper 
 
 9. Tools
 
-You need a very small Philips screwdriver to assemble the kit.
+You need a very small Philips screwdriver to assemble the kit.  I buy these tiny ones in bulk: https://www.amazon.com/dp/B01MEDA9KD
 
 ### Assembly
 
