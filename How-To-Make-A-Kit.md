@@ -1,6 +1,10 @@
 CubeSatSim kits are periodically available at the AMSAT Store.  The kit allows the assembly of a CubeSatSim without any soldering by just following the last Step 8 instructions.
 
-These instructions allow you to make your own kit so you can then just follow the Kit instructions to complete the CubeSatSim.
+![Kit Contents in Box](https://github.com/user-attachments/assets/2e5a3fbf-b73f-4457-a394-cf14be1c46a5)
+
+These instructions allow you to make your own kit so you can then just follow the Kit instructions to complete the CubeSatSim.  You will then have these parts:
+
+![CubeSatSim Kit Parts](https://github.com/user-attachments/assets/d8edec1b-b069-4ac9-a7e5-f1c23db6932a)
 
 Here are the parts you need to put together:
 
