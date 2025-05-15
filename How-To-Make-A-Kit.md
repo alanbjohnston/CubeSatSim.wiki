@@ -34,7 +34,15 @@ You need to have all four frame parts printed.  Make sure all the screw holes ar
 
 You need to have a piece of velcro or double sided tape to attach the solar panels.  I cut the velcro into 6" (15cm) lengths.
 
-8. Tools
+8. Packaging
+
+I use a 12"x9"x4" black box (https://www.amazon.com/Hoikwo-Shipping-Corrugated-Cardboard-Packaging/dp/B09DSNGK6Q/) with an AMSAT sticker on it https://www.zazzle.com/amsat_logo_sticker-256012899667172752
+
+![AMSAT Logo Sticker](https://www.zazzle.com/rlv/svc/view?rlvnet=1&realview=113166783050931842&design=eb863d46-286d-4cb8-8451-9d7f0c52174a&size=4.5x2.7&style=rectangle_sticker&max_dim=120&rvtype=product&pdt=zazzle_sticker)
+
+The instruction sheet is printed in color on double sided sheet of glossy paper http://cubesatsim.org/download/kit-instructions.pdf
+
+9. Tools
 
 You need a very small Philips screwdriver to assemble the kit.
 
