@@ -48,6 +48,6 @@ You need a very small Philips screwdriver to assemble the kit.  I buy these tiny
 
 ### Assembly
 
-If you have done all this, you are ready to assemble the kit!
+If you have done all this, you are ready to [assemble the kit](Kit)!
 
 
