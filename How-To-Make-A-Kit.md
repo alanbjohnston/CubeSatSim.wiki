@@ -22,18 +22,29 @@ The Main Board needs to have the Pico programmed and plugged in, RBF plug instal
 
 ![Main Complete](https://cubesatsim.org/v2/IMG_3274%202.jpeg)
 
-
 2. Solar Board
 
 The Solar Board just needs to have JST jumper installed on it.  If the solar panels don't have a JST wire installed, it needs to be soldered on.
+
+![Solar Parts](https://cubesatsim.org/v2/IMG_3283.jpeg)
+
+![Solar Complete](https://cubesatsim.org/v2/IMG_3281.jpeg)
 
 3. Battery Board
 
 The Battery Board needs to have batteries installed, battery clips installed, and the JST jumper installed.
 
+![Battery Parts](https://cubesatsim.org/v2/IMG_3280%202.jpeg)
+
+![Battery Complete](https://cubesatsim.org/v2/IMG_3277.jpeg)
+
 4. Pi Zero 2
 
 The Pi Zero 2 needs to have the programmed micro SD card installed, the Pi Camera installed, the OTG cable plugged in, and the USB sound card plugged into it.
+
+![Pi Zero 2 Parts](https://cubesatsim.org/v2/IMG_3272.jpeg)
+
+![Pi Zero 2 Complete](https://cubesatsim.org/v2/IMG_3271%202.jpeg)
 
 5. Digikey Parts
 
