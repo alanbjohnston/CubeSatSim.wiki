@@ -2,7 +2,7 @@ CubeSatSim kits are periodically available at the AMSAT Store.  The kit allows t
 
 ![Kit Contents in Box](https://github.com/user-attachments/assets/2e5a3fbf-b73f-4457-a394-cf14be1c46a5)
 
-These instructions allow you to make your own kit so you can then just follow the Kit instructions to complete the CubeSatSim.  You will then have these parts:
+These instructions allow you to make your own kit so you can then just follow the Kit instructions to complete the CubeSatSim. For the sources of the parts see the BOM: https://CubeSatSim.org/bom You will then have these parts:
 
 ![CubeSatSim Kit Parts](https://github.com/user-attachments/assets/d8edec1b-b069-4ac9-a7e5-f1c23db6932a)
 
@@ -32,7 +32,7 @@ The Pi Zero 2 needs to have the programmed micro SD card installed, the Pi Camer
 
 5. Digikey Parts
 
-The bag of Digikey parts need to be put together.  If you use the Octoparts list, each bag will be individually labeled. If Digikey doesn't have every part in stock, you might need to order from other distributors.
+The bag of Digikey parts need to be put together.  If you use the Octoparts list, each bag will be individually labeled. If Digikey doesn't have every part in stock, you might need to order from other distributors.  Here is the BOM list: https://octopart.com/bom-tool/qmilBDpt
 
 6. Frame
 
