@@ -66,7 +66,7 @@ I use a 12"x9"x4" black box (https://www.amazon.com/Hoikwo-Shipping-Corrugated-C
 
 The instruction sheet is printed in color on double sided sheet of glossy paper http://cubesatsim.org/download/kit-instructions.pdf
 
-<img src="https://cubesatsim.org/v2/instructions.jpg"></img>
+<img src="https://cubesatsim.org/v2/instructions.jpg" width="200"></img>
 
 9. Tools
 
