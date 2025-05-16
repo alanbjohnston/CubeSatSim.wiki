@@ -66,6 +66,8 @@ I use a 12"x9"x4" black box (https://www.amazon.com/Hoikwo-Shipping-Corrugated-C
 
 The instruction sheet is printed in color on double sided sheet of glossy paper http://cubesatsim.org/download/kit-instructions.pdf
 
+<img src="https://cubesatsim.org/v2/instructions.jpg"></img>
+
 9. Tools
 
 You need a very small Philips screwdriver to assemble the kit.  I buy these tiny ones in bulk: https://www.amazon.com/dp/B01MEDA9KD
