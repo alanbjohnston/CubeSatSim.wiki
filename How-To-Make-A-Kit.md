@@ -18,6 +18,8 @@ Here are the parts you need to put together:
 
 The Main Board needs to have the Pico programmed and plugged in, RBF plug installed, 3.5mm to 2.5mm jumper installed, and the BME and MPU sensors plugged and soldered if they aren't already.
 
+Here are the steps to program the Pico: https://github.com/alanbjohnston/CubeSatSim/wiki/2.-Software-Install#raspberry-pi-pico-software
+
 ![Main Parts](https://cubesatsim.org/v2/IMG_3276%202.jpeg)
 
 ![Main Complete](https://cubesatsim.org/v2/IMG_3274%202.jpeg)
