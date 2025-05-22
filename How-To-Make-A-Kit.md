@@ -32,6 +32,8 @@ The Solar Board just needs to have JST jumper installed on it.  If the solar pan
 
 ![Solar Complete](https://cubesatsim.org/v2/IMG_3281.jpeg)
 
+You need to put 10 solar panels with JST wires into a zip lock bag for each kit.
+
 3. Battery Board
 
 The Battery Board needs to have batteries installed, battery clips installed, and the JST jumper installed.
@@ -50,7 +52,7 @@ The Pi Zero 2 needs to have the programmed micro SD card installed, the Pi Camer
 
 5. Digikey Parts
 
-The bag of Digikey parts need to be put together.  If you use the Octoparts list, each bag will be individually labeled. If Digikey doesn't have every part in stock, you might need to order from other distributors.  Here is the BOM list: https://octopart.com/bom-tool/qmilBDpt
+You need to prepare a zip lock bag of the Digikey parts for each kit.  If you use the Octoparts list, each bag will be individually labeled. If Digikey doesn't have every part in stock, you might need to order from other distributors.  Here is the BOM list: https://octopart.com/bom-tool/qmilBDpt
 
 6. Frame
 
