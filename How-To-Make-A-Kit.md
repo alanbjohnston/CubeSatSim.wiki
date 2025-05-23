@@ -50,6 +50,8 @@ The Pi Zero 2 needs to have the programmed micro SD card installed, the Pi Camer
 
 ![Pi Zero 2 Complete](https://cubesatsim.org/v2/IMG_3271%202.jpeg)
 
+Here are the instructions for installing the Pi Camera: https://github.com/alanbjohnston/CubeSatSim/wiki/7.-Solar-Panels-and-Frame#72-pi-camera-instructions
+
 5. Digikey Parts
 
 You need to prepare a zip lock bag of the Digikey parts for each kit.  If you use the Octoparts list, each bag will be individually labeled. If Digikey doesn't have every part in stock, you might need to order from other distributors.  Here is the BOM list: https://octopart.com/bom-tool/qmilBDpt
