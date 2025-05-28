@@ -24,6 +24,8 @@ Here are the steps to program the Pico: https://github.com/alanbjohnston/CubeSat
 
 ![Main Complete](https://cubesatsim.org/v2/IMG_3274%202.jpeg)
 
+![Sensor Soldering](https://cubesatsim.org/v2/Sensor%20Soldering%20v2.0.jpeg)
+
 2. Solar Board
 
 The Solar Board just needs to have JST jumper installed on it.  If the solar panels don't have a JST wire installed, it needs to be soldered on.
