@@ -20,11 +20,15 @@ The Main Board needs to have the Pico programmed and plugged in, RBF plug instal
 
 Here are the steps to program the Pico: https://github.com/alanbjohnston/CubeSatSim/wiki/2.-Software-Install#raspberry-pi-pico-software
 
+Here's how to solder the BME and MPU sensors if they aren't already soldered:
+
+![Sensor Soldering](https://cubesatsim.org/v2/Sensor%20Soldering%20v2.0.jpeg)
+
+Here's how to install the rest of the parts on the Main Board:
+
 ![Main Parts](https://cubesatsim.org/v2/IMG_3276%202.jpeg)
 
 ![Main Complete](https://cubesatsim.org/v2/IMG_3274%202.jpeg)
-
-![Sensor Soldering](https://cubesatsim.org/v2/Sensor%20Soldering%20v2.0.jpeg)
 
 2. Solar Board
 
