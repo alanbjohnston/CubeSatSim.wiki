@@ -40,7 +40,7 @@ You can then switch to Repeater mode by logging back into the Pi Zero and typing
 
 ## Repeater Mode
 
-Once in Repeater mode, Command and Control (C2C) will be disabled.  The CubeSatSim will be in receive mode, listening to either the default frequency of 435 MHz, or another frequency set by the `CubeSatSim/config -F` command.  The green LED will be on, but the blue transmit LED will be off.  If you transmit on that frequency and the squelch is broken, the CubeSatSim will retransmit the FM signal received at the default frequency of 146 MHz and turn on the blue transmit LED.  Or, if another transmit frequency is set by the `CubeSatSim/config -F` command, the transmit frequency will be the set frequency minus 288.9 MHz (e.g the default 434.9 MHz – 288.9 MHz gives the default 146 MHz).
+Once in Repeater mode, Command and Control (C2C) will be disabled.  The CubeSatSim will be in receive mode, listening to either the default frequency of 435 MHz, or another frequency set by the `CubeSatSim/config -F` command.  The green LED will be on, but the blue transmit LED will be off.  If you transmit on that frequency and the squelch is broken, the CubeSatSim will retransmit the FM signal received at the default frequency of 146 MHz and turn on the blue transmit LED.  Or, if another transmit frequency is set by the `CubeSatSim/config -F` command, the transmit frequency will be the set transmit frequency minus 290 MHz (e.g the default 434.9 MHz – 290 MHz gives the default 144.9 MHz).
 
 The blue transmit LED will stay illuminated as long as the squelch is broken.  There is about a one second timeout.
 
