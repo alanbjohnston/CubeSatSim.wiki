@@ -80,7 +80,7 @@ Here are the steps to build a CubeSatSim:
 
 [6. Build the Solar board](6.-Solar-Board)
 
-[7. Assemble the Solar Panels and Frame](7.-Solar-Panels-and-Frame)
+[7. Assemble the Solar Panels and Camera](7.-Solar-Panels-and-Camera)
 
 [8. Put the Board Stack together and mount in the Frame](8.-Board-Stack)
 
