@@ -157,9 +157,9 @@ On your Pi Zero, connect a micro USB cable to the inner micro USB connector whic
 
 When you connect the other end of the USB cable to your computer, it will power up the Pi and should be accessible by your computer to SSH into.
 
-After it finished booting up, you will have network connectivity to your Pi Zero.  For example, in the Terminal Window or Windows Command Prompt, you can type (if you are Group A and your hostname is `cubesatsima`):
+After it finished booting up, you will have network connectivity to your Pi Zero.  For example, in the Terminal Window or Windows Command Prompt, you can type (if your hostname is `cubesatsim`):
 
-`ssh pi@cubesatsima.local`
+`ssh pi@cubesatsim.local`
 
 and you can login using the default password `raspberry`.  
 
