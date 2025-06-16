@@ -23,6 +23,7 @@ It has the following software:
 - SDR++ - an open source general purpose SDR which has the same user interface in Windows and Mac as on the Pi.  Just click the Play triangle icon in the top left to start.
 - CubicSDR - another general purpose SDR
 - FunCube Telem - a new experimental decoder for the CubeSatSim FunCube mode 7 which sends camera images and telemetry data.
+- RTL-TCP - an application for accessing an RTL-SDR dongle across a network.
 
 This is a Beta release, so if you find bugs issues, or just have suggestions, email me at ku2y@arrl.net
 
