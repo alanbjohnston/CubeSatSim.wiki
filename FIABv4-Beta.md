@@ -2,11 +2,7 @@ This page is about the beta Fox-in-a-Box v4 Beta image which is under developmen
 
 <img width="1026" alt="Screenshot 2025-06-15 at 7 31 29 PM" src="https://github.com/user-attachments/assets/05746503-2bfd-446e-a4af-8ffb2dab071d" />
 
-You can find the latest Raspberry Pi disk image here:
-
-http://cubesatsim.org/download/
-
-For example, [`fox-in-box-v4-kit.iso.zip`](https://cubesatsim.org/download/fiabv4-beta-5.iso.zip) is the latest version.
+You can find the latest Raspberry Pi disk image here: https://cubesatsim.org/download/fiabv4-beta-5.iso.zip
 
 This is image can be written to a 16GB SD card or larger using, for example, BalanaEtcher https://etcher.balena.io
 
