@@ -1,9 +1,9 @@
 CubeSatSim Quick Start Guide 
 
 <a href="https://cubesatsim.org/download/cubesatsim-qsg.pdf"><img src="https://CubeSatSim.org/v2/qsg/cubesatsim-qsg.png" width="200" /></a>
-
 https://cubesatsim.org/download/cubesatsim-qsg.pdf
 
+<a href="https://cubesatsim.org/download/groundstation-qsg.pdf"><img src="https://CubeSatSim.org/v2/qsg/groundstation-qsg.png" width="200" /></a>
 Pi Ground Station Quick Start Guide https://cubesatsim.org/download/groundstation-qsg.pdf
 
 Cross Band Repeater Quick Start Guide https://cubesatsim.org/download/cross-band-repeater-qsg.pdf
