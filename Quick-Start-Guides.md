@@ -1,4 +1,8 @@
-CubeSatSim Quick Start Guide https://cubesatsim.org/download/cubesatsim-qsg.pdf
+CubeSatSim Quick Start Guide 
+
+![CubeSatSim QSG](https://CubeSatSim.org/v2/qsg/cubesatsim-qsg.png)
+
+https://cubesatsim.org/download/cubesatsim-qsg.pdf
 
 Pi Ground Station Quick Start Guide https://cubesatsim.org/download/groundstation-qsg.pdf
 
