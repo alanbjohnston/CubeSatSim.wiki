@@ -10,7 +10,7 @@ If you have the v1.2 hardware (white PCBs) or earlier, then you need these wiki 
 
 If you have the beta v1.3 hardware (blue PCBs), the v2.0 instructions are almost the same, but you can use these wiki pages: https://CubeSatSim.org/wiki-beta
 
-Here are some Quick Start Guides for the operation of the CubeSatSim https://CubeSatSim.org/qsg
+Here are some **Quick Start Guides** for the operation of the CubeSatSim https://CubeSatSim.org/qsg
 
 The Bill of Materials (BOM) is here:
 
