@@ -1,6 +1,6 @@
 CubeSatSim Quick Start Guide 
 
-![CubeSatSim QSG](https://CubeSatSim.org/v2/qsg/cubesatsim-qsg.png)
+<img src="https://CubeSatSim.org/v2/qsg/cubesatsim-qsg.png" width="200" />
 
 https://cubesatsim.org/download/cubesatsim-qsg.pdf
 
