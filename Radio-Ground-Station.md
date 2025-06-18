@@ -66,6 +66,14 @@ There are also smart phone apps such as Robot35 on Android and SSTV on iOS that 
 
 For Continuous Wave (CW) Morse Code transmissions, the CubeSatSim using FM modulation with an audio tone.  So any UHF FM receiver or scanner will be able to receive the signal, and any CW decoding software such as FL Digital should work to decode it.
 
+### Cross Band FM Repeater - Mode 6
+
+For the Cross Band FM Repeater mode, you will need a UHF FM Transmitter and a VHF FM Receiver.  It could be one radio if it operates in full duplex (you can receive at the same time as you are transmitting) such as the ICOM IC-9700.  Or, you could use two half-duplex radios such as two Baofengs or Quanshengs.  The default transmit frequency is 435 MHz and the default receive frequency is 144.9 MHz.
+
+### FunCube - Mode 7
+
+The FunCube Mode is BPSK 1200bps very similar to BPSK Mode 3, so you can follow the instructions for Mode 3 for USB decoding. There is currently no Windows Dashboard for the CubeSatSim FunCube mode so you will need to use the FIABv4 Raspberry Pi computer to decode the telemetry https://github.com/alanbjohnston/CubeSatSim/wiki/FIABv4-Beta
+
 
 
 
