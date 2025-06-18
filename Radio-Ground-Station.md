@@ -72,7 +72,7 @@ For the Cross Band FM Repeater mode, you will need a UHF FM Transmitter and a VH
 
 ### FunCube - Mode 7
 
-The FunCube Mode is BPSK 1200bps very similar to BPSK Mode 3, so you can follow the instructions for Mode 3 for USB decoding. There is currently no Windows Dashboard for the CubeSatSim FunCube mode so you will need to use the FIABv4 Raspberry Pi computer to decode the telemetry https://github.com/alanbjohnston/CubeSatSim/wiki/FIABv4-Beta
+The FunCube Mode is BPSK 1200bps very similar to BPSK Mode 3, so you can follow the instructions for Mode 3 for USB decoding. There is currently no Windows Dashboard for the CubeSatSim FunCube mode so you will need to use the [FIABv4 Beta Raspberry Pi Ground Station](FIABv4-Beta) to decode the telemetry. 
 
 
 
