@@ -2,7 +2,7 @@
 
 You can set up a Ground Station using a RTL-SDR radio dongle and a computer, either a Raspberry Pi or your Windows PC.  
 
-Alternatively, you can use a radio which can receive the signals at 434.9 MHz (or another frequency in the range 420-450 MHz if you have changed it using the CubeSatSim/config -F command).
+Alternatively, you can use a radio which can receive the signals at 434.9 MHz (or another frequency in the range 420-450 MHz if you have changed it using the CubeSatSim/config -F command). For the Cross Band FM Repeater Mode, you will need two radios or a full duplex radio.
 
 Your radio might also be useful for transmitting command and control signals.  For more info on this see [Command and Control](Command-and-Control)
 
