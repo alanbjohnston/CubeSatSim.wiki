@@ -4,6 +4,8 @@ This page is about the beta Fox-in-a-Box v4 Beta image which is under developmen
 
 You can find the latest Raspberry Pi disk image here: https://cubesatsim.org/download/fiabv4-beta.iso.zip
 
+Here is a readme file for the image: https://cubesatsim.org/download/How%20To%20Set%20Up%20Fox-in-a-Box-V4.pdf
+
 This is image can be written to a 16GB SD card or larger using, for example, BalanaEtcher https://etcher.balena.io
 
 The username is pi and the password is raspberry
