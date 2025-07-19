@@ -44,13 +44,13 @@ If these are significantly different ( more than 5 degrees C difference), then y
 
 ### Calibration Procedure
 
-When the CubeSatSim or Main board is at the desired temperature (this can take a few minutes for it to stabilize), in the Arduino IDE Serial Monitor, type the letter C then click Send to transmit this character over the USB serial port to the Pico:
+When the CubeSatSim or Main board is at the desired temperature (this can take a few minutes for it to stabilize), in the Arduino IDE Serial Monitor, type the letter S then click Send to transmit this character over the USB serial port to the Pico:
 
 TBD
 
 You now should see the BME temperature and the Diode temperature approximately the same.
 
-Repeat this process at another temperature.
+Repeat this process at another temperature. IMPORTANT: the Pico needs to stay powered between the two calibration temperatures.
 
 When your CubeSatSim goes back to room temperature, the diode temperature should approximately read correctly (within a few degrees C).
 
