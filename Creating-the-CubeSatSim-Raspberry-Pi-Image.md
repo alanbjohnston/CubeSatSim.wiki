@@ -20,7 +20,11 @@ Then, run the Pi Imager
 
 <img width="682" alt="image001-2" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/0ae4bd30-b889-41b2-9bd8-41b1ec23776f">
 
-Under `Choose Device` select the `Raspberry Pi Zero` as the computer and for `Choose OS` choose `Raspberry Pi OS (other)` and then select `Raspberry Pi OS (Legacy, 32-bit) Lite` as the operating system.  Under `Choose Storage` select your micro SD card that you inserted.  If nothing shows here, check your micro SD card and your reader by unplugging and plugging in again:
+Under `Choose Device` select the `Raspberry Pi Zero` as the computer and for `Choose OS` choose `Raspberry Pi OS (Legacy, 32-bit)`.  
+
+> If you are using a Pi Zero instead of a Pi Zero 2, it is recommended instead to select `Raspberry Pi OS (other)` and then select `Raspberry Pi OS (Legacy, 32-bit) Lite` as the operating system.  
+
+Under `Choose Storage` select your micro SD card that you inserted.  If nothing shows here, check your micro SD card and your reader by unplugging and plugging in again:
 
 <img width="682" alt="image002" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a4c1cfab-25b2-403b-b043-852586b9f476">
 
