@@ -56,13 +56,15 @@ After it finished booting up, you will have network connectivity to your Pi Zero
 
 The first time you log in on your computer, you will be asked `Are you sure you want to continue connecting (yes/no/[fingerprint])?`.  Type `yes` then return to continue the login. At the password prompt, type `raspberry` or what you chose then return but note that the characters will not display as you type them. 
 
-Alternatively, you can use a free application such as PuTTY on Windows. Download it here https://www.putty.org/ and open it, setting the Host Name to `cubesatsima.local` and then click Open to connect:
+Alternatively, you can use a free application such as PuTTY on Windows. Download it here https://www.chiark.greenend.org.uk and open it, setting the Host Name to `cubesatsima.local` and then click Open to connect:
 
 ![Pi SSH Login](http://countingfromzero.net/amsat/image/PuTTY.JPG)
 
  Here is how it looks when you login on Windows using PuTTY after entering the default username `pi` and password
 
 ![Pi SSH Login](http://countingfromzero.net/amsat/vb7/pi_ssh_login.JPG)
+
+You can also use 
 
 
 ## Software Installation Steps
