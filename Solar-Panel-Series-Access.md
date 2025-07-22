@@ -45,7 +45,7 @@ Using the boxcutter or knife, cut the trace by making several cuts on the PCB.  
 
 ![Img](http://cubesatsim.org/v2/extra/IMG_3763%202.jpeg)
 
-Cut or break the pin header so you have three individual pin headers.  Note that pin headers have a longer pin length on one side, and a shorter one on the other side as labeled in the photo above.  Insert two of them into JP8 on the top of the PCB with the shot pin length into the PCB - the longer side facing up:
+Cut or break the pin header so you have three individual pin headers. Insert two of them into JP8 on the top of the PCB:
 
 ![Img](http://cubesatsim.org/v2/extra/IMG_3772%202.jpeg)
 
