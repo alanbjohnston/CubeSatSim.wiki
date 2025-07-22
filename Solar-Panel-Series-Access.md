@@ -6,6 +6,9 @@ This modification is valid on the CubeSatSim v2 and v1.3.2 PCB (blue boards).  H
 
 ### Materials
 
+
+![Parts](http://cubesatsim.org/v2/extra/IMG_3768.jpeg)
+
 You will need:
 * Solar PCB v2 or v1.3.2 outside of the frame so you can cut a trace and solder wires
 * male breakaway pin headers, at least 3 pins.  For example https://www.digikey.com/en/products/detail/metz-connect-usa-inc/PR20204VBNN/12342903 provides 4 pins
@@ -33,27 +36,19 @@ https://github.com/alanbjohnston/CubeSatSim/blob/42b777577a17e1c3bdc2f7bfbf3d5b9
 
 ### Steps
 
-First, find the jumper JP8 on the bottom of the Solar PCB.  Here is a photo showing it on the upper right side of the PCB if the GPIO header is the top.
+First, find the jumper JP9 on the bottom of the Solar PCB.  Here it is on the upper right side of the PCB if the GPIO header is the top.
 
-TBD
+![Img](http://cubesatsim.org/v2/extra/jp9.jpeg)
 
 Using the boxcutter or knife, cut the trace by making several cuts on the PCB.  Angling the blade slightly can help. A close-up inspection should show that there is no longer a connection between the two nodes.
 
-TBD
+![Img](http://cubesatsim.org/v2/extra/IMG_3763%202.jpeg)
 
-Cut or break the pin header so you have three individual pin headers:
+Cut or break the pin header so you have three individual pin headers.  Note that pin headers have a longer pin length on one side, and a shorter one on the other side as labeled in the photo above.  Insert two of them into JP9 on the top of the PCB with the shot pin length into the PCB - the longer side facing up:
 
-TBD
+![Img](http://cubesatsim.org/v2/extra/IMG_3772%202.jpeg)
 
-Note that pin headers have a longer pin length on one side, and a shorter one on the other side as labeled in the photo above.  Insert two of them into JP9 on the top of the PCB with the shot pin length into the PCB - the longer side facing up:
-
-TBD
-
-Secure in place with blue putty:
-
-TBD
-
-On the PCB bottom, solder the pins.
+Secure in place with blue putty to hold in place.  On the PCB bottom, solder the pins.
 
 On the top of the PCB, find the JP13 pin (bottom right side if the GPIO header is on the top).  
 
@@ -77,7 +72,7 @@ Use three female to female jumper wires (Dupont Cables), preferably a red wire, 
 
 TBD
 
-Plug the black jumper wire into the top pin of JP8, the red jumper wire into the bottom pin of JP8, and the green wire into JP13 (or if you have the v1.3.2 board, the GND pin of J4).
+Plug the red jumper wire into the top pin of JP8, the black jumper wire into the bottom pin of JP8, and the green wire into JP13 (or if you have the v1.3.2 board, the GND pin of J4).
 
 TBD
 
