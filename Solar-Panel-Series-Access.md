@@ -82,6 +82,10 @@ Plug a jumper (red in this photos) between the red and black wires:
 
 ![Img](http://cubesatsim.org/v2/extra/IMG_3823%202.jpeg)
 
+Here is the Solar board fully modified:
+
+![Img](http://cubesatsim.org/v2/extra/IMG_3822.jpeg)
+
 To do some other solar panel activities, when you stack the boards, it is a good idea to plug the Battery JST jumper into the Main board (the Main board will need to have JST connectors J6 and J7 installed:
 
 TBD
