@@ -52,41 +52,26 @@ Secure in place with blue putty to hold in place.  On the PCB bottom, solder the
 
 ![Img](http://cubesatsim.org/v2/extra/IMG_3795%202.jpeg)
 
-On the top of the PCB, find the JP13 pin (bottom right side if the GPIO header is on the top).  
+On the top of the PCB, find the JP13 pin (bottom right side if the GPIO header is on the top) and insert a pin header, short pin length down:  
 
-TBD
+![Img](http://cubesatsim.org/v2/extra/IMG_3802%202.jpeg)
 
 If you have a v1.3.2 board, there won't be a JP13, but instead look for J4 in the same place.  One pin is labeled GND.  Insert the pin there:
 
-TBD
+![Img](http://cubesatsim.org/v2/extra/IMG_3775.jpeg)
 
-Secure in place with blue putty:
+Secure the pin in place with blue putty. On the bottom of the PCB, solder the pin.
 
-TBD
 
-On the PCB bottom, solder the pins.
+Plug the green jumper wire (Dupont cable) into the pin:
 
-Now you will have three new individual pin headers on your Solar board.
-
-TBD
-
-Use three female to female jumper wires (Dupont Cables), preferably a red wire, black wire, and green wire.  If you use other wire colors, just make sure they are different and when following other instructions, use that color.
-
-TBD
-
-Plug the red jumper wire into the top pin of JP8, the black jumper wire into the bottom pin of JP8, and the green wire into JP13 (or if you have the v1.3.2 board, the GND pin of J4).
-
-TBD
-
-Now plug a male to male jumper wire (Dupont Cable) between the red and black wires.
-
-TBD
+![Img](http://cubesatsim.org/v2/extra/IMG_3805%202.jpeg)
 
 Secure all three wires together with tape, velcro, or a rubber band.
 
-When installing the Solar Board in the frame, make sure all three wires are at the top and easily accessible without removing the frame top with tweezers or pliers:
+![Img](http://cubesatsim.org/v2/extra/IMG_3794%202.jpeg)
 
-TBD
+When installing the Solar Board in the frame, make sure all three wires are at the top and easily accessible without removing the frame top with tweezers or pliers.
 
 To do some other solar panel activities, when you stack the boards, it is a good idea to plug the Battery JST jumper into the Main board (the Main board will need to have JST connectors J6 and J7 installed:
 
