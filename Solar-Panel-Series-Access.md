@@ -11,7 +11,8 @@ This modification is valid on the CubeSatSim v2 and v1.3.2 PCB (blue boards).  H
 
 You will need:
 * Solar PCB v2 or v1.3.2 outside of the frame so you can cut a trace and solder wires
-* male breakaway pin headers, at least 3 pins.  For example https://www.digikey.com/en/products/detail/metz-connect-usa-inc/PR20204VBNN/12342903 provides 4 pins
+* male breakaway pin headers, at least 3 pins with a total pin length of at least 15cm.  For example https://www.digikey.com/en/products/detail/samtec-inc/TSW-106-22-T-S/7867293 provides 6 pins
+* jumper https://www.digikey.com/en/products/detail/sullins-connector-solutions/QPC02SXGN-RC/2618262
 * female to female and male to male jumper wires, at least 20cm in length (sometimes called Dupont Cables).  You can buy them in sets such as: https://www.amazon.com/dp/B07GD2BWPY 
 
 Note: in place of the pin headers and jumper wires, you can just use three wires, and then twist wires together or use a small wire nut.  But the pin headers and jumper wires are much easier to work with.
