@@ -73,6 +73,10 @@ Secure all three wires together with tape, velcro, or a rubber band.
 
 When installing the Solar Board in the frame, make sure all three wires are at the top and easily accessible without removing the frame top with tweezers or pliers.
 
+Plug a jumper wire (yellow in this photos) between the red and black wires:
+
+![Img](http://cubesatsim.org/v2/extra/IMG_3789%202.jpeg)
+
 To do some other solar panel activities, when you stack the boards, it is a good idea to plug the Battery JST jumper into the Main board (the Main board will need to have JST connectors J6 and J7 installed:
 
 TBD
