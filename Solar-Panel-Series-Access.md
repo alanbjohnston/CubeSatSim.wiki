@@ -96,3 +96,32 @@ TBD
 
 Your Solar board is now ready for solar panel activities!
 
+
+## Solar Panel Open Circuit
+
+To do an Open Circuit measurement on the +X Solar Panel, remove the jumper between the red and black wires:
+
+![Img](http://cubesatsim.org/v2/extra/IMG_3830%202.jpeg)
+
+To restore, put the jumper back between red and black.
+
+## Solar Panel Short Circuit
+
+To do a Short Circuit measurement on the +X Solar Panel, remove the jumper between the red and black wires and place it between the red and the green wires:
+
+![Img](http://cubesatsim.org/v2/extra/IMG_3824.jpeg)
+
+To restore, put the jumper back between red and black.
+
+## Solar Panel Variable Load
+
+To apply a variable load on the +X Solar Panel, you will need two female to female jumper wires (Dupont cables) and a 10k Ohm potentiometer:
+
+![Img](http://cubesatsim.org/v2/extra/IMG_3831%202.jpeg)
+
+Remove the jumper between the red and black and plug one end of the jumper wires to the red and black and wires.  Connect the other ends of the jumper wires to the center and outer pins of the 10k trim pot:
+
+![Img](http://cubesatsim.org/v2/extra/IMG_3832%202.jpeg)
+
+To restore, put the jumper back between red and black.
+
