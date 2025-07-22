@@ -7,7 +7,7 @@ This modification is valid on the CubeSatSim v2 and v1.3.2 PCB (blue boards).  H
 ### Materials
 
 
-![Parts](http://cubesatsim.org/v2/extra/IMG_3768.jpeg)
+![Parts](http://cubesatsim.org/v2/extra/IMG_3829%202.jpeg)
 
 You will need:
 * Solar PCB v2 or v1.3.2 outside of the frame so you can cut a trace and solder wires
