@@ -52,11 +52,11 @@ Secure in place with blue putty to hold in place.  On the PCB bottom, solder the
 
 ![Img](http://cubesatsim.org/v2/extra/IMG_3795%202.jpeg)
 
-On the top of the PCB, find the JP13 pin (bottom right side if the GPIO header is on the top) and insert a pin header, short pin length down:  
+On the top of the PCB, find the JP19 pin (bottom right side if the GPIO header is on the top) and insert a pin header, short pin length down:  
 
 ![Img](http://cubesatsim.org/v2/extra/IMG_3802%202.jpeg)
 
-If you have a v1.3.2 board, there won't be a JP13, but instead look for J4 in the same place.  One pin is labeled GND.  Insert the pin there:
+If you have a v1.3.2 board, there won't be a JP19, but instead look for J4 in the same place.  One pin is labeled GND.  Insert the pin there:
 
 ![Img](http://cubesatsim.org/v2/extra/IMG_3775.jpeg)
 
