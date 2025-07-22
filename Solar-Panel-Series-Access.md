@@ -80,7 +80,7 @@ Insert the other end of the red, black, and green jumpers into the 1x3 male pin 
 
 Plug a jumper (red in this photos) between the red and black wires:
 
-![Img](http://cubesatsim.org/v2/extra/IMG_3789%202.jpeg)
+![Img](http://cubesatsim.org/v2/extra/IMG_3823%202.jpeg)
 
 To do some other solar panel activities, when you stack the boards, it is a good idea to plug the Battery JST jumper into the Main board (the Main board will need to have JST connectors J6 and J7 installed:
 
