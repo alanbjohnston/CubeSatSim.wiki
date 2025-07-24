@@ -8,7 +8,7 @@ These documents are offered with a Creative Commons By Attribution license, so y
 
 [Listening Activity](https://docs.google.com/document/d/1Tk4pWvN3O32nhk7zEzusE-EREPVuyABQhmvCX0S-lvY/edit?usp=sharing)
 
-> You can perform this activity with just the CubeSatSim and a radio or SDR to listen to the sound of the different telemetry modes. 
+> You can perform this activity with just the CubeSatSim and a radio or SDR to listen to the sound of the different telemetry modes.   Here are some [Sample Results](https://docs.google.com/document/d/1ucWbo1MPQTWswylgh9OFUQ0MwDYwveRGCFcfvaCpsds/edit?usp=sharing).
 
 [Telemetry Activity](https://docs.google.com/document/d/1pqGaFdGKmvQAjt_bG64nGjRbEnUvWNPDsiUiXDs9LT4/edit?usp=sharing)
 
