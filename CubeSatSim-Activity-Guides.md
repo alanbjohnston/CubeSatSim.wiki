@@ -6,15 +6,29 @@ These documents are offered with a Creative Commons By Attribution license, so y
 
 [Listening Activity](https://docs.google.com/document/d/1Tk4pWvN3O32nhk7zEzusE-EREPVuyABQhmvCX0S-lvY/edit?usp=sharing)
 
+> You can perform this activity with just the CubeSatSim and a radio or SDR to listen to the sound of the different telemetry modes.
+
 [Telemetry Activity](https://docs.google.com/document/d/1pqGaFdGKmvQAjt_bG64nGjRbEnUvWNPDsiUiXDs9LT4/edit?usp=sharing)
+
+> This activity takes you through using FoxTelem to view all the different types of information known as telemetry transmitted by the CubeSatSim.  With a turntable and LED lamp, you can see realistic data of a CubeSat in orbit in space.
 
 [BME Sensor Activity](https://docs.google.com/document/d/1pccbdmLtTOEgU6nijfw7MXe7M3bgSGm4xlbhdihW6No/edit?usp=sharing)
 
+> This activity explores the BME280 Pressure, Temperature, Altitude, and Humidity sensor in the CubeSatSim.
+
 [MPU Sensor Activity](https://docs.google.com/document/d/1scgMMp5g7vUind7JHBO58I9BJ57cwSbDYm9fYVEHyMU/edit?usp=sharing)
+
+> This activity explores the MPU6050 Accelerometer and Gyro sensor in the CubeSatSim.
 
 [Solar Panel Activity](https://docs.google.com/document/d/16X8HHID_Vnd-3DVj-6ujdS-sMnrJeTGTlxjDalyaxIM/edit?usp=sharing)
 
+> This activity explores the operation of the Solar Panels on the CubeSatSim.  By placing the CubeSatSim in various lighting conditions such as the LED lamp, phone flashlight, and sunlight, you will see the electrical properties of the Solar Panels. 
+
 [Battery Activity](https://docs.google.com/document/d/13P67pBQvDsjOMDP9rN6N3TkmwSixBDvPyPb9xg585ys/edit?usp=sharing)
 
+> This activity explores the Nickel Metal Hydride (NiMH) rechargeable batteries in the CubeSatSim. 
+
 [Troubleshooting Activity](https://docs.google.com/document/d/1gaK44NaxE9qjHAI0vRdjbbfBSLEch95LvHp4C_xfJzM/edit?usp=sharing)
+
+> This activity gives examples of how faults and failures on the CubeSatSim can be simulated and detected using the telemetry.
 
