@@ -14,7 +14,7 @@ These documents are offered with a Creative Commons By Attribution license, so y
 
 > This activity takes you through using FoxTelem to view all the different types of information known as telemetry transmitted by the CubeSatSim.  With a turntable and LED lamp, you can see realistic data of a CubeSat in orbit in space.
 
-:white_square_button: [BME Sensor Activity](https://docs.google.com/document/d/1pccbdmLtTOEgU6nijfw7MXe7M3bgSGm4xlbhdihW6No/edit?usp=sharing)
+:white_square_button: [BME Sensor Activity](https://docs.google.com/document/d/1aYrf8va_jPmyJNNUk-14tUK7_WqbNNsF01ip6F4PK24/edit?usp=sharing)
 
 > This activity explores the BME280 Pressure, Temperature, Altitude, and Humidity sensor in the CubeSatSim.  Here are some [BME Sensor Sample Results](https://docs.google.com/document/d/1pccbdmLtTOEgU6nijfw7MXe7M3bgSGm4xlbhdihW6No/edit?usp=sharing).
 
