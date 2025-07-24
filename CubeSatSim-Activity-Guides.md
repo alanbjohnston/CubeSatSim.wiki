@@ -16,15 +16,15 @@ These documents are offered with a Creative Commons By Attribution license, so y
 
 [BME Sensor Activity](https://docs.google.com/document/d/1pccbdmLtTOEgU6nijfw7MXe7M3bgSGm4xlbhdihW6No/edit?usp=sharing)
 
-> This activity explores the BME280 Pressure, Temperature, Altitude, and Humidity sensor in the CubeSatSim.
+> This activity explores the BME280 Pressure, Temperature, Altitude, and Humidity sensor in the CubeSatSim.  Here are some [Sample Results](https://docs.google.com/document/d/1pccbdmLtTOEgU6nijfw7MXe7M3bgSGm4xlbhdihW6No/edit?usp=sharing).
 
 [MPU Sensor Activity](https://docs.google.com/document/d/1scgMMp5g7vUind7JHBO58I9BJ57cwSbDYm9fYVEHyMU/edit?usp=sharing)
 
-> This activity explores the MPU6050 Accelerometer and Gyro sensor in the CubeSatSim.   Here is some [Sample Results](https://docs.google.com/document/d/1ji41xFrqEdWesZRjMF2Xo6UKu93j-UGN71xhQsP8VEM/edit?usp=sharing)
+> This activity explores the MPU6050 Accelerometer and Gyro sensor in the CubeSatSim.   Here are some [Sample Results](https://docs.google.com/document/d/1ji41xFrqEdWesZRjMF2Xo6UKu93j-UGN71xhQsP8VEM/edit?usp=sharing).
 
 [Solar Panel Activity](https://docs.google.com/document/d/16X8HHID_Vnd-3DVj-6ujdS-sMnrJeTGTlxjDalyaxIM/edit?usp=sharing)
 
-> This activity explores the operation of the Solar Panels on the CubeSatSim.  By placing the CubeSatSim in various lighting conditions such as the LED lamp, phone flashlight, and sunlight, you will see the electrical properties of the Solar Panels. 
+> This activity explores the operation of the Solar Panels on the CubeSatSim.  By placing the CubeSatSim in various lighting conditions such as the LED lamp, phone flashlight, and sunlight, you will see the electrical properties of the Solar Panels. Here are some [Sample Results](https://docs.google.com/document/d/1Cgy2unEkqL3EcDL4mcNicg0sNCVL90CkgLQHJZVk-vY/edit?usp=sharing).
 
 [Battery Activity](https://docs.google.com/document/d/13P67pBQvDsjOMDP9rN6N3TkmwSixBDvPyPb9xg585ys/edit?usp=sharing)
 
