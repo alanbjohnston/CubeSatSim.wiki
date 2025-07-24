@@ -2,6 +2,8 @@ Here are some Activity Guides for the CubeSatSim that will allow you to explore 
 
 The Google Docs file can be downloaded as a Word Document or PDF by selecting `File` then `Download`, or if you have a Google Account, you can select `File` then `Make a Copy` and have your own online document.
 
+<img width="300" alt="Screenshot 2025-07-24 at 10 33 06 AM" src="https://github.com/user-attachments/assets/d7298c09-a586-4a91-ba18-93b1087de892" />
+
 These documents are offered with a Creative Commons By Attribution license, so you are free to edit and modify them as long as you credit their original source as AMSAT and the original author.
 
 [Listening Activity](https://docs.google.com/document/d/1Tk4pWvN3O32nhk7zEzusE-EREPVuyABQhmvCX0S-lvY/edit?usp=sharing)
