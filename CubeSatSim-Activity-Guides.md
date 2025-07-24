@@ -28,7 +28,7 @@ These documents are offered with a Creative Commons By Attribution license, so y
 
 [Battery Activity](https://docs.google.com/document/d/13P67pBQvDsjOMDP9rN6N3TkmwSixBDvPyPb9xg585ys/edit?usp=sharing)
 
-> This activity explores the Nickel Metal Hydride (NiMH) rechargeable batteries in the CubeSatSim. 
+> This activity explores the Nickel Metal Hydride (NiMH) rechargeable batteries in the CubeSatSim. ere are some [Battery Sample Results](https://docs.google.com/document/d/1IvaxFMVht1DxwXz9tENl4MNyP5VKAn6oB5500M766F4/edit?usp=sharing).
 
 [Troubleshooting Activity](https://docs.google.com/document/d/1gaK44NaxE9qjHAI0vRdjbbfBSLEch95LvHp4C_xfJzM/edit?usp=sharing)
 
