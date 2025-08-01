@@ -12,7 +12,7 @@ You will need:
 
 Plug the micro USB cable into your computer and into the Raspberry Pi Pico microcontroller on the Main board. 
 
-![Img](http://cubesatsim.org/v2/extra/IMG_3806.jpeg)
+<img width="400" src="http://cubesatsim.org/v2/extra/IMG_3806.jpeg" />
 
 If your CubeSatSim is in the frame, you might need to remove a solar panel on the -Y side:
 
@@ -22,7 +22,7 @@ Your CubeSatSim can be powered or up or down - it doesn't matter.
 
 Run the Arduino IDE on your computer.  If you haven't used it before, you will need to select a Board - Uno will work fine if you haven't installed the Pico board as described in: [Adding New Sensors ](Adding-New-Sensors)
 
-<img width="300" src="http://cubesatsim.org/v2/extra/arduino.jpg" />
+<img width="400" src="http://cubesatsim.org/v2/extra/arduino.jpg" />
 
 You will also need to select the Port by going under Tools then Port. Now, you should be able to run the Serial Monitor by clicking on the magnifying glass icon (in red box in previous screenshot).  If your Pico is programmed, you will get a row of telemetry each second as the sensors are read and displayed:
 
