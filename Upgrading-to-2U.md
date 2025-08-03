@@ -9,10 +9,11 @@ You will need these materials.
 <img width="600" alt="2U Parts" src="http://cubesatsim.org/v2/2u/IMG_3883.jpeg" />
 
 * CubeSatSim v2
-* Frame Sides (2x)
+* Frame Sides (2x) https://github.com/alanbjohnston/CubeSatSim/tree/master/hardware/frame/v2.0
 * Frame Connector part 
-* Extra long SMA coax connectors (2x)
-* Nylon M3 nuts and screws (8x)
+* Extra long SMA coax connectors (2x) https://www.digikey.com/en/products/detail/taoglas-limited/CAB-01043/25550308
+* Nylon M3 screws (8x) https://www.digikey.com/en/products/detail/50M030050P012/145-50M030050P012-ND/11639796 
+* Nylon M3 nuts  (8x) https://www.digikey.com/en/products/detail/709940300/732-12637-ND/9488341
 
 Start with the CubeSatSim with the RBF plug inserted to keep it powered off.
 
