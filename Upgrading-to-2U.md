@@ -1,5 +1,7 @@
 This page has instructions for upgrading a 1U CubeSatSim to a 2U.
 
+<img width="300" src="http://cubesatsim.org/v2/2u/2U.jpg" />
+
 Materials:
 
 You will need these materials.
