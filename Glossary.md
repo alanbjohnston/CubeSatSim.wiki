@@ -18,14 +18,14 @@ each other through non-commercial Amateur Radio satellites.
 communications of information that includes GPS coordinates. APRS data can be displayed on a
 map.
 
-**Arduino **– A small single board computer. The Arduino Integrated Development Environment (IDE) is
+**Arduino**– A small single board computer. The Arduino Integrated Development Environment (IDE) is
 used to compile software used in the Raspberry Pi Pico for the CubeSatSim project.
 
 **Beacon** - Is the satellite&#39;s signal that signifies its presence to the world and can be tracked by almost any
 ground station or Amateur Radio operator. Generally, the signal in beacon primarily has the call
 sign of the satellite and may also have health data or telemetry data.
 
-**BPSK **- Binary Phase-Shift Keying. A digital modulation scheme that conveys data by changing, or
+**BPSK**- Binary Phase-Shift Keying. A digital modulation scheme that conveys data by changing, or
 modulating, two different phases of a reference signal.
 
 **BME280** – A sensor used to measure relative humidity, barometric pressure and ambient temperature.
