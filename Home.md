@@ -22,6 +22,8 @@ The hardware information including Gerbers is available at: https://github.com/a
 
 Here you will find documentation about this project and detailed install instructions.
 
+## Features
+
 The CubeSatSim has the following features:
 
 - Working solar panels and rechargeable batteries
@@ -58,15 +60,21 @@ There is a 3D printed frame:
 
 ![new_frame](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a09916a0-2279-463a-a5c5-21afec61cc77)
 
+## Block Diagram
+
 Here is a block diagram of the design:
 
 ![CubeSatSim Block Diagram](https://github.com/user-attachments/assets/a09086b9-2a05-4b4e-91a7-f8360718b6ce)
+
+## Bill of Materials
 
 Parts List Bill of Materials (BOM) to build the CubeSatSim is available here.  Make a copy of this spreadsheet: https://CubeSatSim.org/bom
 
 Here is a photo of a kit of parts.  Boxed in red are the parts from Digikey, yellow parts from Amazon, blue parts from AMSAT, green parts from various places (use rpilocator.com to find in stock Pi Zero WH), and pink is the 3D parts you print yourself:
 
 ![parts](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/2feae1dd-438a-4923-9f9d-465522a20fdf)
+
+## Build Steps
 
 Here are the steps to build a CubeSatSim:
 
@@ -91,5 +99,7 @@ Here are the steps to build a CubeSatSim:
 Here is this [page in PDF](https://cubesatsim.org/pages/v2.0/Home%20·%20alanbjohnston-CubeSatSim%20Wiki.pdf)
 
 Here is a single 35MB PDF with all the [Wiki Instructions for the CubeSatSim](https://cubesatsim.org/pages/v2.0/CubeSatSim%20v2.0%20Wiki%20Instructions.pdf)
+
+## Glossary
 
 If you are new to Amateur Radio Satellites, here is a handy [Glossary](Glossary) with common terms and acronyms.
