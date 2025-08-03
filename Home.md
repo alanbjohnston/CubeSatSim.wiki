@@ -91,3 +91,5 @@ Here are the steps to build a CubeSatSim:
 Here is this [page in PDF](https://cubesatsim.org/pages/v2.0/Home%20·%20alanbjohnston-CubeSatSim%20Wiki.pdf)
 
 Here is a single 35MB PDF with all the [Wiki Instructions for the CubeSatSim](https://cubesatsim.org/pages/v2.0/CubeSatSim%20v2.0%20Wiki%20Instructions.pdf)
+
+If you are new to Amateur Radio Satellites, here is a handy [Glossary](Glossary) with common terms and acronyms.
