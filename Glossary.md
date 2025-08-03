@@ -73,6 +73,8 @@ upper atmosphere utilizing customized payloads.
 
 **Ham Radio** – A slang term for Amateur Radio.
 
+**HT** - A Handy Talkie (HT) is a term for a portable battery powered radio ham radio transmitter and receiver that you can hold in your hand.
+
 **I2C** - Inter Integrated Circuit bus. A synchronous, multi-master/multi-slave, single-ended, serial communication bus used to
 communicate between the Raspberry Pi Zero and various sensors in the CubeSatSim.
 
@@ -131,6 +133,8 @@ Pico).
 **RBF** – Remove Before Flight. For the CubeSatSim, the RBF switch activates the CubeSatSim and allows
 operation using internal battery power.
 
+**Repeater** - A radio repeater receives a radio signal on one frequency and retransmits the signal on a different repeater.  A cross-band repeater receives on one radio band and retransmits on a different radio band.
+
 **RF** – Radio Frequency.
 
 **RSSI** – Received Signal Strength Indicator.
@@ -151,6 +155,8 @@ audio tones.
 
 **UHF** - Ultra-High Frequency. UHF radio frequencies range between 300 MHz and 3 GHz. The CubeSatSim
 transmits and receives in the UHF range of radio frequencies.
+
+**USB** - The Universal Serial Bus (USB) interface common on computers for charging and data communications.  There are different types of connectors including micro USB, USB-C, etc.
 
 **Volt** - The SI unit of electromotive force, the difference of potential that would drive one ampere of
 current against one ohm resistance.
