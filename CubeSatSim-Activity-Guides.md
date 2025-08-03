@@ -34,3 +34,5 @@ These documents are offered with a Creative Commons By Attribution license, so y
 
 > This activity gives examples of how faults and failures on the CubeSatSim can be simulated and detected using the telemetry.
 
+Here is a handy [Glossary](Glossary) of terms and acronyms.
+
