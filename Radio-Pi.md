@@ -28,7 +28,10 @@ With the pre-built Raspberry Pi disk image on your SD card, your Pi then should 
 
 You will need a micro SD card with at least 16GB of capacity and a micro SD card writer (such as one of these https://www.amazon.com/s?k=sd+card+usb) and free software such as balenaEtcher: https://www.balena.io/etcher/ You will need to have administrator privileges on your computer in order to do this.
 
-The image file is larger than 1GB, but with balenaEtcher you can write it from the URL without having to download it first. When you run balenaEtcher, select the Flash from URL option with this URL: https://cubesatsim.org/download/Fox-in-box-v3.iso.gz Insert your micro SD card - the card will be erased in the process of writing. Click on Select Target and select your SD card writer. Then select Flash to begin writing. You will need to input your administrator password, then the write will begin. It will take a while.
+The image file is larger than 1GB, but with balenaEtcher you can write it from the URL without having to download it first. When you run balenaEtcher, select the Flash from URL option with this URL: https://cubesatsim.org/download/Fox-in-box-v3.iso.gz You can also try the very latest version which also runs on a Pi 5, the Fox-in-a-Box v4 Beta image: https://cubesatsim.org/download/fiabv4-beta.iso.zip  Here is more info about the FIABv4 Beta image: https://github.com/alanbjohnston/CubeSatSim/wiki/FIABv4-Beta
+
+
+Insert your micro SD card - the card will be erased in the process of writing. Click on Select Target and select your SD card writer. Then select Flash to begin writing. You will need to input your administrator password, then the write will begin. It will take a while.
 
 ![balena Etcher flashing Pi image](http://countingfromzero.net/amsat/ariss/ariss-radio-14.png)
 
