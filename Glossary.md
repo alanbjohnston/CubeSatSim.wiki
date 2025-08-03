@@ -2,19 +2,19 @@
 
 Here's a handy glossary for the various technical terms and acronyms associated with the CubeSatSim
 
-AFSK – Audio Frequency Shift Keying.
+**AFSK** – Audio Frequency Shift Keying.
 
-Amp – Short hand for ampere, which is the SI base unit of electrical current.
+**Amp** – Short hand for ampere, which is the SI base unit of electrical current.
 Amateur Radio - Is a popular technical hobby and volunteer public service that uses designated radio
 frequencies for non-commercial exchange of messages, wireless experimentation, self-training,
 and emergency communications. The CubeSatSim transmits telemetry on frequencies within the
 Amateur Radio bands.
 
-AMSAT - The Radio Amateur Satellite Corporation. AMSAT is a worldwide group of Amateur Radio
+**AMSAT** - The Radio Amateur Satellite Corporation. AMSAT is a worldwide group of Amateur Radio
 Operators who share an active interest in building, launching and then communicating with
 each other through non-commercial Amateur Radio satellites.
 
-APRS - Automatic Packet Reporting System. APRS is an Amateur Radio-based system for real time digital
+**APRS** - Automatic Packet Reporting System. APRS is an Amateur Radio-based system for real time digital
 communications of information that includes GPS coordinates. APRS data can be displayed on a
 map.
 
