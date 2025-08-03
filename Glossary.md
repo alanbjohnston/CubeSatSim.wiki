@@ -61,6 +61,8 @@ in a project to build and launch an actual CubeSat into space.
 
 **Demodulation** – Is the process of extracting information from a transmitted signal.
 
+**Diode** - Is an electrical element that only allows current to flow in one direction.
+
 **Direwolf** - A popular open source computer software program used to decode APRS packet and DTMF signals, among others.
 
 **Downlink** - Radio communication from a satellite to a ground station.  Uplink is radio communication in the other direction.
