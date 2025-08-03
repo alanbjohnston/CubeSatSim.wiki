@@ -1,4 +1,4 @@
-This page has instructions for upgrading a 1U CubeSatSim to a 2U.
+This page has instructions for upgrading a 1U CubeSatSim to a 2U.  A 2U (2 Unit) CubeSat is twice as tall as a 1U CubeSat.
 
 <img width="300" src="http://cubesatsim.org/v2/2u/2U.jpg" />
 
