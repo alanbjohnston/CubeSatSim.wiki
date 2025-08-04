@@ -1,6 +1,6 @@
 # CubeSatSim Glossary
 
-Here's a handy glossary for the various technical terms and acronyms associated with the CubeSatSim
+Here's a handy glossary for the various technical terms and acronyms associated with the CubeSatSim.
 
 **AFSK** – Audio Frequency Shift Keying.
 
