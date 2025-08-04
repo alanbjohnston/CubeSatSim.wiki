@@ -112,3 +112,7 @@ You can also replace some of the Solar Panels with larger ones:
 <img width="600" alt="2U Parts" src="http://cubesatsim.org/v2/2u/IMG_3945.jpeg" />
 
 You can also add a second Battery board.  You will need some extra standoffs to go through the connector part.  Details TBD.
+
+Here is a very good larger solar panel that can replace one of the small solar panels: https://www.amazon.com/dp/B0CZ48NV7Z
+
+
