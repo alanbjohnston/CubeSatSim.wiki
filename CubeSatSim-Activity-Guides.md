@@ -6,31 +6,33 @@ The Google Docs file can be downloaded as a Word Document or PDF by selecting `F
 
 These documents are offered with a Creative Commons By Attribution license, so you are free to edit and modify them as long as you credit their original source as AMSAT and the original author.
 
-:white_square_button: [Listening Activity](https://docs.google.com/document/d/1Tk4pWvN3O32nhk7zEzusE-EREPVuyABQhmvCX0S-lvY/edit?usp=sharing)
+For each activity, there is an Instructor's Guide which has notes and sample data results, and an activity guide which could be made into a student handout.
 
-> You can perform this activity with just the CubeSatSim and a radio or SDR to listen to the sound of the different telemetry modes.   Here are some [Listening Sample Results](https://docs.google.com/document/d/1ucWbo1MPQTWswylgh9OFUQ0MwDYwveRGCFcfvaCpsds/edit?usp=sharing).
+:white_square_button: [Listening Activity Instructor's Guide](https://docs.google.com/document/d/1ucWbo1MPQTWswylgh9OFUQ0MwDYwveRGCFcfvaCpsds/edit?usp=sharing)
 
-:white_square_button: [Telemetry Activity](https://docs.google.com/document/d/1pqGaFdGKmvQAjt_bG64nGjRbEnUvWNPDsiUiXDs9LT4/edit?usp=sharing)
+> You can perform this activity with just the CubeSatSim and a radio or SDR to listen to the sound of the different telemetry modes.   Here is a [Listening Activity](https://docs.google.com/document/d/1Tk4pWvN3O32nhk7zEzusE-EREPVuyABQhmvCX0S-lvY/edit?usp=sharing) handout.
+
+:white_square_button: [Telemetry Activity Instructor's Guide](https://docs.google.com/document/d/1pqGaFdGKmvQAjt_bG64nGjRbEnUvWNPDsiUiXDs9LT4/edit?usp=sharing)
 
 > This activity takes you through using FoxTelem to view all the different types of information known as telemetry transmitted by the CubeSatSim.  With a turntable and LED lamp, you can see realistic data of a CubeSat in orbit in space.
 
-:white_square_button: [BME Sensor Activity](https://docs.google.com/document/d/1aYrf8va_jPmyJNNUk-14tUK7_WqbNNsF01ip6F4PK24/edit?usp=sharing)
+:white_square_button: [BME Sensor Activity Instructor's Guide](https://docs.google.com/document/d/1pccbdmLtTOEgU6nijfw7MXe7M3bgSGm4xlbhdihW6No/edit?usp=sharing)
 
-> This activity explores the BME280 Pressure, Temperature, Altitude, and Humidity sensor in the CubeSatSim.  Here are some [BME Sensor Sample Results](https://docs.google.com/document/d/1pccbdmLtTOEgU6nijfw7MXe7M3bgSGm4xlbhdihW6No/edit?usp=sharing).
+> This activity explores the BME280 Pressure, Temperature, Altitude, and Humidity sensor in the CubeSatSim.  Here is a [BME Sensor Activity](https://docs.google.com/document/d/1aYrf8va_jPmyJNNUk-14tUK7_WqbNNsF01ip6F4PK24/edit?usp=sharing) handout.
 
-:white_square_button: [MPU Sensor Activity](https://docs.google.com/document/d/1scgMMp5g7vUind7JHBO58I9BJ57cwSbDYm9fYVEHyMU/edit?usp=sharing)
+:white_square_button: [MPU Sensor Activity Instructor's Guide](https://docs.google.com/document/d/1ji41xFrqEdWesZRjMF2Xo6UKu93j-UGN71xhQsP8VEM/edit?usp=sharing)
 
-> This activity explores the MPU6050 Accelerometer and Gyro sensor in the CubeSatSim.   Here are some [MPU Sensor Sample Results](https://docs.google.com/document/d/1ji41xFrqEdWesZRjMF2Xo6UKu93j-UGN71xhQsP8VEM/edit?usp=sharing).
+> This activity explores the MPU6050 Accelerometer and Gyro sensor in the CubeSatSim. Here is a [MPU Sensor Activity](https://docs.google.com/document/d/1scgMMp5g7vUind7JHBO58I9BJ57cwSbDYm9fYVEHyMU/edit?usp=sharing) handout.
 
-:white_square_button: [Solar Panel Activity](https://docs.google.com/document/d/16X8HHID_Vnd-3DVj-6ujdS-sMnrJeTGTlxjDalyaxIM/edit?usp=sharing)
+:white_square_button: [Solar Panel Activity Instructor's Guide](https://docs.google.com/document/d/1Cgy2unEkqL3EcDL4mcNicg0sNCVL90CkgLQHJZVk-vY/edit?usp=sharing)
 
-> This activity explores the operation of the Solar Panels on the CubeSatSim.  By placing the CubeSatSim in various lighting conditions such as the LED lamp, phone flashlight, and sunlight, you will see the electrical properties of the Solar Panels. Here are some [Solar Panel Sample Results](https://docs.google.com/document/d/1Cgy2unEkqL3EcDL4mcNicg0sNCVL90CkgLQHJZVk-vY/edit?usp=sharing).
+> This activity explores the operation of the Solar Panels on the CubeSatSim.  By placing the CubeSatSim in various lighting conditions such as the LED lamp, phone flashlight, and sunlight, you will see the electrical properties of the Solar Panels. Here is a [Solar Panel Activity](https://docs.google.com/document/d/16X8HHID_Vnd-3DVj-6ujdS-sMnrJeTGTlxjDalyaxIM/edit?usp=sharing) handout.
 
-:white_square_button: [Battery Activity](https://docs.google.com/document/d/13P67pBQvDsjOMDP9rN6N3TkmwSixBDvPyPb9xg585ys/edit?usp=sharing)
+:white_square_button: [Battery Activity Instructor's Guide](https://docs.google.com/document/d/1IvaxFMVht1DxwXz9tENl4MNyP5VKAn6oB5500M766F4/edit?usp=sharing)
 
-> This activity explores the Nickel Metal Hydride (NiMH) rechargeable batteries in the CubeSatSim. ere are some [Battery Sample Results](https://docs.google.com/document/d/1IvaxFMVht1DxwXz9tENl4MNyP5VKAn6oB5500M766F4/edit?usp=sharing).
+> This activity explores the Nickel Metal Hydride (NiMH) rechargeable batteries in the CubeSatSim. Here is a [Battery Activity](https://docs.google.com/document/d/13P67pBQvDsjOMDP9rN6N3TkmwSixBDvPyPb9xg585ys/edit?usp=sharing) handout.
 
-:white_square_button: [Troubleshooting Activity](https://docs.google.com/document/d/1gaK44NaxE9qjHAI0vRdjbbfBSLEch95LvHp4C_xfJzM/edit?usp=sharing)
+:white_square_button: [Troubleshooting Activity Instructor's Guide](https://docs.google.com/document/d/1gaK44NaxE9qjHAI0vRdjbbfBSLEch95LvHp4C_xfJzM/edit?usp=sharing)
 
 > This activity gives examples of how faults and failures on the CubeSatSim can be simulated and detected using the telemetry.
 
