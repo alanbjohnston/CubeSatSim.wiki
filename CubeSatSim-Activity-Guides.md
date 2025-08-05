@@ -12,11 +12,11 @@ For each activity, there is an Activity Guide which has notes and sample data re
 
 > You can perform this activity with just the CubeSatSim and a radio or SDR to listen to the sound of the different telemetry modes.   Here is a [Listening Activity](https://docs.google.com/document/d/1Tk4pWvN3O32nhk7zEzusE-EREPVuyABQhmvCX0S-lvY/edit?usp=sharing) handout.
 
-:white_square_button: [Telemetry Activity Guide](https://docs.google.com/document/d/1pqGaFdGKmvQAjt_bG64nGjRbEnUvWNPDsiUiXDs9LT4/edit?usp=sharing)
+### :white_square_button: [Telemetry Activity Guide](https://docs.google.com/document/d/1pqGaFdGKmvQAjt_bG64nGjRbEnUvWNPDsiUiXDs9LT4/edit?usp=sharing)
 
 > This activity takes you through using FoxTelem to view all the different types of information known as telemetry transmitted by the CubeSatSim.  With a turntable and LED lamp, you can see realistic data of a CubeSat in orbit in space.
 
-:white_square_button: [Advanced Telemetry Activity Guide](https://docs.google.com/document/d/1oiz7nZ6sd_F2g17X1nC1E7DQoZa2aKzoAl7Qb98VuWE/edit?usp=sharing)
+### :white_square_button: [Advanced Telemetry Activity Guide](https://docs.google.com/document/d/1oiz7nZ6sd_F2g17X1nC1E7DQoZa2aKzoAl7Qb98VuWE/edit?usp=sharing)
 
 > This activity allows students to determine the CubeSatSim’s status by interpreting telemetry data displayed in FoxTelem.  It simulates several conditions that may occur while a cubesat is in orbit.
 
