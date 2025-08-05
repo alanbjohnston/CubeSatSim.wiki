@@ -16,6 +16,10 @@ For each activity, there is an Activity Guide which has notes and sample data re
 
 > This activity takes you through using FoxTelem to view all the different types of information known as telemetry transmitted by the CubeSatSim.  With a turntable and LED lamp, you can see realistic data of a CubeSat in orbit in space.
 
+:white_square_button: [Advanced Telemetry Activity Guide](https://docs.google.com/document/d/1oiz7nZ6sd_F2g17X1nC1E7DQoZa2aKzoAl7Qb98VuWE/edit?usp=sharing)
+
+> This activity allows students to determine the CubeSatSim’s status by interpreting telemetry data displayed in FoxTelem.  It simulates several conditions that may occur while a cubesat is in orbit.
+
 :white_square_button: [BME Sensor Activity Guide](https://docs.google.com/document/d/1pccbdmLtTOEgU6nijfw7MXe7M3bgSGm4xlbhdihW6No/edit?usp=sharing)
 
 > This activity explores the BME280 Pressure, Temperature, Altitude, and Humidity sensor in the CubeSatSim.  Here is a [BME Sensor Activity](https://docs.google.com/document/d/1aYrf8va_jPmyJNNUk-14tUK7_WqbNNsF01ip6F4PK24/edit?usp=sharing) handout.
