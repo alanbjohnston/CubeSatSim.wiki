@@ -8,7 +8,7 @@ These documents are offered with a Creative Commons By Attribution license, so y
 
 For each activity, there is an Activity Guide which has notes and sample data results, and a handout which could be given to students.
 
-### :white_square_button: [Listening Activity Guide](https://docs.google.com/document/d/1ucWbo1MPQTWswylgh9OFUQ0MwDYwveRGCFcfvaCpsds/edit?usp=sharing)
+:white_square_button: ### [Listening Activity Guide](https://docs.google.com/document/d/1ucWbo1MPQTWswylgh9OFUQ0MwDYwveRGCFcfvaCpsds/edit?usp=sharing)
 
 > You can perform this activity with just the CubeSatSim and a radio or SDR to listen to the sound of the different telemetry modes.   Here is a [Listening Activity](https://docs.google.com/document/d/1Tk4pWvN3O32nhk7zEzusE-EREPVuyABQhmvCX0S-lvY/edit?usp=sharing) handout.
 
