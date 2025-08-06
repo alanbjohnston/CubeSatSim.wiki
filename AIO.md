@@ -114,13 +114,13 @@ Open your Adafruit.io account and go to the Overview page.  Scroll down and you 
 
 <img src="https://CubeSatSim.org/v2/aio/aio12.jpeg" />
 
-Now we need to create a Dashboard to display the data.  Click on the Dashboard tab:
+Now we need to create a Dashboard to display the data.  Click on the Dashboards tab:
 
 <img src="https://CubeSatSim.org/v2/aio/aio13.jpeg" />
 
 Click the `New Dashboard` button:
 
-<img width="300" src="https://CubeSatSim.org/v2/aio/aio14.jpeg" />
+<img width="500" src="https://CubeSatSim.org/v2/aio/aio14.jpeg" />
 
 Give your Dashboard and name and a Description then select Create:
 
@@ -128,19 +128,19 @@ Give your Dashboard and name and a Description then select Create:
 
 Select `New Block` to display data:
 
-<img width="300" src="https://CubeSatSim.org/v2/aio/aio16.jpeg" />
+<img width="500" src="https://CubeSatSim.org/v2/aio/aio16.jpeg" />
 
 Select `Line Chart` for a moving graph:
 
-<img width="300" src="https://CubeSatSim.org/v2/aio/aio17.jpeg" />
+<img width="500" src="https://CubeSatSim.org/v2/aio/aio17.jpeg" />
 
 Select at least one Feed from the list, for example select `temperature` from the BME 280 sensor and select `Next step`:
 
-<img width="300" src="https://CubeSatSim.org/v2/aio/aio18.jpeg" />
+<img width="500" src="https://CubeSatSim.org/v2/aio/aio18.jpeg" />
 
 Give it a title, and select the Period or leave the default of 24 hours:
 
-<img width="300" src="https://CubeSatSim.org/v2/aio/aio19.jpeg" />
+<img width="500" src="https://CubeSatSim.org/v2/aio/aio19.jpeg" />
 
 Scroll down and select Create Block and you will see it in the Dashboard:
 
@@ -150,15 +150,25 @@ I found I needed to reload the Dashboard to start to see live data being display
 
 <img src="https://CubeSatSim.org/v2/aio/aio21.jpeg" />
 
+If you want the Dashboard to be visible to anyone else, you need to change the Privacy setting in the Dashboard Settings by selecting the Gear icon in the upper left:
+
 <img src="https://CubeSatSim.org/v2/aio/aio22.jpeg" />
 
-<img src="https://CubeSatSim.org/v2/aio/aio23.jpeg" />
+Select the `Dashboard Privacy` slider and you will get this confirmation box:
+
+<img width="400" src="https://CubeSatSim.org/v2/aio/aio23.jpeg" />
 
 <img src="https://CubeSatSim.org/v2/aio/aio24.jpeg" />
 
+After you select `Confirm`, the Dashboard will be visible to anyone on the internet with the URL:
+
 <img src="https://CubeSatSim.org/v2/aio/aio25.jpeg" />
 
+You can share the URL as adafruit.io/your_username/dashboards/dashboard_name where your_username is your Adafruit login and dashboard_name is what you called the Dashboard.  For my account ku2y for dashboard named CubeSatSim the URL would be:
+
 <img src="https://CubeSatSim.org/v2/aio/aio26.jpeg" />
+
+Here's how it looks in another browser:
 
 <img src="https://CubeSatSim.org/v2/aio/aio27.jpeg" />
 
