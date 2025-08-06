@@ -108,17 +108,31 @@ B. [Adafruit.io](http://adafruit.io/) Dashboard
 
 To display the data, follow these steps to setup your Dashboard:
 
+Open your Adafruit.io account and go to the Overview page.  Scroll down and you should see your CubeSatSim sensor data under `Live Data`.  You shouldn't see any errors under `Live Errors`:
+
 <img src="https://CubeSatSim.org/v2/aio/aio12.jpeg" />
+
+Now we need to create a Dashboard to display the data.  Click on the Dashboard tab:
 
 <img src="https://CubeSatSim.org/v2/aio/aio13.jpeg" />
 
+Click the New Dashboard: 
+
 <img src="https://CubeSatSim.org/v2/aio/aio14.jpeg" />
+
+Give your Dashboard and name and a Description then select Create:
 
 <img src="https://CubeSatSim.org/v2/aio/aio15.jpeg" />
 
+Select `New Block` to display data:
+
 <img src="https://CubeSatSim.org/v2/aio/aio16.jpeg" />
 
+Select `Line Chart` for a moving graph:
+
 <img src="https://CubeSatSim.org/v2/aio/aio17.jpeg" />
+
+Select at least one Feed from the list, for example select `temperature` from the BME 280 sensor and select `Next step`:
 
 <img src="https://CubeSatSim.org/v2/aio/aio18.jpeg" />
 
