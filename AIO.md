@@ -58,8 +58,9 @@ Click on the yellow key icon in the upper right to show you API key:
 
 Copy the two lines listed under "Arduino" that have these two lines:
 
-#define IO_USERNAME "your_username"
-#define IO_KEY "your_key"
+`#define IO_USERNAME "your_username"`
+
+`#define IO_KEY "your_key"`
 
 Paste them into the config.h file in Arduino:
 
@@ -67,8 +68,9 @@ Paste them into the config.h file in Arduino:
 
 Scroll down in the file and put your WiFi login information by editing these two lines:
 
-#define WIFI_SSID "your_ssid"
-#define WIFI_PASS "your_pass"
+`#define WIFI_SSID "your_ssid"`
+
+`#define WIFI_PASS "your_pass"`
 
 <img src="https://CubeSatSim.org/v2/aio/aio9.jpeg" />
 
