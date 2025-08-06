@@ -38,7 +38,7 @@ Note: You might need to widen the window to see this tab.
 
 Select the pulldown arrow and select Rename.
 
-<img width="600" src="https://CubeSatSim.org/v2/aio/aio2.jpeg" />
+<img width="700" src="https://CubeSatSim.org/v2/aio/aio2.jpeg" />
 
 At the bottom, edit the filename until it just says config.h
 
@@ -54,7 +54,7 @@ Open the Adafruit.io Overview page (The URL will be io.adafruit.com/your_usernam
 
 Click on the yellow key icon in the upper right to show you API key:
 
-<img src="https://CubeSatSim.org/v2/aio/aio7.jpg" />
+<img width="300" src="https://CubeSatSim.org/v2/aio/aio7.jpg" />
 
 Copy the two lines listed under "Arduino" that have these two lines:
 
