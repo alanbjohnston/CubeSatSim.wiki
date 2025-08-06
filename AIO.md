@@ -38,7 +38,7 @@ Note: You might need to widen the window to see this tab.
 
 Select the pulldown arrow and select Rename.
 
-<img width="700" src="https://CubeSatSim.org/v2/aio/aio2.jpeg" />
+<img width="650" src="https://CubeSatSim.org/v2/aio/aio2.jpeg" />
 
 At the bottom, edit the filename until it just says config.h
 
@@ -102,7 +102,7 @@ And:
 
 These messages will scroll by quickly, so you might need to uncheck the Autoscroll box in the Serial Monitor window to see them.
 
-<img width="500" src="https://CubeSatSim.org/v2/aio/aio11.jpeg" />
+<img width="700" src="https://CubeSatSim.org/v2/aio/aio11.jpeg" />
 
 If you see these messages, it indicates that your Pico W has connected to your WiFi and uploaded the sensor data using MQTT to the [Adafruit.io](http://adafruit.io/) cloud.
 
