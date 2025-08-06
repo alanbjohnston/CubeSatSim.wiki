@@ -32,57 +32,113 @@ To use this code, you will need to create a Free account at https://io.adafruit.
 
 You will need to configure your Adafruit.io account information and your WiFi credentials.  When you open the Payload_BME280_MPU6050_AIO.ino file inside the Arduino IDE v1.8 application, select the tab labeled edit_this_config_and_rename.h  
 
+<img src="https://CubeSatSim.org/v2/aio/aio1.jpeg" />
 
+Note: You might need to widen the window to see this tab.
 
-Select the pulldown arrow and select Rename
+Select the pulldown arrow and select Rename.
 
-
+<img src="https://CubeSatSim.org/v2/aio/aio2.jpeg" />
 
 At the bottom, edit the filename until it just says config.h
 
+<img src="https://CubeSatSim.org/v2/aio/aio3.jpeg" />
 
-
+<img src="https://CubeSatSim.org/v2/aio/aio4.jpeg" />
 
 Then select OK.
 
-Now edit these lines with your account info:
+Open the Adafruit.io Overview page (The URL will be io.adafruit.com/your_username/overview where your_username is your Adafruit login ID):
+
+<img src="https://CubeSatSim.org/v2/aio/aio6.jpeg" />
+
+Click on the yellow key icon in the upper right to show you API key:
+
+<img src="https://CubeSatSim.org/v2/aio/aio7.jpeg" />
+
+Copy the two lines listed under "Arduino" that have these two lines:
 
 #define IO_USERNAME "your_username"
 #define IO_KEY "your_key"
 
-And
+Paste them into the config.h file in Arduino:
+
+<img src="https://CubeSatSim.org/v2/aio/aio8.jpeg" />
+
+Scroll down in the file and put your WiFi login information by editing these two lines:
 
 #define WIFI_SSID "your_ssid"
 #define WIFI_PASS "your_pass"
 
+<img src="https://CubeSatSim.org/v2/aio/aio9.jpeg" />
 
+Connect your computer running the Arduino IDE to your Raspberry Pi Pico W on the Main PCB with a micro USB Cable.  
 
+Under Tools and Port, make sure your Pico W is selected.
 
+Compile and Upload the code using the Right Arrow icon in the top right.  If it works, you should end up with this message:
 
-You will need a micro USB cable to connect your computer to the Raspberry Pi Pico W.  Under Tools and Port, select your Pico from the list.
+<img src="https://CubeSatSim.org/v2/aio/aio10.jpeg" />
 
-Compile and Upload the code using the Right Arrow icon in the top right.
+If you get errors, it probably means you haven't selected the right Port or you are missing a required Arduino Library.  Go back to the [Adding New Sensors](https://github.com/alanbjohnston/CubeSatSim/wiki/Adding-New-Sensors) instructions and make sure you can upload code starting with Blink.
 
 If you open the Serial Monitor (Magnifying Glass icon in the top right of the window) you should see these messages, in addition to the usual payload and squelch messages:
 
-Connecting to Adafruit IO…
+`Connecting to Adafruit IO…`
 
-Successfully connected to Adafruit IO! Status: Adafruit IO connected.
+Then:
 
-Waiting to send Adafruit IO
+`Successfully connected to Adafruit IO! Status: Adafruit IO connected.`
 
-Sending to Adafruit IO -> 25.11 1013.85 -5.01 56.93 0.02 -0.08 1.03 
+And then:
 
+`Waiting to send Adafruit IO`
 
+And:
 
-That indicates that your Pico W has connected to your WiFi and uploaded the sensor data using MQTT to the [Adafruit.io](http://adafruit.io/) cloud.
+`Sending to Adafruit IO -> 25.11 1013.85 -5.01 56.93 0.02 -0.08 1.03 `
+
+These messages will scroll by quickly, so you might need to uncheck the Autoscroll box in the Serial Monitor window to see them.
+
+<img src="https://CubeSatSim.org/v2/aio/aio11.jpeg" />
+
+If you see these messages, it indicates that your Pico W has connected to your WiFi and uploaded the sensor data using MQTT to the [Adafruit.io](http://adafruit.io/) cloud.
 
 B. [Adafruit.io](http://adafruit.io/) Dashboard
 
 To display the data, follow these steps to setup your Dashboard:
 
+<img src="https://CubeSatSim.org/v2/aio/aio12.jpeg" />
 
-TBD
+<img src="https://CubeSatSim.org/v2/aio/aio13.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio14.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio15.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio16.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio17.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio18.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio19.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio20.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio21.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio22.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio23.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio24.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio25.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio26.jpeg" />
+
+<img src="https://CubeSatSim.org/v2/aio/aio27.jpeg" />
 
 
 C. Sensor Data Collection
