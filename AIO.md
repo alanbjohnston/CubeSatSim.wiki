@@ -54,7 +54,7 @@ Open the Adafruit.io Overview page (The URL will be io.adafruit.com/your_usernam
 
 Click on the yellow key icon in the upper right to show you API key:
 
-<img src="https://CubeSatSim.org/v2/aio/aio7.jpeg" />
+<img src="https://CubeSatSim.org/v2/aio/aio7.jpg" />
 
 Copy the two lines listed under "Arduino" that have these two lines:
 
