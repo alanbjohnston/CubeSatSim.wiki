@@ -52,9 +52,9 @@ Open the Adafruit.io Overview page (The URL will be io.adafruit.com/your_usernam
 
 <img src="https://CubeSatSim.org/v2/aio/aio6.jpeg" />
 
-Click on the yellow key icon in the upper right to show you API key:
+Select the yellow key icon in the upper right to show you API key:
 
-<img width="300" src="https://CubeSatSim.org/v2/aio/aio7.jpg" />
+<img width="500" src="https://CubeSatSim.org/v2/aio/aio7.jpg" />
 
 Copy the two lines listed under "Arduino" that have these two lines:
 
@@ -114,11 +114,11 @@ Open your Adafruit.io account and go to the Overview page.  Scroll down and you 
 
 <img src="https://CubeSatSim.org/v2/aio/aio12.jpeg" />
 
-Now we need to create a Dashboard to display the data.  Click on the Dashboards tab:
+Now we need to create a Dashboard to display the data.  Select the Dashboards tab:
 
 <img src="https://CubeSatSim.org/v2/aio/aio13.jpeg" />
 
-Click the `New Dashboard` button:
+Select the `New Dashboard` button:
 
 <img width="500" src="https://CubeSatSim.org/v2/aio/aio14.jpeg" />
 
@@ -138,7 +138,7 @@ Select at least one Feed from the list, for example select `temperature` from th
 
 <img width="500" src="https://CubeSatSim.org/v2/aio/aio18.jpeg" />
 
-Give it a title, and select the Period or leave the default of 24 hours:
+Give it Block Title, and select the desired Show History period:
 
 <img width="500" src="https://CubeSatSim.org/v2/aio/aio19.jpeg" />
 
@@ -156,9 +156,7 @@ If you want the Dashboard to be visible to anyone else, you need to change the P
 
 Select the `Dashboard Privacy` slider and you will get this confirmation box:
 
-<img width="400" src="https://CubeSatSim.org/v2/aio/aio23.jpeg" />
-
-<img src="https://CubeSatSim.org/v2/aio/aio24.jpeg" />
+<img width="400" src="https://CubeSatSim.org/v2/aio/aio24.jpeg" />
 
 After you select `Confirm`, the Dashboard will be visible to anyone on the internet with the URL:
 
