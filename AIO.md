@@ -1,4 +1,4 @@
-# MQTT with Adafruit AIO
+# MQTT with Adafruit.io - AIO
 
 These instructions are to configure the Raspberry Pi Pico W in the CubeSatSim Main board to connect to the Adafruit.io service over your WiFi network.
 
