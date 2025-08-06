@@ -118,7 +118,7 @@ Now we need to create a Dashboard to display the data.  Click on the Dashboard t
 
 <img src="https://CubeSatSim.org/v2/aio/aio13.jpeg" />
 
-Click the New Dashboard: 
+Click the New D`ashboard` button:
 
 <img src="https://CubeSatSim.org/v2/aio/aio14.jpeg" />
 
