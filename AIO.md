@@ -32,19 +32,19 @@ To use this code, you will need to create a Free account at https://io.adafruit.
 
 You will need to configure your Adafruit.io account information and your WiFi credentials.  When you open the Payload_BME280_MPU6050_AIO.ino file inside the Arduino IDE v1.8 application, select the tab labeled edit_this_config_and_rename.h  
 
-<img src="https://CubeSatSim.org/v2/aio/aio1.jpeg" />
+<img width="300" src="https://CubeSatSim.org/v2/aio/aio1.jpeg" />
 
 Note: You might need to widen the window to see this tab.
 
 Select the pulldown arrow and select Rename.
 
-<img src="https://CubeSatSim.org/v2/aio/aio2.jpeg" />
+<img width="400" src="https://CubeSatSim.org/v2/aio/aio2.jpeg" />
 
 At the bottom, edit the filename until it just says config.h
 
-<img src="https://CubeSatSim.org/v2/aio/aio3.jpeg" />
+<img width="300" src="https://CubeSatSim.org/v2/aio/aio3.jpeg" />
 
-<img src="https://CubeSatSim.org/v2/aio/aio4.jpeg" />
+<img width="300" src="https://CubeSatSim.org/v2/aio/aio4.jpeg" />
 
 Then select OK.
 
@@ -64,7 +64,7 @@ Copy the two lines listed under "Arduino" that have these two lines:
 
 Paste them into the config.h file in Arduino:
 
-<img src="https://CubeSatSim.org/v2/aio/aio8.jpeg" />
+<img width="300" src="https://CubeSatSim.org/v2/aio/aio8.jpeg" />
 
 Scroll down in the file and put your WiFi login information by editing these two lines:
 
@@ -72,15 +72,15 @@ Scroll down in the file and put your WiFi login information by editing these two
 
 `#define WIFI_PASS "your_pass"`
 
-<img src="https://CubeSatSim.org/v2/aio/aio9.jpeg" />
+<img width="300" src="https://CubeSatSim.org/v2/aio/aio9.jpeg" />
 
 Connect your computer running the Arduino IDE to your Raspberry Pi Pico W on the Main PCB with a micro USB Cable.  
 
 Under Tools and Port, make sure your Pico W is selected.
 
-Compile and Upload the code using the Right Arrow icon in the top right.  If it works, you should end up with this message:
+Compile and Upload the code using the Right Arrow icon in the top right.  If it works, you should end up with this message or something similar:
 
-<img src="https://CubeSatSim.org/v2/aio/aio10.jpeg" />
+<img width="300" src="https://CubeSatSim.org/v2/aio/aio10.jpeg" />
 
 If you get errors, it probably means you haven't selected the right Port or you are missing a required Arduino Library.  Go back to the [Adding New Sensors](https://github.com/alanbjohnston/CubeSatSim/wiki/Adding-New-Sensors) instructions and make sure you can upload code starting with Blink.
 
@@ -102,7 +102,7 @@ And:
 
 These messages will scroll by quickly, so you might need to uncheck the Autoscroll box in the Serial Monitor window to see them.
 
-<img src="https://CubeSatSim.org/v2/aio/aio11.jpeg" />
+<img width="300" src="https://CubeSatSim.org/v2/aio/aio11.jpeg" />
 
 If you see these messages, it indicates that your Pico W has connected to your WiFi and uploaded the sensor data using MQTT to the [Adafruit.io](http://adafruit.io/) cloud.
 
@@ -118,9 +118,9 @@ Now we need to create a Dashboard to display the data.  Click on the Dashboard t
 
 <img src="https://CubeSatSim.org/v2/aio/aio13.jpeg" />
 
-Click the New D`ashboard` button:
+Click the `New Dashboard` button:
 
-<img src="https://CubeSatSim.org/v2/aio/aio14.jpeg" />
+<img width="150" src="https://CubeSatSim.org/v2/aio/aio14.jpeg" />
 
 Give your Dashboard and name and a Description then select Create:
 
@@ -128,19 +128,25 @@ Give your Dashboard and name and a Description then select Create:
 
 Select `New Block` to display data:
 
-<img src="https://CubeSatSim.org/v2/aio/aio16.jpeg" />
+<img width="150" src="https://CubeSatSim.org/v2/aio/aio16.jpeg" />
 
 Select `Line Chart` for a moving graph:
 
-<img src="https://CubeSatSim.org/v2/aio/aio17.jpeg" />
+<img width="150" src="https://CubeSatSim.org/v2/aio/aio17.jpeg" />
 
 Select at least one Feed from the list, for example select `temperature` from the BME 280 sensor and select `Next step`:
 
-<img src="https://CubeSatSim.org/v2/aio/aio18.jpeg" />
+<img width="150" src="https://CubeSatSim.org/v2/aio/aio18.jpeg" />
 
-<img src="https://CubeSatSim.org/v2/aio/aio19.jpeg" />
+Give it a title, and select the Period or leave the default of 24 hours:
+
+<img width="150" src="https://CubeSatSim.org/v2/aio/aio19.jpeg" />
+
+Scroll down and select Create Block and you will see it in the Dashboard:
 
 <img src="https://CubeSatSim.org/v2/aio/aio20.jpeg" />
+
+I found I needed to reload the Dashboard to start to see live data being displayed:
 
 <img src="https://CubeSatSim.org/v2/aio/aio21.jpeg" />
 
