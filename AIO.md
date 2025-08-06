@@ -1,30 +1,16 @@
 # MQTT with Adafruit AIO
 
-AMSAT CubeSatSim – MQTT Activity Guide
-
-Introduction:
-
-In this activity, you will extend the CubeSatSim to support the MQTT protocol and view sensor data over WiFi.
-
-Materials:
-
-Most of the activities can be done with a fully assembled CubeSatSim with a solar panel removed to connect your computer to the micro USB port on the Raspberry Pi Pico W microcontroller on the Main board.
-
-Alternatively, these activities can also be performed with just the Board Stack or even just the Main board powered through the micro USB into the Raspberry Pi Pico microcontroller.
-
-You will need to be able to configure the Raspberry Pi Pico W to connect to your WiFi network and access the internet.
+These instructions are to configure the Raspberry Pi Pico W in the CubeSatSim Main board to connect to the Adafruit.io service over your WiFi network.
 
 You will need the Arduino IDE software installed on your computer and an account on [adafruit.io](http://adafruit.io/) to view the sensor data published using MQTT.  The code can be modified to use other IDEs.
 
-Having places that have different temperatures and humidity, such as indoors, outdoors inside a refrigerator or freezer  Always place the CubeSatSim inside a plastic bag so that it doesn’t touch any food.
-
-A. Adding MQTT Support to the Pico W
-
-MQTT is a protocol that makes it easy for Internet of Things (IoT) sensors to publish data to the internet cloud, where it can be stored and displayed.
+## Setup Arduino IDE Environment
 
 You will need to follow the steps here to get the Arduino IDE installed and libraries loaded so you can modify the code for the Raspberry Pi Pico W: [Adding New Sensors](https://github.com/alanbjohnston/CubeSatSim/wiki/Adding-New-Sensors)
 
 Instead of adding a new sensor, you should compile and upload this code: https://github.com/alanbjohnston/CubeSatSim/tree/master/stempayload/Payload_BME280_MPU6050_AIO which supports the built-in BME-280 and MPU-6050 sensors on the Main board and adds support for Adafruit.io
+
+## Configuring for Adafruit.io
 
 To use this code, you will need to create a Free account at https://io.adafruit.com/ 
 
@@ -106,7 +92,7 @@ These messages will scroll by quickly, so you might need to uncheck the Autoscro
 
 If you see these messages, it indicates that your Pico W has connected to your WiFi and uploaded the sensor data using MQTT to the [Adafruit.io](http://adafruit.io/) cloud.
 
-B. [Adafruit.io](http://adafruit.io/) Dashboard
+## Configuring the Adafruit.io Dashboard
 
 To display the data, follow these steps to setup your Dashboard:
 
@@ -170,26 +156,3 @@ Here's how it looks in another browser:
 
 <img src="https://CubeSatSim.org/v2/aio/aio27.jpeg" />
 
-
-C. Sensor Data Collection
-
-You can use this to collect sensor data over long periods of time, such as overnight.
-
-You could place your CubeSatSim in a container to protect it from the environment, then place it outdoors overnight to see changes in weather.
-
-To extend battery life, you can keep the USB-C cable plugged in when indoors or the cable could be plugged into an external battery if outdoors
-
-Alternatively, you could shutdown the CubeSatSim by using the push button, but if you don’t plug the RBF plug in, the Pico W will continue to be powered and will run on the batteries for at least twice as long as the CubeSatSim.
-
-You can get graphs such as these:
-
-TBD
-D. Using another MQTT Client
-
-You can get your feed data using any standard MQTT client.
-
-Download a free MQTT client for your phone or computer (e.g. MQTTool for iOS)
-
-Configure the Adafruit MQTT server and your login info.
-
-Subscribe to all feeds (e.g.  username/feeds/# ) or a particular feed (e.g.  username/feeds/temperature) and see the data arrive in realtime.
