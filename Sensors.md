@@ -9,8 +9,8 @@ Here are the parts you need:
 - BME280 sensor and 1x4 male pin header
 - MPU6050 sensor and 1x8 male pin header
 - Two 4.7k resistors (purple yellow red bands)
-- Solderless breadboard
-- Jumper wires (male to male and male to female)
+- Solderless breadboard such as https://www.amazon.com/California-JOS-Breadboard-Solderless-Distribution/dp/B0BRQX6G3T
+- Jumper wires (male to male and male to female) such as these https://www.amazon.com/dp/B0B2L66ZFM
 - Soldering iron, solder
 
 ## Soldering the Sensors
@@ -54,21 +54,31 @@ There are five columns of holes.  If you plug the BME280 into the first column, 
 
 Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.  Here is what you should see:
 
-    Reading mode
+    Starting!
 
-    CubeSatSim Pico v0.40 starting...
+    Starting Serial2 for optional GPS on JP12
  
-    Pico W detected!
-    Pi 3.3V: 1
-    Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!
-    Could not find a valid MPU6050 sensor, check wiring!
+    Calculating gyro offsets and storing in EEPROM
+ 
+    ========================================
+    calculate gyro offsets
 
-    OK BME280 26.20 1009.15 34.17 16.58 MPU6050 -0.0 0.1 0.0 -0.0 -0.0 0.0 GPS 0.0 0.0 0.0 TMP 0.0
+    DO NOT MOVE A MPU6050...
+
+    Done!!!
+
+    X : -3.38
+    Y : 1.47
+    Z : 3.07
+
+    Program will start after 3 seconds
+    ========================================
+
+    OK BME280 26.82 1009.22 33.60 17.22 MPU6050 0.0 0.0 0.0 0.0 0.0 0.0 GPS 0.0 0.0 0.0 TMP -0.14
 
 The `OK` is the status response.  The four numbers after the `BME280` are the temperature in Celsius, pressure in hPa, altitude in meters, and humidity in percentage read from the purple BME280 sensor.
 
 If you still get four zeros after the BME280, then there is a problem with the sensor.  Go to the Sensor Troubleshooting section later in this page.
-
 
 
 Unplug the Pico USB cable to your computer.
@@ -86,14 +96,10 @@ Here's how it should look:
 
 Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Arduino IDE then reopen it.  You should see:
 
-    Reading mode`
+    Starting!
 
-    CubeSatSim Pico v0.40 starting...`
+    Starting Serial2 for optional GPS on JP12
  
- 
-    Pico W detected!
-    Pi 3.3V: 1
-    Pi Zero present, so running Payload OK code instead of CubeSatSim code.Starting payload!
     Calculating gyro offsets and storing in EEPROM
  
     ========================================
@@ -108,12 +114,7 @@ Plug the Pico USB cable to your computer.  Close the Serial Monitor in the Ardui
     Z : 3.07
 
     Program will start after 3 seconds
-    ========================================ERROR! EEPROM commit failed
-
-    A07
-    0.00
-    0.00
-    0.00
+    ========================================
 
     OK BME280 26.82 1009.22 33.60 17.22 MPU6050 0.00 -0.13 0.15 -0.11 0.05 1.57 GPS 0.0 0.0 0.0 TMP -0.14
 
@@ -125,13 +126,13 @@ You can verify the BME data changes by breathing on the purple BME280 sensor the
 
 You can verify the MPU data changes by tilting the solder less breadboard on its side then looking at the output.  You should see the acceleration data change.
 
-## Installation in the STEM Payload Board
+## Installation in the Main Board
 
-Once the sensors are soldered and tested, you are ready to plug them into the STEM Payload board in the TBD step.
+Once the sensors are soldered and tested, you are ready to plug them into the sockets in the Main board.
 
-Make sure the STEM Payload board is powered down. The MPU sensor goes in the upper right side of the Pico board, while the BME sensor goes in the lower side.
+Make sure the Main board is powered down. The MPU sensor goes in the lower side of the Main board, while the BME sensor goes in the upper right side.
 
-Once you plug in the sensors, power up the Pico board.  Connect the Pico micro USB to your computer and run the Arduino Serial Monitor.
+Once you plug in the sensors, power up the Main board.  Connect the Main micro USB to your computer and run the Arduino Serial Monitor.
 
 You should see the same OK and payload data.
 
@@ -147,7 +148,7 @@ https://github.com/alanbjohnston/CubeSatSim/tree/master/stempayload/i2c_scanner
 
 Download this code, open it in the Arduino IDE, then upload this to your Pico and then open the Serial Monitor.  You should see:
 
-![STEM Payload PCB](https://countingfromzero.net/amsat/vb7/i2c_scanner.JPG)
+![Main PCB](https://countingfromzero.net/amsat/vb7/i2c_scanner.JPG)
 
 The blue MPU6050 should be at address 0x68 while the purple BME280 should be at address 0x76. If neither device is present on the I2C bus, make sure resistors are plugged in correctly and 4.7k Ohms in value. If one sensor shows up but not the other, it might be due to soldering on the sensor pins or due to a bad sensor board.
 
