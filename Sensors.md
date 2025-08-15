@@ -1,4 +1,4 @@
-## Sensors for CubeSatSim V2
+## Sensor Soldering and Testing for CubeSatSim
 
 These instructions are for soldering and testing the Sensors.
 
@@ -29,7 +29,7 @@ The sensors are now ready to test.
 
 ## Testing the Sensors
 
-We are going to test the sensors with the programmed Raspberry Pi Pico Board.  If it is programmed, when you power it up, after about twenty seconds, the green LED on the Pico should flash a Morse Code message.  If your Pico hasn't been programmed yet, follow theses instructions first [V2 Pico Software](Old-V2-Pico-Software).
+We are going to test the sensors with the programmed Raspberry Pi Pico Board.  If it is programmed, when you power it up, after about twenty seconds, the green LED on the Pico should flash a Morse Code message.  If your Pico hasn't been programmed yet, follow theses instructions first [Pico Software](2.-Software-Install#raspberry-pi-pico-software).
 
 Instead of plugging the Raspberry Pi Pico microcontroller into the breadboard, we are going to flip the Pico upside down and connect six pins to the breadboard using female to male jumper wires.  The bottom of the Pico has labels on each of the pins.
 
