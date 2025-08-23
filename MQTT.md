@@ -10,6 +10,8 @@ You will need to follow the steps here to get the Arduino IDE installed and libr
 
 Instead of adding a new sensor, you should compile and upload this code: https://github.com/alanbjohnston/CubeSatSim/tree/master/stempayload/Payload_BME280_MPU6050_AIO which supports the built-in BME-280 and MPU-6050 sensors on the Main board and adds support for Adafruit.io
 
+Here is a ZIP file of just the files you need: [Payload_BME280_MPU6050_AIO.zip](https://github.com/user-attachments/files/21951798/Payload_BME280_MPU6050_AIO.zip)
+
 ## Configuring for Adafruit.io
 
 To use this code, you will need to create a Free account at https://io.adafruit.com/ 
