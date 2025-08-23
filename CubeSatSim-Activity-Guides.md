@@ -40,5 +40,14 @@ For each activity, there is an Activity Guide which has notes and sample data re
 
 > This activity gives examples of how faults and failures on the CubeSatSim can be simulated and detected using the telemetry.
 
+
+:white_square_button: [Group Building Activity Guide](https://docs.google.com/document/d/17CMLUXeeGi4LeRghqjhskPIhDFT2py_ZbseCHODVagA/edit?usp=sharing)
+
+> This activity has suggestions on how a CubeSatSim can be built as a group activity.  It describes the division of work into four parallel paths spread over six one-hour sessions.
+
+:white_square_button: [MQTT Adafruit IO Activity Guide](https://docs.google.com/document/d/1t1bhNQxl9vE-9Sk9RXH_OkoqyfqIW1xToTSvwXGXFdw/edit?usp=sharing
+
+> This activity describes how to extend the CubeSatSim to support the MQTT protocol and view sensor data over WiFi. You will need to install the Arduino IDE (Integrated Development Environment) or have a Fox-in-a-Box Raspberry Ground Station which has this software pre-installed. You will need to recompile the Raspberry Pi Pico code after adding your local WiFi credentials.  After setting up a free account on Adafruit.io, your sensor data will be viewable on the internet on dashboard.
+
 Here is a handy [Glossary](Glossary) of terms and acronyms.
 
