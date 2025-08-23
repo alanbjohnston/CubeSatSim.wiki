@@ -146,7 +146,7 @@ modes are CW, FSK, BPSK, APRS, and SSTV.
 **MPU6050** – Is an IMU sensor that combines a gyroscope and accelerometer and uses a standard I2C bus
 for data communication.
 
-**MQTT** - Is an acronym for the Message Queuing Telemetry Transport Protocol which is used to publish data over the internet to a server known as a broker. It is commonly used in Internet of Things (IoT) networks.  The Adafruit.io is an example service that allows devices to connect to it using MQTT.
+**MQTT** - Is an acronym for the Message Queuing Telemetry Transport Protocol which is used to publish data over the internet to a server known as a broker. It is commonly used in Internet of Things (IoT) networks.  The [Adafruit.io](https://adafruit.io) is an example service that allows devices to connect to it using MQTT.
 
 **Nickel Metal Hydride** - Is a type of rechargeable battery used in the CubeSatSim. Also written as NiMH, these batteries are safer to use than Lithium batteries.
 
