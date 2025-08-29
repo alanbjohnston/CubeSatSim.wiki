@@ -115,7 +115,7 @@ You can also add a second Battery board.  You will need some extra standoffs to 
 
 Here is a very good larger solar panel that can replace one of the small solar panels: https://www.amazon.com/dp/B0CZ48NV7Z
 
-You can make a JST Y-cable by following these instructions.
+You can make a JST Y-cable by following these instructions.  This cable allows you to plug three solar panels for a side into the Solar board.
 
 You will need two JST extender cables https://www.adafruit.com/product/1131 and some heat shrink tubing or electrical tape to insulate the wires.
 
@@ -151,39 +151,45 @@ Slide the larger heat shrink tubing over the joint.
 
 Heat the heat shrink tubing to cover the joint.
 
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y9.jpeg" />
+
 Here's how you can make a folding solar panel:
 
 These instructions show these [150 mm x 86 mm solar panels](https://www.amazon.com/dp/B0CZ48NV7Z) but this works just as well with these [130 mm x 85 mm solar panels](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?langId=-1&storeId=10001&catalogId=10001&productId=2245298).  You will need 5 solar panels for this assembly, plus one more that mounts separately.
 
 You will need [6 JST wires](https://www.amazon.com/dp/B01DUC1O68) and [four hinges](https://www.amazon.com/dp/B0D6R73YCT)
 
-After soldering JST cables to the + and - terminals, cover the terminals of the - the solar panels with electrical tape.
+Solder the JST cables to the + and - terminals on each of the six solar panels. On two solar panels, cover all exposed terminals on the solar panels with electrical tape as shown here:
 
-<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold1.jpeg" />
+<img width="600" alt="hinged panels" src="http://cubesatsim.org/v2/2u/fold1.jpg" />
 
 Lay out three solar panels with four hinges as shown.  With the panels facing down, the hinge pin should be facing up.  The distance between panels should be 16 mm.  The hinges should not be centered, but instead offset so that the pin is at the edge of the outer solar panel.  One set of hinges should be at the bottom of the panel.  The other set of hinges should be 120 mm higher.
 
 Secure the hinges to the panels with hot glue or double stick tape:
 
-<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold2.jpeg" />
+<img width="600" alt="Jhinged panels" src="http://cubesatsim.org/v2/2u/fold2.jpeg" />
 
 Lay out the two panels with the taped terminal along side the outer solar panels, but upside down:
 
-<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold3.jpeg" />
+<img width="600" alt="hinged panels" src="http://cubesatsim.org/v2/2u/fold3.jpg" />
 
 Flip the panel over and secure to the other panel with hot glue or double stick tape.
 
-<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold4.jpeg" />
+<img width="600" alt="hinged panels" src="http://cubesatsim.org/v2/2u/fold4.jpeg" />
 
 Here's how the assembly of 5 solar panels looks:
 
-<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold5.jpeg" />
+<img width="600" alt="hinged panels" src="http://cubesatsim.org/v2/2u/fold5.jpeg" />
 
-<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold6.jpeg" />
+<img width="600" alt="hinged panels" src="http://cubesatsim.org/v2/2u/fold6.jpeg" />
 
 Cut two strips of velcro or double stick tape to secure to the frame.
 
-<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold7.jpeg" />
+<img width="600" alt="hinged panels" src="http://cubesatsim.org/v2/2u/fold7.jpeg" />
+
+Here's the assembly with two JST Y-cables ready to mount and plug into the Solar board:
+
+<img width="600" alt="hinged panels" src="http://cubesatsim.org/v2/2u/fold10.jpeg" />
 
 Here's how the assembly looks attached to the 2U frame:
 
