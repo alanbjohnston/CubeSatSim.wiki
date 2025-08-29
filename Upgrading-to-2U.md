@@ -141,27 +141,55 @@ Slide the small heat shrink tube over the solder joints.
 
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y6.jpeg" />
 
+Heat the heat shrink tubing so it covers the joint.
+
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y7.jpeg" />
+
+Slide the larger heat shrink tubing over the joint.
 
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y8.jpeg" />
 
+Heat the heat shrink tubing to cover the joint.
+
 Here's how you can make a folding solar panel:
+
+These instructions show these [150 mm x 86 mm solar panels](https://www.amazon.com/dp/B0CZ48NV7Z) but this works just as well with these [130 mm x 85 mm solar panels](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?langId=-1&storeId=10001&catalogId=10001&productId=2245298).  You will need 5 solar panels for this assembly, plus one more that mounts separately.
+
+You will need [6 JST wires](https://www.amazon.com/dp/B01DUC1O68) and [four hinges](https://www.amazon.com/dp/B0D6R73YCT)
+
+After soldering JST cables to the + and - terminals, cover the terminals of the - the solar panels with electrical tape.
 
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold1.jpeg" />
 
+Lay out three solar panels with four hinges as shown.  With the panels facing down, the hinge pin should be facing up.  The distance between panels should be 16 mm.  The hinges should not be centered, but instead offset so that the pin is at the edge of the outer solar panel.  One set of hinges should be at the bottom of the panel.  The other set of hinges should be 120 mm higher.
+
+Secure the hinges to the panels with hot glue or double stick tape:
+
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold2.jpeg" />
+
+Lay out the two panels with the taped terminal along side the outer solar panels, but upside down:
 
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold3.jpeg" />
 
+Flip the panel over and secure to the other panel with hot glue or double stick tape.
+
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold4.jpeg" />
+
+Here's how the assembly of 5 solar panels looks:
 
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold5.jpeg" />
 
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold6.jpeg" />
 
+Cut two strips of velcro or double stick tape to secure to the frame.
+
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold7.jpeg" />
 
+Here's how the assembly looks attached to the 2U frame:
+
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold8.jpeg" />
+
+Now attach the last solar panel to the opposite side of the frame.
 
 Here's how it looks:
 
