@@ -115,4 +115,38 @@ You can also add a second Battery board.  You will need some extra standoffs to 
 
 Here is a very good larger solar panel that can replace one of the small solar panels: https://www.amazon.com/dp/B0CZ48NV7Z
 
+You can make a JST Y-cable by following these instructions:
 
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y1.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y2.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y3.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y4.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y6.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y6.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y7.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y8.jpeg" />
+
+Here's how you can make a folding solar panel:
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold1.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold2.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold3.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold4.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold5.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold6.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold7.jpeg" />
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold8.jpeg" />
