@@ -156,7 +156,7 @@ Here's how it looks:
 
 <img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%201.jpeg" />
 
-<img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%202.jpeg" />
+<img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open2.jpeg" />
 
 <img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%203.jpeg" />
 
