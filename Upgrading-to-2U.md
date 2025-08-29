@@ -115,17 +115,29 @@ You can also add a second Battery board.  You will need some extra standoffs to 
 
 Here is a very good larger solar panel that can replace one of the small solar panels: https://www.amazon.com/dp/B0CZ48NV7Z
 
-You can make a JST Y-cable by following these instructions:
+You can make a JST Y-cable by following these instructions.
+
+You will need two JST extender cables https://www.adafruit.com/product/1131 and some heat shrink tubing or electrical tape to insulate the wires.
 
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y1.jpeg" />
 
+Cut the extender cables so you have two female connectors and one male connector.
+
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y2.jpeg" />
+
+Strip the insulation from the wire ends.  Slide the large heat shrink tube over the male wire.
 
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y3.jpeg" />
 
+On the female wires, twist then solder the red wires together and the black wires together.  Cut two pieces of the smaller heat shrink tube and slide over the wires.
+
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y4.jpeg" />
 
-<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y6.jpeg" />
+Solder the red wires together and the black wires together.  
+
+<img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y5.jpeg" />
+
+Slide the small heat shrink tube over the solder joints.
 
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/y6.jpeg" />
 
