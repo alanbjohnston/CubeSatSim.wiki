@@ -150,3 +150,30 @@ Here's how you can make a folding solar panel:
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold7.jpeg" />
 
 <img width="600" alt="JST Y-cable" src="http://cubesatsim.org/v2/2u/fold8.jpeg" />
+
+Here's how it looks:
+
+
+<img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%201.jpeg" />
+
+<img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%202.jpeg" />
+
+<img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%203.jpeg" />
+
+<img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%204.jpeg" />
+
+<img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%205.jpeg" />
+
+<img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%206.jpeg" />
+
+<img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%207.jpeg" />
+
+<img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%208.jpeg" />
+
+<img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%209.jpeg" />
+
+<img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%2010.jpeg" />
+
+<img width="600" alt="2U folding panels" src="http://cubesatsim.org/v2/2u/2U%20open%2011.jpeg" />
+
+
