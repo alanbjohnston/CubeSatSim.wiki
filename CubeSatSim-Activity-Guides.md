@@ -14,7 +14,7 @@ For each activity, there is an Activity Guide which has notes and sample data re
 
 :white_square_button: [Telemetry Activity Guide](https://docs.google.com/document/d/1pqGaFdGKmvQAjt_bG64nGjRbEnUvWNPDsiUiXDs9LT4/edit?usp=sharing)
 
-> This activity takes you through using FoxTelem to view all the different types of information known as telemetry transmitted by the CubeSatSim.  With a turntable and LED lamp, you can see realistic data of a CubeSat in orbit in space.
+> This activity takes you through using FoxTelem to view all the different types of information known as telemetry transmitted by the CubeSatSim.  With a turntable and LED lamp, you can see realistic data of a CubeSat in orbit in space.  Here is a [Telemetry Activity](https://docs.google.com/document/d/1bQd_WqbFq8dtbPOGDQL9YNX04X665QznsuF__bVbMxw/edit?usp=sharing) handout.
 
 :white_square_button: [Advanced Telemetry Activity Guide](https://docs.google.com/document/d/1oiz7nZ6sd_F2g17X1nC1E7DQoZa2aKzoAl7Qb98VuWE/edit?usp=sharing)
 
