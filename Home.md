@@ -4,7 +4,7 @@ The CubeSatSim(TM) is a low cost satellite emulator that runs on solar panels an
 
 This page is for the new v2.0 hardware (blue boards, v2.0 and later).
 
-<img width="300" alt="CubeSatSim v2" src="https://CubeSatSim.org/v2/cubesatsim%20v2%20complete.png">
+<img width="200" alt="CubeSatSim v2" src="https://CubeSatSim.org/v2/cubesatsim%20v2%20complete.png">
 
 If you have the v1.2 hardware (white PCBs) or earlier, then you need these wiki pages: https://CubeSatSim.org/wiki-v1
 
