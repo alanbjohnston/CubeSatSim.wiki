@@ -51,3 +51,6 @@ For each activity, there is an Activity Guide which has notes and sample data re
 
 Here is a handy [Glossary](Glossary) of terms and acronyms.
 
+These activity guides have been developed by a core CubeSatSim team at AMSAT: Fredric Raab, KK6NOW, Mark Samis, KD2XS, David White, WD6DRI, and Alan Johnston, KU2Y.
+
+
