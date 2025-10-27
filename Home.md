@@ -50,9 +50,9 @@ Here are the changes between the v1.2 and the v2.0 hardware and software.
 - Battery board now has integrated voltage and current sensor and stronger holder with better performance
 - Simpler electrical power system with no boost converter or charge control circuit
 - Kits can be built with through hole parts except for a few SMT parts.  Fully assembled boards will be available in the future using SMT parts
-- Easily connect additional sensors for the Raspberry Pi Zero the Qwiic connector system
+- Easily connect additional sensors for the Raspberry Pi Zero 2 the Qwiic connector system
 
-Here are the four boards that make up the complete board stack.  Left to right: Raspberry Pi Zero WH with Pi Camera, Battery Board, Main Board with FM module, and Solar Board.
+Here are the four boards that make up the complete board stack.  Left to right: Raspberry Pi Zero 2 WH with Pi Camera, Battery Board, Main Board with FM module, and Solar Board.
 
 <img width="1000" alt="CubeSatSim v2" src="https://CubeSatSim.org/v2/3%20boards.jpg">
 
@@ -74,7 +74,7 @@ Here is a block diagram of the design:
 
 Parts List Bill of Materials (BOM) to build the CubeSatSim is available here.  Make a copy of this spreadsheet: https://CubeSatSim.org/bom
 
-Here is a photo of a kit of parts.  Boxed in red are the parts from Digikey, yellow parts from Amazon, blue parts from AMSAT, green parts from various places (use rpilocator.com to find in stock Pi Zero WH), and pink is the 3D parts you print yourself:
+Here is a photo of a kit of parts.  Boxed in red are the parts from Digikey, yellow parts from Amazon, blue parts from AMSAT, green parts from various places (use rpilocator.com to find in stock Pi Zero 2 WH), and pink is the 3D parts you print yourself:
 
 ![parts](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/2feae1dd-438a-4923-9f9d-465522a20fdf)
 
