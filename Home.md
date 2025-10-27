@@ -12,6 +12,10 @@ If you have the beta v1.3 hardware (blue PCBs), the v2.0 instructions are almost
 
 Here are some **Quick Start Guides** for the operation of the CubeSatSim https://CubeSatSim.org/qsg
 
+For information about the AMSAT STEM education program based on the CubeSatSim, see https://cubesatsim.org/EducatorsGuide
+
+For STEM activities to do with the CubeSatSim, see the https://cubesatsim.org/ActivityGuides
+
 The Bill of Materials (BOM) is here:
 
 https://cubesatsim.org/bom
