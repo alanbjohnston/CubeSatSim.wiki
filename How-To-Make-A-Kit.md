@@ -124,7 +124,7 @@ Here's how the parts are packed in the box:
 
 <img src="https://cubesatsim.org/v2/packing/pack5.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/pack6.jpeg" width="600"></img>
+<img src="https://cubesatsim.org/v2/packing/pack6b.jpeg" width="600"></img>
 
 <img src="https://cubesatsim.org/v2/packing/pack7.jpeg" width="600"></img>
 
