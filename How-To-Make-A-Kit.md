@@ -80,6 +80,15 @@ The instruction sheet is printed in color on double sided sheet of glossy paper 
 
 <img src="https://cubesatsim.org/v2/instructions.jpg" width="200"></img>
 
+
+9. Wrapping
+
+<img src="https://cubesatsim.org/v2/pack/wrap1.jpeg" width="200"></img>
+
+10. Packing
+
+<img src="https://cubesatsim.org/v2/pack/pack1.jpeg" width="200"></img>
+
 9. Tools
 
 You need a very small Philips screwdriver to assemble the kit.  I buy these tiny ones in bulk: https://www.amazon.com/dp/B01MEDA9KD
