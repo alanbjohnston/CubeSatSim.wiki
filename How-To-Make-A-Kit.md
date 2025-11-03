@@ -70,7 +70,39 @@ You need to have all four frame parts printed.  Make sure all the screw holes ar
 
 You need to have a piece of velcro or double sided tape to attach the solar panels.  I cut the velcro into 6" (15cm) lengths.
 
-8. Packaging
+8. Wrapping
+
+Now, the boards and other parts need to be wrapped in antistatic bubble wrap:
+
+<img src="https://cubesatsim.org/v2/packing/wrap1.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/wrap2.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/wrap3.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/wrap4.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/wrap5.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/wrap6.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/wrap7.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/wrap8.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/wrap9.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/wrap10.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/wrap11.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/wrap12.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/wrap13.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/wrap14.jpeg" width="200"></img>
+
+9. Packing
 
 I use a 12"x9"x4" black box (https://www.amazon.com/Hoikwo-Shipping-Corrugated-Cardboard-Packaging/dp/B09DSNGK6Q/) with an AMSAT sticker on it https://www.zazzle.com/amsat_logo_sticker-256012899667172752
 
@@ -80,16 +112,36 @@ The instruction sheet is printed in color on double sided sheet of glossy paper 
 
 <img src="https://cubesatsim.org/v2/instructions.jpg" width="200"></img>
 
-
-9. Wrapping
-
-<img src="https://cubesatsim.org/v2/packing/wrap1.jpeg" width="200"></img>
-
-10. Packing
+Here's how the parts are packed in the box:
 
 <img src="https://cubesatsim.org/v2/packing/pack1.jpeg" width="200"></img>
 
-9. Tools
+<img src="https://cubesatsim.org/v2/packing/pack2.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/pack3.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/pack4.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/pack5.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/pack6.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/pack7.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/pack8.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/pack9.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/pack10.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/pack11.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/pack12.jpeg" width="200"></img>
+
+<img src="https://cubesatsim.org/v2/packing/pack13.jpeg" width="200"></img>
+
+
+8. Tools
 
 You need a very small Philips screwdriver to assemble the kit.  I buy these tiny ones in bulk: https://www.amazon.com/dp/B01MEDA9KD
 
