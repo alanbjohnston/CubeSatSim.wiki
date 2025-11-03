@@ -74,9 +74,9 @@ You need to have a piece of velcro or double sided tape to attach the solar pane
 
 Now, the boards and other parts need to be wrapped in antistatic bubble wrap:
 
-<img src="https://cubesatsim.org/v2/packing/wrap1.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap1.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/wrap2.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap2.jpeg" width="600"></img>
 
 <img src="https://cubesatsim.org/v2/packing/wrap3.jpeg" width="200"></img>
 
@@ -124,15 +124,15 @@ Here's how the parts are packed in the box:
 
 <img src="https://cubesatsim.org/v2/packing/pack5.jpeg" width="200"></img>
 
-<img src="https://cubesatsim.org/v2/packing/pack6.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack6.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/pack7.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack7.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/pack8.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack8.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/pack9.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack9.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/pack10.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack10.jpeg" width="600"></img>
 
 <img src="https://cubesatsim.org/v2/packing/pack11.jpeg" width="200"></img>
 
