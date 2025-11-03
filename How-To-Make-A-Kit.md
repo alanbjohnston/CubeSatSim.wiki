@@ -78,29 +78,29 @@ Now, the boards and other parts need to be wrapped in antistatic bubble wrap:
 
 <img src="https://cubesatsim.org/v2/packing/wrap2.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/wrap3.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap3.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/wrap4.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap4.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/wrap5.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap5.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/wrap6.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap6.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/wrap7.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap7.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/wrap8.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap8.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/wrap9.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap9.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/wrap10.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap10.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/wrap11.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap11.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/wrap12.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap12.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/wrap13.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap13.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/wrap14.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap14.jpeg" width="600"></img>
 
 9. Packing
 
@@ -114,15 +114,15 @@ The instruction sheet is printed in color on double sided sheet of glossy paper 
 
 Here's how the parts are packed in the box:
 
-<img src="https://cubesatsim.org/v2/packing/pack1.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack1.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/pack2.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack2.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/pack3.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack3.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/pack4.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack4.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/pack5.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack5.jpeg" width="600"></img>
 
 <img src="https://cubesatsim.org/v2/packing/pack6.jpeg" width="600"></img>
 
@@ -134,11 +134,11 @@ Here's how the parts are packed in the box:
 
 <img src="https://cubesatsim.org/v2/packing/pack10.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/pack11.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack11.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/pack12.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack12.jpeg" width="600"></img>
 
-<img src="https://cubesatsim.org/v2/packing/pack13.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack13.jpeg" width="600"></img>
 
 
 8. Tools
