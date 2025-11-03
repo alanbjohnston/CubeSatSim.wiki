@@ -83,11 +83,11 @@ The instruction sheet is printed in color on double sided sheet of glossy paper 
 
 9. Wrapping
 
-<img src="https://cubesatsim.org/v2/pack/wrap1.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/wrap1.jpeg" width="200"></img>
 
 10. Packing
 
-<img src="https://cubesatsim.org/v2/pack/pack1.jpeg" width="200"></img>
+<img src="https://cubesatsim.org/v2/packing/pack1.jpeg" width="200"></img>
 
 9. Tools
 
