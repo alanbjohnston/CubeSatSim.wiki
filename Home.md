@@ -2,7 +2,7 @@
 
 The CubeSatSim(TM) is a low cost satellite emulator that runs on solar panels and batteries, transmits UHF radio telemetry, has a 3D printed frame, and can be extended by additional sensors and modules.  This project is sponsored by the not-for-profit [Radio Amateur Satellite Corporation, AMSAT®](https://amsat.org).
 
-This page is for the new v2.0 hardware (blue boards, v2.0 and later).
+This page is for the new v2.1 (and v2.0) hardware (blue boards, v2.0 and later).
 
 <img width="500" alt="CubeSatSim v2" src="https://CubeSatSim.org/v2/cubesatsim%20v2%20complete.png">
 
@@ -54,7 +54,7 @@ Here are the changes between the v1.2 and the v2.0 hardware and software.
 
 Here are the four boards that make up the complete board stack.  Left to right: Raspberry Pi Zero 2 WH with Pi Camera, Battery Board, Main Board with FM module, and Solar Board.
 
-<img width="1000" alt="CubeSatSim v2" src="https://CubeSatSim.org/v2/3%20boards.jpg">
+<img width="1000" alt="CubeSatSim v2" src="https://CubeSatSim.org/v2/packing/BoardStack2.1.jpeg">
 
 Here is the built board stack:
 
