@@ -102,7 +102,7 @@ Here are the steps to build a CubeSatSim:
 
 Here is this [page in PDF](https://cubesatsim.org/pages/v2.1/Home-alanbjohnston:CubeSatSim%20Wiki.pdf)
 
-Here is a single 35MB PDF with all the [Wiki Instructions for the CubeSatSim](https://cubesatsim.org/pages/v2.0/CubeSatSim%20v2.0%20Wiki%20Instructions.pdf)
+Here is a single 35MB PDF with all the [Wiki Instructions for the CubeSatSim](https://cubesatsim.org/pages/v2.1/CubeSatSim%20Wiki%20Instructions%20v2.1)
 
 ## Glossary
 
