@@ -100,7 +100,7 @@ Here are the steps to build a CubeSatSim:
 
 [9. Final Testing](9.-Final-Testing)
 
-Here is this [page in PDF](https://cubesatsim.org/pages/v2.1/Home%20·%20alanbjohnston-CubeSatSim%20Wiki.pdf)
+Here is this [page in PDF](https://cubesatsim.org/pages/v2.1/Home-alanbjohnston:CubeSatSim%20Wiki.pdf)
 
 Here is a single 35MB PDF with all the [Wiki Instructions for the CubeSatSim](https://cubesatsim.org/pages/v2.0/CubeSatSim%20v2.0%20Wiki%20Instructions.pdf)
 
