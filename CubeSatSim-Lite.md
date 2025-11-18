@@ -4,7 +4,7 @@ Coming soon is the new CubeSatSim Lite - an all new board that provides the func
 
 Coming soon - the CubeSatSim Lite v2:
 
-<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteComplete.jpg" />
+<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteComplete.jpeg" />
 
 The new v2 Lite has:
 * FM transceiver board
@@ -15,9 +15,9 @@ The Lite runs the same software as the full CubeSatSim but uses simulated teleme
 
 Here is the top and bottom of the assembled Lite board:
 
-<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteTop.jpg" />
+<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteTop.jpeg" />
 
-<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteBottom.jpg" />
+<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteBottom.jpeg" />
 
 The circuit board for the CubeSatSim Lite vB5 is shown here
 
