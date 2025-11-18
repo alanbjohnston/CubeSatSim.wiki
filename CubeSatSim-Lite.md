@@ -4,7 +4,7 @@ Coming soon is the new CubeSatSim Lite - an all new board that provides the func
 
 Coming soon - the CubeSatSim Lite v2:
 
-<img width="320" height="312" alt="image" src="https://github.com/user-attachments/assets/2662b958-43d7-417e-8d2a-30718f00a5df" />
+<img width="320" height="312" alt="image" src="https://CubeSatSim.org/v2/lite/LiteComplete.png" />
 
 The new v2 Lite has:
 * FM transceiver board
