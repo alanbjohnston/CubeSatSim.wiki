@@ -1,4 +1,6 @@
-Coming soon is the new CubeSatSim Lite - an all new board that provides the functionality of the CubeSatSim but without the cost and complexity of batteries and solar panels.
+The CubeSatSim Lite is a single PCB that provides the functionality of the CubeSatSim but without the cost and complexity of batteries and solar panels.
+
+This page is for the current v2 version.  For the Beta versions (white boards), see https://github.com/alanbjohnston/CubeSatSim/wiki/CubeSatSim-Lite-Beta-vB5  
 
 # CubeSatSim Lite
 
