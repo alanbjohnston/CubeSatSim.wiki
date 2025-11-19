@@ -21,9 +21,11 @@ Here is the top and bottom of the assembled Lite board:
 
 <img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteBottom.jpg" />
 
-The circuit board for the CubeSatSim Lite vB5 is shown here
+The circuit board for the CubeSatSim Lite v2.0.1 is shown here
 
-![CubeSatSim Lite](https://github.com/alanbjohnston/CubeSatSim/blob/6d5e4c5d065027698221baaf4114365077564d11/hardware/lite/v2/cubesatsim-Lite-v2.0.1_top.png)
+![CubeSatSim Lite Top](https://github.com/alanbjohnston/CubeSatSim/blob/6d5e4c5d065027698221baaf4114365077564d11/hardware/lite/v2/cubesatsim-Lite-v2.0.1_top.png)
+
+![CubeSatSim Lite Bottom](https://github.com/alanbjohnston/CubeSatSim/blob/6d5e4c5d065027698221baaf4114365077564d11/hardware/lite/v2/cubesatsim-Lite-v2.0.1_bottom.png)
 
 The CubeSatSim Lite board has all SMD components except for the GPIO connector and will be available at the AMSAT Store fully assembled.
 
