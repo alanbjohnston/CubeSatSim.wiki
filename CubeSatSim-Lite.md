@@ -27,7 +27,7 @@ The circuit board for the CubeSatSim Lite v2.0.1 is shown here
 
 ![CubeSatSim Lite Bottom](https://github.com/alanbjohnston/CubeSatSim/blob/6d5e4c5d065027698221baaf4114365077564d11/hardware/lite/v2/cubesatsim-Lite-v2.0.1_bottom.png)
 
-The CubeSatSim Lite board has all SMD components except for the GPIO connector and will be available at the AMSAT Store fully assembled.
+The CubeSatSim Lite board can be built with through-hole or SMD components and will be available at the AMSAT Store fully assembled.
 
 ![CubeSatSim Lite](http://countingfromzero.net/amsat/vb5/lite_vb5_built.jpg)
 
