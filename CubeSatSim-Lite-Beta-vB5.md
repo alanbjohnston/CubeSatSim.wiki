@@ -1,4 +1,6 @@
-This page is for the Beta v0.5 CubeSatSim Lite.  For the latest v2 version of the CubeSatSim Lite see https://github.com/alanbjohnston/CubeSatSim/wiki/CubeSatSim-Lite
+This page is for the Beta vB5 CubeSatSim Lite.  For the latest v2 version of the CubeSatSim Lite see https://github.com/alanbjohnston/CubeSatSim/wiki/CubeSatSim-Lite
+
+For the Beta vB1 see https://github.com/alanbjohnston/CubeSatSim/wiki/vB1-CubeSat-Simulator-Lite-vB1
 
 # CubeSatSim Lite Beta
 
