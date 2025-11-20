@@ -6,7 +6,7 @@ This page is for the current v2 version.  For the Beta versions (white boards), 
 
 Here is the new CubeSatSim Lite v2:
 
-<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteComplete.jpg" />
+<img width="750" alt="image" src="http://cubesatsim.org/v2/lite/LiteComplete.jpg" />
 
 The new v2 Lite has:
 * FM transceiver board
@@ -17,9 +17,9 @@ The Lite runs the same software as the full CubeSatSim but uses simulated teleme
 
 Here is the top and bottom of the assembled Lite board:
 
-<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteTop.jpg" />
+<img width="750" alt="image" src="http://cubesatsim.org/v2/lite/LiteTop.jpg" />
 
-<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteBottom.jpg" />
+<img width="750" alt="image" src="http://cubesatsim.org/v2/lite/LiteBottom.jpg" />
 
 The circuit board for the CubeSatSim Lite v2.0.1 is shown here
 
