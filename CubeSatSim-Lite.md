@@ -39,7 +39,7 @@ Here is a set of videos about the CubeSatSim Lite: https://cubesatsim.org/lite-v
 
 You can make your CubeSatSim Lite look like a real CubeSatSim with these additional parts:
 
-<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteInFrame.jpg" />
+<img alt="image" src="http://cubesatsim.org/v2/lite/LiteInFrame.jpg" />
 
 The additional parts needed are to the right of the yellow line in the photo:
 - USB Power Pack that fits inside the frame https://avidopower.com/product/avido-cube-2600mah-pocket-sized-smart-portable-power-bank-charger/
@@ -58,6 +58,10 @@ Here's how it looks assembled:
 <img width="500" alt="image" src="http://cubesatsim.org/v2/lite/IMG_6679.jpeg" />
 
 <img width="500" alt="image" src="http://cubesatsim.org/v2/lite/IMG_6676.jpeg" />
+
+Here's how the standoffs are installed:
+
+<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteStandoffsFrame.jpg" />
 
 Here are the four sides:
 
