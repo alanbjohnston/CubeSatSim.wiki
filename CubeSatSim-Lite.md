@@ -29,9 +29,7 @@ The circuit board for the CubeSatSim Lite v2.0.1 is shown here
 
 The CubeSatSim Lite board can be built with through-hole or SMD components and will be available at the AMSAT Store fully assembled.
 
-![CubeSatSim Lite](http://countingfromzero.net/amsat/vb5/lite_vb5_built.jpg)
-
-The BOM is available here: https://docs.google.com/spreadsheets/d/1v_T4uaTjKZPN4c26VVDA-Z5S3OZPmDB2Mxq0PVaXGuc/edit?usp=sharing
+The BOM is available here:
 
 The CubeSatSim Lite runs the same software as the CubeSatSim but it generates simulated telemetry.  The parameters are randomly generated each time it restarts.
 
@@ -39,16 +37,26 @@ Here is the ReadMe for the CubeSatSim Lite: https://cubesatsim.org/download/cube
 
 Here is a set of videos about the CubeSatSim Lite: https://cubesatsim.org/lite-videos
 
-A fully assembled CubeSatSim Lite board is shown here running:
+You can make your CubeSatSim Lite look like a real CubeSatSim with these additional parts:
 
-![CubeSatSim Lite](http://countingfromzero.net/amsat/vb5/lite_vb5_running.jpg)
+<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteInFrame.jpg" />
 
-Here is one with a small USB power pack, Pi Camera, and mounted in a 3D printed 1U frame:
+The additional parts needed are to the right of the yellow line in the photo:
+- USB Power Pack
+- Short micro USB to USB cable
+- 23mm standoffs (2)
+- 11mm standoffs (2)
+- Extra long SMA coax cables (2)
+- Frame (4 parts)
+- M3 plastic screws (8) and nuts (8) for frame
+- M2 plastic screws (2) and nuts (2) for the camera
 
-![CubeSatSim Lite](https://countingfromzero.net/amsat/lite_in_frame1.jpg)![CubeSatSim Lite](https://countingfromzero.net/amsat/lite_in_frame2.jpg)
+Here's how it looks assembled:
+
+<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/IMG_6679.jpeg" />
 
 Here is the schematic for the CubeSatSim Lite Board
 
-https://github.com/alanbjohnston/CubeSatSim/blob/master/hardware/lite/vB5/cubesatsim-lite-0.5_schematic.pdf
+https://github.com/alanbjohnston/CubeSatSim/blob/master/hardware/lite/v2/cubesatsim-Lite-v2.0.1_schematic.pdf
 
 Back to the [CubeSat Simulator Wiki Home](Home)
