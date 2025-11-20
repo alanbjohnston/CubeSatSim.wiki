@@ -55,6 +55,22 @@ Here's how it looks assembled:
 
 <img width="500" alt="image" src="http://cubesatsim.org/v2/lite/IMG_6679.jpeg" />
 
+<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/IMG_6676.jpeg" />
+
+Here are the four sides:
+
+<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/IMG_6680.jpeg" />
+
+<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/IMG_6681.jpeg" />
+
+<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/IMG_6682.jpeg" />
+
+<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/IMG_6683.jpeg" />
+
+<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/IMG_6684.jpeg" />
+
+
+
 Here is the schematic for the CubeSatSim Lite Board
 
 https://github.com/alanbjohnston/CubeSatSim/blob/master/hardware/lite/v2/cubesatsim-Lite-v2.0.1_schematic.pdf
