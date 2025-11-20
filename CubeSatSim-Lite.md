@@ -42,14 +42,16 @@ You can make your CubeSatSim Lite look like a real CubeSatSim with these additio
 <img width="500" alt="image" src="http://cubesatsim.org/v2/lite/LiteInFrame.jpg" />
 
 The additional parts needed are to the right of the yellow line in the photo:
-- USB Power Pack
-- Short micro USB to USB cable
-- 23mm standoffs (2)
-- 11mm standoffs (2)
-- Extra long SMA coax cables (2)
-- Frame (4 parts)
-- M3 plastic screws (8) and nuts (8) for frame
-- M2 plastic screws (2) and nuts (2) for the camera
+- USB Power Pack that fits inside the frame https://avidopower.com/product/avido-cube-2600mah-pocket-sized-smart-portable-power-bank-charger/
+- Short micro USB to USB cable https://www.amazon.com/dp/B003YKX6W2
+- 23mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2118-2545-SS/10073382
+- 11mm standoffs (2) https://www.digikey.com/en/products/detail/würth-elektronik/970110151/6174769
+- Extra long SMA coax cables (2) https://www.digikey.com/en/products/detail/taoglas-limited/CAB-01043/25550308
+- Frame (4 parts) https://github.com/alanbjohnston/CubeSatSim/tree/master/hardware/frame/v2.0
+- M3 plastic screws for frame (8) https://www.digikey.com/en/products/detail/50M030050P012/145-50M030050P012-ND/11639796
+- M3 plastic nuts for frame (8) https://www.digikey.com/en/products/detail/709940300/732-12637-ND/9488341
+- M2 plastic screws (2) for the camera https://www.digikey.com/en/products/detail/essentra-components/50M020040H012/11638003
+- M2 plastic nuts (2) for the camera https://www.digikey.com/en/products/detail/essentra-components/04M020040HN/9677098
 
 Here's how it looks assembled:
 
@@ -60,8 +62,6 @@ Here's how it looks assembled:
 Here are the four sides:
 
 <img width="500" alt="image" src="http://cubesatsim.org/v2/lite/IMG_6680.jpeg" />
-
-<img width="500" alt="image" src="http://cubesatsim.org/v2/lite/IMG_6681.jpeg" />
 
 <img width="500" alt="image" src="http://cubesatsim.org/v2/lite/IMG_6682.jpeg" />
 
