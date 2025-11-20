@@ -50,7 +50,7 @@ The additional parts needed are to the right of the yellow line in the photo:
 - Frame (4 parts) https://github.com/alanbjohnston/CubeSatSim/tree/master/hardware/frame/v2.0
 - M3 plastic screws for frame (8) https://www.digikey.com/en/products/detail/50M030050P012/145-50M030050P012-ND/11639796
 - M3 plastic nuts for frame (8) https://www.digikey.com/en/products/detail/709940300/732-12637-ND/9488341
-- M2 plastic screws (2) for the camera https://www.digikey.com/en/products/detail/essentra-components/50M020040H012/11638003
+- M2 plastic screws (2) for the camera https://www.digikey.com/en/products/detail/essentra-components/50M020040P012/11638163
 - M2 plastic nuts (2) for the camera https://www.digikey.com/en/products/detail/essentra-components/04M020040HN/9677098
 
 Here's how it looks assembled:
