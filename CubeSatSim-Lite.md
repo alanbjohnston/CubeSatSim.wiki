@@ -29,7 +29,7 @@ The circuit board for the CubeSatSim Lite v2.0.1 is shown here
 
 The CubeSatSim Lite board can be built with through-hole or SMD components and will be available at the AMSAT Store fully assembled.
 
-The BOM is available here:
+The BOM is available here: https://CubeSatSim.org/bom-lite
 
 The CubeSatSim Lite runs the same software as the CubeSatSim but it generates simulated telemetry.  The parameters are randomly generated each time it restarts.
 
