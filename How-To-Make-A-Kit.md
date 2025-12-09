@@ -70,7 +70,7 @@ You need to have all four frame parts printed.  Make sure all the screw holes ar
 
 You need to have a piece of velcro or double sided tape to attach the solar panels.  I cut the velcro into 6" (15cm) lengths.
 
-8. Wrapping
+### 8. Wrapping
 
 Now, the boards and other parts need to be wrapped in antistatic bubble wrap:
 
