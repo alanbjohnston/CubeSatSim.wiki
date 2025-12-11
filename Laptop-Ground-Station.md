@@ -60,6 +60,8 @@ After a few seconds, you will see the Ubuntu boot menu
 
 You don't need to select anything in this menu.  After 5 seconds Ubuntu will boot and you will see the AMSAT desktop and FoxTelem will run.
 
+### 4. Go Back to Windows
+
 To go back to Windows, just shutdown then remove the Flash Drive.  
 
 Select the menu in the top right corner of the screen
@@ -74,7 +76,7 @@ Next time you power up, Windows will run normally.
 
 To go back to the Ground Station software, repeat Step 2.
 
-### 4. Use the Ground Station Software 
+### 5. Use the Ground Station Software 
 
 ![Ground Station Desktop](https://cubesatsim.org/v2/desktop.jpg)
 
