@@ -74,6 +74,8 @@ Select the power button icon then select Power Off
 
 ![Ubuntu Boot Menu](https://cubesatsim.org/v2/power_off.jpeg)
 
+Unplug the Flash Drive.
+
 Next time you power up, Windows will run normally.  
 
 To go back to the Ground Station software, repeat Step 2.
