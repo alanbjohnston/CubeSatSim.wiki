@@ -4,7 +4,7 @@ _**Note that this doesn't change anything on Windows or install anything on your
 
 <img width="200" alt="USB Flash Drive" src="https://bulkmemorycards.com/wp-content/uploads/2020/01/FD1-BLK-Swivel-Open-1-e1580400362750.jpg.webp">  <img height="200" alt="Ground Station Desktop" src="https://cubesatsim.org/v2/desktop.jpg">
 
-Just download the disk image file and write it to a 16 GB or larger USB Flash Drive.  
+Just download the disk image file and write it to a 32 GB or larger USB Flash Drive.  
 
 When you follow the steps below, your laptop will use the Flash Drive and you will have the full set of ground station software features available on the Raspberry Pi as the Fox-in-a-Box!
 
