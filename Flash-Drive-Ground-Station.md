@@ -1,6 +1,6 @@
 If you have Windows laptop (or any laptop or PC that is x86/AMD), you can make a USB Flash Drive to get a fully featured CubeSatSim Ground Station without having to install anything.  
 
-<img width="200" alt="USB Flash Drive" src="https://bulkmemorycards.com/wp-content/uploads/2020/01/FD1-BLK-Swivel-Open-1-e1580400362750.jpg.webp">  <img width="200" alt="Ground Station Desktop" src="https://cubesatsim.org/v2/desktop.jpg">
+<img width="200" alt="USB Flash Drive" src="https://bulkmemorycards.com/wp-content/uploads/2020/01/FD1-BLK-Swivel-Open-1-e1580400362750.jpg.webp">  <img height="200" alt="Ground Station Desktop" src="https://cubesatsim.org/v2/desktop.jpg">
 
 Just download the disk image file and write it to a 16 GB or larger USB Flash Drive.  
 
