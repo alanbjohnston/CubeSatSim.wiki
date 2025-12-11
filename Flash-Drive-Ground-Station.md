@@ -10,7 +10,7 @@ Here are the exact steps.
 
 You can either download the disk image and write it, or you can write it without downloading.  The URL for the image is
 
-https://CubeSatSim.org/download/ubuntu-groundstation.iso.zip
+https://CubeSatSim.org/download/flash-drive-groundstation.iso.zip
 
 The file is about 8GB.  You don't need to unzip it to its full size of 16 GB.
 
