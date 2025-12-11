@@ -1,5 +1,3 @@
-# Laptop Ground Station
-
 If you have Windows laptop (or any laptop or PC that is x86/AMD), you can make a USB Flash Drive to get a fully featured CubeSatSim Ground Station without having to install anything.  
 
 Just download the disk image file and write it to a 16 GB or larger USB Flash Drive.  
@@ -66,7 +64,7 @@ To go back to Windows, just shutdown then remove the Flash Drive.
 
 Select the menu in the top right corner of the screen
 
-![Ubuntu Boot Menu](https://cubesatsim.org/v2/top_right.jpg)
+![Ubuntu Boot Menu](https://cubesatsim.org/v2/right_corner.jpg)
 
 Select Power Off
 
