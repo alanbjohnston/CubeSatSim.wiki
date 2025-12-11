@@ -1,49 +1,54 @@
 # Laptop Ground Station
 
-If you have Windows laptop (or any laptop or PC that is x86/AMD), you can use this USB disk image to get a fully featured CubeSatSim Ground Station without having to install anything.  Just download the disk image file and write it to a 16 GB or larger USB flash drive.  When you reboot your computer, it will boot to Ubuntu and you will have the full set of ground station software features available on the Raspberry Pi as the Fox-in-a-Box!
+If you have Windows laptop (or any laptop or PC that is x86/AMD), you can make a USB Flash Drive to get a fully featured CubeSatSim Ground Station without having to install anything.  
 
-### 1. Create the USB flash drive using BelanaEtcher.
+Just download the disk image file and write it to a 16 GB or larger USB Flash Drive.  
+
+When you follow the steps below, your laptop will use the Flash Drive and you will have the full set of ground station software features available on the Raspberry Pi as the Fox-in-a-Box!
+
+Here are the exact steps.
+
+### 1. Create the USB Flash Drive using BelenaEtcher.
 
 You can either download the disk image and write it, or you can write it without downloading.  The URL for the image is
 
-https://CubeSatSim.org/download/ubuntu-desktop.iso.zip
+https://CubeSatSim.org/download/ubuntu-groundstation.iso.zip
 
 The file is about 8GB.  You don't need to unzip it to its full size of 16 GB.
 
 You can download BalenaEtcher here https://etcher.balena.io
 
-Run BalenaEtcher, select the URL or the downloaded ZIP file, select your USB flash drive then select Flash.
+Run BalenaEtcher, select the URL or the downloaded ZIP file, select your USB flash drive then select Flash!
 
 ![](https://cubesatsim.org/v2/BalanaEtcher.jpg)
 
-Your flash drive is now ready!
+It will take 15-20 minutes to write it.
+
+Your Ground Station Flash Drive is now ready!
 
 ### 2. Configure Windows to use the Flash Drive
 
-You need to tell Windows to use the Flash Drive instead of starting Windows normally.  The easiest way to do this is to go to Settings and select System.
-
-/Recovery and select Restart Now.  Follow the screen prompts to Choose An Option as Use A Device then USB Storage, then select your USB flash drive to start the Ubuntu boot process.
-
+You need to tell Windows to use the Flash Drive instead of starting Windows normally.  The easiest way to do this is to go to Settings and select System.  Then select Recovery. 
 
 ![](https://cubesatsim.org/v2/system.jpg)
 
-Then select Recovery 
+Then, with the Flash Drive plugged into your computer, select Restart Now 
 
 ![](https://cubesatsim.org/v2/recovery.jpg)
 
-Then, with the Flash Drive plugged into your computer, select Restart Now 
+Select Restart Now again
 
 ![](https://cubesatsim.org/v2/restart_now.jpg)
 
-3. Use the Flash Drive
+### 3. Select the Flash Drive
 
-If you followed Step 2 with the Flash Drive plugged in, you then need to select it.
+If you followed Step 2 with the Flash Drive plugged in, you next need to select it.
 
-The men will ask you to Choose An Option.  Use the cursor keys to select Use A Device.
+The menu will ask you to Choose An Option.  Use the cursor keys to select Use A Device.
 
 ![](https://cubesatsim.org/v2/Choose_An_Option.jpg)
 
-Then use the cursor keys to select USB Storage
+Then use the cursor keys to select USB Storage (IMPORTANT: If there is an option that says "Ubuntu" DO NOT SELECT IT - if you do, it will use a different Ubuntu installation, not the Flash Drive)
 
 ![](https://cubesatsim.org/v2/Use_A_Device.jpg)
 
@@ -55,10 +60,22 @@ After a few seconds, you will see the Ubuntu boot menu
 
 You don't need to select anything in this menu.  After 5 seconds Ubuntu will boot and you will see the AMSAT desktop and FoxTelem will run.
 
-To go back to Windows, just shutdown then remove the Flash Drive.  Next time you power up, Windows will run normally.  
+To go back to Windows, just shutdown then remove the Flash Drive.  
+
+Select the menu in the top right corner of the screen
+
+![Ubuntu Boot Menu](https://cubesatsim.org/v2/top_right.jpg)
+
+Select Power Off
+
+![Ubuntu Boot Menu](https://cubesatsim.org/v2/power_off.jpg)
+
+Next time you power up, Windows will run normally.  
 
 To go back to the Ground Station software, repeat Step 2.
 
 ### 4. Use the Ground Station Software 
+
+![Ground Station Desktop](https://cubesatsim.org/v2/desktop.jpg)
 
 You can run software in the [FIABv4 Beta](FIABv4-Beta) image (except for the FUNcube Telem which hasn't been installed yet).
