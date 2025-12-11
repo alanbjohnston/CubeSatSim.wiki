@@ -66,11 +66,11 @@ To go back to Windows, just shutdown then remove the Flash Drive.
 
 Select the menu in the top right corner of the screen
 
-![Ubuntu Boot Menu](https://cubesatsim.org/v2/right_corner.jpg)
+![Ubuntu Boot Menu](https://cubesatsim.org/v2/right_corner.jpeg)
 
 Select the power button icon then select Power Off
 
-![Ubuntu Boot Menu](https://cubesatsim.org/v2/power_off.jpg)
+![Ubuntu Boot Menu](https://cubesatsim.org/v2/power_off.jpeg)
 
 Next time you power up, Windows will run normally.  
 
