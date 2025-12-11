@@ -80,4 +80,4 @@ To go back to the Ground Station software, repeat Step 2.
 
 ![Ground Station Desktop](https://cubesatsim.org/v2/desktop.jpg)
 
-You can run software in the [FIABv4 Beta](FIABv4-Beta) image (except for the FUNcube Telem which hasn't been installed yet).
+You can run the same software as in the [FIABv4 Beta](FIABv4-Beta) image (except for the FUNcube Telem which hasn't been installed yet).
