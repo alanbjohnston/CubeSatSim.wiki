@@ -3,7 +3,7 @@ If you have Windows laptop (or any laptop or PC that is x86/AMD), you can use th
 1. Create the USB flash drive using BelanaEtcher.
 
 
-![](https://cubesatsim.org/v2/BalenaEtcher.jpg)
+![](https://cubesatsim.org/v2/BalanaEtcher.jpg)
 
 
 2. In Windows, go to Settings/System/Recovery and select Restart Now.  Follow the screen prompts to Choose An Option as Use A Device then USB Storage, then select your USB flash drive to start the Ubuntu boot process.
