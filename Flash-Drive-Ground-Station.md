@@ -1,5 +1,7 @@
 If you have Windows laptop (or any laptop or PC that is x86/AMD), you can make a USB Flash Drive to get a fully featured CubeSatSim Ground Station without having to install anything.  
 
+![USB Flash Drive](https://bulkmemorycards.com/wp-content/uploads/2020/01/FD1-BLK-Swivel-Open-1-e1580400362750.jpg.webp)
+
 Just download the disk image file and write it to a 16 GB or larger USB Flash Drive.  
 
 When you follow the steps below, your laptop will use the Flash Drive and you will have the full set of ground station software features available on the Raspberry Pi as the Fox-in-a-Box!
