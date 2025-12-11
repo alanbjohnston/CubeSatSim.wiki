@@ -76,7 +76,7 @@ Next time you power up, Windows will run normally.
 
 To go back to the Ground Station software, repeat Step 2.
 
-### 5. Use the Ground Station Software 
+### 5. Using the Ground Station Software 
 
 ![Ground Station Desktop](https://cubesatsim.org/v2/desktop.jpg)
 
