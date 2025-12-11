@@ -66,7 +66,7 @@ Select the menu in the top right corner of the screen
 
 ![Ubuntu Boot Menu](https://cubesatsim.org/v2/right_corner.jpg)
 
-Select Power Off
+Select the power button icon then select Power Off
 
 ![Ubuntu Boot Menu](https://cubesatsim.org/v2/power_off.jpg)
 
