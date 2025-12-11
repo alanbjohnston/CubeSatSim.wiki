@@ -54,7 +54,7 @@ Then use the cursor keys to select USB Storage (IMPORTANT: If there is an option
 
 Then select your Flash Drive in the list (the easiest way is to notice the size of the drive in GB).
 
-After a few seconds, you will see the Ubuntu boot menu
+After a few seconds, you will see the Ubuntu boot menu which is mainly a black screen with this in the top left:
 
 ![Ubuntu Boot Menu](https://cubesatsim.org/v2/grub2.jpg)
 
