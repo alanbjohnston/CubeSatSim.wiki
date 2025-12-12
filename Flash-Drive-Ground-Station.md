@@ -1,4 +1,4 @@
-If you have Windows laptop (or any laptop or PC that is x86/AMD), you can make a USB Flash Drive to get a fully featured CubeSatSim Ground Station without having to install anything.  
+If you have Windows laptop (or any laptop or PC that is x86/AMD), you can make a USB Flash Drive to get a fully featured RTL-SDR CubeSatSim Ground Station without having to install anything.  
 
 _**Note that this doesn't change anything on Windows or install anything on your hard drive - once you restart and unplug the flash drive, your computer goes back to exactly as it was!**_
 
@@ -63,6 +63,8 @@ After a few seconds, you will see the Ubuntu boot menu which is mainly a black s
 ![Ubuntu Boot Menu](https://cubesatsim.org/v2/grub2.jpg)
 
 You don't need to select anything in this menu.  After 5 seconds Ubuntu will boot and you will see the AMSAT desktop and FoxTelem will run.
+
+Make sure your RTL-SDR is plugged in!
 
 ### 4. Go Back to Windows
 
