@@ -8,7 +8,7 @@ Just download the disk image file and write it to a 32 GB or larger USB Flash Dr
 
 When you follow the steps below, your laptop will use the Flash Drive and you will have the full set of ground station software features available on the Raspberry Pi as the Fox-in-a-Box!
 
-Note that you will need two USB connectors on your computer (or a USB hub): one for the flash drive, the other for the RTL-SDR radio dongle.
+Note that you will need two USB connectors on your computer (or a USB hub): one for the flash drive, the other for the RTL-SDR radio dongle.  Also the RTL-SDR dongle is wider than a USB connector, so if your two USB ports are side-by-side, you might need an extender cable such as this https://www.amazon.com/gp/product/B00NH136GE?th=1 
 
 Here are the exact steps.
 
