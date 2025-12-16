@@ -66,6 +66,8 @@ You don't need to select anything in this menu.  After 5 seconds Ubuntu will boo
 
 Make sure your RTL-SDR is plugged in!
 
+When you restart or shutdown and startup with the flash drive still plugged in, the ground station will load.  To switch back to Windows, follow the steps in the next section.
+
 ### 4. Go Back to Windows
 
 To go back to Windows, just shutdown then remove the Flash Drive.  
