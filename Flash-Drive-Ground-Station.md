@@ -8,7 +8,7 @@ Just download the disk image file and write it to a 32 GB or larger USB Flash Dr
 
 When you follow the steps below, your laptop will use the Flash Drive and you will have the full set of ground station software features available on the Raspberry Pi as the Fox-in-a-Box!
 
-The username is `pi` and password is `raspberry` for this image so it is identical to the Fox-in-a-Box image.
+**The username is `pi` and password is `raspberry` for this image so it is identical to the Fox-in-a-Box image.**
 
 Note that you will need two USB connectors on your computer (or a USB hub): one for the flash drive, the other for the RTL-SDR radio dongle.  Also the RTL-SDR dongle is wider than a USB connector, so if your two USB ports are side-by-side, you might need an extender cable such as this https://www.amazon.com/gp/product/B00NH136GE?th=1 
 
@@ -70,7 +70,7 @@ Make sure your RTL-SDR is plugged in!
 
 When you restart or shutdown and startup with the flash drive still plugged in, the ground station will load.  
 
-You won't need to login, but the username is `pi` and password is `raspberry` for this image so it is identical to the Fox-in-a-Box image.
+**You won't need to login, but the username is `pi` and password is `raspberry` for this image so it is identical to the Fox-in-a-Box image.**
 
 To switch back to Windows, follow the steps in the next section.
 
