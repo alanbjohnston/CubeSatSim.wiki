@@ -25,7 +25,7 @@ Here is the PDF instructions: http://cubesatsim.org/download/kit-instructions.pd
 
 Here are the Digikey parts (D):
 
-<img width="508" alt="Digikey Parts" src="https://github.com/user-attachments/assets/871df861-6b9e-43e1-895e-1ee4841709b5">
+<img width="510" height="477" alt="digikey-parts" src="https://github.com/user-attachments/assets/e9354c4d-0de1-4dda-9126-8dd90d2a5bc2" />
 
 Here is are some [unboxing and other videos](https://www.youtube.com/playlist?list=PL-pgyk1pc4_PTffYlS4EU1Hv0Z_w2AcSS)
 
