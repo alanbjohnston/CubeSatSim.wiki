@@ -212,3 +212,14 @@ If you enable CTCSS or CDCSS on your HT receiver, you can verify that the CubeSa
 Don't forget to set the PL codes to 0 when you are finished to turn them off! 
 
 Here are tables of CTCSS (https://www.hitechwireless.com/ctcss-codes/) and DCS (https://www.buytwowayradios.com/blog/2022/11/chart-of-standard-dcs-codes.html) codes and frequencies.
+
+## Command and Control using another CubeSatSim
+
+If you have two CubeSatSims (or a CubeSatSim and a Lite), you can use one to transmit APRS commands to the other.  Here's how you do it.
+
+On the CubeSatSim that you will use to send commands, you need to swap the transmit and receive frequencies using the `CubeSatSim/config -F` command (if the default frequencies are in use on the other CubeSatSim, you want to set it to transmit on 435 MHz and receive on 434.9 MHz).
+
+The best way to test this setup is to put both CubeSatSim into APRS mode (`CubeSatSim/config -a` command) and make sure Command and Control is enabled for APRS/DTMF (`CubeSatSim/config -T` command).  Then look at the Command and Control log on the CubeSatSim using the `CubeSatSim/log -c` command and you should see APRS packet sent by the other CubeSatSim.
+
+On the commanding CubeSatSim, use the `CubeSatSim/config -A` command to send a command.  You can change to any of the 7 modes or turn the beacon on or off.
+
