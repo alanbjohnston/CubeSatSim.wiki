@@ -55,6 +55,10 @@ DTMF commands are sent by transmitting FM (pressing and holding the PTT on your 
 
      To select CW mode, transmit DTMF 5#
 
+     To select Repeater mode, transmit DTMF 6#
+
+     To select FUNcube mode, transmit DTMF 7#
+
      To turn transmission of telemetry on or off, transmit DTMF 10#
 
 ### APRS Commands
@@ -72,6 +76,10 @@ Here are the APRS commands:
      To select SSTV mode, transmit an APRS packet with `MODE=s` somewhere in it
 
      To select CW mode, transmit an APRS packet with `MODE=m` somewhere in it
+
+     To select Repeater mode, transmit an APRS packet with `MODE=e` somewhere in it
+
+     To select FUNcube mode, transmit an APRS packet with `MODE=j` somewhere in it
 
      To turn transmission of telemetry on or off, transmit an APRS packet with `MODE=o` somewhere in it where o is the Letter O.
 
