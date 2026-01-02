@@ -25,7 +25,7 @@ This is set with the command CubeSatSim/config -H  In this mode, the battery low
 
 5. GPS Module
 
-You can add a serial GPS module to the CubeSatSim or Lite which provides tracking capability.  However, you shouldn't rely on this as the only tracker on your balloon - you should have another GPS tracker as well.
+You can add a serial GPS module to the CubeSatSim or Lite which provides tracking capability. Here's some discussion about how to do this: https://github.com/alanbjohnston/CubeSatSim/discussions/406 However, you shouldn't rely on this as the only tracker on your balloon - you should have another GPS tracker as well.
 
 6. Script to cycle between modes.
 
