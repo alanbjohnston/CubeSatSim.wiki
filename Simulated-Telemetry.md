@@ -23,7 +23,7 @@ In addition to simulating telemetry, the CubeSatSim software can also simulate f
 
 Failure modes 1-10 can be seen in FoxTelem, while failure modes 5 and 8-11 can be seen in APRS, failure modes 1-6 and 11 can be seen in CW, and only failure modes 5 and 11 can be see in SSTV.
 
-Failures can be simulated with either real or simulated telemetry, depending on which mode the CubeSatSim is.  If the CubeSatSim is not in the simulated telemetry mode, but a failure is simulated, the simulated telemetry indication will be set (e.g S`imulated Telemetry ON` in FoxTelem or the letter `S` in other modes) but only the failure is simulated - the rest of the values are actual sensor data.
+Failures can be simulated with either real or simulated telemetry, depending on which mode the CubeSatSim is.  If the CubeSatSim is not in the simulated telemetry mode, but a failure is simulated, the simulated telemetry indication will be set (e.g `Simulated Telemetry ON` in FoxTelem or the letter `S` in other modes) but only the failure is simulated - the rest of the values are actual sensor data.
 
 
 
