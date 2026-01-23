@@ -3,9 +3,9 @@ The CubeSatSim can generate simulated realistic telemetry, in addition to real t
 Simulated telemetry can be useful if no sensor is present, such as the CubeSatSim Lite that has no built-in sensors, or it can be useful when generating real telemetry isn't convenient.  For example, if you don't have sunlight or a lamp and turntable, simulated telemetry is more interesting than static values.
 
 You can tell if simulated telemetry is happening by:
-* Listening to the CW ID when the CubeSatSim powers up.  If you hear the letter `S` after the callsign, it means simulated telemetry is active.
+* Listening to the CW ID when the CubeSatSim powers up.  If you hear the letter `S` after the callsign, it means simulated telemetry is active. (You may also hear the letter `C` before the `S` which indicates that command and control is active.)
 * In FoxTelem, for FSK or BPSK mode, under `Computer Software`, it will say `Simulated Telemetry ON`
-* In APRS or CW Mode after the `hi hi` and the battery voltage and current, the letter `S` indicates that the telemetry is simulated.
+* In APRS or CW Mode after the `hi hi` and the battery voltage and current, the letter `S` indicates that the telemetry is simulated. (You may also see the letter `C` before the `S` which indicates that command and control is active.)
 * In SSTV mode, the letter `S` after the callsign and battery voltage and current on Pi Camera images indicates that the telemetry is simulated.
 * Typing the command `CubeSatSim/config` in the Pi Zero 2 and looking for `Simulated Telemetry is ON`.  However, if simulated telemetry is automatically turned on, it will show `Simulated Telemetry is OFF` with this command.
 
