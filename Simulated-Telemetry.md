@@ -20,6 +20,8 @@ Each time the CubeSatSim restarts, a new set of simulated parameters will be gen
 
 For the simulated payload telemetry, one of two possible configurations are chosen at random.  One is simulated sensor telemetry if the CubeSatSim was in space, and the other is if the CubeSatSim is on the ground.  You can switch between these modes by pressing and releasing the pushbutton which will randomly pick a new configuration.
 
+For information about Simulated Failure Mode, see https://github.com/alanbjohnston/CubeSatSim/wiki/Simulated-Failures
+
 
 
 
