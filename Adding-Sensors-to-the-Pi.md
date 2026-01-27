@@ -6,9 +6,16 @@ The sensors are added to the I2C Bus 1 on the Raspberry Pi Zero 2.  This can be 
 
 If you have the v2.2 software, a BME280 or MPU6050 will be automatically detected and configured on power up.  Automatic simulated telemetry will be turned off if a BME or MPU sensor is plugged into the Lite.
 
-You can read the sensors with this command:
+You can read the sensors with these commands:
+
+      cd
+      raspberry-pi-bme280/bme280
+      MPU6050-C-CPP-Library-for-Raspberry-Pi/mpu6050
+
 
 The MPU should be calibrated by having it not moving in the horizontal position (+Z facing up) and type this command:
+
+      MPU6050-C-CPP-Library-for-Raspberry-Pi/mpu6050 c
 
 
 
