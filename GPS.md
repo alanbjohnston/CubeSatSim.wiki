@@ -34,6 +34,20 @@ The GPS coordinates will then be used in APRS packets.
 
 ## Lite Board Testing
 
+First, make sure GPS is enabled on the Pi Zero 2 by typing `CubeSatSim/config -u` The default gpsd configuration will work for many GPS modules.  If yours uses a different bps than 9600, then you might need to edit the /etc/defaults/gpsd file.
+
+To see if your GPS module is wired up correctly, the `gpsmon` and you should get a display similar to below that updates about every second:
+
+<img width="567" height="343" alt="gpsmon_no_lock" src="https://github.com/user-attachments/assets/35224a93-def0-4531-8eaf-0446b0f2e330" />
+
+You won't get a latitude or longitude displayed until your GPS has a good view of the sky and has been powered up for about 15 minutes.
+
+Put the CubeSatSim into APRS mode using the pushbutton (press and hold until the green LED blinks once then release) or typing the command `CubeSatSim/config -a`
+
+If you decode the APRS packet, you should see `GPS 0.0 0.0 0.0` in the telemetry string.  When the GPS module has a lock (typically after 15 minutes outside with a good view of the sky), the latitude, longitude and altitude will replace the three zeros.
+
+
+
 
 
 ## Receiving APRS Packets
