@@ -1,12 +1,12 @@
 These are the exact steps I used to create the Pi image, so  you can recreate it if you want:
 
 You will need:
-* Raspberry Pi Zero W or Pi Zero 2
+* Raspberry Pi Zero W or Pi Zero 2 W (Pi Zero 2 W is preferred since the Pi Zero W won't fully work with Command and Control)
 * micro USB cable to power the Pi Zero
 * micro SD card 16GB or larger as storage for the Pi Zero
 * Computer with micro SD card writer or USB adapter to remotely log into the Pi Zero
 
-First, use the Raspberry Pi Imager to write a `Raspberry Pi OS (Legacy, 32-bit) Lite` image to your SD card.
+First, use the Raspberry Pi Imager to write a Pi OS Bullseye image (the current software does not work with Bookworm or Trixie) to your SD card.
 
 Here are the steps:
 
@@ -16,39 +16,27 @@ First, you will need to download and install the Raspberry Pi Imager software on
 
 You will then insert the micro SD card into the SD card reader on your computer.
 
-Then, run the Pi Imager 
+Then, run the Pi Imager. 
 
-<img width="682" alt="image001-2" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/0ae4bd30-b889-41b2-9bd8-41b1ec23776f">
+You can start with the **Bullseye version of Raspberry Pi OS (Pi OS Legacy, 32-bit)**. A Pi Zero or Pi Zero W should only run Lite while a Pi Zero 2 can run the Desktop. Make sure you create a user `pi` and do the install with that user or there may be issues with configuration files and settings as it references many paths in `/home/pi/*`. Your Pi will need to have internet access to update settings and install packages.
 
-Under `Choose Device` select the `Raspberry Pi Zero` as the computer and for `Choose OS` choose `Raspberry Pi OS (Legacy, 32-bit)`.  
+For the status of our efforts to get the code running on Bookworm, see https://github.com/alanbjohnston/CubeSatSim/discussions/389
 
-> If you are using a Pi Zero instead of a Pi Zero 2, it is recommended instead to select `Raspberry Pi OS (other)` and then select `Raspberry Pi OS (Legacy, 32-bit) Lite` as the operating system.  
+Here is a Bullseye Pi OS image that works: https://downloads.raspberrypi.org/raspios_full_armhf/images/raspios_full_armhf-2023-05-03/ Here is the file download link: https://downloads.raspberrypi.org/raspios_full_armhf/images/raspios_full_armhf-2023-05-03/2023-05-03-raspios-bullseye-armhf-full.img.xz
 
-Under `Choose Storage` select your micro SD card that you inserted.  If nothing shows here, check your micro SD card and your reader by unplugging and plugging in again:
+You can use this with the Raspberry Pi Imager, but under `OS` you need to choose the `Use Custom` option at the very bottom of the list, then select the downloaded image `2023-05-03-raspios-bullseye-armhf-full.img.xz`
 
-<img width="682" alt="image002" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/a4c1cfab-25b2-403b-b043-852586b9f476">
+<img width="682" height="479" alt="Pi Imager with Use Custom option" src="https://github.com/user-attachments/assets/4993174e-a3f3-423c-b9c4-8e1999519e03" />
 
-When you select `Next`, you will be prompted about applying custom OS settings.  Select `Edit Settings`.
+Unfortunately, Customization is not supported with a Custom image, so you can't preset your username, password, localization, and WiFi settings.
 
-<img width="682" alt="image003" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/b7aba15a-75de-4887-9076-633b461eb95f">
-
-Under the `General` tab, set the hostname to `cubesatsim` or whatever you want it to be. You need to set the username `pi` and choose a password such as the common `raspberry`.  You will select the WiFi country to `US` (or your country) and the SSID and password of your WiFi network. Set the local to `US/New York` and `us` or your preference.
-
-<img width="541" alt="image004" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/e466e42d-3146-494d-8e7e-bbaba59d6565">
-
-Select `Save` then under `Services`, make sure you enable SSH login with password authentication:
-
-<img width="541" alt="image005" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/5c604f6e-f387-4460-8013-5890c2726828">
-
-Select `Save` then select `Next`, then you will be warned that the data on the SD card will be erased.  Select Yes and the write will begin:
-
-<img width="682" alt="image006" src="https://github.com/alanbjohnston/CubeSatSim/assets/25288070/4d536793-faaf-4be3-820d-8e8100dac348">
+So after you write this image to your microSD card, you will need to connect a monitor, keyboard, and mouse to your Pi Zero 2 to set these things (make sure you set `pi` as the username). After that, you can connect it to your WiFi and turn on ssh and vnc for remote access.
 
 After Pi Imager is complete, remove the micro SD card from your computer and insert it in the Pi Zero and power the Pi Zero with a micro USB cable to power it and it will boot up.
 
 ## Logging into your Raspberry Pi
 
-You can customize your software by logging into the Pi.  If you put in the WiFi information in the Pi Imager, the Pi Zero should automatically join the CubeSatSim WiFi network.  You will need your computer to also join this WiFi network using the same SSID and password.
+You can customize your software by logging into the Pi.  If you put in your WiFi information, the Pi Zero should automatically join your WiFi network.  You will need your computer to also join this WiFi network using the same SSID and password.
 
 After it finished booting up, you will have network connectivity to your Pi Zero.  For example, in the Terminal Window or Windows Command Prompt, you can type (if your hostname is `cubesatsim`)
 
@@ -97,7 +85,9 @@ You will be prompted for your amateur radio callsign.  Check your Wiki to see wh
 
 You will also be prompted for your latitude and longitude - look it up and enter it for the APRS data packets.
 
-After you enter the information, the installation script will run for quite a while.  It will prompt you if you want to modify /boot/config.txt file.  Type a `y` and the script will complete.  You will need to reboot.  After the reboot, you will have to login again using SSH.
+After you enter the information, the installation script will run for quite a while.  You will need to type `y` to reboot to complete the installation.  After the reboot, you will have to login again using SSH.
+
+Sometimes when you run the installer script while running the Desktop, the Direwolf installation will freeze.  But you can just cycle the power to the Pi Zero 2, then run the installer script again and it will complete successfully.  Alternatively, if you use `sudo raspi-config` to change to Boot to Console (System/ Boot Auto Login/ Console or Console Auto Login) then the installer script will complete without any issues.
 
 When it reboots, you will need to SSH to log back into your Pi Zero and do the configuration that follows.
 
