@@ -44,13 +44,15 @@ You won't get a latitude (`Lat:n/a`) or longitude (`Lon:n/a`) displayed until yo
 
 Put the CubeSatSim into APRS mode using the pushbutton (press and hold until the green LED blinks once then release) or typing the command `CubeSatSim/config -a`
 
-If you decode the APRS packet, you should see `GPS 0.0 0.0 0.0` in the telemetry string.  When the GPS module has a lock (typically after 15 minutes outside with a good view of the sky), the latitude, longitude and altitude will replace the three zeros.
+If you decode the APRS packet, you should see `GPS 0.0 0.0 0.0` in the telemetry string in the `Comment` column.  When the GPS module has a lock (typically after 15 minutes outside with a good view of the sky), the latitude, longitude and altitude will replace the three zeros.
 
 Here's how the packets will look in OpenWebRX WebSDR:
 
 <img width="510" height="158" alt="APRS with GPS" src="https://github.com/user-attachments/assets/cdb73323-735e-499d-abf1-6f118b63581f" />
 
-If you click on the satellite icon in the Coord column, OpenWebRX will pull up a map.  If the location shows Washington, DC, that is the default coordinates which are not from the GPS.  Instead, you should be mapped to the latitude and longitude in the GPS string.
+If you are using Direwolf, the latitude and longitude will be decoded and displayed.
+
+If you click on the satellite icon in the `Coord` column, OpenWebRX will pull up a map.  If the location shows Washington, DC, that is the default coordinates which are not from the GPS.  Instead, you should be mapped to the latitude and longitude in the GPS string.
 
 <img width="1025" height="767" alt="map" src="https://github.com/user-attachments/assets/4889636c-77a4-413f-ad51-52c033557bbe" />
 
