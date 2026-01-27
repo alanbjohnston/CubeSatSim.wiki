@@ -2,8 +2,6 @@ In addition to simulating telemetry, the CubeSatSim software can also simulate f
 
 Failure modes 1-10 can be seen in FoxTelem, while failure modes 5 and 8-11 can be seen in APRS, failure modes 1-6 and 11 can be seen in CW, and only failure modes 5 and 11 can be see in SSTV.
 
-Failures can be simulated with either real or simulated telemetry, depending on which mode the CubeSatSim is.  If the CubeSatSim is not in the simulated telemetry mode, but a failure is simulated, the simulated telemetry indication will be set (e.g `Simulated Telemetry ON` in FoxTelem or the letter `S` in other modes) but only the failure is simulated - the rest of the values are actual sensor data.
-
 Here is the list of simulated failures and the number used to activate them with the `CubeSatSim/config -M` command
 
        0  No Failure (turn OFF)
@@ -23,3 +21,6 @@ For example, to simulate a complete payload failure, type: `CubeSatSim/config -M
 
 You can also enable random simulated failure mode by the `CubeSatSim/config -U` command.  This will cause the software to randomly switch between the modes 1-10 at a time interval.  The default interval is 30 seconds, but you can change it. Note that when in random simulated failure mode, the command `CubeSatSim/config -M 0` does not turn off the random mode.  To turn off the random mode, you must type `CubeSatSim/config -U`  again.
 
+Failures can be simulated with either real or simulated telemetry, depending on which mode the CubeSatSim is.  If the CubeSatSim is not in the simulated telemetry mode, but a failure is simulated, the simulated telemetry indication will be set (e.g `Simulated Telemetry ON` in FoxTelem or the letter `S` in other modes) but only the failure is simulated - the rest of the values are actual sensor data.
+
+For more information about Simulated Telemetry, see https://github.com/alanbjohnston/CubeSatSim/wiki/Simulated-Telemetry
