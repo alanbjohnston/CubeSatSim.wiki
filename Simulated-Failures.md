@@ -1,4 +1,4 @@
-In addition to simulating telemetry, the CubeSatSim software can also simulate failures which are shown in the telemetry. To turn on simulated failures, type the `CubeSatSim/config -M` command in the Pi Zero 2. One failure at a time can be simulated.  To turn off simulated failures, type `CubeSatSim/config -M 0` The random simulated failure mode can be activated by the `CubeSatSim/config -U` command.  You will be prompted for the number of seconds that a failure is simulated before moving on to the next random failure.  Note that failure modes 1-10 are sensor values while failure mode 11 is a FM transmitter failure, so no transmission will be seen in APRS, CW, and SSTV modes.
+In addition to simulating telemetry, the CubeSatSim software can also simulate failures which are shown in the telemetry. To turn on simulated failures, type the `CubeSatSim/config -M` command in the Pi Zero 2. One failure at a time can be simulated.  To turn off simulated failures, type `CubeSatSim/config -M 0` You will be prompted for the number of seconds that a failure is simulated before moving on to the next random failure.  Note that failure modes 1-10 are sensor values while failure mode 11 is a FM transmitter failure, so no transmission will be seen in APRS, CW, and SSTV modes.
 
 Failure modes 1-10 can be seen in FoxTelem, while failure modes 5 and 8-11 can be seen in APRS, failure modes 1-6 and 11 can be seen in CW, and only failure modes 5 and 11 can be see in SSTV.
 
@@ -20,3 +20,6 @@ Here is the list of simulated failures and the number used to activate them with
       11  Failed FM Audio
 
 For example, to simulate a complete payload failure, type: `CubeSatSim/config -M 8`  To turn off all simulated failures, type `CubeSatSim/config -M 0` 
+
+You can also enable random simulated failure mode by the `CubeSatSim/config -U` command.  This will cause the software to randomly switch between the modes 1-10 at a time interval.  The default interval is 30 seconds, but you can change it. Note that when in random simulated failure mode, the command `CubeSatSim/config -M 0` does not turn off the random mode.  To turn off the random mode, you must type `CubeSatSim/config -U`  again.
+
