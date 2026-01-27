@@ -47,6 +47,7 @@ Put the CubeSatSim into APRS mode using the pushbutton (press and hold until the
 If you decode the APRS packet, you should see `GPS 0.0 0.0 0.0` in the telemetry string.  When the GPS module has a lock (typically after 15 minutes outside with a good view of the sky), the latitude, longitude and altitude will replace the three zeros.
 
 Here's how the packets will look in OpenWebRX WebSDR:
+
 <img width="510" height="158" alt="APRS with GPS" src="https://github.com/user-attachments/assets/cdb73323-735e-499d-abf1-6f118b63581f" />
 
 If you click on the satellite icon in the Coord column, OpenWebRX will pull up a map.  If the location shows Washington, DC, that is the default coordinates which are not from the GPS.  Instead, you should be mapped to the latitude and longitude in the GPS string.
