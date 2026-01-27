@@ -14,9 +14,9 @@ https://www.amazon.com/dp/B09LQDG1HY
 
 Three wires are needed to be wired to J12 on the Main PCB or Lite PCB.
 
-> 3.3V <-> supplies power to the GPS module on Vcc pin.
-> GND <-> ground for the power to the GPS module on GND pin.
-> RXD <-> connected to the Transmit data TX pin of the GPS module.
+      3.3V <-> supplies power to the GPS module on Vcc pin.
+      GND <-> ground for the power to the GPS module on GND pin.
+      RXD <-> connected to the Transmit data TX pin of the GPS module.
 
 ## Testing for Main Board
 
