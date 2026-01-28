@@ -23,4 +23,6 @@ You can also enable random simulated failure mode by the `CubeSatSim/config -U` 
 
 Failures can be simulated with either real or simulated telemetry, depending on which mode the CubeSatSim is.  If the CubeSatSim is not in the simulated telemetry mode, but a failure is simulated, the simulated telemetry indication will be set (e.g `Simulated Telemetry ON` in FoxTelem or the letter `S` in other modes) but only the failure is simulated - the rest of the values are actual sensor data.
 
+If simulated telemetry mode is turned off with the `CubeSatSim/config -t` command, any simulated failure will also be turned off.
+
 For more information about Simulated Telemetry, see https://github.com/alanbjohnston/CubeSatSim/wiki/Simulated-Telemetry
