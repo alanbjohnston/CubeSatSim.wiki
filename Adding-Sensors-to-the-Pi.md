@@ -17,5 +17,11 @@ The MPU should be calibrated by having it not moving in the horizontal position 
 
       MPU6050-C-CPP-Library-for-Raspberry-Pi/mpu6050 c
 
+These commands just return the set of readings, 4 for the BME280 and 6 for the MPU6050.  If you get all zeros, it means the sensor was not able to be read.  You can scan the I2C buses using this command `CubeSatSim/config -S`.  If they are connected, the MPU will show up as address 68 and the BME as address 76 on the I2C Bus 1.
+
+You can also plug the BME and MPU into the Qwiic connector on the Solar board or connect them to the I2C Bus 1 GPIO pins.  However, they will not be read if the Pico is plugged in and programmed.  For these sensors to be read, you will need to unplug the Pico or program it so it doesn't send sensor data over the serial port.
+
+
+
 
 
