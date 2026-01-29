@@ -12,13 +12,13 @@ You can tell if simulated telemetry is happening by:
 Simulated telemetry mode can be activated by either a configuration setting (typing the `CubeSatSim/config -t` command on the Pi Zero 2) or it can be automatically set if no sensors are detected.  If simulated telemetry is automatically turned on, it will show `Simulated Telemetry automatically turned ON` with the `CubeSatSim/config` command.
 
 For a CubeSatSim Lite simulated telemetry will be automatically turned on.  However, automatic simulated telemetry will be turned off on the CubeSatSim Lite if any of these are true:
-* A Battery Board with a voltage and current sensor is plugged in
-* A Solar Board is plugged in
+* A Battery Board with a voltage and current sensor is plugged in, or
+* A Solar Board is plugged in, or
 * A BME or MPU sensor is connected using the Qwiic connector.
 
 On a full CubeSatSim, simulated telemetry won't be turned on unless all of these are true:
-* No Pico is plugged into the Main board or the Pico isn't programmed
-* No Battery Board is plugged in
+* No Pico is plugged into the Main board or the Pico isn't programmed, and
+* No Battery Board is plugged in, and
 * No Solar Board is plugged in.
 
 Each time the CubeSatSim restarts, a new set of simulated parameters will be initialized, and then those values used to generate the simulated data over time. So to see another set of values, you can press and release the pushbutton and after the reboot, the telemetry data will be slightly different.  For the interpretation of the simulated telemetry, see the TBD Simulated Telemetry Activity Guide.
