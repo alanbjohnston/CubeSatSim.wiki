@@ -40,7 +40,7 @@ To see if your GPS module is wired up correctly, type the `gpsmon` command in th
 
 <img width="567" height="343" alt="gpsmon_no_lock" src="https://github.com/user-attachments/assets/35224a93-def0-4531-8eaf-0446b0f2e330" />
 
-You won't get a latitude (`Lat:n/a`) or longitude (`Lon:n/a`) displayed until your GPS has a good view of the sky and has been powered up for about 15 minutes.
+You won't get a latitude (`Lat: n/a`) or longitude (`Lon: n/a`) displayed until your GPS has a good view of the sky and has been powered up for about 15 minutes.
 
 Put the CubeSatSim into APRS mode using the pushbutton (press and hold until the green LED blinks once then release) or typing the command `CubeSatSim/config -a`
 
