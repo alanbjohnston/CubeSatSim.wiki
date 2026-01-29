@@ -50,7 +50,7 @@ Here's how the packets will look in OpenWebRX WebSDR:
 
 <img width="510" height="158" alt="APRS with GPS" src="https://github.com/user-attachments/assets/cdb73323-735e-499d-abf1-6f118b63581f" />
 
-If you are using Direwolf, the latitude and longitude will be decoded and displayed in hour, minutes, and seconds format:
+If you are using Direwolf, the latitude and longitude will be decoded and displayed in degrees and fractional minutes:
 
 <img width="640" height="147" alt="direwolf" src="https://github.com/user-attachments/assets/5c974c3a-4e1f-445e-911b-685ebb5c3696" />
 
