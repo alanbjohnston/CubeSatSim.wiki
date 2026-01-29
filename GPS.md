@@ -50,7 +50,9 @@ Here's how the packets will look in OpenWebRX WebSDR:
 
 <img width="510" height="158" alt="APRS with GPS" src="https://github.com/user-attachments/assets/cdb73323-735e-499d-abf1-6f118b63581f" />
 
-If you are using Direwolf, the latitude and longitude will be decoded and displayed.
+If you are using Direwolf, the latitude and longitude will be decoded and displayed:
+
+<img width="640" height="147" alt="direwolf" src="https://github.com/user-attachments/assets/5c974c3a-4e1f-445e-911b-685ebb5c3696" />
 
 If you click on the satellite icon in the `Coord` column, OpenWebRX will pull up a map.  If the location shows Washington, DC, that is the default coordinates which are not from the GPS.  Instead, you should be mapped to the latitude and longitude in the GPS string.
 
