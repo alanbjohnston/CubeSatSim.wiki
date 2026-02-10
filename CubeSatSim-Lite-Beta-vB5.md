@@ -16,7 +16,7 @@ The BOM is available here: https://docs.google.com/spreadsheets/d/1v_T4uaTjKZPN4
 
 The CubeSatSim Lite runs the same software as the CubeSatSim but it generates simulated telemetry.  The parameters are randomly generated each time it restarts.
 
-Here is the ReadMe for the CubeSatSim Lite: https://cubesatsim.org/download/cubesatsim-lite-readme.pdf
+Here is the ReadMe for the Lite vB5: https://cubesatsim.org/download/cubesatsim-lite-readme-VB5.pdf
 
 Here is a set of videos about the CubeSatSim Lite: https://cubesatsim.org/lite-videos
 
