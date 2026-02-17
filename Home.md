@@ -54,7 +54,7 @@ Here are the changes between the v1.2 and the v2.0 hardware and software.
 
 Here are the four boards that make up the complete board stack.  Left to right: Raspberry Pi Zero 2 WH with Pi Camera, Battery Board, Main Board with FM module, and Solar Board.
 
-<img width="1000" alt="CubeSatSim v2" src="https://CubeSatSim.org/v2/packing/BoardStack2.1.jpeg">
+<img width="1000" alt="CubeSatSim v2" src="https://CubeSatSim.org/v2/2v1/IMG_7551b.jpeg">
 
 Here is the built board stack:
 
