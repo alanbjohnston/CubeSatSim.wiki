@@ -14,7 +14,7 @@ Note that you will need two USB connectors on your computer (or a USB hub): one 
 
 Here are the exact steps.
 
-### 1. Create the USB Flash Drive using BelenaEtcher.
+### 1. Create the USB Flash Drive using BalenaEtcher.
 
 You can either download the disk image and write it, or you can write it without downloading.  The URL for the image is
 
