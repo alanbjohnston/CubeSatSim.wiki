@@ -9,7 +9,7 @@ Instead, the modifications described here make for a much better balloon payload
 
 1. Minimal components.
 
-Flying the [CubeSatSim Lite](CubeSatSim-Lite)or just the Main board with minimal components will minimize the weight of the payload.
+Flying the [CubeSatSim Lite](CubeSatSim-Lite) or just the Main board with minimal components will minimize the weight of the payload.
 
 2. Bypassing the FM attenuator.
 
