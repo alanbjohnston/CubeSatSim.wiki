@@ -1,4 +1,4 @@
-There is a new experimental CubeSatSim mode called PacSat.  PacSat is short for Packet Satellite, and is a design for a digital store-and-forward satellite that has been around for decades.  The most recent PacSat was FalconSAT-3.  AMSAT is currently building a PacSat will which launch in the future.  In the meantime, you can try out this mode using the v2 CubeSatSim hardware and an experimental code branch.  
+There is a new experimental CubeSatSim mode called PacSat.  PacSat is short for Packet Satellite, and is a design for a digital store-and-forward satellite that has been around for decades. Early PacSats include AO-16 launched in 1990 and AO-51 launched in  2004 and MIR-Sat 1 MO-112 launched in 2021. The most recent operational PacSat was FalconSAT-3 or FO-62 launched in 2007 and re-entered in 2023.  AMSAT is currently building a PacSat which will hopefully launch in the future.  In the meantime, you can try out this mode using the v2 CubeSatSim hardware and an experimental code branch.  
 
 The CubeSat PacSat mode is known as the PacSatSim, and uses 1200 bps AFSK transmissions. A PacSat system has two components: a satellite and a ground station.  The satellite functions as a Bulletin Board Service (BBS) which is essentially a file server in orbit.  Using the ground station, users can download and upload files to the satellite.  In this way, contacts can be made across the globe using this store-and-forward approach of exchanging messages.
 
@@ -7,4 +7,8 @@ A CubeSatSim can act as the PacSat satellite or the PacSat Ground Station.  The 
 The PacSat code used by the CubeSatSim is developed by Chris Thompson of FoxTelem fame.  His PacSat Ground Station looks similar to FoxTelem, and is open source Java code which can run on Linux, Windows, or Mac computers. Unlike FoxTelem, which is just a receiver of telemetry, the PacSat Ground Station receives and transmits.  If run on a CubeSatSim or a CubeSatSim Lite, it utilizes the FM transceiver board, or, in low power Safe mode, the rpitx software transmitter. It can also work with a FM transceiver using audio in, audio out, and Push To Talk (PTT) or VOX for transmit control.  The easiest way to do this is to have two CubeSatSims, or a CubeSatSim and a Lite, or two Lites.
 
 A CubeSatSim will transmit on 434.9 MHz and receive on 435 MHz by default.  But to have a pair of them act as a PacSat and a PacSat Ground Station, they have to have their transmit and receive frequencies opposite of each other.  Typically, I will leave the PacSat transmitting at 434.9 MHz but change the PacSat Ground Station to transmit at 435 MHz.  The CubeSatSim PacSat operates in half-duplex, so in theory they could receive and transmit on the same frequency, but having them on different frequencies makes it much easier to see the interaction between them.
+
+Chris Thompson's PacSat Page has lots of information about PacSat and the AX.25 protocols used to implement it https://www.g0kla.com/pacsat/
+
+
 
