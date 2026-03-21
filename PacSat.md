@@ -135,6 +135,27 @@ If you are using a CubeSatSim Lite, the telemetry data will be simulated (under 
 
 Just like in FoxTelem, you can double click on a telemetry value and generate a graph.  Once you have a graph, you can use the + icon to add a second field to see the two values graphed together.
 
+If you select the Directory tab, you can download any of the files listed in the Directory.  Select the file in the list so it is highlighted, then select the `FILE` button.  You will see `DL` (Download) and `FILE` status messages, then the Status of the file will change to NEW and Holes will show 0 with download percentage at 100%.
+
+<img width="959" height="683" alt="Screenshot 2026-03-21 at 1 06 37 PM" src="https://github.com/user-attachments/assets/7bba484e-846e-4694-8edb-762bcb7542a2" />
+
+Now you can double click on it and view the file.
+
+<img width="1025" height="733" alt="Screenshot 2026-03-21 at 1 08 47 PM" src="https://github.com/user-attachments/assets/53c7d4f3-c582-4afc-8b45-3d18a5e28bfa" />
+
+You can reply to this message by clicking the `Reply` button and then clicking `Send` and the file will be uploaded.  You will see a series of messages below and the file will be uploaded.  
+
+<img width="1021" height="730" alt="Screenshot 2026-03-21 at 1 18 51 PM" src="https://github.com/user-attachments/assets/13a3e3ba-fb08-467c-81b1-a7112196798c" />
+
+If you select the `Outbox` tab, the State should show as `SENT`.  If it hasn't sent yet, it will show `QUE`.
+
+<img width="1023" height="729" alt="Screenshot 2026-03-21 at 1 12 44 PM" src="https://github.com/user-attachments/assets/fc6eae9e-b24b-435a-b62d-cbe998572031" />
+
+The uploaded file won't show up in the Directory unless you request the directory using the `DIR` button, but then it will show up at the top of the Directory list.
+
+<img width="1024" height="733" alt="Screenshot 2026-03-21 at 1 20 36 PM" src="https://github.com/user-attachments/assets/b690a878-3a3f-4f5a-badb-7c0d0ffc16bd" />
+
+
 # PacSat Sim Operation with two CubeSatSims
 
 You can have a full PacSat Satellite and Ground Station interaction if you have two CubeSatSims, two CubeSatSim Lites, or a CubeSatSim and a Lite.
