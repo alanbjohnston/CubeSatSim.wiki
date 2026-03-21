@@ -67,7 +67,24 @@ Then select either `Desktop` or `Desktop Autologin`:
 
 After exiting, select Yes to reboot and you will have the Desktop GUI running.  You can access it using the HDMI connector or remotely logging in using VNC.
 
-In the Desktop, double click on the PacSat icon on the Desktop 
+In the Desktop, open a Terminal window by double clicking on the black rectangle icon at the top left of the screen:
+
+<img width="1024" height="771" alt="Screenshot 2026-03-21 at 1 28 57 AM" src="https://github.com/user-attachments/assets/a2f5a829-0318-4bd4-9170-3b4c022c9713" />
+
+Now type these two commands:
+
+       CubeSatSim/config -I n
+       CubeSatSim/config -F
+
+The first command will set PacSat Ground Station mode and not reboot.  The second command allows you to change the transmit and receive frequencies.  
+
+<img width="1026" height="769" alt="Screenshot 2026-03-21 at 1 32 52 AM" src="https://github.com/user-attachments/assets/14a8d416-6448-4f57-9bae-606800cd92f5" />
+
+The Ground Station transmit and receive frequencies must be the opposite of the Satellite, otherwise, they won't receive what the other transmits.  If your PacSat Satellite is using the default transmit 434.9 MHz and receive 435 MHz, then for the PacSat Ground Station, enter 435 for the transmit and 434.9 for the receive:
+
+<img width="1027" height="767" alt="Screenshot 2026-03-21 at 1 33 17 AM" src="https://github.com/user-attachments/assets/299e4cc9-84ab-43a5-a108-d7ab1c8a1eb6" />
+
+After you reboot, double click on the PacSat icon on the Desktop: 
 
 <img width="1027" height="767" alt="Screenshot 2026-03-21 at 1 04 12 AM" src="https://github.com/user-attachments/assets/90e7b02c-70f5-47d8-9e7a-83a0f6bc3fa4" />
 
