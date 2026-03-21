@@ -131,7 +131,7 @@ If you click on the tiny down arrow near the list of data, the list will go away
 
 <img width="1023" height="733" alt="Screenshot 2026-03-21 at 12 34 17 PM" src="https://github.com/user-attachments/assets/d3a67c0d-1f36-4d6b-ae4d-6cfca79d4fc8" />
 
-If you are using a CubeSatSim Lite, the telemetry data will be simulated (under Computer Software, it will say `Simulated Telemetry OFF`
+If you are using a CubeSatSim Lite, the telemetry data will be simulated (under Computer Software, it will say `Simulated Telemetry ON`.  If you are using a CubeSatSim, the telemetry data will be real (under Computer Software, it will say `Simulated Telemetry OFF`.
 
 Just like in FoxTelem, you can double click on a telemetry value and generate a graph.  Once you have a graph, you can use the + icon to add a second field to see the two values graphed together.
 
