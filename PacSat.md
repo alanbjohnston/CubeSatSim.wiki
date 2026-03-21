@@ -75,5 +75,27 @@ or type this command:
 
        CubeSatSim/groundstation/pacsat-run.sh
 
+Select the first option to run the PacSat Ground Station in the popup menu:
+
+<img width="983" height="747" alt="Screenshot 2026-03-21 at 1 06 49 AM" src="https://github.com/user-attachments/assets/e46299d5-ba03-4e69-a55b-8370c7f66c4e" />
+
+You most likely aren't already in PacSat Ground Station mode so you will get this message:
+
+<img width="980" height="705" alt="Screenshot 2026-03-21 at 1 08 45 AM" src="https://github.com/user-attachments/assets/6de5c799-0793-44da-968b-acbb6adfd47d" />
+
+Type a y for Yes and after the reboot double click on the PacSat icon again.
+
+You can also set the PacSat Ground Station mode using this command:
+
+       CubeSatSim/config -I
+
+When the ground station runs, you will see this window:
+
+<img width="1024" height="735" alt="Screenshot 2026-03-21 at 1 12 08 AM" src="https://github.com/user-attachments/assets/2a42c690-5442-4778-9a1e-bacb284f1841" />
+
+If you have run the Ground Station before and downloaded a directory, it might look like this:
+
+<img width="1022" height="736" alt="Screenshot 2026-03-21 at 12 20 59 AM" src="https://github.com/user-attachments/assets/57a2418b-e699-4eed-bfc2-d0c13687e923" />
+
 
 
