@@ -71,7 +71,7 @@ In the Desktop, open a Terminal window by double clicking on the black rectangle
 
 <img width="1024" height="771" alt="Screenshot 2026-03-21 at 1 28 57 AM" src="https://github.com/user-attachments/assets/a2f5a829-0318-4bd4-9170-3b4c022c9713" />
 
-Now type these two commands:
+Now type these two commands in the terminal window:
 
        CubeSatSim/config -I n
        CubeSatSim/config -F
@@ -88,7 +88,7 @@ After you reboot, double click on the PacSat icon on the Desktop:
 
 <img width="1027" height="767" alt="Screenshot 2026-03-21 at 1 04 12 AM" src="https://github.com/user-attachments/assets/90e7b02c-70f5-47d8-9e7a-83a0f6bc3fa4" />
 
-or type this command:
+or type this command in a terminal window:
 
        CubeSatSim/groundstation/pacsat-run.sh
 
@@ -96,19 +96,17 @@ Select the first option to run the PacSat Ground Station in the popup menu:
 
 <img width="983" height="747" alt="Screenshot 2026-03-21 at 1 06 49 AM" src="https://github.com/user-attachments/assets/e46299d5-ba03-4e69-a55b-8370c7f66c4e" />
 
-You most likely aren't already in PacSat Ground Station mode so you will get this message:
+If you are running it for the first time, you may get this prompt to override the settings.  Select Yes to proceed.
 
-<img width="980" height="705" alt="Screenshot 2026-03-21 at 1 08 45 AM" src="https://github.com/user-attachments/assets/6de5c799-0793-44da-968b-acbb6adfd47d" />
-
-Type a y for Yes and after the reboot double click on the PacSat icon again.
-
-You can also set the PacSat Ground Station mode using this command:
-
-       CubeSatSim/config -I
+<img width="981" height="741" alt="Screenshot 2026-03-21 at 1 39 58 AM" src="https://github.com/user-attachments/assets/0ece1530-525d-48cc-97f5-04eab2954111" />
 
 When the ground station runs, you will see this window:
 
 <img width="1024" height="735" alt="Screenshot 2026-03-21 at 1 12 08 AM" src="https://github.com/user-attachments/assets/2a42c690-5442-4778-9a1e-bacb284f1841" />
+
+You can go under File then Preferences and set your callsign.  You will also have to put in latitude and longitude or a grid square to save your changes.
+
+<img width="1024" height="729" alt="Screenshot 2026-03-21 at 1 40 31 AM" src="https://github.com/user-attachments/assets/2266d274-696d-426b-a23f-948d03918cd8" />
 
 If you have run the Ground Station before and downloaded a directory, it might look like this:
 
