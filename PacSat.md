@@ -113,10 +113,37 @@ You can go under File then Preferences and set your callsign.  You will also hav
 
 <img width="1024" height="729" alt="Screenshot 2026-03-21 at 1 40 31 AM" src="https://github.com/user-attachments/assets/2266d274-696d-426b-a23f-948d03918cd8" />
 
-If you have run the Ground Station before and downloaded a directory, it might look like this:
+# PacSat Ground Station with Simulated PacSat Satellite
+
+This is the simplest way to experience PacSat operation.  You only need one CubeSatSim or CubeSatSim Lite.  From the Desktop, double click on the PacSat icon on the Desktop, but select the `Run a Locally Simulated PacSat` option:
+
+<img width="978" height="708" alt="Screenshot 2026-03-21 at 12 30 32 PM" src="https://github.com/user-attachments/assets/fedef2ae-5646-42d0-bb80-7ce5e1c924d6" />
+
+You should see this:
 
 <img width="1022" height="736" alt="Screenshot 2026-03-21 at 12 20 59 AM" src="https://github.com/user-attachments/assets/57a2418b-e699-4eed-bfc2-d0c13687e923" />
 
+The telemetry packet count at the bottom (Telem) should increase every 10 seconds or so.  If you select the TLMP1 tab, you will see the telemetry data:
+
+<img width="1025" height="732" alt="Screenshot 2026-03-21 at 12 33 56 PM" src="https://github.com/user-attachments/assets/f375449d-4035-434b-926c-9eac86afb449" />
+
+If you click on the tiny down arrow near the list of data, the list will go away and the whole window will display the latest telemetry data:
+
+<img width="1023" height="733" alt="Screenshot 2026-03-21 at 12 34 17 PM" src="https://github.com/user-attachments/assets/d3a67c0d-1f36-4d6b-ae4d-6cfca79d4fc8" />
+
+If you are using a CubeSatSim Lite, the telemetry data will be simulated (under Computer Software, it will say `Simulated Telemetry OFF`
+
+Just like in FoxTelem, you can double click on a telemetry value and generate a graph.  Once you have a graph, you can use the + icon to add a second field to see the two values graphed together.
+
+# PacSat Sim Operation with two CubeSatSims
+
+You can have a full PacSat Satellite and Ground Station interaction if you have two CubeSatSims, two CubeSatSim Lites, or a CubeSatSim and a Lite.
+
+You will configure one as the PacSat Satellite (CubeSatSim/config -G) and the other as the PacSat Ground Station (CubeSatSim/config -I) and make sure their transmit and receive frequencies are opposite.
+
+Then you can run the PacSat Ground Station and you should receive packets from the Satellite and you will see this:
+
+<img width="1022" height="736" alt="Screenshot 2026-03-21 at 12 20 59 AM" src="https://github.com/user-attachments/assets/57a2418b-e699-4eed-bfc2-d0c13687e923" />
 
 # Digipeater Operation
 
