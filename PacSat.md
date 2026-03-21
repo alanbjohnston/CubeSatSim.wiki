@@ -97,7 +97,7 @@ Alternatively, you can type this command into a Terminal window:
 
 Select the first option to `Run PacSat Ground Station` in the popup menu:
 
-<img width="983" height="747" alt="Screenshot 2026-03-21 at 1 06 49 AM" src="https://github.com/user-attachments/assets/e46299d5-ba03-4e69-a55b-8370c7f66c4e" />
+<img width="965" height="704" alt="Screenshot 2026-03-21 at 5 42 50 PM" src="https://github.com/user-attachments/assets/6177cc08-8bb1-4f89-a905-01e07739c7fb" />
 
 If you are running it for the first time, you may get this prompt to "Overwrite Existing spacecraft config file".  Select Yes to proceed.
 
@@ -167,6 +167,32 @@ You will configure one as the PacSat Satellite (`CubeSatSim/config -G`) and the 
 Then you can run the PacSat Ground Station and you should receive packets from the Satellite and you will see this:
 
 <img width="1022" height="736" alt="Screenshot 2026-03-21 at 12 20 59 AM" src="https://github.com/user-attachments/assets/57a2418b-e699-4eed-bfc2-d0c13687e923" />
+
+If you had previous been running the Locally Simulated PacSat Ground Station or another CubeSatSim mode, when you run the PacSat Ground Station, you might get this prompt:
+
+<img width="978" height="703" alt="Screenshot 2026-03-21 at 5 43 17 PM" src="https://github.com/user-attachments/assets/14e6491c-c5a3-4e8e-a0f8-7e46976ef8a8" />
+
+Type a `y` then return. After the reboot you will be able to run the PacSat Ground Station.
+
+I like to look at an SDR waterfall that shows both 434.9 and 435 MHz so you can see the packets being transmitted.  For example, if the PacSat is transmitting on 434.9 MHz, you might see this when you first run the PacSat and the PacSat Ground Station:
+
+<img width="1027" height="659" alt="Screenshot 2026-03-21 at 10 49 55 AM" src="https://github.com/user-attachments/assets/dd829ab6-5c99-45b4-97ab-fa4fb5e243c3" />
+
+To see packets from the PacSat Ground Station, you need to make a request, such as request a Directory with the `DIR` button.  It will look like this in the waterfall:
+
+<img width="1224" height="786" alt="Screenshot 2026-03-21 at 5 48 37 PM" src="https://github.com/user-attachments/assets/dde6edcf-ad03-46f8-842a-1469495de038" />
+
+The one packet from the PacSat Ground Station on 435 MHz causes the PacSat to transmit the large directory packets on 434.9 MHz.
+
+Here's what a sending a message or replying to a message on the PacSat Ground Station looks like:
+
+<img width="1023" height="656" alt="Screenshot 2026-03-21 at 10 50 49 AM" src="https://github.com/user-attachments/assets/b16547a6-b2b7-423d-b950-d50211315c1b" />
+
+Here's what requesting a download of a large file, such as a JPG image looks like:
+
+<img width="1026" height="657" alt="Screenshot 2026-03-21 at 10 49 21 AM" src="https://github.com/user-attachments/assets/424064d4-6095-4422-9cf5-db774174c6ec" />
+
+
 
 # Digipeater Operation
 
