@@ -49,6 +49,12 @@ You will see three types of packets transmitted by the CubeSatSim PacSat.
 
 To see other packets, you will need a PacSat Ground Station capable of transmitting request packets.
 
+You can reset the PacSat configuration by typing this command:
+
+       CubeSatSim/config -k
+
+The directory will then just have two items in it.  You will likely have to also reset the PacSat Ground Station (see below).
+
 # PacSat Ground Station on the CubeSatSim
  
 The PacSat Ground Station software is included in the `master-b-p` branch.  However, it must be run in the Desktop GUI, not the command line.  So the first thing you need to do is to configure your Pi Zero 2 to boot to the Desktop GUI by running `raspi-config`:
