@@ -125,11 +125,11 @@ You should see this after about 30 seconds:
 
 One open terminal window will show the Direwolf log of the locally simulated PacSat.  Another open terminal window will show the Direwolf log of the PacSat Ground Station.
 
-The telemetry packet count at the bottom (Telem) should increase every 10 seconds or so.  If you select the TLMP1 tab, you will see the telemetry data:
+The telemetry packet count at the bottom (Telem) should increase every 10 seconds or so.  If you select the `TLMP1` tab, you will see the telemetry data:
 
 <img width="1025" height="732" alt="Screenshot 2026-03-21 at 12 33 56 PM" src="https://github.com/user-attachments/assets/f375449d-4035-434b-926c-9eac86afb449" />
 
-If you click on the tiny down arrow near the list of data, the list will go away and the whole window will display the latest telemetry data:
+If you click on the tiny down arrow near the list of data just above the `RESET` column, the list will go away and the whole window will display the latest telemetry data:
 
 <img width="1023" height="733" alt="Screenshot 2026-03-21 at 12 34 17 PM" src="https://github.com/user-attachments/assets/d3a67c0d-1f36-4d6b-ae4d-6cfca79d4fc8" />
 
@@ -137,7 +137,7 @@ If you are using a CubeSatSim Lite, the telemetry data will be simulated (under 
 
 Just like in FoxTelem, you can double click on a telemetry value and generate a graph.  Once you have a graph, you can use the + icon to add a second field to see the two values graphed together.
 
-If you select the Directory tab, you can download any of the files listed in the Directory.  Select the file in the list so it is highlighted, then select the `FILE` button.  You will see `DL` (Download) and `FILE` status messages, then the Status of the file will change to NEW and Holes will show 0 with download percentage at 100%.
+If you select the `Directory `tab, you can download any of the files listed in the Directory.  Select the file in the list so it is highlighted, then select the `FILE` button.  You will see `DL` (Download) and `FILE` packets, then the `Status` of the file will change to `NEW` and `Holes` will show 0 with download percentage at 100%.
 
 <img width="959" height="683" alt="Screenshot 2026-03-21 at 1 06 37 PM" src="https://github.com/user-attachments/assets/7bba484e-846e-4694-8edb-762bcb7542a2" />
 
@@ -149,11 +149,11 @@ You can reply to this message by clicking the `Reply` button and then clicking `
 
 <img width="1021" height="730" alt="Screenshot 2026-03-21 at 1 18 51 PM" src="https://github.com/user-attachments/assets/13a3e3ba-fb08-467c-81b1-a7112196798c" />
 
-If you select the `Outbox` tab, the State should show as `SENT`.  If it hasn't sent yet, it will show `QUE`.
+If you select the `Outbox` tab, the State should show as `SENT`. If it hasn't sent yet, it will show `QUE`.
 
 <img width="1023" height="729" alt="Screenshot 2026-03-21 at 1 12 44 PM" src="https://github.com/user-attachments/assets/fc6eae9e-b24b-435a-b62d-cbe998572031" />
 
-The uploaded file won't show up in the Directory unless you request the directory using the `DIR` button, but then it will show up at the top of the Directory list.
+The uploaded file won't show up in the `Directory` unless you request the directory using the `DIR` button, but then it will show up at the top of the `Directory` list.
 
 <img width="1024" height="733" alt="Screenshot 2026-03-21 at 1 20 36 PM" src="https://github.com/user-attachments/assets/b690a878-3a3f-4f5a-badb-7c0d0ffc16bd" />
 
@@ -162,7 +162,7 @@ The uploaded file won't show up in the Directory unless you request the director
 
 You can have a full PacSat Satellite and Ground Station interaction if you have two CubeSatSims, two CubeSatSim Lites, or a CubeSatSim and a Lite.
 
-You will configure one as the PacSat Satellite (CubeSatSim/config -G) and the other as the PacSat Ground Station (CubeSatSim/config -I) and make sure their transmit and receive frequencies are opposite.
+You will configure one as the PacSat Satellite (`CubeSatSim/config -G`) and the other as the PacSat Ground Station (`CubeSatSim/config -I` then run the PacSat Ground Station) and make sure their transmit and receive frequencies are opposite.
 
 Then you can run the PacSat Ground Station and you should receive packets from the Satellite and you will see this:
 
@@ -170,7 +170,7 @@ Then you can run the PacSat Ground Station and you should receive packets from t
 
 # Digipeater Operation
 
-In PacSat mode, the CubeSatSim will act as a Digipeater, and APRS Packet Repeater.  You just need to set the Digipeater Via Path to contain WIDE1-1 and transmit the APRS packet on the receive frequency, 435 MHz if it hasn't been changed.  Here is an example packet input decoded by Direwolf:
+In PacSat mode, the CubeSatSim will act as a Digipeater - an APRS Packet Repeater.  You just need to set the Digipeater Via Path to contain `WIDE1-1` and transmit the APRS packet on the receive frequency of the PacSat, 435 MHz if it hasn't been changed.  Here is an example packet input decoded by Direwolf:
 
        W3YP-2 audio level = 14(5/5)   [NONE]   _||||||__
        [0.3] W3YP-2>APK5C1,WIDE1-1:!4000.00N/07000.00WD
