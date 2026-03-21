@@ -168,6 +168,30 @@ Then you can run the PacSat Ground Station and you should receive packets from t
 
 <img width="1022" height="736" alt="Screenshot 2026-03-21 at 12 20 59 AM" src="https://github.com/user-attachments/assets/57a2418b-e699-4eed-bfc2-d0c13687e923" />
 
+If instead you see something like this:
+
+<img width="1022" height="733" alt="Screenshot 2026-03-21 at 5 55 30 PM" src="https://github.com/user-attachments/assets/8f7a42a5-0c41-48ad-945e-c60305c627ac" />
+
+where no Directory downloads, and instead of telemetry packets (`TELEM FRAME`) you see random characters.  If you see this, it probably means that your Ground Station does not have the correct callsign for the PacSat.  If you try to download the Directory with the DIR button, you will see the DIR packets but no answer:
+
+<img width="1024" height="735" alt="Screenshot 2026-03-21 at 5 55 50 PM" src="https://github.com/user-attachments/assets/3a8e941b-8fc2-4c91-8097-96a8f7460e64" />
+
+If you go under the Spacecraft menu then PacSatSim you can see what callsign is configured:
+
+<img width="1026" height="730" alt="Screenshot 2026-03-21 at 5 59 51 PM" src="https://github.com/user-attachments/assets/22855f75-85c6-47da-872c-a16fb8052d31" />
+
+In this case, the default callsign AMSAT is set, but the PacSat has been configured with my callsign KU2Y. You can configure this by exiting the PacSat Ground Station, double clicking the PacSat icon again but this time select `Configure`:
+
+<img width="979" height="702" alt="Screenshot 2026-03-21 at 6 01 37 PM" src="https://github.com/user-attachments/assets/47eba4fe-d31d-4afe-bfa6-9d184236f679" />
+
+Type `1` for the menu item to Configure your PacSat Ground Station:
+
+<img width="980" height="705" alt="Screenshot 2026-03-21 at 6 01 59 PM" src="https://github.com/user-attachments/assets/c38b63e3-c13c-4f13-a42e-0259099d61bc" />
+
+Then type `3` for the menu item to set the Remote PacSat Callsign.
+
+If I enter my callsign KU2Y then run the PacSat Ground Station again, the telemetry packets will be decoded and displayed, and the Directory can be requested.
+
 If you had previous been running the Locally Simulated PacSat Ground Station or another CubeSatSim mode, when you run the PacSat Ground Station, you might get this prompt:
 
 <img width="978" height="703" alt="Screenshot 2026-03-21 at 5 43 17 PM" src="https://github.com/user-attachments/assets/14e6491c-c5a3-4e8e-a0f8-7e46976ef8a8" />
