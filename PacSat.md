@@ -10,7 +10,7 @@ There are other digital satellites in orbit right now known as Digipeaters or Di
 
 A CubeSatSim can act as the PacSat satellite or the PacSat Ground Station.  The PacSat satellite transmits telemetry APRS packets as well as allocating a download channel known as a PassBand (PB) to users.  A typical exchange begins with a ground station requesting a Directory (DIR) from the PacSat which is a list of files that are available.  With this list downloaded, the ground station can request the download of specific files, or upload new files.  After a file or message has been downloaded, the user can reply or comment and upload that message to the PacSat.
 
-The PacSat code used by the CubeSatSim is developed by Chris Thompson VE2TCP/G0KLA of FoxTelem fame.  His PacSat Ground Station looks similar to FoxTelem, and is open source Java code which can run on Linux, Windows, or Mac computers. Unlike FoxTelem, which is just a receiver of telemetry, the PacSat Ground Station receives and transmits.  If run on a CubeSatSim or a CubeSatSim Lite, it utilizes the FM transceiver board, or, in low power Safe mode, the rpitx software transmitter. It can also work with a FM transceiver using audio in, audio out, and Push To Talk (PTT) or VOX for transmit control.  The easiest way to do this is to have two CubeSatSims, or a CubeSatSim and a Lite, or two Lites.
+The PacSat code used by the CubeSatSim is developed by Chris Thompson VE2TCP/G0KLA of FoxTelem fame.  His PacSat Ground Station looks similar to FoxTelem, and is open source Java code which can run on Linux, Windows, or Mac computers. Unlike FoxTelem, which is just a receiver of telemetry, the PacSat Ground Station receives and transmits.  If run on a CubeSatSim or a CubeSatSim Lite, it utilizes the FM transceiver board, or, in low power Safe mode, the rpitx software transmitter. It can also work with a FM radio transceiver using audio in, audio out, and Push To Talk (PTT) or VOX for transmit control.  The easiest way to do this is to have two CubeSatSims, or a CubeSatSim and a Lite, or two Lites.
 
 A CubeSatSim will transmit on 434.9 MHz and receive on 435 MHz by default.  But to have a pair of them act as a PacSat and a PacSat Ground Station, they have to have their transmit and receive frequencies opposite of each other.  Typically, I will leave the PacSat transmitting at 434.9 MHz but change the PacSat Ground Station to transmit at 435 MHz.  The CubeSatSim PacSat operates in half-duplex, so in theory they could receive and transmit on the same frequency, but having them on different frequencies makes it much easier to see the interaction between them.
 
@@ -27,7 +27,7 @@ To try out the PacSat mode, you need to be running the `master-b-p` software bra
        ./update
        CubeSatSim/config -G
 
-There is a chance that this update might fail in which case you will need to reinstall the software from scratch, or start from a v2.2 Disk image.
+There is a chance that this update might fail in which case you will need to reinstall the software from scratch, or start from a v2.2 Disk image and run the update commands.
 
 You should see APRS packets transmitted at 434.9 MHz (or at a different frequency if you modified it using the `CubeSatSim/config -F command`) about ever 10 seconds or so.
 
@@ -35,21 +35,21 @@ Here's what they will look like in Direwolf:
 
 <img width="961" height="490" alt="Screenshot 2026-03-21 at 12 26 50 AM" src="https://github.com/user-attachments/assets/e7e5dc47-9ebc-4c8d-bd5e-9359be635940" />
 
-If you didn't set your callsign using the `CubeSatSim/config -c` command, the callsign will just be AMSAT.
+If you didn't set your callsign using the `CubeSatSim/config -c` command, the callsign will just be AMSAT.  Direwolf will try to interpret them as APRS packets, so it will give errors and unknown messages, but that's fine.
 
-You will see three types of packets.  
+You will see three types of packets transmitted by the CubeSatSim PacSat.  
 
-`PBLIST` packets list the status of the PacSet Broadcast or PB.  The PB indicates who is currently able to request files to be broadcast or downloaded.  The default is `PB Empty` which means anyone can request the PB. 
+* `PBLIST` packets list the status of the PacSet Broadcast or PB.  The PB indicates who is currently able to request files to be broadcast or downloaded.  The default is `PB Empty` which means anyone can request the PB. 
 
-`BBSTAT` packets indicate the status of the Bulletin Board. The default is `Open` 
+* `BBSTAT` packets indicate the status of the Bulletin Board. The default is `Open` 
 
-`TLM1` packets are telemetry packets and contain a binary data block with the same information as is displayed in FoxTelem FSK or BPSK.
+* `TLM1` packets are telemetry packets and contain a binary data block with the same information as is displayed in FoxTelem FSK or BPSK.
 
 `PBLIST` and `BBSTAT` packets are sent about every 30 seconds, while `TLM1` packets are sent every 10 seconds.
 
-To see other packets, you will need a PacSat Ground Station capable of transmitting.
+To see other packets, you will need a PacSat Ground Station capable of transmitting request packets.
 
-# Running the PacSat Ground Station
+# PacSat Ground Station on the CubeSatSim
  
 The PacSat Ground Station software is included in the `master-b-p` branch.  However, it must be run in the Desktop GUI, not the command line.  So the first thing you need to do is to configure your Pi Zero 2 to boot to the Desktop GUI by running `raspi-config`:
 
@@ -59,7 +59,7 @@ Use the up/down arrows and the return key to select the `System Options`:
 
 <img width="569" height="339" alt="Screenshot 2026-03-21 at 12 58 50 AM" src="https://github.com/user-attachments/assets/adcf45ac-5fc5-4513-8761-d793db1d9536" />
 
-Then select `Boot/Auto Login`:
+Then select `Boot / Auto Login`:
 
 <img width="563" height="336" alt="Screenshot 2026-03-21 at 12 59 03 AM" src="https://github.com/user-attachments/assets/cb8cd7b6-bb48-4b56-aeec-becb9a434723" />
 
@@ -67,7 +67,7 @@ Then select either `Desktop` or `Desktop Autologin`:
 
 <img width="564" height="338" alt="Screenshot 2026-03-21 at 12 59 17 AM" src="https://github.com/user-attachments/assets/9943b6bd-8c01-43fa-a3d1-2b7ec152391b" />
 
-After exiting, select Yes to reboot and you will have the Desktop GUI running.  You can access it using the HDMI connector or remotely logging in using VNC.
+After exiting, select Yes to reboot and you will have the Desktop GUI running.  You can access it using the HDMI connector, mouse, and keyboard or remotely logging in from your PC or Mac using VNC (VNC Viewer by RealVNC is a free download).
 
 In the Desktop, open a Terminal window by double clicking on the black rectangle icon at the top left of the screen:
 
@@ -77,11 +77,9 @@ Now type this command in the terminal window:
 
        CubeSatSim/config -F
 
-This command allows you to change the transmit and receive frequencies.  
+This command allows you to change the transmit and receive frequencies.  The Ground Station transmit and receive frequencies must be the opposite of the Satellite, otherwise, they won't receive what the other transmits.  If your PacSat Satellite is using the default transmit 434.9 MHz and receive 435 MHz, then for the PacSat Ground Station, enter 435 for transmit and 434.9 for receive.
 
 <img width="1024" height="767" alt="Screenshot 2026-03-21 at 1 44 28 AM" src="https://github.com/user-attachments/assets/503d9955-3487-437b-8e31-09bf8d7e26a0" />
-
-The Ground Station transmit and receive frequencies must be the opposite of the Satellite, otherwise, they won't receive what the other transmits.  If your PacSat Satellite is using the default transmit 434.9 MHz and receive 435 MHz, then for the PacSat Ground Station, enter 435 for the transmit and 434.9 for the receive:
 
 Now type these this command in the terminal window to switch to the PacSat Ground Station mode:
 
@@ -97,11 +95,11 @@ Alternatively, you can type this command into a Terminal window:
 
        CubeSatSim/groundstation/pacsat-run.sh
 
-Select the first option to run the PacSat Ground Station in the popup menu:
+Select the first option to `Run PacSat Ground Station` in the popup menu:
 
 <img width="983" height="747" alt="Screenshot 2026-03-21 at 1 06 49 AM" src="https://github.com/user-attachments/assets/e46299d5-ba03-4e69-a55b-8370c7f66c4e" />
 
-If you are running it for the first time, you may get this prompt to override the settings.  Select Yes to proceed.
+If you are running it for the first time, you may get this prompt to "Overwrite Existing spacecraft config file".  Select Yes to proceed.
 
 <img width="981" height="741" alt="Screenshot 2026-03-21 at 1 39 58 AM" src="https://github.com/user-attachments/assets/0ece1530-525d-48cc-97f5-04eab2954111" />
 
@@ -109,7 +107,9 @@ When the ground station runs, you will see this window:
 
 <img width="1024" height="735" alt="Screenshot 2026-03-21 at 1 12 08 AM" src="https://github.com/user-attachments/assets/2a42c690-5442-4778-9a1e-bacb284f1841" />
 
-You can go under File then Preferences and set your callsign.  You will also have to put in latitude and longitude or a grid square to save your changes.
+Direwolf will be running in another terminal window - don't close it!  You can look at it to see the Direwolf log of packets sent and received.
+
+You can go under `File` then `Settings` and set your callsign.  You will also have to put in latitude and longitude or a grid square to save your changes when you select `Save`.
 
 <img width="1024" height="729" alt="Screenshot 2026-03-21 at 1 40 31 AM" src="https://github.com/user-attachments/assets/2266d274-696d-426b-a23f-948d03918cd8" />
 
@@ -119,9 +119,11 @@ This is the simplest way to experience PacSat operation.  You only need one Cube
 
 <img width="978" height="708" alt="Screenshot 2026-03-21 at 12 30 32 PM" src="https://github.com/user-attachments/assets/fedef2ae-5646-42d0-bb80-7ce5e1c924d6" />
 
-You should see this:
+You should see this after about 30 seconds:
 
 <img width="1022" height="736" alt="Screenshot 2026-03-21 at 12 20 59 AM" src="https://github.com/user-attachments/assets/57a2418b-e699-4eed-bfc2-d0c13687e923" />
+
+One open terminal window will show the Direwolf log of the locally simulated PacSat.  Another open terminal window will show the Direwolf log of the PacSat Ground Station.
 
 The telemetry packet count at the bottom (Telem) should increase every 10 seconds or so.  If you select the TLMP1 tab, you will see the telemetry data:
 
