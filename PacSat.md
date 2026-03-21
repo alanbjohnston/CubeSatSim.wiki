@@ -118,4 +118,20 @@ If you have run the Ground Station before and downloaded a directory, it might l
 <img width="1022" height="736" alt="Screenshot 2026-03-21 at 12 20 59 AM" src="https://github.com/user-attachments/assets/57a2418b-e699-4eed-bfc2-d0c13687e923" />
 
 
+# Digipeater Operation
 
+In PacSat mode, the CubeSatSim will act as a Digipeater, and APRS Packet Repeater.  You just need to set the Digipeater to WIDE1-1 and transmit APRS packet on the receive frequency, 435 MHz if it hasn't been changed.  Here is an example packet input:
+
+       W3YP-2 audio level = 14(5/5)   [NONE]   _||||||__
+       [0.3] W3YP-2>APK5C1,WIDE1-1:!4000.00N/07000.00WD
+       Position, was originally undefined
+       N 40 00.0000, W 070 00.0000
+
+And here is the Digipeater output on 434.9 MHz:
+
+       Digipeater KU2Y-1 audio level = 18(6/5)   [NONE]   ||||||___
+       [0.2] W3YP-2>APK5C1,KU2Y-1*:!4000.00N/07000.00WD
+       Position, was originally undefined
+       N 40 00.0000, W 070 00.0000
+
+I used my [tQuansheng UV-5](Quansheng-Ground-Station) to generate this APRS packet.
