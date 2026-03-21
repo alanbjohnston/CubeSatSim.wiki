@@ -4,7 +4,7 @@ There is a new experimental CubeSatSim mode called PacSat.  PacSat is short for 
 
 The CubeSat PacSat mode is known as the PacSatSim, and uses 1200 bps AFSK transmissions. A PacSat system has two components: a satellite and a ground station.  The satellite functions as a Bulletin Board Service (BBS) which is essentially a file server in orbit.  Using the ground station, users can download and upload files to the satellite.  In this way, contacts can be made across the globe using this store-and-forward approach of exchanging messages.
 
-There are other digital satellites in orbit right now known as Digipeaters or Digital Packet Repeaters. 
+There are other digital satellites in orbit right now known as Digipeaters or Digital Packet Repeaters. Here's is a list: https://www.amsat.org/live-digipeater-satellites/ The CubeSatSim PacSat will also act as a Digipeater.
 
 # PacSat on the CubeSatSim
 
