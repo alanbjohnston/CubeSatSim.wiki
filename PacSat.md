@@ -172,15 +172,15 @@ If instead you see something like this:
 
 <img width="1022" height="733" alt="Screenshot 2026-03-21 at 5 55 30 PM" src="https://github.com/user-attachments/assets/8f7a42a5-0c41-48ad-945e-c60305c627ac" />
 
-where no Directory downloads, and instead of telemetry packets (`TELEM FRAME`) you see random characters.  If you see this, it probably means that your Ground Station does not have the correct callsign for the PacSat.  If you try to download the Directory with the DIR button, you will see the DIR packets but no answer:
+where no Directory downloads, and instead of telemetry packets (`TELEM FRAME`) you see random characters.  If you see this, it probably means that your Ground Station does not have the correct callsign for the PacSat. The `Telem` count at the bottom will not increase. If you try to download the Directory with the `DIR` button, you will see the `DIR REQ` packets but no answer:
 
 <img width="1024" height="735" alt="Screenshot 2026-03-21 at 5 55 50 PM" src="https://github.com/user-attachments/assets/3a8e941b-8fc2-4c91-8097-96a8f7460e64" />
 
-If you go under the Spacecraft menu then PacSatSim you can see what callsign is configured:
+If you go under the `Spacecraft` menu then `PacSatSim` you can see what callsign is configured:
 
 <img width="1026" height="730" alt="Screenshot 2026-03-21 at 5 59 51 PM" src="https://github.com/user-attachments/assets/22855f75-85c6-47da-872c-a16fb8052d31" />
 
-In this case, the default callsign AMSAT is set, but the PacSat has been configured with my callsign KU2Y. You can configure this by exiting the PacSat Ground Station, double clicking the PacSat icon again but this time select `Configure`:
+In this case, the default callsign AMSAT is set, but the PacSat has been configured with my callsign KU2Y. You can configure this by exiting the PacSat Ground Station, double clicking the PacSat icon again but this time select `Configure the PacSat Ground Station`:
 
 <img width="979" height="702" alt="Screenshot 2026-03-21 at 6 01 37 PM" src="https://github.com/user-attachments/assets/47eba4fe-d31d-4afe-bfa6-9d184236f679" />
 
@@ -188,7 +188,9 @@ Type `1` for the menu item to Configure your PacSat Ground Station:
 
 <img width="980" height="705" alt="Screenshot 2026-03-21 at 6 01 59 PM" src="https://github.com/user-attachments/assets/c38b63e3-c13c-4f13-a42e-0259099d61bc" />
 
-Then type `3` for the menu item to set the Remote PacSat Callsign.
+Then type `2` for the menu item to set the Remote PacSat Callsign.
+
+<img width="981" height="705" alt="Screenshot 2026-03-21 at 6 02 26 PM" src="https://github.com/user-attachments/assets/38e94683-e1fe-47b1-8e58-03a532654dfe" />
 
 If I enter my callsign KU2Y then run the PacSat Ground Station again, the telemetry packets will be decoded and displayed, and the Directory can be requested.
 
@@ -216,7 +218,17 @@ Here's what requesting a download of a large file, such as a JPG image looks lik
 
 <img width="1026" height="657" alt="Screenshot 2026-03-21 at 10 49 21 AM" src="https://github.com/user-attachments/assets/424064d4-6095-4422-9cf5-db774174c6ec" />
 
+You can try uploading a JPG image by clicking on New Msg then under Select Type choose JPG. Don't select a large JPG or it will take forever to upload!  I use the smallest JPGs I can generate, around 2.3 kilobytes.
 
+Sometimes, the directory on the PacSat Ground Station can get out of sync with the Directory on the PacSat.  One symptom of this is that the Ground Station requests the Directory over and over again, wanting entries that don't exist.  To fix this, you want to reset the PacSat Ground Station to clear the stored data.  Do this by selecting `Configure the PacSat Ground Station` when you double click on the PacSat icon:
+
+<img width="979" height="702" alt="Screenshot 2026-03-21 at 6 01 37 PM" src="https://github.com/user-attachments/assets/47eba4fe-d31d-4afe-bfa6-9d184236f679" />
+
+Then, select menu option `1` then menu option `3` to Reset the Ground Station configuration.  
+
+<img width="980" height="705" alt="Screenshot 2026-03-21 at 6 16 39 PM" src="https://github.com/user-attachments/assets/87e662d6-d836-4745-89a3-1c102c93c9d5" />
+
+Note that this will reset the PacSat callsign back to AMSAT.  And the next time you run the PacSat Ground Station, you will may get this prompt to "Overwrite Existing spacecraft config file".  Select `Yes` to proceed.
 
 # Digipeater Operation
 
