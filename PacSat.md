@@ -37,6 +37,8 @@ Here's what they will look like in Direwolf:
 
 If you didn't set your callsign using the `CubeSatSim/config -c` command, the callsign will just be AMSAT.  Direwolf will try to interpret them as APRS packets, so it will give errors and unknown messages, but that's fine.
 
+## PacSat Packets
+
 You will see three types of packets transmitted by the CubeSatSim PacSat.  
 
 * `PBLIST` packets list the status of the PacSet Broadcast or PB.  The PB indicates who is currently able to request files to be broadcast or downloaded.  The default is `PB Empty` which means anyone can request the PB. 
@@ -48,6 +50,8 @@ You will see three types of packets transmitted by the CubeSatSim PacSat.
 `PBLIST` and `BBSTAT` packets are sent about every 30 seconds, while `TLM1` packets are sent every 10 seconds.
 
 To see other packets, you will need a PacSat Ground Station capable of transmitting request packets.
+
+## Reset the PacSat
 
 You can reset the PacSat configuration by typing this command:
 
@@ -115,6 +119,8 @@ When the ground station runs, you will see this window:
 
 Direwolf will be running in another terminal window - don't close it!  You can look at it to see the Direwolf log of packets sent and received.
 
+## Setting Callsign and Latitude and Longitude
+
 You can go under `File` then `Settings` and set your callsign.  You will also have to put in latitude and longitude or a grid square to save your changes when you select `Save`.
 
 <img width="1024" height="729" alt="Screenshot 2026-03-21 at 1 40 31 AM" src="https://github.com/user-attachments/assets/2266d274-696d-426b-a23f-948d03918cd8" />
@@ -163,8 +169,7 @@ The uploaded file won't show up in the `Directory` unless you request the direct
 
 <img width="1024" height="733" alt="Screenshot 2026-03-21 at 1 20 36 PM" src="https://github.com/user-attachments/assets/b690a878-3a3f-4f5a-badb-7c0d0ffc16bd" />
 
-
-# PacSat Sim Operation with two CubeSatSims
+# PacSat Operation with two CubeSatSims
 
 You can have a full PacSat Satellite and Ground Station interaction if you have two CubeSatSims, two CubeSatSim Lites, or a CubeSatSim and a Lite.
 
@@ -210,6 +215,8 @@ I like to look at an SDR waterfall that shows both 434.9 and 435 MHz so you can 
 
 <img width="1027" height="659" alt="Screenshot 2026-03-21 at 10 49 55 AM" src="https://github.com/user-attachments/assets/dd829ab6-5c99-45b4-97ab-fa4fb5e243c3" />
 
+## SDR Waterfall Views
+
 To see packets from the PacSat Ground Station, you need to make a request, such as request a Directory with the `DIR` button.  It will look like this in the waterfall:
 
 <img width="1224" height="786" alt="Screenshot 2026-03-21 at 5 48 37 PM" src="https://github.com/user-attachments/assets/dde6edcf-ad03-46f8-842a-1469495de038" />
@@ -225,6 +232,8 @@ Here's what requesting a download of a large file, such as a JPG image looks lik
 <img width="1026" height="657" alt="Screenshot 2026-03-21 at 10 49 21 AM" src="https://github.com/user-attachments/assets/424064d4-6095-4422-9cf5-db774174c6ec" />
 
 You can try uploading a JPG image by clicking on New Msg then under Select Type choose JPG. Don't select a large JPG or it will take forever to upload!  I use the smallest JPGs I can generate, around 2.3 kilobytes.
+
+## Reset the PacSat Ground Station
 
 Sometimes, the directory on the PacSat Ground Station can get out of sync with the Directory on the PacSat.  One symptom of this is that the Ground Station requests the Directory over and over again, wanting entries that don't exist.  To fix this, you want to reset the PacSat Ground Station to clear the stored data.  Do this by selecting `Configure the PacSat Ground Station` when you double click on the PacSat icon:
 
