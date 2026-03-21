@@ -228,7 +228,7 @@ Then, select menu option `1` then menu option `3` to Reset the Ground Station co
 
 <img width="980" height="705" alt="Screenshot 2026-03-21 at 6 16 39 PM" src="https://github.com/user-attachments/assets/87e662d6-d836-4745-89a3-1c102c93c9d5" />
 
-Note that the next time you run the PacSat Ground Station, you may get this prompt to "Overwrite Existing spacecraft config file".  Select `Yes` to proceed.
+Note that the next time you run the PacSat Ground Station, you may get the prompt to "Overwrite Existing spacecraft config file".  Select `Yes` to proceed.
 
 # Digipeater Operation
 
