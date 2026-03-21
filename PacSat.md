@@ -49,4 +49,31 @@ To see other packets, you will need a PacSat Ground Station capable of transmitt
 
 # Running the PacSat Ground Station
  
+The PacSat Ground Station software is included in the `master-b-p` branch.  However, it must be run in the Desktop GUI, not the command line.  So the first thing you need to do is to configure your Pi Zero 2 to boot to the Desktop GUI by running `raspi-config`:
+
+       sudo raspi-config
+
+Use the up/down arrows and the return key to select the `System Options`:
+
+<img width="569" height="339" alt="Screenshot 2026-03-21 at 12 58 50 AM" src="https://github.com/user-attachments/assets/adcf45ac-5fc5-4513-8761-d793db1d9536" />
+
+Then select `Boot/Auto Login`:
+
+<img width="563" height="336" alt="Screenshot 2026-03-21 at 12 59 03 AM" src="https://github.com/user-attachments/assets/cb8cd7b6-bb48-4b56-aeec-becb9a434723" />
+
+Then select either `Desktop` or `Desktop Autologin`:
+
+<img width="564" height="338" alt="Screenshot 2026-03-21 at 12 59 17 AM" src="https://github.com/user-attachments/assets/9943b6bd-8c01-43fa-a3d1-2b7ec152391b" />
+
+After exiting, select Yes to reboot and you will have the Desktop GUI running.  You can access it using the HDMI connector or remotely logging in using VNC.
+
+In the Desktop, double click on the PacSat icon on the Desktop 
+
+<img width="1027" height="767" alt="Screenshot 2026-03-21 at 1 04 12 AM" src="https://github.com/user-attachments/assets/90e7b02c-70f5-47d8-9e7a-83a0f6bc3fa4" />
+
+or type this command:
+
+       CubeSatSim/groundstation/pacsat-run.sh
+
+
 
