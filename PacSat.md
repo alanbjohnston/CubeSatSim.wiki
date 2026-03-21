@@ -71,24 +71,27 @@ In the Desktop, open a Terminal window by double clicking on the black rectangle
 
 <img width="1024" height="771" alt="Screenshot 2026-03-21 at 1 28 57 AM" src="https://github.com/user-attachments/assets/a2f5a829-0318-4bd4-9170-3b4c022c9713" />
 
-Now type these two commands in the terminal window:
+Now type this command in the terminal window:
 
-       CubeSatSim/config -I n
        CubeSatSim/config -F
 
-The first command will set PacSat Ground Station mode and not reboot.  The second command allows you to change the transmit and receive frequencies.  
+This command allows you to change the transmit and receive frequencies.  
 
-<img width="1026" height="769" alt="Screenshot 2026-03-21 at 1 32 52 AM" src="https://github.com/user-attachments/assets/14a8d416-6448-4f57-9bae-606800cd92f5" />
+<img width="1024" height="767" alt="Screenshot 2026-03-21 at 1 44 28 AM" src="https://github.com/user-attachments/assets/503d9955-3487-437b-8e31-09bf8d7e26a0" />
 
 The Ground Station transmit and receive frequencies must be the opposite of the Satellite, otherwise, they won't receive what the other transmits.  If your PacSat Satellite is using the default transmit 434.9 MHz and receive 435 MHz, then for the PacSat Ground Station, enter 435 for the transmit and 434.9 for the receive:
 
-<img width="1027" height="767" alt="Screenshot 2026-03-21 at 1 33 17 AM" src="https://github.com/user-attachments/assets/299e4cc9-84ab-43a5-a108-d7ab1c8a1eb6" />
+Now type these this command in the terminal window to switch to the PacSat Ground Station mode:
+
+       CubeSatSim/config -I 
+
+<img width="1025" height="771" alt="Screenshot 2026-03-21 at 1 44 55 AM" src="https://github.com/user-attachments/assets/151ec3de-34a1-4332-8988-852ea1616d3c" />
 
 After you reboot, double click on the PacSat icon on the Desktop: 
 
 <img width="1027" height="767" alt="Screenshot 2026-03-21 at 1 04 12 AM" src="https://github.com/user-attachments/assets/90e7b02c-70f5-47d8-9e7a-83a0f6bc3fa4" />
 
-or type this command in a terminal window:
+Alternatively, you can type this command into a Terminal window:
 
        CubeSatSim/groundstation/pacsat-run.sh
 
