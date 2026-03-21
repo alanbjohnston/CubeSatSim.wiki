@@ -1,8 +1,10 @@
 # PacSat Mode
 
-There is a new experimental CubeSatSim mode called PacSat.  PacSat is short for Packet Satellite, and is a design for a digital store-and-forward satellite that has been around for decades. Early PacSats include AO-16 launched in 1990 and AO-51 launched in  2004 and MIR-Sat 1 MO-112 launched in 2021. The most recent operational PacSat was FalconSAT-3 or FO-62 launched in 2007 and re-entered in 2023.  AMSAT is currently building a PacSat which will hopefully launch in the future.  In the meantime, you can try out this mode using the v2 CubeSatSim hardware and an experimental code branch.  
+There is a new experimental CubeSatSim mode called PacSat.  PacSat is short for Packet Satellite, and is a type of amateur radio digital store-and-forward satellite that has been around for decades. Early PacSats include PacSat AO-16 launched in 1990 and AO-51 Echo launched in 2004 and MIR-Sat 1 MO-112 launched in 2021. The most recent operational PacSat was FalconSAT-3 or FO-62 launched in 2007 and re-entered in 2023.  AMSAT is currently building a PacSat which will hopefully launch in the future.  In the meantime, you can try out this mode using the v2 CubeSatSim hardware and an experimental code branch.  
 
 The CubeSat PacSat mode is known as the PacSatSim, and uses 1200 bps AFSK transmissions. A PacSat system has two components: a satellite and a ground station.  The satellite functions as a Bulletin Board Service (BBS) which is essentially a file server in orbit.  Using the ground station, users can download and upload files to the satellite.  In this way, contacts can be made across the globe using this store-and-forward approach of exchanging messages.
+
+There are other digital satellites in orbit right now known as Digipeaters or Digital Packet Repeaters. 
 
 # PacSat on the CubeSatSim
 
