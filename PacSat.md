@@ -8,7 +8,7 @@ There are other digital satellites in orbit right now known as Digipeaters or Di
 
 # CubeSatSim PacSat
 
-A CubeSatSim can act as the PacSat satellite or the PacSat Ground Station.  The PacSat satellite transmits telemetry APRS packets as well as allocating a download channel known as a PassBand (PB) to users.  A typical exchange begins with a ground station requesting a Directory (DIR) from the PacSat which is a list of files that are available.  With this list downloaded, the ground station can request the download of specific files, or upload new files.  After a file or message has been downloaded, the user can reply or comment and upload that message to the PacSat.
+A CubeSatSim can act as the PacSat satellite or the PacSat Ground Station.  The PacSat satellite transmits telemetry APRS packets as well as allocating a download channel known as a PacSat Broadcast (PB) to users.  A typical exchange begins with a ground station requesting a Directory (DIR) from the PacSat which is a list of files that are available.  With this list downloaded, the ground station can request the download of specific files, or upload new files.  After a file or message has been downloaded, the user can reply or comment and upload that message to the PacSat.
 
 The PacSat code used by the CubeSatSim is developed by Chris Thompson VE2TCP/G0KLA of FoxTelem fame.  His PacSat Ground Station looks similar to FoxTelem, and is open source Java code which can run on Linux, Windows, or Mac computers. Unlike FoxTelem, which is just a receiver of telemetry, the PacSat Ground Station receives and transmits.  If run on a CubeSatSim or a CubeSatSim Lite, it utilizes the FM transceiver board, or, in low power Safe mode, the rpitx software transmitter. It can also work with a FM radio transceiver using audio in, audio out, and Push To Talk (PTT) or VOX for transmit control.  The easiest way to do this is to have two CubeSatSims, or a CubeSatSim and a Lite, or two Lites.
 
@@ -29,19 +29,19 @@ To try out the PacSat mode, you need to be running the `master-b-p` software bra
 
 There is a chance that this update might fail in which case you will need to reinstall the software from scratch, or start from a v2.2 Disk image and run the update commands.
 
-You should see APRS packets transmitted at 434.9 MHz (or at a different frequency if you modified it using the `CubeSatSim/config -F command`) about ever 10 seconds or so.
+After a reboot, you should see APRS packets transmitted at 434.9 MHz (or at a different frequency if you modified it using the `CubeSatSim/config -F command`) about every 10 seconds or so.
 
 Here's what they will look like in Direwolf:
 
 <img width="961" height="490" alt="Screenshot 2026-03-21 at 12 26 50 AM" src="https://github.com/user-attachments/assets/e7e5dc47-9ebc-4c8d-bd5e-9359be635940" />
 
-If you didn't set your callsign using the `CubeSatSim/config -c` command, the callsign will just be AMSAT.  Direwolf will try to interpret them as APRS packets, so it will give errors and unknown messages, but that's fine.
+If you didn't set your callsign during installation or using the `CubeSatSim/config -c` command, the callsign will just be AMSAT.  Direwolf tries to interpret them as APRS packets, so it gives errors and unknown messages, but that's fine.
 
 ## PacSat Packets
 
 You will see three types of packets transmitted by the CubeSatSim PacSat.  
 
-* `PBLIST` packets list the status of the PacSet Broadcast or PB.  The PB indicates who is currently able to request files to be broadcast or downloaded.  The default is `PB Empty` which means anyone can request the PB. 
+* `PBLIST` packets list the status of the PacSat Broadcast or PB.  The PB indicates who is currently able to request files to be broadcast or downloaded.  The default is `PB Empty` which means anyone can request the PB. 
 
 * `BBSTAT` packets indicate the status of the Bulletin Board. The default is `Open` 
 
@@ -91,7 +91,7 @@ This command allows you to change the transmit and receive frequencies.  The Gro
 
 <img width="1024" height="767" alt="Screenshot 2026-03-21 at 1 44 28 AM" src="https://github.com/user-attachments/assets/503d9955-3487-437b-8e31-09bf8d7e26a0" />
 
-Now type these this command in the terminal window to switch to the PacSat Ground Station mode:
+Now type this command in the terminal window to switch to the PacSat Ground Station mode:
 
        CubeSatSim/config -I 
 
