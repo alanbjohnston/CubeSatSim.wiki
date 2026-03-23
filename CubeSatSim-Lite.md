@@ -46,6 +46,7 @@ The additional parts needed are to the right of the yellow line in the photo:
 - Short micro USB to USB cable https://www.amazon.com/dp/B003YKX6W2
 - 23mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2118-2545-SS/10073382
 - 11mm standoffs (2) https://www.digikey.com/en/products/detail/würth-elektronik/970110151/6174769
+- 11mm + 6mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2106-2545-AL/7681435
 - Extra long SMA coax cables (2) https://www.digikey.com/en/products/detail/taoglas-limited/CAB-01043/25550308
 - SMA Nuts (2) https://www.digikey.com/en/products/detail/te-connectivity-linx/NT-SMA-G/12821517
 - SMA Lock Washers (2) https://www.digikey.com/en/products/detail/te-connectivity-linx/WS-SMA-G/12821516
