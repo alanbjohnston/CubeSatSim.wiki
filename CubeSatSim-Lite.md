@@ -77,7 +77,7 @@ Here are the four sides:
 
 
 
-Here is the schematic for the CubeSatSim Lite Board
+Here is the [Schematic for the CubeSatSim Lite Board](https://github.com/alanbjohnston/CubeSatSim/blob/6d5e4c5d065027698221baaf4114365077564d11/hardware/lite/v2/cubesatsim-Lite-v2.0.1_schematic.pdf)
 
 https://github.com/alanbjohnston/CubeSatSim/blob/master/hardware/lite/v2/cubesatsim-Lite-v2.0.1_schematic.pdf
 
