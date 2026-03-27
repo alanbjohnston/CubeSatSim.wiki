@@ -37,7 +37,9 @@ Here is the ReadMe for the CubeSatSim Lite: https://cubesatsim.org/download/cube
 
 Here is a set of videos about the CubeSatSim Lite: https://cubesatsim.org/lite-videos
 
-You can make your CubeSatSim Lite look like a real CubeSatSim with these additional parts:
+## CubeSatSim Lite Kit
+
+You can make your CubeSatSim Lite look like a real CubeSatSim with these additional parts to make a CubeSatSim Lite Kit:
 
 <img alt="image" src="http://cubesatsim.org/v2/lite/LiteInFrame.jpg" />
 
