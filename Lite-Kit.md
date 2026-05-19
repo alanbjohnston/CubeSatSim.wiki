@@ -12,11 +12,13 @@ You will need:
 
 - A fully assembled CubeSatSim Lite with micro USB power cable.
 - USB Power Pack that fits inside the frame https://avidopower.com/product/avido-cube-2600mah-pocket-sized-smart-portable-power-bank-charger/
+- small piece of velcro to attach power pack to frame.
 - Short micro USB to USB cable https://www.amazon.com/dp/B0BXYDNS7C/ref=dp_iou_view_item?ie=UTF8&th=1
-- 23mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2118-2545-SS/10073382
-- 11mm + 6mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2106-2545-AL/7681435
 - 6" long SMA coax cables https://www.amazon.com/Yuslao-Bulkhead-Extension-Receiver-Cellular/dp/B0FDJQBT6S or (2) https://www.digikey.com/en/products/detail/taoglas-limited/CAB-01043/25550308 with SMA Nuts (2) https://www.digikey.com/en/products/detail/te-connectivity-linx/NT-SMA-G/12821517 and SMA Lock Washers (2) https://www.digikey.com/en/products/detail/te-connectivity-linx/WS-SMA-G/12821516
 - Frame (4 parts) https://github.com/alanbjohnston/CubeSatSim/tree/master/hardware/frame/v2.0 (Note: you don't need the part plug_circle_24.stl as it is a RBF plug)
+- Digikey parts including the following:
+- 23mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2118-2545-SS/10073382
+- 11mm + 6mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2106-2545-AL/7681435
 - M3 plastic screws for frame (8) https://www.digikey.com/en/products/detail/50M030050P012/145-50M030050P012-ND/11639796
 - M3 plastic nuts for frame (8) https://www.digikey.com/en/products/detail/709940300/732-12637-ND/9488341
 - M2 plastic screws (2) for the camera https://www.digikey.com/en/products/detail/essentra-components/50M020040P012/11638163
