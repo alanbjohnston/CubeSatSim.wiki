@@ -38,6 +38,8 @@ Here's how it looks:
 
 Next plug the HDMI adapter and the USB adapter into the Pi and the touch screen as shown:
 
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_0006.jpeg)
+
 ![Ground Station](https://cubesatsim.org/v2/gs/IMG_0005.jpeg)
 
 ![Ground Station](https://cubesatsim.org/v2/gs/IMG_0002.jpeg)
