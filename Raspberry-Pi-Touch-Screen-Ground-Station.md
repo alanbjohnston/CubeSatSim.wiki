@@ -79,9 +79,27 @@ Then plug the RTL-SDR into the USB cable and screw the SMA antenna into the RTL-
 
 ![Ground Station](https://cubesatsim.org/v2/gs/IMG_9979.jpeg)
 
+Flip the mouse upside and remove the plastic cover:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9982.jpeg)
+
+Unplug the colored USB receiver and plug it into a USB port on the Pi:
+
+TBD
+
+Put two AAA batteries into the mouse:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9980.jpeg)
+
+Put the cover back on and slide the switch to the ON position:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9983.jpeg)
+
 Plug the micro SD card into the Pi:
 
 ![Ground Station](https://cubesatsim.org/v2/gs/IMG_9979.jpeg)
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_0143.jpeg)
 
 Plug the USB-C power supply into the Pi:
 
