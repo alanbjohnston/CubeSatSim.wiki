@@ -1,0 +1,99 @@
+These instructions are to build a Raspberry Pi Touch Screen Ground Station based on the Fox-in-a-Box v4 disk image.
+
+## Video
+
+Here is a video of this.
+
+## Parts
+
+Here's what you need:
+
+* Raspberry Pi 4 (or Raspberry Pi 5) Single Board Computer.  Any RAM amount is fine.
+* Micro SD card with Fox-in-a-Box v4 disk image (FIABv4)
+* Sunfounder 7" Touch Screen with Speakers
+* RTL-SDR radio dongle
+* Antenna for RTL-SDR
+* USB extender cable
+* Raspberry Pi power supply
+* Wireless mouse
+
+Here's how the parts look:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_0001.jpeg)
+
+## Steps
+
+Here's the parts to put together the Touchscreen:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_0008.jpeg)
+
+The first step is to plug the Pi 4 (or Pi 5) into the back of the touch screen:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_0007.jpeg)
+
+Here's how it looks:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_0001.jpeg)
+
+Next plug the HDMI adapter and the USB adapter into the Pi and the touch screen as shown:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_0006.jpeg)
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_0002.jpeg)
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_0008.jpeg)
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9995.jpeg)
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9996.jpeg)
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9999.jpeg)
+
+Next, attach four nylon standoffs to the touchscreen back using four screws:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9991.jpeg)
+
+Here's how it looks:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9990.jpeg)
+
+Then place the screen on top and secure with four screws:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9989.jpeg)
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9988.jpeg)
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9987.jpeg)
+
+Here are the rest of the parts that we will plug in:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_0009.jpeg)
+
+Start with the USB extender cable:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9986.jpeg)
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9985.jpeg)
+
+Then plug the RTL-SDR into the USB cable and screw the SMA antenna into the RTL-SDR:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9979.jpeg)
+
+Plug the micro SD card into the Pi:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9979.jpeg)
+
+Plug the USB-C power supply into the Pi:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9978.jpeg)
+
+Power up the Pi and you will see the AMSAT background then FoxTelem will run:
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9973.jpeg)
+
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_9974.jpeg)
+
+The Ground Station is now ready to use!
+
+Here's a video of testing it.
+
