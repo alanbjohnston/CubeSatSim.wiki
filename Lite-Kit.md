@@ -10,7 +10,139 @@ Here's what you need.
 
 Start from a fully assembled CubeSatSim Lite
 
-![Lite](https://cubesatsim.org/v2/lite-kit/IMG_0015.jpeg)
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0015.jpeg)
 
-Next
+Next, remove the SMA antennas and unplug the micro USB power cable:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0017.jpeg)
+
+Flip the Lite upside down and unscrew two of the screws into the Pi Zero 2W.  Make sure it is the two that are away from the GPIO header, as shown here:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0018.jpeg)
+
+Screw together the 23mm standoff and the 11mm standoffs:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0019.jpeg)
+
+Attach these standoffs to where you removed the two screws:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0020.jpeg)
+
+Here's a closeup:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0021.jpeg)
+
+Press the M3 nuts into the slots in the frame top and bottom:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0022.jpeg)
+
+Here's how they look when they are installed:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0024.jpeg)
+
+The two screws you removed earlier will attach the frame to the two standoffs you attached.  Place the bottom frame as shown here:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0025.jpeg)
+
+Secure with the two screws:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0028.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0029.jpeg)
+
+Plug in the short micro USB power cable as show:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0031.jpeg)
+
+Attach the two SMA cables as shown:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0033.jpeg)
+
+Next, we will attach the frame top:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0034.jpeg)
+
+Remove all the hardware from the SMA cables and poke them through the frame top holes:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0035.jpeg)
+
+Secure with a washer and nut.  If there are two washers, only use one.
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0037.jpeg)
+
+Next, we will attach the side frame with camera.  Make sure the frame isn't upside down:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0038.jpeg)
+
+The Pi Camera will attach to the frames with 4 M2 screws and nuts.  I have used hot glue to attach the nuts to the camera so that they stay in place.  If you do this, be careful not get any glue in the threads:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0040.jpeg)
+
+Here's how the Pi Camera looks from the back when attached.
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0041.jpeg)
+
+Here's how it looks from the outside:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0043.jpeg)
+
+The frame side is secured using two M3 screws:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0046.jpeg)
+
+Here's how the side looks when attached:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0048.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0049.jpeg)
+
+Next, attach the other frame side using two M3 screws:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0050.jpeg)
+
+Here's how it looks attached:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0051.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0052.jpeg)
+
+The USB power pack is attached with two small pieces of velcro that are attached to the bottom of the power pack and stuck to the frame bottom:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0053.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0056.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0057.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0058.jpeg)
+
+Put the top down by bending the SMA cables.
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0059.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0060.jpeg)
+
+Attach the SMA antennas:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0061.jpeg)
+
+Plug the USB power cable into the USB power pack to power up the Lite:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0062.jpeg)
+
+Here's how it looks from all sides:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0068.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0069.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0071.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0072.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0074.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0076.jpeg)
+
+Your build is complete!
 
