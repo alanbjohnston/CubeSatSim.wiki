@@ -6,9 +6,11 @@ These instructions show how to take an AMSAT CubeSatSim Lite and put it in a fra
 
 You can make your CubeSatSim Lite look like a real CubeSatSim with these additional parts to make a CubeSatSim Lite Kit:
 
-<img alt="image" src="http://cubesatsim.org/v2/lite/LiteInFrame.jpg" />
+![Lite Kit Parts](https://cubesatsim.org/v2/lite-kit/lite-kit-parts.jpg)
 
-The additional parts needed are to the right of the yellow line in the photo:
+You will need:
+
+- A fully assembled CubeSatSim Lite with micro USB power cable.
 - USB Power Pack that fits inside the frame https://avidopower.com/product/avido-cube-2600mah-pocket-sized-smart-portable-power-bank-charger/
 - Short micro USB to USB cable https://www.amazon.com/dp/B0BXYDNS7C/ref=dp_iou_view_item?ie=UTF8&th=1
 - 23mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2118-2545-SS/10073382
