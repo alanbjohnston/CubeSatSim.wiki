@@ -16,6 +16,7 @@ Here's what you need:
 * USB extender cable
 * Raspberry Pi power supply
 * Wireless mouse
+* two AAA batteries for mouse
 
 Here's how the parts look:
 
@@ -85,7 +86,7 @@ Flip the mouse upside and remove the plastic cover:
 
 Unplug the colored USB receiver and plug it into a USB port on the Pi:
 
-TBD
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_0145.jpeg)
 
 Put two AAA batteries into the mouse:
 
