@@ -45,7 +45,7 @@ You can make your CubeSatSim Lite look like a real CubeSatSim with these additio
 
 The additional parts needed are to the right of the yellow line in the photo:
 - USB Power Pack that fits inside the frame https://avidopower.com/product/avido-cube-2600mah-pocket-sized-smart-portable-power-bank-charger/
-- Short micro USB to USB cable https://www.amazon.com/dp/B003YKX6W2
+- Short micro USB to USB cable https://www.amazon.com/dp/B0BXYDNS7C
 - 23mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2118-2545-SS/10073382
 - 11mm standoffs (2) https://www.digikey.com/en/products/detail/würth-elektronik/970110151/6174769
 - 11mm + 6mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2106-2545-AL/7681435
