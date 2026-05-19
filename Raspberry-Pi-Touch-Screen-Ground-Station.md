@@ -34,7 +34,7 @@ The first step is to plug the Pi 4 (or Pi 5) into the back of the touch screen:
 
 Here's how it looks:
 
-![Ground Station](https://cubesatsim.org/v2/gs/IMG_0001.jpeg)
+![Ground Station](https://cubesatsim.org/v2/gs/IMG_0001.jpg)
 
 Next plug the HDMI adapter and the USB adapter into the Pi and the touch screen as shown:
 
