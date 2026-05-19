@@ -6,7 +6,7 @@ These instructions show how to take an AMSAT CubeSatSim Lite and put it in a fra
 
 You can make your CubeSatSim Lite look like a real CubeSatSim with these additional parts to make a CubeSatSim Lite Kit:
 
-![Lite Kit Parts](https://cubesatsim.org/v2/lite-kit/lite-kit-parts.jpg)
+![Lite Kit Parts](https://cubesatsim.org/v2/lite-kit/IMG_0148.jpg)
 
 You will need:
 
