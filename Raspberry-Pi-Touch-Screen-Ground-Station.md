@@ -2,7 +2,7 @@ These instructions are to build a Raspberry Pi Touch Screen Ground Station based
 
 ## Video
 
-Here is a video of this.
+Here is a [video of this](https://youtu.be/8kgpkz_UZQw).
 
 ## Parts
 
