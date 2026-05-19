@@ -4,7 +4,26 @@ These instructions show how to take an AMSAT CubeSatSim Lite and put it in a fra
 
 ## Parts
 
-Here's what you need.
+You can make your CubeSatSim Lite look like a real CubeSatSim with these additional parts to make a CubeSatSim Lite Kit:
+
+<img alt="image" src="http://cubesatsim.org/v2/lite/LiteInFrame.jpg" />
+
+The additional parts needed are to the right of the yellow line in the photo:
+- USB Power Pack that fits inside the frame https://avidopower.com/product/avido-cube-2600mah-pocket-sized-smart-portable-power-bank-charger/
+- Short micro USB to USB cable https://www.amazon.com/dp/B003YKX6W2
+- 23mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2118-2545-SS/10073382
+- 11mm standoffs (2) https://www.digikey.com/en/products/detail/würth-elektronik/970110151/6174769
+- 11mm + 6mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2106-2545-AL/7681435
+- 6" long SMA coax cables https://www.amazon.com/Yuslao-Bulkhead-Extension-Receiver-Cellular/dp/B0FDJQBT6S or (2) https://www.digikey.com/en/products/detail/taoglas-limited/CAB-01043/25550308 with SMA Nuts (2) https://www.digikey.com/en/products/detail/te-connectivity-linx/NT-SMA-G/12821517 and SMA Lock Washers (2) https://www.digikey.com/en/products/detail/te-connectivity-linx/WS-SMA-G/12821516
+- Frame (4 parts) https://github.com/alanbjohnston/CubeSatSim/tree/master/hardware/frame/v2.0 (Note: you don't need the part plug_circle_24.stl as it is a RBF plug)
+- M3 plastic screws for frame (8) https://www.digikey.com/en/products/detail/50M030050P012/145-50M030050P012-ND/11639796
+- M3 plastic nuts for frame (8) https://www.digikey.com/en/products/detail/709940300/732-12637-ND/9488341
+- M2 plastic screws (2) for the camera https://www.digikey.com/en/products/detail/essentra-components/50M020040P012/11638163
+- M2 plastic nuts (2) for the camera https://www.digikey.com/en/products/detail/essentra-components/04M020040HN/9677098
+
+## Video
+
+Here's a [Video of this.](https://youtu.be/14wWbG9-5Ms)
 
 ## Steps
 
