@@ -114,7 +114,7 @@ The USB power pack is attached with two small pieces of velcro that are attached
 
 ![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0057.jpeg)
 
-![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0058.jpeg)
+![Lite Kit](http://cubesatsim.org/v2/lite-kit/IMG_0058.jpeg)
 
 Put the top down by bending the SMA cables.
 
