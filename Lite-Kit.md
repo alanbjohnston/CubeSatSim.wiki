@@ -2,6 +2,8 @@
 
 These instructions show how to take an AMSAT CubeSatSim Lite and put it in a frame and run it from a USB power pack.
 
+If images fail to load, you can [download this PDF file](https://cubesatsim.org/pages/Lite%20Kit%20-%20alanbjohnston:CubeSatSim%20Wiki.pdf).
+
 ## Parts
 
 You can make your CubeSatSim Lite look like a real CubeSatSim with these additional parts to make a CubeSatSim Lite Kit:
