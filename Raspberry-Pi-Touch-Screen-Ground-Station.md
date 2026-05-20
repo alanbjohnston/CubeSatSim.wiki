@@ -116,5 +116,5 @@ Power up the Pi and you will see the AMSAT background then FoxTelem will run:
 
 The Ground Station is now ready to use!
 
-Here's a [video of testing it].(https://youtu.be/KMjQzJLp0A8)
+Here's a [video of testing it](https://youtu.be/KMjQzJLp0A8).
 
