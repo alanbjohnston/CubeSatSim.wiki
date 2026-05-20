@@ -1,6 +1,6 @@
 These instructions are to build a Raspberry Pi Touch Screen Ground Station based on the Fox-in-a-Box v4 disk image.
 
-If images on this page fail to load, you can [download this PDF] PDF(https://cubesatsim.org/pages/Raspberry%20Pi%20Touch%20Screen%20Ground%20Station%20-%20alanbjohnston:CubeSatSim%20Wiki.pdf).
+If images on this page fail to load, you can [download this PDF](https://cubesatsim.org/pages/Raspberry%20Pi%20Touch%20Screen%20Ground%20Station%20-%20alanbjohnston:CubeSatSim%20Wiki.pdf).
 
 ## Video
 
