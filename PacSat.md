@@ -20,7 +20,7 @@ Chris Thompson's PacSat Page has lots of information about PacSat and the AX.25 
 
 To try out the PacSat mode, you need to be running the `master-b-p` software branch https://github.com/alanbjohnston/CubeSatSim/tree/master-b
 
-There is an experimental Bookworm Disk Image which you can use with balenaEtcher to write to your 16GB or larger micro SD card: https://cubesatsim.org/download/cubesatsim-v2.2-bookworm4.iso.zip
+There is an experimental Bookworm Disk Image which you can use with balenaEtcher to write to your 16GB or larger micro SD card: https://cubesatsim.org/download/cubesatsim-v2.2-bookworm.iso.zip
 
 These commands will update your software:
 
