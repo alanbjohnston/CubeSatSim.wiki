@@ -18,7 +18,7 @@ Chris Thompson's PacSat Page has lots of information about PacSat and the AX.25 
 
 # Running the PacSat 
 
-To try out the PacSat mode, you need to be running the `master-b-p` software branch https://github.com/alanbjohnston/CubeSatSim/tree/master-b
+To try out the PacSat mode, you need to be running the `master-b` software branch https://github.com/alanbjohnston/CubeSatSim/tree/master-b
 
 There is an experimental Bookworm Disk Image which you can use with balenaEtcher to write to your 16GB or larger micro SD card: https://cubesatsim.org/download/cubesatsim-v2.2-bookworm.iso.zip
 
@@ -65,7 +65,7 @@ The directory will then just have two items in it.  You will likely have to also
 
 # PacSat Ground Station on the CubeSatSim
  
-The PacSat Ground Station software is included in the `master-b-p` branch.  However, it must be run in the Desktop GUI, not the command line.  So the first thing you need to do is to configure your Pi Zero 2 to boot to the Desktop GUI by running `raspi-config`:
+The PacSat Ground Station software is included in the `master-b-p` branch. However, it must be run in the Desktop GUI, not the command line.  If you have used the downloaded disk image, your Pi Zero 2 will already boot to the Desktop GUI.  If it does not, you can configure your Pi Zero 2 to boot to the Desktop GUI by running `raspi-config`:
 
        sudo raspi-config
 
@@ -113,9 +113,9 @@ Select the first option to `Run PacSat Ground Station` in the popup menu:
 
 <img width="965" height="704" alt="Screenshot 2026-03-21 at 5 42 50 PM" src="https://github.com/user-attachments/assets/6177cc08-8bb1-4f89-a905-01e07739c7fb" />
 
-If you are running it for the first time, you may get this prompt to "Overwrite Existing spacecraft config file".  Select Yes to proceed.
+If you are running it for the first time, you may get this prompt to make a new directory file in a "New Directory" popup window.  Select OK to proceed.
 
-<img width="981" height="741" alt="Screenshot 2026-03-21 at 1 39 58 AM" src="https://github.com/user-attachments/assets/0ece1530-525d-48cc-97f5-04eab2954111" />
+<img width="587" height="140" alt="New_Directory_popup" src="https://github.com/user-attachments/assets/99c49708-ad71-4760-a2f1-a3a8436dcefb" />
 
 When the ground station runs, you will see this window:
 
