@@ -33,5 +33,5 @@ Here are the PacSat instructions.
 
 You can find the latest Raspberry Pi disk image that has the PacSat Ground Station is here: https://cubesatsim.org/download/fiabv4-beta-12.iso.zip
 
-Just click on the Pacsat icon and then (follow these instructions)[PacSat#PacSat-Ground-Station-on-the-CubeSatSim].
+Just click on the Pacsat icon and then [follow these instructions](PacSat#PacSat-Ground-Station-on-the-CubeSatSim). 
 
