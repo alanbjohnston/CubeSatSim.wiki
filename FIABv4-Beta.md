@@ -1,5 +1,7 @@
 This page is about the beta Fox-in-a-Box v4 Beta image which is under development.
 
+If you are using FIABv4 as a PacSat Ground Station, see these [PacSat instructions](#PacSat). 
+
 <img width="1026" alt="Screenshot 2025-06-15 at 7 31 29 PM" src="https://github.com/user-attachments/assets/05746503-2bfd-446e-a4af-8ffb2dab071d" />
 
 You can find the latest Raspberry Pi disk image here: https://cubesatsim.org/download/fiabv4-beta.iso.zip
@@ -24,6 +26,10 @@ It has the following software:
 - RTL-TCP - an application for accessing an RTL-SDR dongle across a network.
 
 This is a Beta release, so if you find bugs issues, or just have suggestions, email me at ku2y@arrl.net
+
+## PacSat
+
+Here are the PacSat instructions.
 
 
 
