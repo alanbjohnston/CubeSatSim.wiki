@@ -65,7 +65,7 @@ The directory will then just have two items in it.  You will likely have to also
 
 # PacSat Ground Station on the CubeSatSim
  
-The PacSat Ground Station software is included in the `master-b-p` branch. However, it must be run in the Desktop GUI, not the command line.  If you have used the downloaded disk image, your Pi Zero 2 will already boot to the Desktop GUI.  If it does not, you can configure your Pi Zero 2 to boot to the Desktop GUI by running `raspi-config`:
+The PacSat Ground Station software is included in the `master-b` branch. However, it must be run in the Desktop GUI, not the command line.  If you have used the downloaded disk image, your Pi Zero 2 will already boot to the Desktop GUI.  If it does not, you can configure your Pi Zero 2 to boot to the Desktop GUI by running `raspi-config`:
 
        sudo raspi-config
 
