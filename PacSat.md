@@ -2,7 +2,7 @@
 
 There is a new experimental CubeSatSim mode called PacSat.  PacSat is short for Packet Satellite, and is a type of amateur radio digital store-and-forward satellite that has been around for decades. Early PacSats include PacSat AO-16 launched in 1990 and AO-51 Echo launched in 2004 and MIR-Sat 1 MO-112 launched in 2021. The most recent operational PacSat was FalconSAT-3 or FO-62 launched in 2007 and re-entered in 2023.  AMSAT is currently building a PacSat which will hopefully launch in the future.  In the meantime, you can try out this mode using the v2 CubeSatSim hardware and an experimental code branch.  
 
-The CubeSat PacSat mode is known as the PacSatSim, and uses 1200 bps AFSK transmissions. A PacSat system has two components: a satellite and a ground station.  The satellite functions as a Bulletin Board Service (BBS) which is essentially a file server in orbit.  Using the ground station, users can download and upload files to the satellite.  In this way, contacts can be made across the globe using this store-and-forward approach of exchanging messages.
+The CubeSat PacSat mode is known as the PacSatSim, and uses 1200 bps AFSK transmissions. A PacSat system has two components: a satellite and a ground station.  The satellite functions as a file store and forward file server, like an old fashioned Bulletin Board Service (BBS).  Using the ground station, users can get a directory of files, and download and upload files to the satellite.  In this way, contacts can be made across the globe using this store-and-forward approach of exchanging messages.
 
 There are other digital satellites in orbit right now known as Digipeaters or Digital Packet Repeaters. Here's is a list: https://www.amsat.org/live-digipeater-satellites/ A PacSat is different than a Digipeater since a Digipeater immediately repeats the packet and does not store it or keep a directory of packets received. The CubeSatSim PacSat will also act as a Digipeater.
 
@@ -10,7 +10,7 @@ Here is a [video of Chris Thompson VE2TCp/G0KLA](https://youtu.be/uI10BB8Rpzk?si
 
 # CubeSatSim PacSat
 
-A CubeSatSim can act as the PacSat satellite or the PacSat Ground Station.  The PacSat satellite transmits telemetry APRS packets as well as allocating a download channel known as a PacSat Broadcast (PB) to users.  A typical exchange begins with a ground station requesting a Directory (DIR) from the PacSat which is a list of files that are available.  With this list downloaded, the ground station can request the download of specific files, or upload new files.  After a file or message has been downloaded, the user can reply or comment and upload that message to the PacSat.
+A CubeSatSim can act as the PacSat satellite or the PacSat Ground Station.  The PacSat satellite transmits telemetry APRS packets as well as allocating a download queue known as a PacSat Broadcast (PB) to users.  A typical exchange begins with a ground station requesting a directory fill (DIR) from the PacSat which is a list of files that are available.  With this list downloaded, the ground station can request a specific file fill (FILE), or upload new files.  After a file or message has been downloaded, the user can reply or comment and upload that message to the PacSat.
 
 The PacSat code used by the CubeSatSim is developed by Chris Thompson VE2TCP/G0KLA of FoxTelem fame.  His PacSat Ground Station looks similar to FoxTelem, and is open source Java code which can run on Linux, Windows, or Mac computers. Unlike FoxTelem, which is just a receiver of telemetry, the PacSat Ground Station receives and transmits.  If run on a CubeSatSim or a CubeSatSim Lite, it utilizes the FM transceiver board, or, in low power Safe mode, the rpitx software transmitter. It can also work with a FM radio transceiver using audio in, audio out, and Push To Talk (PTT) or VOX for transmit control.  The easiest way to do this is to have two CubeSatSims, or a CubeSatSim and a Lite, or two Lites.
 
@@ -24,7 +24,7 @@ This document details the [PacSat protocol and the FTL0 protocol operation](http
 
 To try out the PacSat mode, you need to be running the `master-b` software branch https://github.com/alanbjohnston/CubeSatSim/tree/master-b
 
-There is an experimental Bookworm Disk Image which you can use with balenaEtcher to write to your 16GB or larger micro SD card: https://cubesatsim.org/download/cubesatsim-v2.2-bookworm.iso.zip
+There is an experimental Raspberry Pi Bookworm Disk Image which you can use with balenaEtcher to write to your 16GB or larger micro SD card: https://cubesatsim.org/download/cubesatsim-v2.2-bookworm.iso.zip
 
 You can also use these commands to update your software if your Pi Zero 2 is connected to the internet:
 
@@ -51,7 +51,7 @@ You will see three types of packets transmitted by the CubeSatSim PacSat.
 
 * `PBLIST` packets list the status of the PacSat Broadcast or PB.  The PB indicates who is currently able to request files to be broadcast or downloaded.  The default is `PB Empty` which means anyone can request the PB. 
 
-* `BBSTAT` packets indicate the status of the Bulletin Board. The default is `Open` 
+* `BBSTAT` packets indicate the status of the PacSat Broadcast. The default is `Open` which indicates that uplink is available.  The CubeSatSim has only one uplink frequency, so it will only ever say `Open A`. Real PacSats can have multiple uplinks so you might see that A, B, and C are open. 
 
 * `TLM1` packets are telemetry packets and contain a binary data block with the same information as is displayed in FoxTelem FSK or BPSK.
 
@@ -133,7 +133,7 @@ Direwolf will be running in another terminal window - don't close it!  You can l
 
 ## Setting Callsign and Latitude and Longitude
 
-You can go under `File` then `Settings` and set your callsign.  You will also have to put in latitude and longitude or a grid square to save your changes when you select `Save`.
+You can go under `File` menu then `Settings` and set your callsign.  You will also have to put in latitude and longitude or a grid square to save your changes when you select `Save`.
 
 <img width="1024" height="729" alt="Screenshot 2026-03-21 at 1 40 31 AM" src="https://github.com/user-attachments/assets/2266d274-696d-426b-a23f-948d03918cd8" />
 
@@ -147,7 +147,7 @@ You should see this after about 30 seconds:
 
 <img width="1022" height="736" alt="Screenshot 2026-03-21 at 12 20 59 AM" src="https://github.com/user-attachments/assets/57a2418b-e699-4eed-bfc2-d0c13687e923" />
 
-One open terminal window will show the Direwolf log of the locally simulated PacSat.  Another open terminal window will show the Direwolf log of the PacSat Ground Station.
+One open terminal window will show the Direwolf log of the locally simulated PacSat packets.  Another open terminal window will show the Direwolf log of the PacSat Ground Station packets.  The packets are not sent over the radio, but instead looped back as audio.
 
 The telemetry packet count at the bottom (Telem) should increase every 10 seconds or so.  If you select the `TLMP1` tab, you will see the telemetry data:
 
@@ -157,11 +157,11 @@ If you click on the tiny down arrow near the list of data just above the `RESET`
 
 <img width="1023" height="733" alt="Screenshot 2026-03-21 at 12 34 17 PM" src="https://github.com/user-attachments/assets/d3a67c0d-1f36-4d6b-ae4d-6cfca79d4fc8" />
 
-If you are using a CubeSatSim Lite, the telemetry data will be simulated (under Computer Software, it will say `Simulated Telemetry ON`.  If you are using a CubeSatSim, the telemetry data will be real (under Computer Software, it will say `Simulated Telemetry OFF`.
+If you are using a CubeSatSim Lite, the telemetry data will be simulated (under `Computer Software`, it will say `Simulated Telemetry ON`.  If you are using a CubeSatSim, the telemetry data will be real (under `Computer Software`, it will say `Simulated Telemetry OFF`.
 
 Just like in FoxTelem, you can double click on a telemetry value and generate a graph.  Once you have a graph, you can use the + icon to add a second field to see the two values graphed together.
 
-If you select the `Directory `tab, you can download any of the files listed in the Directory.  Select the file in the list so it is highlighted, then select the `FILE` button.  You will see `DL` (Download) and `FILE` packets, then the `Status` of the file will change to `NEW` and `Holes` will show 0 with download percentage at 100%.
+If you select the `Directory` tab, you can download any of the files listed in the Directory.  Select the file in the list so it is highlighted, then select the `FILE` button to send a file fill request.  You will see `DL` (Download) and `FILE` packets, then the `Status` of the file will change to `NEW` and `Holes` will show 0 with download percentage at 100%.
 
 <img width="959" height="683" alt="Screenshot 2026-03-21 at 1 06 37 PM" src="https://github.com/user-attachments/assets/7bba484e-846e-4694-8edb-762bcb7542a2" />
 
@@ -177,7 +177,7 @@ If you select the `Outbox` tab, the State should show as `SENT`. If it hasn't se
 
 <img width="1023" height="729" alt="Screenshot 2026-03-21 at 1 12 44 PM" src="https://github.com/user-attachments/assets/fc6eae9e-b24b-435a-b62d-cbe998572031" />
 
-The uploaded file won't show up in the `Directory` unless you request the directory using the `DIR` button, but then it will show up at the top of the `Directory` list.
+The uploaded file won't show up in the `Directory` unless you request a directory fill using the `DIR` button, but then it will show up at the top of the `Directory` list.
 
 <img width="1024" height="733" alt="Screenshot 2026-03-21 at 1 20 36 PM" src="https://github.com/user-attachments/assets/b690a878-3a3f-4f5a-badb-7c0d0ffc16bd" />
 
