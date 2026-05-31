@@ -24,7 +24,7 @@ To try out the PacSat mode, you need to be running the `master-b` software branc
 
 There is an experimental Bookworm Disk Image which you can use with balenaEtcher to write to your 16GB or larger micro SD card: https://cubesatsim.org/download/cubesatsim-v2.2-bookworm.iso.zip
 
-These commands will update your software:
+You can also use these commands to update your software if your Pi Zero 2 is connected to the internet:
 
        cd
        cd CubeSatSim
