@@ -35,7 +35,7 @@ You can also use these commands to update your software if your Pi Zero 2 is con
        ./update
        CubeSatSim/config -G
 
-There is a chance that this update might fail in which case you will need to reinstall the software from scratch, or start from a v2.2 Disk image and run the update commands.
+You might need to run the update command more than once and reboot. There is a chance that this update might fail in which case you will need to reinstall the software from scratch, or start from a v2.2 Disk image and run the update commands.
 
 After a reboot, you should see APRS packets transmitted at 434.9 MHz (or at a different frequency if you modified it using the `CubeSatSim/config -F command`) about every 10 seconds or so.
 
