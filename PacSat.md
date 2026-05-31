@@ -18,6 +18,8 @@ A CubeSatSim will transmit on 434.9 MHz and receive on 435 MHz by default.  But 
 
 Chris Thompson's PacSat Page has lots of information about PacSat and the AX.25 protocols used to implement it https://www.g0kla.com/pacsat/
 
+This document details the [PacSat protocol and the FTL0 protocol operation](https://www.qsl.net/ve7ldh/pbftl0.pdf).
+
 # Running the PacSat 
 
 To try out the PacSat mode, you need to be running the `master-b` software branch https://github.com/alanbjohnston/CubeSatSim/tree/master-b
