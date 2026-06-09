@@ -152,21 +152,29 @@ Attach the SMA antennas:
 
 Plug the USB power cable into the USB power pack to power up the Lite:
 
-![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0062.jpeg)
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0296.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0297.jpeg)
 
 Here's how it looks from all sides:
 
-![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0068.jpeg)
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0298.jpeg)
 
-![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0069.jpeg)
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0299.jpeg)
 
-![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0071.jpeg)
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0300.jpeg)
 
-![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0072.jpeg)
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0301.jpeg)
 
-![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0074.jpeg)
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0302.jpeg)
 
-![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0076.jpeg)
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0303.jpeg)
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0304.jpeg)
+
+If your USB power cable is longer, you can route it like this:
+
+![Lite Kit](https://cubesatsim.org/v2/lite-kit/IMG_0062.jpeg)
 
 Your build is complete!
 
