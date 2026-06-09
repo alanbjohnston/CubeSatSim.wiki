@@ -118,5 +118,11 @@ Power up the Pi and you will see the AMSAT background then FoxTelem will run:
 
 The Ground Station is now ready to use!
 
+When your Raspberry Pi is connected to the internet, type these three commands to update the software to the latest:
+
+        cd
+        cd CubeSatSim
+        git pull
+
 Here's a [video of testing it](https://youtu.be/KMjQzJLp0A8).
 
