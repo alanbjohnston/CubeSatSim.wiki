@@ -21,7 +21,7 @@ You will need:
 - Digikey parts including the following:
 - 23mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2118-2545-SS/10073382
 - 11mm + 6mm standoffs (2) https://www.digikey.com/en/products/detail/raf-electronic-hardware/M2106-2545-AL/7681435
-- M3 plastic screws for frame (8) https://www.digikey.com/en/products/detail/50M030050P012/145-50M030050P012-ND/11639796
+- M3 plastic screws for frame (8) https://www.digikey.com/en/products/detail/50M030050P012/145-50M030050P012-ND/11639796 or https://www.digikey.com/en/products/detail/essentra-components/50M030050M016/11638921
 - M3 plastic nuts for frame (8) https://www.digikey.com/en/products/detail/709940300/732-12637-ND/9488341
 - M2 plastic screws (2) for the camera https://www.digikey.com/en/products/detail/essentra-components/50M020040P012/11638163
 - M2 plastic nuts (2) for the camera https://www.digikey.com/en/products/detail/essentra-components/04M020040HN/9677098
