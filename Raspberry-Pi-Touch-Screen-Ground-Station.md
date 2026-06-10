@@ -122,7 +122,7 @@ If you are running on a Pi 4, you should open a command line (black rectangle ic
 
        sudo raspi-config nonint do_browser chromium
 
-If you don't have a USB keyboard to plug in, you can use the built-in soft keyboard under the Raspberry Menu / Tools / Keyboard.  Here's a [video of typing this command](https://drive.google.com/file/d/1IbL8-Q4Krx2pz7OYAPIjAxZLa7a0ifHx/view?usp=sharing)the result where the WebSDR runs as Chromium instead of Firefox (which runs too slowly on a Pi 4)
+If you don't have a USB keyboard to plug in, you can use the built-in soft keyboard under the Raspberry Menu / Tools / Keyboard.  Here's a [video of typing this command](https://drive.google.com/file/d/1IbL8-Q4Krx2pz7OYAPIjAxZLa7a0ifHx/view?usp=sharing) the result where the WebSDR runs as Chromium instead of Firefox (which runs too slowly on a Pi 4)
 
 When your Raspberry Pi is connected to the internet, type these three commands to update the software to the latest:
 
