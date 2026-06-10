@@ -120,6 +120,8 @@ The Ground Station is now ready to use!
 
 Here's how to turn off the Find Signal setting in FoxTelem. In FoxTelem, Go under the menu for File / Settings then uncheck the box next to Find Signal then click Save.  Here's a [video showing how to turn off Find Signal](https://drive.google.com/file/d/1LJcKSpojwxCo08gK47ONi1oBGfmzGvar/view?usp=sharing).
 
+<img width="1336" height="990" alt="Find Signal Off" src="https://github.com/user-attachments/assets/fd6064f3-ac9d-4f2c-b3d6-f62e33c15bb9" />
+
 When your Raspberry Pi is connected to the internet, type these three commands to update the software to the latest:
 
         cd
