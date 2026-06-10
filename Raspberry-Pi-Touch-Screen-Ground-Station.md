@@ -118,7 +118,7 @@ Power up the Pi and you will see the AMSAT background then FoxTelem will run:
 
 The Ground Station is now ready to use!
 
-Here's how to turn off the Find Signal setting in FoxTelem. In FoxTelem, Go under the menu for File / Settings then uncheck the box next to Find Signal then click Save.  Here's a [video showing how to turn off Find Signal](url[https://drive.google.com/file/d/1LJcKSpojwxCo08gK47ONi1oBGfmzGvar/view?usp=sharing].
+Here's how to turn off the Find Signal setting in FoxTelem. In FoxTelem, Go under the menu for File / Settings then uncheck the box next to Find Signal then click Save.  Here's a [video showing how to turn off Find Signal](https://drive.google.com/file/d/1LJcKSpojwxCo08gK47ONi1oBGfmzGvar/view?usp=sharing).
 
 When your Raspberry Pi is connected to the internet, type these three commands to update the software to the latest:
 
