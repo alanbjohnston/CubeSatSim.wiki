@@ -118,6 +118,12 @@ Power up the Pi and you will see the AMSAT background then FoxTelem will run:
 
 The Ground Station is now ready to use!
 
+If you are running on a Pi 4, you should open a command line (black rectangle icon in top left) and type this command:
+
+       sudo raspi-config nonint do_browser chromium
+
+If you don't have a USB keyboard to plug in, you can use the built-in soft keyboard under the Raspberry Menu / Tools / Keyboard.  Here's a [video of typing this command](https://cubesatsim.org/v2/lite-kit/fix_browser_pi4.mov)the result where the WebSDR runs as Chromium instead of Firefox (which runs too slowly on a Pi 4)
+
 When your Raspberry Pi is connected to the internet, type these three commands to update the software to the latest:
 
         cd
