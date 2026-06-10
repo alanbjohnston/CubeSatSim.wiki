@@ -69,9 +69,9 @@ The directory will then just have two items in it.  You will likely have to also
 
 # PacSat Ground Station on the CubeSatSim
 
-There are two options for the PacSat Ground Station.  One is to use CubeSatSim or CubeSatSim Lite.  You will need to run the Ground Station in the Desktop GUI, so you will either need to plug an HDMI monitor into your Pi Zero 2, or use VNC over your WiFi network to access the GUI.
+There are two options for the PacSat Ground Station.  One is to use a CubeSatSim or CubeSatSim Lite.  You will need to run the Ground Station in the Desktop GUI, so you will either need to plug an HDMI monitor into your Pi Zero 2, or use VNC over your WiFi network to access the GUI.
 
-The other option is to plug a CubeSatSim Lite into a Raspberry Pi 4 and run the latest [FIABv4 (Fox-in-a-Box version 4) Ground Station image which has the PacSat Ground Station installed](FIABv4-Beta).
+The other option is to plug a CubeSatSim Lite into a Raspberry Pi 4 and run the latest [FIABv4 (Fox-in-a-Box version 4) Ground Station image which has the PacSat Ground Station installed](FIABv4-Beta). Note that this is a receive-only ground station that uses the RTL-SDR to receive packets.
  
 The PacSat Ground Station software is included in the `master-b` branch. However, it must be run in the Desktop GUI, not the command line.  If you have used the downloaded disk image, your Pi Zero 2 will already boot to the Desktop GUI.  If it does not, you can configure your Pi Zero 2 to boot to the Desktop GUI by running `raspi-config`:
 
