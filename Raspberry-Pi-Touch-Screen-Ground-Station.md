@@ -118,11 +118,7 @@ Power up the Pi and you will see the AMSAT background then FoxTelem will run:
 
 The Ground Station is now ready to use!
 
-If you are running on a Pi 4, you should open a command line (black rectangle icon in top left) and type this command:
-
-       sudo raspi-config nonint do_browser chromium
-
-If you don't have a USB keyboard to plug in, you can use the built-in soft keyboard under the Raspberry Menu / Accessories / Keyboard.  Here's a [video of typing this command](https://drive.google.com/file/d/1IbL8-Q4Krx2pz7OYAPIjAxZLa7a0ifHx/view?usp=sharing) the result where the WebSDR runs as Chromium instead of Firefox (which runs too slowly on a Pi 4).
+Here's how to turn off the Find Signal setting in FoxTelem. In FoxTelem, Go under the menu for File / Settings then uncheck the box next to Find Signal then click Save.  Here's a [video showing how to turn off Find Signal](url[https://drive.google.com/file/d/1LJcKSpojwxCo08gK47ONi1oBGfmzGvar/view?usp=sharing].
 
 When your Raspberry Pi is connected to the internet, type these three commands to update the software to the latest:
 
