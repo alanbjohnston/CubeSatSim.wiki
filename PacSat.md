@@ -257,6 +257,32 @@ Then, select menu option `1` then menu option `3` to Reset the Ground Station co
 
 Note that the next time you run the PacSat Ground Station, you may get the prompt to "Overwrite Existing spacecraft config file".  Select `Yes` to proceed.
 
+# Pacsat Radio Ground Station
+
+Ground Station with a Radio
+
+If you can connect your FM radio to your computer, you can setup a Pacsat Ground Station.
+
+Tune your radio to 434.9 MHz with your CubeSatSim in PacSat mode and you should hear the APRS packets every 10 seconds or so.  Adjust the squelch so that it is triggered only by the packets. Connect your radio to your computer audio micro phone and headphones.  If it is Baofeng or similar, you will need a K1 cable from the radio and plug it into the mic/headphone jack on your computer.  If your computer doesn't have one (such as a Raspberry Pi), you can add a USB sound card, such as the one used in the CubeSatSim. You will need a cable to turn a TRRS plug into separate mic and speaker plugs. While you can use VOX (voice activated transmit) on the radio, having proper PTT (Push To Talk) control will result in much more reliable operation.  If you are configuring VOX, make sure your squelch is set to the right level and the VOX sensitivity too.  Set your radio on the lowest power output setting.
+
+If your PacSat is using the standard 434.9 MHz transmit and 435 MHz receive, your radio will need to be configured for a + 100 kHZ offset for transmit.  Alternatively, you can have no offset and use the `CubeSatSim/config -F` command on the CubeSatSim to set the transmit and receive frequencies to be the same.
+
+You will need to install Direwolf, version 1.8 or later on your computer.  For Windows, this means gong to the GitHub Releases page https://github.com/wb2osz/direwolf/releases and downloading the zip file installer.  For Mac, you can use Macports or Brew to install it.  For Linux such as on the Raspberry Pi, you will download the source file and compile it.
+
+To run Direwolf on Windows, unzip the executables to a directory, then run a Command Window in that directory.  Plug in your cable to the radio and select the microphone and headphones as the default audio devices.  Then you can just run Direwolf by typing `direwolf` in the Command Window. If your PacSat is transmitting, you should see APRS packets decoded.  To transmit, configure your PTT for Direwolf or use VOX.
+
+Finally, you will need to download and install the Pacsat Ground Station software version 0.46q or later.  You can find the latest test development version here https://www.g0kla.com/pacsat/downloads/test/ For Windows, download the installer .exe file and run it to install the ground station.  Run it by running the PsatGround application.  For Linux, download the zip file and extract it to a directory.  In the terminal window in that directory, use the command `java -jar PacSatGround.jar` to run it.  If you don't have Java, install openjdk for Linux.
+
+The first time you run the PsatGround application, you will need to install the PacSatSim spacecraft files.  Under the spacecraft menu, select add, then click on the PacSatSim.properties file.  You will need to exit the ground station and run it again to use the configuration.  Run Direwolf first in another window or you will get an `Error` popup saying can't connect to the TNC and have to restart the ground station.  THe first time you will need to click OK to the `New Directory` popup message. In File select Settings then set your Callsign, Latitude and Longitude (or six character grid square).  Set the `TX Delay` to 750 then click Save.
+
+You will need edit the `PacSatSim.properties` file in the spacecraft directory to set the PacSat Callsign - don't change the numbers, just the callsign letters for these three lines where you replace `AMSAT` with the callsign of your PacSat (if it hasn't been set, leave these unchanged)
+
+       digiCallsign=AMSAT-1
+       broadcastCallsign=AMSAT-11
+       bbsCallsign=AMSAT-12
+
+Now run the PsatGround application again with Direwolf running and you should see packets from your PacSat.  If you click on the `DIR` button, your radio should transmit, and the PacSat should respond with QST packets.
+
 # Digipeater Operation
 
 In PacSat mode, the CubeSatSim will act as a Digipeater - an APRS Packet Repeater.  You just need to set the Digipeater Via Path to contain `WIDE1-1` and transmit the APRS packet on the receive frequency of the PacSat, 435 MHz if it hasn't been changed.  Here is an example packet input decoded by Direwolf:
