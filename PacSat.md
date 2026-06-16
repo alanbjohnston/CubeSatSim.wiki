@@ -37,7 +37,7 @@ You can also use these commands to update your software if your Pi Zero 2 is con
 
 You might need to run the update command more than once and reboot. There is a chance that this update might fail in which case you will need to reinstall the software from scratch, or start from a v2.2 Disk image and run the update commands.
 
-After a reboot, you should see APRS packets transmitted at 434.9 MHz (or at a different frequency if you modified it using the `CubeSatSim/config -F command`) about every 10 seconds or so.
+After a reboot, you should see APRS packets transmitted at 434.9 MHz (or at a different frequency if you modified it using the `CubeSatSim/config -F` command) about every 10 seconds or so.
 
 Here's what they will look like in Direwolf:
 
@@ -58,14 +58,6 @@ You will see three types of packets transmitted by the CubeSatSim PacSat.
 `PBLIST` and `BBSTAT` packets are sent about every 30 seconds, while `TLM1` packets are sent every 10 seconds.
 
 To see other packets, you will need a PacSat Ground Station capable of transmitting request packets.
-
-## Reset the PacSat
-
-You can reset the PacSat configuration by typing this command:
-
-       CubeSatSim/config -k
-
-The directory will then just have two items in it.  You will likely have to also reset the PacSat Ground Station (see below).
 
 # PacSat Ground Station on the CubeSatSim
 
@@ -113,7 +105,7 @@ After you reboot, double click on the PacSat icon on the Desktop:
 
 <img width="1027" height="767" alt="Screenshot 2026-03-21 at 1 04 12 AM" src="https://github.com/user-attachments/assets/90e7b02c-70f5-47d8-9e7a-83a0f6bc3fa4" />
 
-Alternatively, you can type this command into a Terminal window:
+Alternatively, you can type this command into a Terminal window (but you must have the GUI desktop running):
 
        CubeSatSim/groundstation/pacsat-run.sh
 
@@ -227,6 +219,26 @@ I like to look at an SDR waterfall that shows both 434.9 and 435 MHz so you can 
 
 <img width="1027" height="659" alt="Screenshot 2026-03-21 at 10 49 55 AM" src="https://github.com/user-attachments/assets/dd829ab6-5c99-45b4-97ab-fa4fb5e243c3" />
 
+## Reset the PacSat
+
+After you have played around with the PacSat Ground Station, your satellite directory will have various file in it. You can reset the PacSat configuration back to the original configuration by typing this command:
+
+       CubeSatSim/config -k
+
+The directory will then just have two items in it.  You will likely have to also reset the PacSat Ground Station (see the next section).
+
+## Reset the PacSat Ground Station
+
+If you reset the PacSat, you should also reset your PacSat Ground Station using the steps listed here. Also, sometimes, the directory on the PacSat Ground Station can get out of sync with the Directory on the PacSat.  One symptom of this is that the Ground Station requests the Directory over and over again, wanting entries that don't exist.  To fix this, you want to reset the PacSat Ground Station to clear the stored data.  Do this by selecting `Configure the PacSat Ground Station` when you double click on the PacSat icon:
+
+<img width="979" height="702" alt="Screenshot 2026-03-21 at 6 01 37 PM" src="https://github.com/user-attachments/assets/47eba4fe-d31d-4afe-bfa6-9d184236f679" />
+
+Then, select menu option `1` then menu option `3` to Reset the Ground Station configuration.  
+
+<img width="980" height="705" alt="Screenshot 2026-03-21 at 6 16 39 PM" src="https://github.com/user-attachments/assets/87e662d6-d836-4745-89a3-1c102c93c9d5" />
+
+Note that the next time you run the PacSat Ground Station, you may get the prompt to "Overwrite Existing spacecraft config file".  Select `Yes` to proceed.
+
 ## SDR Waterfall Views
 
 To see packets from the PacSat Ground Station, you need to make a request, such as request a Directory with the `DIR` button.  It will look like this in the waterfall:
@@ -245,31 +257,23 @@ Here's what requesting a download of a large file, such as a JPG image looks lik
 
 You can try uploading a JPG image by clicking on New Msg then under Select Type choose JPG. Don't select a large JPG or it will take forever to upload!  I use the smallest JPGs I can generate, around 2.3 kilobytes.
 
-## Reset the PacSat Ground Station
-
-Sometimes, the directory on the PacSat Ground Station can get out of sync with the Directory on the PacSat.  One symptom of this is that the Ground Station requests the Directory over and over again, wanting entries that don't exist.  To fix this, you want to reset the PacSat Ground Station to clear the stored data.  Do this by selecting `Configure the PacSat Ground Station` when you double click on the PacSat icon:
-
-<img width="979" height="702" alt="Screenshot 2026-03-21 at 6 01 37 PM" src="https://github.com/user-attachments/assets/47eba4fe-d31d-4afe-bfa6-9d184236f679" />
-
-Then, select menu option `1` then menu option `3` to Reset the Ground Station configuration.  
-
-<img width="980" height="705" alt="Screenshot 2026-03-21 at 6 16 39 PM" src="https://github.com/user-attachments/assets/87e662d6-d836-4745-89a3-1c102c93c9d5" />
-
-Note that the next time you run the PacSat Ground Station, you may get the prompt to "Overwrite Existing spacecraft config file".  Select `Yes` to proceed.
-
 # Pacsat Radio Ground Station
 
 If you can connect your FM radio to your computer, you can setup a Pacsat Ground Station.
 
 ## Radio Setup
 
-Tune your radio to 434.9 MHz with your CubeSatSim in PacSat mode and you should hear packets every 10 seconds or so.  Adjust the squelch so that it is triggered only by the packets. Connect your radio to your computer audio microphone and headphones.  If it is Baofeng or similar, you will need a K1 cable from the radio and plug it into the mic/headphone jack on your computer.  If your computer doesn't have a built-in microphone (such as a Raspberry Pi), you can add a USB sound card, such as the one used in the CubeSatSim. You will need a cable to turn a TRRS plug into separate mic and speaker TRS plugs. While you can use VOX (voice activated transmit) on the radio, having proper PTT (Push To Talk) control will result in much more reliable operation.  If you are configuring VOX, make sure your squelch is set to the right level and the VOX sensitivity too.  Set your radio on the lowest power output setting.
+Tune your radio to 434.9 MHz with your CubeSatSim in PacSat mode and you should hear packets every 10 seconds or so. Connect your radio to your computer audio microphone and headphones.  If your radio is Baofeng or similar, you will need a K1 cable from the radio and plug it into the mic/headphone jack on your computer.  If your computer doesn't have a built-in microphone (such as a Raspberry Pi), you can add a USB sound card, such as the one used in the CubeSatSim (SABRENT USB External Stereo Sound Adapter). You will need a cable to turn a TRRS plug into separate mic and speaker TRS plugs. Set your radio on the lowest power output setting.
+
+While in theory you can use VOX (voice activated transmit) on the radio, you really need PTT (Push To Talk) for reliable operation.  If you are configuring VOX, make sure your squelch is set to the right level and the VOX sensitivity too.  
+
+If you have a Baofeng or similar radio, the digirig adapter along with your K1 cable will give you reliable PTT. Plug the digirig into the USB port on your computer and a PTT line to your Direwolf config file. For example, for Windows, add this line to your Direwolf config file: `PTT COMX RTS` where X is the COM port number (such as `COM3`) that your PC has randomly assigned to your digirig.  You can discover this number by running the `Device Manager` and looking for the COM port that shows up when you plug the digirig in.
 
 If your PacSat is using the standard 434.9 MHz transmit and 435 MHz receive, your radio will need to be configured for a + 100 kHz offset for transmit.  Alternatively, you can have no offset and use the `CubeSatSim/config -F` command on the CubeSatSim to set the transmit and receive frequencies to be the same.
 
 ## Direwolf Setup
 
-You will need to install Direwolf, version 1.8 or later on your computer.  For Windows, this means gong to the GitHub Releases page https://github.com/wb2osz/direwolf/releases and downloading the zip file installer.  For Mac, you can use Macports or Brew to install Direwolf.  For Linux such as on the Raspberry Pi, you will download the source file and compile it.
+You will need to install Direwolf, version 1.8 or later on your computer.  For Windows, this means going to the GitHub Releases page https://github.com/wb2osz/direwolf/releases and downloading the zip file installer.  For Mac, you can use Macports or Brew to install Direwolf.  For Linux such as on the Raspberry Pi, you will download the source file and compile it (you can see the steps involved if you look in the CubeSatSim `install` script).
 
 To run Direwolf on Windows, unzip the executables to a directory, then run a Command Window in that directory.  Plug in your cable to the radio and select the microphone and headphones as the default audio devices.  Then you can just run Direwolf by typing `direwolf` in the Command Window. If your PacSat is transmitting, you should see APRS packets decoded.  To transmit, configure your PTT for Direwolf or use VOX.
 
