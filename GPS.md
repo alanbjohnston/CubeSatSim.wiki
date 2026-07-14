@@ -36,7 +36,7 @@ The GPS coordinates will then be used in APRS packets.
 
 ## Lite Board 
 
-First, make sure GPS is enabled on the Pi Zero 2 by typing `CubeSatSim/config -u` The default gpsd configuration will work for many GPS serial modules wired to J12.  If yours uses a different bps than 9600, then you might need to edit the gaps configuration file using the command `sudo nano /etc/defaults/gpsd` 
+First, make sure GPS is enabled on the Pi Zero 2 by typing `CubeSatSim/config -u` The default gpsd configuration will work for many GPS serial modules wired to J12.  If yours uses a different bps than 9600, then you might need to edit the gpsd configuration file using the command `sudo nano /etc/defaults/gpsd` 
 
 To see if your GPS module is wired up correctly, type the `gpsmon` command in the Pi Zero 2 and you should get a display similar to below that updates about every second:
 
