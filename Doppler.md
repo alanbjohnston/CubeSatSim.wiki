@@ -85,7 +85,11 @@ If you switch to APRS or Pacsat mode, you will also see the APRS packet frequenc
 
 <img width="892" height="564" alt="Screenshot 2026-07-23 at 6 13 28 PM" src="https://github.com/user-attachments/assets/8432dd6a-8925-4c4f-92da-e8a739d5fd98" />
 
-In SSTV mode, at the start of each SSTV image, the simulated Doppler shift will be calculated, but the frequency will be constant for the 30 seconds it takes to transmit the whole image.
+In SSTV mode, at the start of each SSTV image, the simulated Doppler shift will be calculated, but the frequency will be constant for the 30 seconds it takes to transmit the whole image.  Here's how it looks in SSTV mode:
+
+<img width="890" height="558" alt="Screenshot 2026-07-23 at 6 42 22 PM" src="https://github.com/user-attachments/assets/86a4e2f0-f529-496e-84b1-a06b3a2857ef" />
+
+
 
 In the other modes (FSK, BPSK, and FUNcube), you will not see a simulated Doppler shift.
 
