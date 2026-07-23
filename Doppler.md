@@ -69,14 +69,64 @@ The frequency will be slightly shifted from your 434.9 MHz default (or another f
 
 As you listen over time, you should hear the note of the CW tone decrease.  After a minute or two, the tone might go away as the frequency has shifted below where you are tuned.  Click again to just to the left of the signal, and you will hear it again.  About 5 minutes since you enabled, the frequency will be at 434.9 MHz, but it will also be changing rapidly.  If you zoom into the waterfall (if you are using OpenWebRX, click on the magnifier plus icon in the lower right box a few times, you will be able to see the frequency bending over time.
 
-Here's how it looks in OpenWebRX if you slow down the waterfall (by clicking on the `Settings` icon in the top left, logging in with the username a`dmin` and password `raspberry` and then click on `General Settings` then scroll down to `Waterfall Settings` and for FFT Speed set `2` then click `Apply and Save`.
+Here's how it looks in OpenWebRX if you slow down the waterfall (by clicking on the `Settings` icon in the top left, logging in with the username a`dmin` and password `raspberry` and then click on `General Settings` then scroll down to `Waterfall Settings` and for `FFT Speed` set `2` then click `Apply and Save` as shown here:
+<img width="891" height="570" alt="Screenshot 2026-07-22 at 9 17 39 PM" src="https://github.com/user-attachments/assets/69fa6ca9-8d20-4aaf-b7e8-01c16958dccb" />
+
+In this waterfall, you can see the "S" curve characteristic of a Doppler shifted satellite signal.
 
 <img width="889" height="563" alt="OpenWebRX waterfall showing Doppler Frequency Shift" src="https://github.com/user-attachments/assets/a9666afd-cdff-4b4c-8c65-79e3f630887d" />
 
 After another 5 minutes, the frequency will not be changing very fast, and will be around 434.891 MHz.  Then, the frequency will jump back to around 434.909, which is as if it is the start of a new pass (AOS).
 
+If you switch to APRS mode, you will also see the APRS packet frequency shift over time in the same shape, although you won't hear a frequency shift like in CW mode.
 
-# Radio Control Doppler
+In SSTV mode, at the start of each SSTV image, the simulated Doppler shift will be calculated, but the frequency will be constant for the 30 seconds it takes to transmit the whole image.
+
+In the other modes (FSK, BPSK, and FUNcube), you will not see a simulated Doppler shift.
+
+You can view the instantaneous doppler shifted frequencies by typing the command `CubeSatSim/config` 
+
+       pi@cubesatsim:~ $ CubeSatSim/config 
+       
+       CubeSatSim v2.2 configuration tool
+       
+       Mode is CW
+       
+       Simulated Telemetry is OFF
+       No simulated failure
+       Random Failure Mode is OFF
+       Simulated Doppler frequency shift enabled
+       Current TX and RX Frequency (Hz) is: 434891461 434991461
+       Balloon mode is OFF
+       Current command count is: 0
+       Squelch level is: 3
+       Radio command and control is OFF
+       RX PL code is: 0 TX PL code is: 0
+       Battery saver mode is OFF
+       Transmit beacon telemetry is ON
+       USB Sound Card detected
+       FM TXC is present
+       No RTL-SDR detected
+       
+       Current sim.cfg configuration file:
+       AMSAT 6   0.0000   0.0000 no 3 434.9 435 no 0 0 no 60 sim
+       To change, include an OPTION
+       To see options, type config -h
+
+
+
+# Rigctl Control Doppler
+
+A more advanced Doppler shift based on actual satellite passes can be generated using Rigctl Doppler Shift Mode.
+
+You select this mode by:
+
+       cd
+       CubeSatSim/config -K
+
+Then type `y` or `yes` to enable Doppler shift, then type `rig` for Rigctl Doppler Shift mode.
+
+In this mode, a satellite tracking application, such as Gpredict, Radio Control is used to control the frequency and the doppler shift of the CubeSatSim.  If you enable Boot to Graphical User Interface (GUI) on your Pi Zero 2, you can run Gpredict on your Pi Zero 2.  Or, you can run it on any computer on the same network as the Pi Zero 2, including the FIABv4 Raspberry Pi Ground Station or your Windows or Mac laptop.
 
 
 
