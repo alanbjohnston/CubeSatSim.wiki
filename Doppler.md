@@ -205,6 +205,10 @@ The following sats can be emulated:
 
 If you use the CubeSatSim image, these configuration steps will already be done.  But if you aren't, or you want to configure Gpredict on another computer, follow these steps.
 
+Here's the Windows zip file: https://sourceforge.net/projects/gpredict/files/Gpredict/2.3.37/gpredict-win32-2.3.37.zip/download&ved=2ahUKEwiN55eLvemVAxWQmIkEHZx1F7AQFnoECBcQAQ&usg=AOvVaw1glSuqu3v45Bl1dv_Bysd4
+
+https://sourceforge.net/projects/gpredict/files/Gpredict/2.3.37/gpredict-win32-2.3.37.zip/
+
 The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network` then `Close`, then under `Edit` select `Update Transponder Data` then `Close`. 
 
 Next, go under the `Edit` menu then select `Preferences`:
