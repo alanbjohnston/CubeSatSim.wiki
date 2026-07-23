@@ -167,7 +167,11 @@ The first thing you want to do is to go under the `Edit` menu and select `Update
 
 <img width="1164" height="870" alt="Screenshot 2026-07-23 at 1 53 23 PM" src="https://github.com/user-attachments/assets/a3cba952-82c4-4a86-8d85-14397da43f08" />
 
-Back at the Gpredict map, select the three bars menu on the top right then select `Radio Control`.  In the `Settings` box, elect `Engage`.  Next, in the `Target` box, select `ISS` then `Mode U/V FM Voice` then select `Track`. In the `Downlink` box, the frequency after `Radio` will be the CubeSatSim transmit frequency, while in the `Uplink` box, the frequency after `Radio` will be the CubeSatSim receive frequency.
+Back at the Gpredict map, select the three bars menu on the top right then select `Radio Control`.  
+
+<img width="1185" height="871" alt="Screenshot 2026-07-23 at 12 03 05 PM" src="https://github.com/user-attachments/assets/d1e3f0d2-1074-4b2e-9d25-6aff0446e0ab" />
+
+In the `Settings` box, elect `Engage`.  Next, in the `Target` box, select `ISS` then `Mode U/V FM Voice` then select `Track`. In the `Downlink` box, the frequency after `Radio` will be the CubeSatSim transmit frequency, while in the `Uplink` box, the frequency after `Radio` will be the CubeSatSim receive frequency.
        
 <img width="1017" height="479" alt="Screenshot 2026-07-23 at 12 07 38 PM" src="https://github.com/user-attachments/assets/2353fdbf-d970-46a7-9aae-335598c1f3df" />
 
