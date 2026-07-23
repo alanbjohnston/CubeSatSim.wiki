@@ -202,16 +202,19 @@ Once you have it working, you can try turning on simulated Doppler using the `Cu
 
 You will notice that initially the Downlink frequency will be a bit higher, closer to 144.903 MHz.  Note that while the simulated Doppler shift in the 70cmm band is around +/- 9 kHz, in 2m band, it is about +/- 3 kHz since the Doppler shift is proportional to the frequency. 
 
+You can try selecting different transponders and different satellites.  If the Downlink frequency is outside the amateur radio 2m (144 - 148 MHz) or 70cm bands (420 - 450 MHz), the CubeSatSim won't transmit on that frequency, but will instead transmit in the 70cm band.
 
 ### Cross Band Repeater with Rigctl Doppler Shift
 
 This mode is fun because the CubeSatSim can emulate real satellite transponders that have UHF Uplink and VHF Downlink (so called U/V sats).
 
 The following sats can be emulated:
-* ISS U/V Repeater
-* AO-73 U/V Transponder
-* AO-91 U/V Repeater
-* AO-7 U/V Transponder
+* ISS U/V FM Voice
+* AO-73 U/V Linear (emulated as an FM repeater)
+* AO-91 U/V FM Voice
+* AO-7 U/V Mode U/V (B) Lin (emulated as an FM repeater)
+
+To try the last one, you will need to Add the AO-7 satellite by opening the three bars menu on the top right, selecting `Configure`, scrolling down the list of satellites until you see `AO-7`, then double click on `AO-7` to add it to the list on the right.  Then click `OK` and now in the `Radio Control` menu you will be able to select `AO-7`.
 
 ## Gpredict Full Configuration
 
@@ -221,7 +224,11 @@ Here's the Windows zip file: https://sourceforge.net/projects/gpredict/files/Gpr
 
 https://sourceforge.net/projects/gpredict/files/Gpredict/2.3.37/gpredict-win32-2.3.37.zip/
 
-The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network` then `Close`, then under `Edit` select `Update Transponder Data` then `Close`. 
+The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network`, then select `Close` when finished.  Then go again under `Edit` select `Update Transponder Data` then select `Close` when finished:
+
+<img width="1103" height="820" alt="Screenshot 2026-07-23 at 12 00 32 PM" src="https://github.com/user-attachments/assets/76e934a5-5467-4f31-9e6b-441c7dae5a47" />
+
+<img width="1164" height="870" alt="Screenshot 2026-07-23 at 1 53 23 PM" src="https://github.com/user-attachments/assets/a3cba952-82c4-4a86-8d85-14397da43f08" />
 
 Next, go under the `Edit` menu then select `Preferences`:
 
