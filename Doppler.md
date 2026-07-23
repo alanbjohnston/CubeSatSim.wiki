@@ -163,9 +163,9 @@ You should see the map and satellites:
 
 The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network`, then select `Close` when finished.  Then go again under `Edit` select `Update Transponder Data` then select `Close` when finished:
 
-<img width="1164" height="870" alt="Screenshot 2026-07-23 at 1 53 23 PM" src="https://github.com/user-attachments/assets/a3cba952-82c4-4a86-8d85-14397da43f08" />
-
 <img width="1103" height="820" alt="Screenshot 2026-07-23 at 12 00 32 PM" src="https://github.com/user-attachments/assets/76e934a5-5467-4f31-9e6b-441c7dae5a47" />
+
+<img width="1164" height="870" alt="Screenshot 2026-07-23 at 1 53 23 PM" src="https://github.com/user-attachments/assets/a3cba952-82c4-4a86-8d85-14397da43f08" />
 
 Back at the Gpredict map, select the three bars menu on the top right then select `Radio Control`.  In the `Settings` box, elect `Engage`.  Next, in the `Target` box, select `ISS` then `Mode U/V FM Voice` then select `Track`. In the `Downlink` box, the frequency after `Radio` will be the CubeSatSim transmit frequency, while in the `Uplink` box, the frequency after `Radio` will be the CubeSatSim receive frequency.
        
