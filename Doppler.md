@@ -175,5 +175,26 @@ Back at the Gpredict map, select the three bars menu on the top right then selec
 
 Tune your SDR to the Downlink Radio frequency and you should hear and see the CubeSatSim signal.  Over time, the frequency will change due to Doppler shift.
 
+## Cross Band Repeater with Simulated Doppler Shift
 
+First try out the Cross Band Repeater without simulated Doppler shift.  The Cross Band Repeater Quick Start Guide (QSG) has the full instructions: https://cubesatsim.org/download/cross-band-repeater-qsg.pdf
+
+Once you have it working, you can try turning on simulated Doppler using the `CubeSatSim/config -K` command by entering `yes` and `sim`
+
+You will notice that initially the Downlink frequency will be a bit higher, closer to 144.903 MHz.  Note that while the simulated Doppler shift in the 70cmm band is around +/- 9 kHz, in 2m band, it is about +/- 3 kHz since the Doppler shift is proportional to the frequency.  The Uplink
+
+
+### Cross Band Repeater with Rigctl Doppler Shift
+
+This mode is fun because the CubeSatSim can emulate real satellite transponders that have UHF Uplink and VHF Downlink (so called U/V sats).
+
+The following sats can be emulated:
+
+
+
+## Gpredict Full Configuration
+
+If you use the CubeSatSim image, these configuration steps will already be done.  But if you aren't, or you want to configure Gpredict on another computer, follow these steps.
+
+Interfaces
 
