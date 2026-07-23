@@ -226,13 +226,13 @@ https://sourceforge.net/projects/gpredict/files/Gpredict/2.3.37/gpredict-win32-2
 
 The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network`, then select `Close` when finished.  Then go again under `Edit` select `Update Transponder Data` then select `Close` when finished:
 
-<img width="1103" height="820" alt="Screenshot 2026-07-23 at 12 00 32 PM" src="https://github.com/user-attachments/assets/76e934a5-5467-4f31-9e6b-441c7dae5a47" />
+<img width="698" height="638" alt="625849134-76e934a5-5467-4f31-9e6b-441c7dae5a47" src="https://github.com/user-attachments/assets/483e8b44-4729-4095-b34f-01141058b111" />
 
-<img width="1164" height="870" alt="Screenshot 2026-07-23 at 1 53 23 PM" src="https://github.com/user-attachments/assets/a3cba952-82c4-4a86-8d85-14397da43f08" />
+<img width="699" height="638" alt="625873886-a3cba952-82c4-4a86-8d85-14397da43f08" src="https://github.com/user-attachments/assets/14628afe-03d1-4b34-892a-9dd7dba3dc51" />
 
 Next, go under the `Edit` menu then select `Preferences`:
 
-<img width="1103" height="820" alt="Screenshot 2026-07-23 at 12 00 32 PM" src="https://github.com/user-attachments/assets/63792413-c012-482f-ae5e-f57e56d2af2f" />
+<img width="697" height="638" alt="625894353-63792413-c012-482f-ae5e-f57e56d2af2f" src="https://github.com/user-attachments/assets/4b06dae1-bb5e-4d64-9ea4-f7efc94f47ae" />
 
 Then select the Interfaces icon on the left.  
 
@@ -240,7 +240,7 @@ Then select the Interfaces icon on the left.
 
 Under `Radios`, select `Add new`.  Here are the default settings:
 
-<img width="1161" height="868" alt="Screenshot 2026-07-23 at 1 20 44 PM" src="https://github.com/user-attachments/assets/f504bab7-67cf-4441-8f40-08615efd7f64" />
+<img width="866" height="707" alt="625893459-f504bab7-67cf-4441-8f40-08615efd7f64" src="https://github.com/user-attachments/assets/0e533168-460e-405a-84b0-e5f6e8dfe7ed" />
 
 You just need to change these settings:
 
@@ -255,6 +255,6 @@ Then select `OK`.
 
 Don't forget to select `OK` again and don't just close this window or your changes won't be saved.
 
-<img width="1160" height="870" alt="Screenshot 2026-07-23 at 1 20 23 PM" src="https://github.com/user-attachments/assets/371d6126-6dcc-4b13-9e02-5e739ad4e843" />
+<img width="868" height="711" alt="625884520-371d6126-6dcc-4b13-9e02-5e739ad4e843" src="https://github.com/user-attachments/assets/90775152-6d47-4c7b-9279-589083551c81" />
 
 Now Gpredict is configured!
