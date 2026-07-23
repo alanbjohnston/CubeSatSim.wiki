@@ -147,11 +147,17 @@ It will display "Complete sign in by visiting" and then an authentication URL (w
 
        rpi-connect doctor
 
-To run Gpredict, you can double click on a Gpredict icon on the Desktop, or open a command window and just type:
+To run Gpredict, you can double click on a Gpredict icon on the Desktop: 
+
+<img width="1103" height="819" alt="Screenshot 2026-07-23 at 11 59 52 AM" src="https://github.com/user-attachments/assets/8f113818-58cd-424e-a24e-0645c03f407c" />
+
+Or open a command window and just type:
 
        gpredict
 
 You should see the map and satellites:
+
+<img width="1103" height="820" alt="Screenshot 2026-07-23 at 12 00 32 PM" src="https://github.com/user-attachments/assets/76e934a5-5467-4f31-9e6b-441c7dae5a47" />
 
 <img width="702" height="638" alt="Screenshot 2026-06-30 at 3 50 00 PM" src="https://github.com/user-attachments/assets/60a1522e-9adb-4cdd-9e07-4f694029b3f8" />
 
@@ -159,15 +165,7 @@ The first thing you want to do is to go under the `Edit` menu and select `Update
 
 <img width="705" height="636" alt="Screenshot 2026-06-30 at 3 50 30 PM" src="https://github.com/user-attachments/assets/4fba664b-d9bf-4fdb-bea1-c6a6fea1ac35" />
 
-Next, go under the `Edit` menu then select `Preferences` then select the Interfaces icon on the left.  Under `Radios`, select `Add new`.  You just need to change these settings:
 
-       Name: CubeSatSim
-       Host: cubesatsim.local (alteratively, you could type in the IP address of your Pi Zero 2 or localhost)
-       Radio type: FT817/857/897 (manual)
-       PTT Status: Off
-       VFO Up/Down: Not applicable
-
-Then select `OK` and then `OK` again.
 
 Back at the Gpredict map, select the three bars menu on the top right then select `Radio Control`.  In the `Settings` box, elect `Engage`.  Next, in the `Target` box, select `ISS` then `Mode U/V FM Voice` then select `Track`. In the `Downlink` box, the frequency after `Radio` will be the CubeSatSim transmit frequency, while in the `Uplink` box, the frequency after `Radio` will be the CubeSatSim receive frequency.
        
@@ -196,5 +194,18 @@ The following sats can be emulated:
 
 If you use the CubeSatSim image, these configuration steps will already be done.  But if you aren't, or you want to configure Gpredict on another computer, follow these steps.
 
-Interfaces
+The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network`, then under `Edit` select `Update Transponder Data`. 
 
+Next, go under the `Edit` menu then select `Preferences`:
+
+<img width="773" height="522" alt="Screenshot 2026-07-23 at 12 00 55 PM" src="https://github.com/user-attachments/assets/615a3501-a6cf-4c0d-b69c-3a1e47dd78f3" />
+
+Then select the Interfaces icon on the left.  Under `Radios`, select `Add new`.  You just need to change these settings:
+
+       Name: CubeSatSim
+       Host: cubesatsim.local (alteratively, you could type in the IP address of your Pi Zero 2 or localhost)
+       Radio type: FT817/857/897 (manual)
+       PTT Status: Off
+       VFO Up/Down: Not applicable
+
+Then select `OK` and then `OK` again.
