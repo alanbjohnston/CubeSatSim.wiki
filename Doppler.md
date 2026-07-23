@@ -209,7 +209,7 @@ The first thing you want to do is to go under the `Edit` menu and select `Update
 
 Next, go under the `Edit` menu then select `Preferences`:
 
-<img width="773" height="522" alt="Screenshot 2026-07-23 at 12 00 55 PM" src="https://github.com/user-attachments/assets/615a3501-a6cf-4c0d-b69c-3a1e47dd78f3" />
+<img width="1103" height="820" alt="Screenshot 2026-07-23 at 12 00 32 PM" src="https://github.com/user-attachments/assets/63792413-c012-482f-ae5e-f57e56d2af2f" />
 
 Then select the Interfaces icon on the left.  
 
