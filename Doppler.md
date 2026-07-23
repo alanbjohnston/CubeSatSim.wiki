@@ -213,11 +213,11 @@ Next, go under the `Edit` menu then select `Preferences`:
 
 Then select the Interfaces icon on the left.  
 
-<img width="733" height="596" alt="Screenshot 2026-07-23 at 2 13 02 PM" src="https://github.com/user-attachments/assets/43fb3508-61cb-475f-a956-cb298bcae0f3" />
+<img width="773" height="522" alt="Screenshot 2026-07-23 at 12 00 55 PM" src="https://github.com/user-attachments/assets/9c2b900d-f566-4f13-9991-407909574e9f" />
 
 Under `Radios`, select `Add new`.  Here are the default settings:
 
-<img width="375" height="397" alt="Screenshot 2026-07-23 at 1 21 08 PM" src="https://github.com/user-attachments/assets/605a81fd-25d9-41aa-af73-5b0903e1ea79" />
+<img width="1161" height="868" alt="Screenshot 2026-07-23 at 1 20 44 PM" src="https://github.com/user-attachments/assets/f504bab7-67cf-4441-8f40-08615efd7f64" />
 
 You just need to change these settings:
 
