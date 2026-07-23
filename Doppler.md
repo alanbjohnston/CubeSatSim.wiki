@@ -226,8 +226,12 @@ You just need to change these settings:
        Radio type: FT817/857/897 (manual)
        PTT Status: Off
 
-<img width="369" height="402" alt="Screenshot 2026-07-23 at 1 22 40 PM" src="https://github.com/user-attachments/assets/5017d801-106a-4fbf-b138-b750d3cbccf9" />
+<img width="370" height="405" alt="Screenshot 2026-06-30 at 3 52 50 PM" src="https://github.com/user-attachments/assets/31ce9617-eeda-4ac3-a463-2a8d66eb7bdf" />
 
-Then select `OK`.  Don't forget to select `OK` again and don't just close this window or your changes won't be saved.
+Then select `OK`.  
+
+Don't forget to select `OK` again and don't just close this window or your changes won't be saved.
+
+<img width="1160" height="870" alt="Screenshot 2026-07-23 at 1 20 23 PM" src="https://github.com/user-attachments/assets/371d6126-6dcc-4b13-9e02-5e739ad4e843" />
 
 Now Gpredict is configured!
