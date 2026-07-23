@@ -4,7 +4,7 @@ If you upgrade your software to the latest master-b branch, you can try out simu
 
 Here's a Raspberry Pi Disk Image you can download and write to a 16 GB micro SD card or larger with the usual username `pi` and password `raspberry`
 
-
+https://cubesatsim.org/download/cubesatsim-v2.2-bookworm.iso.zip
 
 Here's the instructions you can use if your Pi Zero 2 is connected to the internet after logging in:
 
@@ -19,7 +19,7 @@ After the reboot, you will need to log back into your Pi Zero 2.
 
 ## The Doppler Effect
 
-Doppler frequency shift occurs if there is a speed difference between a transmitter and a receiver, such as an orbiting satellite and a ground station on the earth.  For more info, see https://en.wikipedia.org/wiki/Doppler_effect
+Doppler frequency shift occurs if there is a speed difference between a transmitter and a receiver, such as an orbiting satellite and a ground station on the earth. On a satellite signal, you can see this shift on an SDR waterfall and sometimes hear it in the radio signal. This principle in reverse is how Doppler weather radar and radar speed guns work. For more info, see https://en.wikipedia.org/wiki/Doppler_effect
 
 The CubeSatSim can simulate Doppler shift by assuming an orbit, calculating the frequency shift, then applying that new frequency each time the CubeSatSim begins a transmission.  This allows for simulated Doppler shift for APRS, CW, SSTV, Pacsat, and Repeater modes.  For continuous transmission modes such as FSK, BPSK, and FUNcube, the CubeSatSim can't simulate Doppler shift.
 
@@ -155,21 +155,21 @@ Or open a command window and just type:
 
        gpredict
 
+<img width="1162" height="869" alt="Screenshot 2026-07-23 at 1 50 39 PM" src="https://github.com/user-attachments/assets/51e796bd-6c3b-4bdf-8f21-055451adfaa5" />
+
 You should see the map and satellites:
+
+<img width="1161" height="870" alt="Screenshot 2026-07-23 at 1 51 31 PM" src="https://github.com/user-attachments/assets/7a8b3962-87e7-450e-a9d7-c90455d4f94e" />
+
+The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network`, then select `Close` when finished.  Then go again under `Edit` select `Update Transponder Data` then select `Close` when finished:
+
+<img width="1164" height="870" alt="Screenshot 2026-07-23 at 1 53 23 PM" src="https://github.com/user-attachments/assets/a3cba952-82c4-4a86-8d85-14397da43f08" />
 
 <img width="1103" height="820" alt="Screenshot 2026-07-23 at 12 00 32 PM" src="https://github.com/user-attachments/assets/76e934a5-5467-4f31-9e6b-441c7dae5a47" />
 
-<img width="702" height="638" alt="Screenshot 2026-06-30 at 3 50 00 PM" src="https://github.com/user-attachments/assets/60a1522e-9adb-4cdd-9e07-4f694029b3f8" />
-
-The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network`, then under `Edit` select `Update Transponder Data`. 
-
-<img width="705" height="636" alt="Screenshot 2026-06-30 at 3 50 30 PM" src="https://github.com/user-attachments/assets/4fba664b-d9bf-4fdb-bea1-c6a6fea1ac35" />
-
-
-
 Back at the Gpredict map, select the three bars menu on the top right then select `Radio Control`.  In the `Settings` box, elect `Engage`.  Next, in the `Target` box, select `ISS` then `Mode U/V FM Voice` then select `Track`. In the `Downlink` box, the frequency after `Radio` will be the CubeSatSim transmit frequency, while in the `Uplink` box, the frequency after `Radio` will be the CubeSatSim receive frequency.
        
-<img width="864" height="407" alt="Screenshot 2026-07-23 at 3 14 54 AM" src="https://github.com/user-attachments/assets/c15fb38a-a819-4038-85d9-a29977441199" />
+<img width="1017" height="479" alt="Screenshot 2026-07-23 at 12 07 38 PM" src="https://github.com/user-attachments/assets/2353fdbf-d970-46a7-9aae-335598c1f3df" />
 
 Tune your SDR to the Downlink Radio frequency and you should hear and see the CubeSatSim signal.  Over time, the frequency will change due to Doppler shift.
 
@@ -179,7 +179,7 @@ First try out the Cross Band Repeater without simulated Doppler shift.  The Cros
 
 Once you have it working, you can try turning on simulated Doppler using the `CubeSatSim/config -K` command by entering `yes` and `sim`
 
-You will notice that initially the Downlink frequency will be a bit higher, closer to 144.903 MHz.  Note that while the simulated Doppler shift in the 70cmm band is around +/- 9 kHz, in 2m band, it is about +/- 3 kHz since the Doppler shift is proportional to the frequency.  The Uplink
+You will notice that initially the Downlink frequency will be a bit higher, closer to 144.903 MHz.  Note that while the simulated Doppler shift in the 70cmm band is around +/- 9 kHz, in 2m band, it is about +/- 3 kHz since the Doppler shift is proportional to the frequency. 
 
 
 ### Cross Band Repeater with Rigctl Doppler Shift
@@ -187,25 +187,38 @@ You will notice that initially the Downlink frequency will be a bit higher, clos
 This mode is fun because the CubeSatSim can emulate real satellite transponders that have UHF Uplink and VHF Downlink (so called U/V sats).
 
 The following sats can be emulated:
-
-
+* ISS U/V Repeater
+* AO-73 U/V Transponder
+* AO-91 U/V Repeater
+* AO-7 U/V Transponder
 
 ## Gpredict Full Configuration
 
 If you use the CubeSatSim image, these configuration steps will already be done.  But if you aren't, or you want to configure Gpredict on another computer, follow these steps.
 
-The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network`, then under `Edit` select `Update Transponder Data`. 
+The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network` then `Close`, then under `Edit` select `Update Transponder Data` then `Close`. 
 
 Next, go under the `Edit` menu then select `Preferences`:
 
 <img width="773" height="522" alt="Screenshot 2026-07-23 at 12 00 55 PM" src="https://github.com/user-attachments/assets/615a3501-a6cf-4c0d-b69c-3a1e47dd78f3" />
 
-Then select the Interfaces icon on the left.  Under `Radios`, select `Add new`.  You just need to change these settings:
+Then select the Interfaces icon on the left.  
+
+<img width="1161" height="868" alt="Screenshot 2026-07-23 at 1 20 44 PM" src="https://github.com/user-attachments/assets/a7323286-7c2c-4190-8811-83b13bcfbfb5" />
+
+Under `Radios`, select `Add new`.  Here are the default settings:
+
+<img width="375" height="397" alt="Screenshot 2026-07-23 at 1 21 08 PM" src="https://github.com/user-attachments/assets/605a81fd-25d9-41aa-af73-5b0903e1ea79" />
+
+You just need to change these settings:
 
        Name: CubeSatSim
        Host: cubesatsim.local (alteratively, you could type in the IP address of your Pi Zero 2 or localhost)
        Radio type: FT817/857/897 (manual)
        PTT Status: Off
-       VFO Up/Down: Not applicable
+
+<img width="369" height="402" alt="Screenshot 2026-07-23 at 1 22 40 PM" src="https://github.com/user-attachments/assets/5017d801-106a-4fbf-b138-b750d3cbccf9" />
 
 Then select `OK` and then `OK` again.
+
+Now Gpredict is configured!
