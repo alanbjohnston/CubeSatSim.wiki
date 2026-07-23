@@ -171,7 +171,12 @@ Back at the Gpredict map, select the three bars menu on the top right then selec
 
 <img width="1185" height="871" alt="Screenshot 2026-07-23 at 12 03 05 PM" src="https://github.com/user-attachments/assets/d1e3f0d2-1074-4b2e-9d25-6aff0446e0ab" />
 
-In the `Settings` box, elect `Engage`.  Next, in the `Target` box, select `ISS` then `Mode U/V FM Voice` then select `Track`. In the `Downlink` box, the frequency after `Radio` will be the CubeSatSim transmit frequency, while in the `Uplink` box, the frequency after `Radio` will be the CubeSatSim receive frequency.
+In the `Settings` box, elect `Engage`.  The `Device` name and the `Engage` button should turn grey.  If they don't stay grey, it means the connection was unsuccessful.  Things to check include:
+* Is the CubeSatSim and the computer running Gpredict on the same WiFi network?
+* If they are on the same computer (i.e. the Pi Zero 2), check the Interface setting `Host` is set to `localhost`.
+* If they are different computers, make sure the Interface setting Host is set to `cubesatsim.local` or the IP address of the CubeSatSim.
+
+Next, in the `Target` box, select `ISS` then `Mode U/V FM Voice` then select `Track`. In the `Downlink` box, the frequency after `Radio` will be the CubeSatSim transmit frequency, while in the `Uplink` box, the frequency after `Radio` will be the CubeSatSim receive frequency. If there is no dropdown below the ISS dropdown, it probably means you forgot to update the Transponder Data over the internet.
        
 <img width="1017" height="479" alt="Screenshot 2026-07-23 at 12 07 38 PM" src="https://github.com/user-attachments/assets/2353fdbf-d970-46a7-9aae-335598c1f3df" />
 
@@ -208,7 +213,7 @@ Next, go under the `Edit` menu then select `Preferences`:
 
 Then select the Interfaces icon on the left.  
 
-<img width="1161" height="868" alt="Screenshot 2026-07-23 at 1 20 44 PM" src="https://github.com/user-attachments/assets/a7323286-7c2c-4190-8811-83b13bcfbfb5" />
+<img width="733" height="596" alt="Screenshot 2026-07-23 at 2 13 02 PM" src="https://github.com/user-attachments/assets/43fb3508-61cb-475f-a956-cb298bcae0f3" />
 
 Under `Radios`, select `Add new`.  Here are the default settings:
 
@@ -223,6 +228,6 @@ You just need to change these settings:
 
 <img width="369" height="402" alt="Screenshot 2026-07-23 at 1 22 40 PM" src="https://github.com/user-attachments/assets/5017d801-106a-4fbf-b138-b750d3cbccf9" />
 
-Then select `OK` and then `OK` again.
+Then select `OK`.  Don't forget to select `OK` again and don't just close this window or your changes won't be saved.
 
 Now Gpredict is configured!
