@@ -5,6 +5,7 @@ If you upgrade your software to the latest master-b branch, you can try out simu
 Here's a Raspberry Pi Disk Image you can download and write to a 16 GB micro SD card or larger with the usual username `pi` and password `raspberry`
 
 
+
 Here's the instructions you can use if your Pi Zero 2 is connected to the internet after logging in:
 
        cd
@@ -16,10 +17,9 @@ Here's the instructions you can use if your Pi Zero 2 is connected to the intern
 
 After the reboot, you will need to log back into your Pi Zero 2.
 
+## The Doppler Effect
 
-## Doppler Shift
-
-Doppler frequency shift occurs if there is a speed difference between a transmitter and a receiver, such as an orbiting satellite and a ground station on the earth.
+Doppler frequency shift occurs if there is a speed difference between a transmitter and a receiver, such as an orbiting satellite and a ground station on the earth.  For more info, see https://en.wikipedia.org/wiki/Doppler_effect
 
 The CubeSatSim can simulate Doppler shift by assuming an orbit, calculating the frequency shift, then applying that new frequency each time the CubeSatSim begins a transmission.  This allows for simulated Doppler shift for APRS, CW, SSTV, Pacsat, and Repeater modes.  For continuous transmission modes such as FSK, BPSK, and FUNcube, the CubeSatSim can't simulate Doppler shift.
 
@@ -143,7 +143,9 @@ On a Raspberry Pi, you will need to run Gpredict inside the Pi OS Graphical User
 
        rpi-connect signin
 
-You will be given an authentication URL.  Copy this URL into any browser and log into your Raspberry Pi Connect account, and you will then be able to remotely log into your Pi using the browser.  Select your Pi at https://connect.raspberrypi.com/devices and select  `Connect Via` then `Screen Share` for the GUI.
+You will be given an authentication URL.  Copy this URL into any browser and log into your Raspberry Pi Connect account, and you will then be able to remotely log into your Pi using the browser.  Select your Pi at https://connect.raspberrypi.com/devices and select  `Connect Via` then `Screen Share` for the GUI.  To troubleshoot issues, type this command:
+
+       rpi-connect doctor
 
 To run Gpredict, you can double click on a Gpredict icon on the Desktop, or open a command window and just type:
 
@@ -157,6 +159,21 @@ The first thing you want to do is to go under the `Edit` menu and select `Update
 
 <img width="705" height="636" alt="Screenshot 2026-06-30 at 3 50 30 PM" src="https://github.com/user-attachments/assets/4fba664b-d9bf-4fdb-bea1-c6a6fea1ac35" />
 
-Next, go under the `Edit` menu then select `Preferences` then select the Interfaces icon on the left.
+Next, go under the `Edit` menu then select `Preferences` then select the Interfaces icon on the left.  Under `Radios`, select `Add new`.  You just need to change these settings:
+
+       Name: CubeSatSim
+       Host: cubesatsim.local (alteratively, you could type in the IP address of your Pi Zero 2 or localhost)
+       Radio type: FT817/857/897 (manual)
+       PTT Status: Off
+       VFO Up/Down: Not applicable
+
+Then select `OK` and then `OK` again.
+
+Back at the Gpredict map, select the three bars menu on the top right then select `Radio Control`.  In the `Settings` box, elect `Engage`.  Next, in the `Target` box, select `ISS` then `Mode U/V FM Voice` then select `Track`. In the `Downlink` box, the frequency after `Radio` will be the CubeSatSim transmit frequency, while in the `Uplink` box, the frequency after `Radio` will be the CubeSatSim receive frequency.
+       
+<img width="864" height="407" alt="Screenshot 2026-07-23 at 3 14 54 AM" src="https://github.com/user-attachments/assets/c15fb38a-a819-4038-85d9-a29977441199" />
+
+Tune your SDR to the Downlink Radio frequency and you should hear and see the CubeSatSim signal.  Over time, the frequency will change due to Doppler shift.
+
 
 
