@@ -57,7 +57,7 @@ Type `y` or `yes` to enable Doppler shift, then type `sim` for Simulated Doppler
        
        CubeSatSim configuration sim.cfg file updated to: 
        
-       AMSAT 2 0.0000 0.0000 no 3 434.9 435 no 0 0 no 60 sim
+       AMSAT 6 0.0000 0.0000 no 3 434.9 435 no 0 0 no 60 sim
        
        Restarting
 
@@ -112,6 +112,12 @@ You can view the instantaneous doppler shifted frequencies by typing the command
        AMSAT 6   0.0000   0.0000 no 3 434.9 435 no 0 0 no 60 sim
        To change, include an OPTION
        To see options, type config -h
+
+Note that the receive frequency is also Doppler shifted, so it no longer is 435 MHz in this example, but a little less.
+
+You can also use this command to see the transmit and receive frequencies in real time:
+
+       CubeSatSim/log -f r
 
 
 
