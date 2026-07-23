@@ -143,7 +143,7 @@ On a Raspberry Pi, you will need to run Gpredict inside the Pi OS Graphical User
 
        rpi-connect signin
 
-You will be given an authentication URL.  Copy this URL into any browser and log into your Raspberry Pi Connect account, and you will then be able to remotely log into your Pi using the browser.  Select your Pi at https://connect.raspberrypi.com/devices and select  `Connect Via` then `Screen Share` for the GUI.  To troubleshoot issues, type this command:
+It will display "Complete sign in by visiting" and then an authentication URL (web link).  Copy this URL into any browser and log into your Raspberry Pi Connect account, and you will then be able to remotely log into your Pi using the browser.  Select your Pi at https://connect.raspberrypi.com/devices and select  `Connect Via` then `Screen Share` for the GUI.  To troubleshoot issues, type this command:
 
        rpi-connect doctor
 
