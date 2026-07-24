@@ -147,7 +147,7 @@ These instructions are for Gpredict, a popular open source satellite tracking pr
 
 On a Raspberry Pi, you will need to run Gpredict inside the Pi OS Graphical User Interface.  You can connect a HDMI monitor, USB keyboard and mouse to your Pi, or you can use remote access software such as VNC to login to your Pi from your laptop when you are on the same network.  
 
-# Raspberry Pi Connect
+## Raspberry Pi Connect
 
 If you are using the Bookworm disk image, you can use Raspberry Pi Connect in your browser to access your Pi.  First, create an account at https://connect.raspberrypi.com  Then, login to your Pi and type this command:
 
@@ -157,7 +157,7 @@ It will display "Complete sign in by visiting" and then an authentication URL (w
 
        rpi-connect doctor
 
-# Running Gpredict on the CubeSatSim or FIABv4
+## Running Gpredict on the CubeSatSim or FIABv4
 
 To run Gpredict, you can double click on a Gpredict icon on the Desktop: 
 
@@ -204,7 +204,7 @@ You will notice that initially the Downlink frequency will be a bit higher, clos
 
 You can try selecting different transponders and different satellites.  If the Downlink frequency is outside the amateur radio 2m (144 - 148 MHz) or 70cm bands (420 - 450 MHz), the CubeSatSim won't transmit on that frequency, but will instead transmit in the 70cm band.
 
-### Cross Band Repeater with Rigctl Doppler Shift
+## Cross Band Repeater with Rigctl Doppler Shift
 
 This mode is fun because the CubeSatSim can emulate real satellite transponders that have UHF Uplink and VHF Downlink (so called U/V sats).
 
@@ -216,15 +216,15 @@ The following sats can be emulated:
 
 To try the last one, you will need to Add the AO-7 satellite by opening the three bars menu on the top right, selecting `Configure`, scrolling down the list of satellites until you see `AO-7`, then double click on `AO-7` to add it to the list on the right.  Then click `OK` and now in the `Radio Control` menu you will be able to select `AO-7`.
 
-## Gpredict Full Install Configuration
+# Gpredict Full Install Configuration
 
 If you use the CubeSatSim image, these configuration steps will already be done.  But if you aren't, or you want to configure Gpredict on another computer, follow these steps.
 
-### Raspberry Pi / Debian / Ubuntu
+## Raspberry Pi / Debian / Ubuntu Install
 
 Just use the command `sudo apt-get install gpredict` to install.  Run by typing `gpredict`
 
-### Windows
+## Windows Install
 
 Download the Windows zip file: 
 
@@ -232,7 +232,7 @@ https://sourceforge.net/projects/gpredict/files/Gpredict/2.3.37/gpredict-win32-2
 
 Unzip the file and run `gpredict.exe`
 
-### Mac
+## Mac Install
 
 Use Macports or Brew to install Gpredict
 
