@@ -216,15 +216,29 @@ The following sats can be emulated:
 
 To try the last one, you will need to Add the AO-7 satellite by opening the three bars menu on the top right, selecting `Configure`, scrolling down the list of satellites until you see `AO-7`, then double click on `AO-7` to add it to the list on the right.  Then click `OK` and now in the `Radio Control` menu you will be able to select `AO-7`.
 
-## Gpredict Full Configuration
+## Gpredict Full Install Configuration
 
 If you use the CubeSatSim image, these configuration steps will already be done.  But if you aren't, or you want to configure Gpredict on another computer, follow these steps.
 
-Here's the Windows zip file: 
+### Raspberry Pi / Debian / Ubuntu
+
+Just use the command `sudo apt-get install gpredict` to install.  Run by typing `gpredict`
+
+### Windows
+
+Download the Windows zip file: 
 
 https://sourceforge.net/projects/gpredict/files/Gpredict/2.3.37/gpredict-win32-2.3.37.zip
 
-The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network`, then select `Close` when finished.  Then go again under `Edit` select `Update Transponder Data` then select `Close` when finished:
+Unzip the file and run `gpredict.exe`
+
+### Mac
+
+Use Macports or Brew to install Gpredict
+
+## Configuration
+
+The first thing you want to do when you run Gpredict is to go under the `Edit` menu and select `Update TLE Data from the Network`, then select `Close` when finished.  Then go again under `Edit` select `Update Transponder Data` then select `Close` when finished:
 
 <img width="698" height="638" alt="625849134-76e934a5-5467-4f31-9e6b-441c7dae5a47" src="https://github.com/user-attachments/assets/483e8b44-4729-4095-b34f-01141058b111" />
 
