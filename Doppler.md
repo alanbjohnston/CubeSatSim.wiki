@@ -246,6 +246,7 @@ You just need to change these settings:
 
        Name: CubeSatSim
        Host: cubesatsim.local (alteratively, you could type in the IP address of your Pi Zero 2 or localhost)
+       Port: 4532
        Radio type: FT817/857/897 (manual)
        PTT Status: Off
 
