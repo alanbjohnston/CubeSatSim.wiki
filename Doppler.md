@@ -27,7 +27,7 @@ The best way to observe Doppler shift is to use CW (Morse Code) mode, since the 
 
 In APRS, Pacsat, and SSTV modes, each time a new transmission starts, the frequency will be slightly different.  In the Cross Band Repeater mode, each time you transmit and break the squelch, the repeated transmission frequency will be slightly different.
 
-## CubeSatSim Doppler
+## CubeSatSim Simulated Doppler
 
 Here's how to try it.  First switch your CubeSatSim to CW Mode (Morse Code) by pressing and holding the pushbutton for 5 blinks, or by logging into your Pi Zero 2 and typing this command (you can log into your Pi Zero 2 from a web browser using [Raspberry Pi Connect - see the section below](Doppler#Raspberry_Pi_Connect)):
 
@@ -89,8 +89,6 @@ In SSTV mode, at the start of each SSTV image, the simulated Doppler shift will 
 
 <img width="890" height="558" alt="Screenshot 2026-07-23 at 6 42 22 PM" src="https://github.com/user-attachments/assets/86a4e2f0-f529-496e-84b1-a06b3a2857ef" />
 
-
-
 In the other modes (FSK, BPSK, and FUNcube), you will not see a simulated Doppler shift.
 
 You can view the instantaneous doppler shifted frequencies by typing the command `CubeSatSim/config` which will show you something like this:
@@ -130,7 +128,7 @@ You can also use this command to see the transmit and receive frequencies in rea
 
 The first frequency is the transmit frequency and the second is the receive frequency.
 
-# Rigctl Control Doppler
+## Rigctl Control Doppler
 
 A more advanced Doppler shift based on actual satellite passes can be generated using Rigctl Doppler Shift Mode.
 
@@ -147,7 +145,7 @@ These instructions are for Gpredict, a popular open source satellite tracking pr
 
 On a Raspberry Pi, you will need to run Gpredict inside the Pi OS Graphical User Interface.  You can connect a HDMI monitor, USB keyboard and mouse to your Pi, or you can use remote access software such as VNC to login to your Pi from your laptop when you are on the same network.  
 
-## Raspberry Pi Connect
+### Raspberry Pi Connect
 
 If you are using the Bookworm disk image, you can use Raspberry Pi Connect in your browser to access your Pi.  First, create an account at https://connect.raspberrypi.com  Then, login to your Pi and type this command:
 
@@ -157,7 +155,7 @@ It will display "Complete sign in by visiting" and then an authentication URL (w
 
        rpi-connect doctor
 
-## Running Gpredict on the CubeSatSim or FIABv4
+### Running Gpredict on the CubeSatSim or FIABv4
 
 To run Gpredict, you can double click on a Gpredict icon on the Desktop: 
 
@@ -204,7 +202,7 @@ You will notice that initially the Downlink frequency will be a bit higher, clos
 
 You can try selecting different transponders and different satellites.  If the Downlink frequency is outside the amateur radio 2m (144 - 148 MHz) or 70cm bands (420 - 450 MHz), the CubeSatSim won't transmit on that frequency, but will instead transmit in the 70cm band.
 
-## Cross Band Repeater with Rigctl Doppler Shift
+### Cross Band Repeater with Rigctl Doppler Shift
 
 This mode is fun because the CubeSatSim can emulate real satellite transponders that have UHF Uplink and VHF Downlink (so called U/V sats).
 
