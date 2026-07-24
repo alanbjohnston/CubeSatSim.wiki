@@ -220,9 +220,9 @@ To try the last one, you will need to Add the AO-7 satellite by opening the thre
 
 If you use the CubeSatSim image, these configuration steps will already be done.  But if you aren't, or you want to configure Gpredict on another computer, follow these steps.
 
-Here's the Windows zip file: https://sourceforge.net/projects/gpredict/files/Gpredict/2.3.37/gpredict-win32-2.3.37.zip/download&ved=2ahUKEwiN55eLvemVAxWQmIkEHZx1F7AQFnoECBcQAQ&usg=AOvVaw1glSuqu3v45Bl1dv_Bysd4
+Here's the Windows zip file: 
 
-https://sourceforge.net/projects/gpredict/files/Gpredict/2.3.37/gpredict-win32-2.3.37.zip/
+https://sourceforge.net/projects/gpredict/files/Gpredict/2.3.37/gpredict-win32-2.3.37.zip
 
 The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network`, then select `Close` when finished.  Then go again under `Edit` select `Update Transponder Data` then select `Close` when finished:
 
