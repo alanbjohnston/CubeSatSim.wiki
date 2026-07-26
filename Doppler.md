@@ -165,7 +165,7 @@ Or open a command window and just type:
 
        gpredict
 
-<img width="1162" height="869" alt="Screenshot 2026-07-23 at 1 50 39 PM" src="https://github.com/user-attachments/assets/51e796bd-6c3b-4bdf-8f21-055451adfaa5" />
+<img width="900" height="673" alt="Screenshot 2026-07-23 at 1 50 39 PM" src="https://github.com/user-attachments/assets/51e796bd-6c3b-4bdf-8f21-055451adfaa5" />
 
 You should see the map and satellites:
 
@@ -173,13 +173,13 @@ You should see the map and satellites:
 
 The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network`, then select `Close` when finished.  Then go again under `Edit` select `Update Transponder Data` then select `Close` when finished:
 
-<img width="1103" height="820" alt="Screenshot 2026-07-23 at 12 00 32 PM" src="https://github.com/user-attachments/assets/76e934a5-5467-4f31-9e6b-441c7dae5a47" />
+<img width="900" height="673" alt="Screenshot 2026-07-23 at 12 00 32 PM" src="https://github.com/user-attachments/assets/76e934a5-5467-4f31-9e6b-441c7dae5a47" />
 
-<img width="1164" height="870" alt="Screenshot 2026-07-23 at 1 53 23 PM" src="https://github.com/user-attachments/assets/a3cba952-82c4-4a86-8d85-14397da43f08" />
+<img width="900" height="673" alt="Screenshot 2026-07-23 at 1 53 23 PM" src="https://github.com/user-attachments/assets/a3cba952-82c4-4a86-8d85-14397da43f08" />
 
 Back at the Gpredict map, select the three bars menu on the top right then select `Radio Control`.  
 
-<img width="1185" height="871" alt="Screenshot 2026-07-23 at 12 03 05 PM" src="https://github.com/user-attachments/assets/d1e3f0d2-1074-4b2e-9d25-6aff0446e0ab" />
+<img width="900" height="673" alt="Screenshot 2026-07-23 at 12 03 05 PM" src="https://github.com/user-attachments/assets/d1e3f0d2-1074-4b2e-9d25-6aff0446e0ab" />
 
 In the `Settings` box, elect `Engage`.  The `Device` name and the `Engage` button should turn grey.  If they don't stay grey, it means the connection was unsuccessful.  Things to check include:
 * Is the CubeSatSim and the computer running Gpredict on the same WiFi network?
