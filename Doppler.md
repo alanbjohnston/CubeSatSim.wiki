@@ -159,7 +159,7 @@ It will display "Complete sign in by visiting" and then an authentication URL (w
 
 To run Gpredict, you can double click on a Gpredict icon on the Desktop: 
 
-<img width="1103" height="819" alt="Screenshot 2026-07-23 at 11 59 52 AM" src="https://github.com/user-attachments/assets/8f113818-58cd-424e-a24e-0645c03f407c" />
+<img width="900" height="673" alt="Screenshot 2026-07-23 at 11 59 52 AM" src="https://github.com/user-attachments/assets/8f113818-58cd-424e-a24e-0645c03f407c" />
 
 Or open a command window and just type:
 
