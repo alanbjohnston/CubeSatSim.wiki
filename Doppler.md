@@ -262,7 +262,7 @@ You just need to change these settings:
        Radio type: FT817/857/897 (manual)
        PTT Status: Off
 
-<img width="370" height="405" alt="Screenshot 2026-06-30 at 3 52 50 PM" src="https://github.com/user-attachments/assets/31ce9617-eeda-4ac3-a463-2a8d66eb7bdf" />
+<img width="369" height="402" alt="Screenshot 2026-07-23 at 1 22 40 PM" src="https://github.com/user-attachments/assets/981db94e-c8c8-45cb-a741-08fbe1cd4a0b" />
 
 Then select `OK`.  
 
