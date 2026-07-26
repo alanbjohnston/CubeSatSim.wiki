@@ -126,7 +126,7 @@ You can also use this command to see the transmit and receive frequencies in rea
 
        CubeSatSim/log -f r
 
-The first frequency is the transmit frequency and the second is the receive frequency.
+The first frequency is the transmit frequency and the second is the receive frequency, and they will update every 10 seconds or so.
 
 ## Rigctl Control Doppler
 
@@ -139,11 +139,11 @@ You select this mode by typing this command:
 
 Then type `y` or `yes` to enable Doppler shift, then type `rig` for Rigctl Doppler Shift mode.
 
-In this mode, a satellite tracking application such as Gpredict can use Radio Control to control the frequency and the doppler shift of the CubeSatSim.  If you enable Boot to Graphical User Interface (GUI) on your Pi Zero 2, you can run Gpredict on your Pi Zero 2.  Or, you can run it on any computer on the same network as the Pi Zero 2, including the FIABv4 Raspberry Pi Ground Station or your Windows or Mac laptop.
+In this mode, a satellite tracking application such as Gpredict can use Radio Control to control the frequency and the doppler shift of the CubeSatSim.  Gpredict must be run on the Graphical User Interface (GUI) so you can see the map and the satellites. The Bookworm disk image will already run the GUI. If not, you can enable Boot to Graphical User Interface (GUI) on your Pi Zero 2 using the `sudo raspi-config` command. Alternative, you can run Gpredict on any computer on the same network as the Pi Zero 2, including the FIABv4 Raspberry Pi Ground Station or your Windows or Mac laptop.
 
-These instructions are for Gpredict, a popular open source satellite tracking program.  You can use any satellite tracking program that supports hamlib radio control.
+These instructions are for Gpredict, a popular open source satellite tracking program.  You can use any satellite tracking program that supports hamlib (rigctl) radio control.
 
-On a Raspberry Pi, you will need to run Gpredict inside the Pi OS Graphical User Interface.  You can connect a HDMI monitor, USB keyboard and mouse to your Pi, or you can use remote access software such as VNC to login to your Pi from your laptop when you are on the same network.  
+On a Raspberry Pi, you will need to run Gpredict inside the Pi OS Graphical User Interface.  You can connect a HDMI monitor, USB keyboard and mouse to your Pi, or you can use remote access software such as VNC to login to your Pi from your laptop when you are on the same network. Or you can use Raspberry Pi Connect by following the steps in the next section.  
 
 ### Raspberry Pi Connect
 
@@ -169,7 +169,7 @@ Or open a command window and just type:
 
 You should see the map and satellites:
 
-<img width="1161" height="870" alt="Screenshot 2026-07-23 at 1 51 31 PM" src="https://github.com/user-attachments/assets/7a8b3962-87e7-450e-a9d7-c90455d4f94e" />
+<img width="900" height="673" alt="Screenshot 2026-07-23 at 1 51 31 PM" src="https://github.com/user-attachments/assets/7a8b3962-87e7-450e-a9d7-c90455d4f94e" />
 
 The first thing you want to do is to go under the `Edit` menu and select `Update TLE Data from the Network`, then select `Close` when finished.  Then go again under `Edit` select `Update Transponder Data` then select `Close` when finished:
 
