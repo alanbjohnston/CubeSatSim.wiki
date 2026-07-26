@@ -21,7 +21,7 @@ After the reboot, you will need to log back into your Pi Zero 2.
 
 Doppler frequency shift occurs if there is a speed difference between a transmitter and a receiver, such as an orbiting satellite and a ground station on the earth. On a satellite signal, you can see this shift on an SDR waterfall and sometimes hear it in the radio signal. This principle in reverse is how Doppler weather radar and radar speed guns work. For more info, see https://en.wikipedia.org/wiki/Doppler_effect
 
-The CubeSatSim can simulate Doppler shift by simulating an orbit, calculating the Doppler frequency shift, then applying that new frequency each time the CubeSatSim begins a transmission.  This allows for simulated Doppler shift for APRS, CW, SSTV, Pacsat, and Repeater modes.  For continuous transmission modes such as FSK, BPSK, and FUNcube, the CubeSatSim can't simulate Doppler shift.
+The CubeSatSim can simulate Doppler shift by simulating an orbit, calculating the Doppler frequency shift, then applying that new frequency each time the CubeSatSim begins a transmission.  This allows for simulated Doppler shift for APRS, CW, SSTV, Pacsat, and Cross Band Repeater modes.  For continuous transmission modes such as FSK, BPSK, and FUNcube, the CubeSatSim can't simulate Doppler shift.
 
 The best way to observe Doppler shift is to use CW (Morse Code) mode, since the frequency can be updated after each character is transmitted.  Also, when Doppler shift is enabled, the CubeSatSim will transmit true CW, instead of the FM modulated CW audio that it normally uses.  You will decode this CW using USB or LSB demodulation (CW demodulation also works, but the wider bandwidth of USB and LSB mode is easier). 
 
@@ -200,7 +200,7 @@ Once you have it working, you can try turning on simulated Doppler using the `Cu
 
 You will notice that initially the Downlink frequency will be a bit higher, closer to 144.903 MHz.  Note that while the simulated Doppler shift in the 70cmm band is around +/- 9 kHz, in 2m band, it is about +/- 3 kHz since the Doppler shift is proportional to the frequency. 
 
-You can try selecting different transponders and different satellites.  If the Downlink frequency is outside the amateur radio 2m (144 - 148 MHz) or 70cm bands (420 - 450 MHz), the CubeSatSim won't transmit on that frequency, but will instead transmit in the 70cm band.
+As a result, once you tune the Downlink, you may not need to retune during the pass.  However, you will need to tune the Uplink frequency.  At the start of a simulated pass (first 5 minutes), you will need to tune at least 7 kHz above the center frequency.  For example, you might need to transmit on 435.007 in order to break the squelch.  During the last half of the pass, you will need to tune at least 7 kHz below the center frequency.  For example, you might need to transmit on 434.993 MHz.  During the middle couple of minutes of the pass, the center frequency (e.g. 435 MHz) will likely work without changing.  This is also true for FM U/V repeaters on orbiting satellites, where you will need to tune your transmit frequency at least a few times during the pass.
 
 ### Cross Band Repeater with Rigctl Doppler Shift
 
@@ -213,6 +213,10 @@ The following sats can be emulated:
 * AO-7 U/V Mode U/V (B) Lin (emulated as an FM repeater)
 
 To try the last one, you will need to Add the AO-7 satellite by opening the three bars menu on the top right, selecting `Configure`, scrolling down the list of satellites until you see `AO-7`, then double click on `AO-7` to add it to the list on the right.  Then click `OK` and now in the `Radio Control` menu you will be able to select `AO-7`.
+
+You set this in the `Radio Control` menu in the `Target` box by first setting the satellite name then the transponder.  For the `ISS`, there is a long list of transponders you will need to scroll through to select the `Mode U/V FM Voice`.
+
+You can also try selecting different transponders and different satellites.  If the Downlink frequency is outside the amateur radio 2m (144 - 148 MHz) or 70cm bands (420 - 450 MHz), the CubeSatSim won't transmit on that frequency, but will instead transmit in the 70cm band.  If the Uplink frequency is not in the 70cm band, it will be set to 435 MHz.
 
 # Gpredict Full Install and Configuration
 
