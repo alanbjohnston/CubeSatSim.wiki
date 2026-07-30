@@ -181,7 +181,11 @@ Back at the Gpredict map, select the three bars menu on the top right then selec
 
 <img width="900" height="673" alt="Screenshot 2026-07-23 at 12 03 05 PM" src="https://github.com/user-attachments/assets/d1e3f0d2-1074-4b2e-9d25-6aff0446e0ab" />
 
-In the `Settings` box, elect `Engage`.  The `Device` name and the `Engage` button should turn grey.  If they don't stay grey, it means the connection was unsuccessful.  Things to check include:
+If you get this error message saying "You have no radio configuration! Please configure a radio first", you need to [configure the Radio Interface](Doppler#configuration):
+
+<img width="298" height="144" alt="Screenshot 2026-07-30 at 11 50 35 AM" src="https://github.com/user-attachments/assets/fd056195-1a01-41bf-9320-2ab70de02091" />
+
+If you don't get the error, in the `Settings` box, elect `Engage`.  The `Device` name and the `Engage` button should turn grey.  If they don't stay grey, it means the connection was unsuccessful.  Things to check include:
 * Is the CubeSatSim and the computer running Gpredict on the same WiFi network?
 * If they are on the same computer (i.e. the Pi Zero 2), check the Interface setting `Host` is set to `localhost`.
 * If they are different computers, make sure the Interface setting Host is set to `cubesatsim.local` or the IP address of the CubeSatSim.
