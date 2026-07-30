@@ -183,7 +183,7 @@ Back at the Gpredict map, select the three bars menu on the top right then selec
 
 <img width="900" height="673" alt="Screenshot 2026-07-23 at 12 03 05 PM" src="https://github.com/user-attachments/assets/d1e3f0d2-1074-4b2e-9d25-6aff0446e0ab" />
 
-If you get this error message saying "You have no radio configuration! Please configure a radio first", you need to [configure the Radio Interface](Doppler#configuring-radio-control): 
+If you get this error message saying "You have no radio configuration! Please configure a radio first", you need to [Configure the Radio Interface](Doppler#configuring-radio-interface): 
 
 <img width="298" height="144" alt="Screenshot 2026-07-30 at 11 50 35 AM" src="https://github.com/user-attachments/assets/fd056195-1a01-41bf-9320-2ab70de02091" />
 
@@ -252,7 +252,7 @@ The first thing you want to do when you run Gpredict is to go under the `Edit` m
 
 <img width="699" height="638" alt="625873886-a3cba952-82c4-4a86-8d85-14397da43f08" src="https://github.com/user-attachments/assets/14628afe-03d1-4b34-892a-9dd7dba3dc51" />
 
-### Configuring Radio Control
+### Configuring Radio Interface
 
 Next, go under the `Edit` menu then select `Preferences`:
 
