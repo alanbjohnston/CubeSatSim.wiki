@@ -177,6 +177,8 @@ The first thing you want to do is to go under the `Edit` menu and select `Update
 
 <img width="900" height="673" alt="Screenshot 2026-07-23 at 1 53 23 PM" src="https://github.com/user-attachments/assets/a3cba952-82c4-4a86-8d85-14397da43f08" />
 
+### Radio Control
+
 Back at the Gpredict map, select the three bars menu on the top right then select `Radio Control`.  
 
 <img width="900" height="673" alt="Screenshot 2026-07-23 at 12 03 05 PM" src="https://github.com/user-attachments/assets/d1e3f0d2-1074-4b2e-9d25-6aff0446e0ab" />
@@ -250,6 +252,8 @@ The first thing you want to do when you run Gpredict is to go under the `Edit` m
 
 <img width="699" height="638" alt="625873886-a3cba952-82c4-4a86-8d85-14397da43f08" src="https://github.com/user-attachments/assets/14628afe-03d1-4b34-892a-9dd7dba3dc51" />
 
+### Configuring Radio Control
+
 Next, go under the `Edit` menu then select `Preferences`:
 
 <img width="697" height="638" alt="625894353-63792413-c012-482f-ae5e-f57e56d2af2f" src="https://github.com/user-attachments/assets/4b06dae1-bb5e-4d64-9ea4-f7efc94f47ae" />
@@ -268,7 +272,7 @@ You just need to change these settings:
        Host: cubesatsim.local (alteratively, you could type in the IP address of your Pi Zero 2 or localhost)
        Port: 4532
        Radio type: FT817/857/897 (manual)
-       PTT Status: Off
+       PTT status: None
 
 <img width="369" height="402" alt="Screenshot 2026-07-23 at 1 22 40 PM" src="https://github.com/user-attachments/assets/981db94e-c8c8-45cb-a741-08fbe1cd4a0b" />
 
