@@ -200,7 +200,7 @@ To fix this, you need to close this window and go back to the `Edit` menu and se
 
 <img width="584" height="162" alt="Screenshot 2026-07-30 at 12 09 36 PM" src="https://github.com/user-attachments/assets/ed830407-7312-4f00-94ff-0622fc0d2467" />
 
-In the `Downlink` box, the frequency after `Radio` will be the CubeSatSim transmit frequency, while in the `Uplink` box, the frequency after `Radio` will be the CubeSatSim receive frequency. If there is no dropdown below the ISS dropdown, it probably means you forgot to update the Transponder Data over the internet.
+In the `Downlink` box, the frequency after `Radio` will be the CubeSatSim transmit frequency, while in the `Uplink` box, the frequency after `Radio` will be the CubeSatSim receive frequency. 
        
 <img width="1017" height="479" alt="Screenshot 2026-07-23 at 12 07 38 PM" src="https://github.com/user-attachments/assets/2353fdbf-d970-46a7-9aae-335598c1f3df" />
 
