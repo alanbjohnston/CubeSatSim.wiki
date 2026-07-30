@@ -196,7 +196,7 @@ Next, in the `Target` box, select `ISS` then in the drop-down menu below ISS, se
 
 <img width="431" height="165" alt="Screenshot 2026-07-30 at 12 03 54 PM" src="https://github.com/user-attachments/assets/84743cf1-1cb3-41e7-aa53-12ec129a524d" />
 
-To fix this, you need to close this window and go back to the `Edit` menu and select `Update transponder data`.  Then when you go back :to the `Radio Control` menu, you will  be able to select `Mode U/V FM Voice` 
+To fix this, you need to close this window and go back to the `Edit` menu and select `Update transponder data`.  Then when you go back to the `Radio Control` menu, you will  be able to select `Mode U/V FM Voice`: 
 
 <img width="584" height="162" alt="Screenshot 2026-07-30 at 12 09 36 PM" src="https://github.com/user-attachments/assets/ed830407-7312-4f00-94ff-0622fc0d2467" />
 
