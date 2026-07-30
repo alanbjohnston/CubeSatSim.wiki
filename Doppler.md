@@ -192,7 +192,13 @@ If you don't get the error, in the `Settings` box, elect `Engage`.  The `Device`
 * If they are on the same computer (i.e. the Pi Zero 2), check the Interface setting `Host` is set to `localhost`.
 * If they are different computers, make sure the Interface setting Host is set to `cubesatsim.local` or the IP address of the CubeSatSim.
 
-Next, in the `Target` box, select `ISS` then `Mode U/V FM Voice` then select `Track`. In the `Downlink` box, the frequency after `Radio` will be the CubeSatSim transmit frequency, while in the `Uplink` box, the frequency after `Radio` will be the CubeSatSim receive frequency. If there is no dropdown below the ISS dropdown, it probably means you forgot to update the Transponder Data over the internet.
+Next, in the `Target` box, select `ISS` then in the drop-down menu below ISS, select `Mode U/V FM Voice` then select `Track`. If the drop-down menu below ISS is empty you won't be able to select `Mode U/V FM Voice`:
+
+<img width="431" height="165" alt="Screenshot 2026-07-30 at 12 03 54 PM" src="https://github.com/user-attachments/assets/5a1972b3-28d1-4a8f-a23d-32125932bdd1" />
+
+To fix this, you need to close this window and go back to the `Edit` menu and select `Update transponder data`.  Then when you go back :to the `Radio Control` menu, you will  be able to select `Mode U/V FM Voice` 
+
+In the `Downlink` box, the frequency after `Radio` will be the CubeSatSim transmit frequency, while in the `Uplink` box, the frequency after `Radio` will be the CubeSatSim receive frequency. If there is no dropdown below the ISS dropdown, it probably means you forgot to update the Transponder Data over the internet.
        
 <img width="1017" height="479" alt="Screenshot 2026-07-23 at 12 07 38 PM" src="https://github.com/user-attachments/assets/2353fdbf-d970-46a7-9aae-335598c1f3df" />
 
