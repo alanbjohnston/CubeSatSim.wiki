@@ -169,7 +169,7 @@ Or open a command window and just type:
 
        gpredict
 
-<img width="900" height="673" alt="Screenshot 2026-07-23 at 1 50 39 PM" src="https://github.com/user-attachments/assets/51e796bd-6c3b-4bdf-8f21-055451adfaa5" />
+<img width="900" height="673" alt="625871401-51e796bd-6c3b-4bdf-8f21-055451adfaa5" src="https://github.com/user-attachments/assets/02a5c86e-e69f-40f4-891c-2a44376c1281" />
 
 You should see the map and satellites:
 
