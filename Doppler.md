@@ -187,7 +187,15 @@ If you get this error message saying "You have no radio configuration! Please co
 
 <img width="298" height="144" alt="Screenshot 2026-07-30 at 11 50 35 AM" src="https://github.com/user-attachments/assets/fd056195-1a01-41bf-9320-2ab70de02091" />
 
-If you don't get the error, in the `Settings` box, elect `Engage`.  The `Device` name and the `Engage` button should turn grey.  If they don't stay grey, it means the connection was unsuccessful.  Things to check include:
+If you don't get the error, in the `Settings` box, elect `Engage`.  
+
+<img width="428" height="164" alt="Screenshot 2026-07-31 at 10 27 23 AM" src="https://github.com/user-attachments/assets/5f705f0f-c5e2-430a-ae45-03b645ee6a01" />
+
+The `Device` name and the `Engage` button should turn grey.  
+
+<img width="428" height="162" alt="Screenshot 2026-07-31 at 10 27 40 AM" src="https://github.com/user-attachments/assets/4946f9ef-ad41-4336-ba7f-83e45e25a6f5" />
+
+If they don't stay grey, it means the connection was unsuccessful.  Things to check include:
 * Is the CubeSatSim and the computer running Gpredict on the same WiFi network?
 * If they are on the same computer (i.e. the Pi Zero 2), check the Interface setting `Host` is set to `localhost`.
 * If they are different computers, make sure the Interface setting Host is set to `cubesatsim.local` or the IP address of the CubeSatSim.
