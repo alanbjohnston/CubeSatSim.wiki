@@ -161,6 +161,10 @@ To run Gpredict, you can double click on a Gpredict icon on the Desktop:
 
 <img width="900" height="673" alt="Screenshot 2026-07-23 at 11 59 52 AM" src="https://github.com/user-attachments/assets/8f113818-58cd-424e-a24e-0645c03f407c" />
 
+If you get this popup menu, select either `Execute `or `Execute in Terminal`
+
+<img width="472" height="133" alt="Screenshot 2026-07-31 at 10 26 46 AM" src="https://github.com/user-attachments/assets/3c5a7a27-e78b-4d09-8fed-0e0360ffcfc5" />
+
 Or open a command window and just type:
 
        gpredict
