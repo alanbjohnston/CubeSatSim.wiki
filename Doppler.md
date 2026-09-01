@@ -181,7 +181,7 @@ The first thing you want to do is to go under the `Edit` menu and select `Update
 
 <img width="900" height="673" alt="Screenshot 2026-07-23 at 1 53 23 PM" src="https://github.com/user-attachments/assets/a3cba952-82c4-4a86-8d85-14397da43f08" />
 
-### Radio Control
+### Turn On Radio Control
 
 Back at the Gpredict map, select the three bars menu on the top right then select `Radio Control`.  
 
