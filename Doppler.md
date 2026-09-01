@@ -128,18 +128,18 @@ You can also use this command to see the transmit and receive frequencies in rea
 
 The first frequency is the transmit frequency and the second is the receive frequency, and they will update every 10 seconds or so.
 
-## Rigctl Control Doppler
+## Radio Control
 
-A more advanced Doppler shift based on actual satellite passes can be generated using Rigctl Doppler Shift Mode.
+A more advanced Doppler shift based on actual satellite passes can be generated using Radio Control Doppler Shift Mode.
 
 You select this mode by typing this command:
 
        cd
        CubeSatSim/config -K
 
-Then type `y` or `yes` to enable Doppler shift, then type `rig` for Rigctl Doppler Shift mode.
+Then type `y` or `yes` to enable Doppler shift, then type `rig` for Radio Control Doppler Shift mode.
 
-In this mode, a satellite tracking application such as Gpredict can use Radio Control to control the frequency and the doppler shift of the CubeSatSim.  Gpredict must be run on the Graphical User Interface (GUI) so you can see the map and the satellites. The Bookworm disk image will already run the GUI. If not, you can enable Boot to Graphical User Interface (GUI) on your Pi Zero 2 using the `sudo raspi-config` command. Alternative, you can run Gpredict on any computer on the same network as the Pi Zero 2, including the FIABv4 Raspberry Pi Ground Station or your Windows or Mac laptop.
+In this mode, a satellite tracking application such as Gpredict can use Radio Control to control the frequency and the Doppler shift of the CubeSatSim.  Gpredict must be run on the Graphical User Interface (GUI) so you can see the map and the satellites. The Bookworm disk image will already run the GUI. If not, you can enable Boot to Graphical User Interface (GUI) on your Pi Zero 2 using the `sudo raspi-config` command. Alternative, you can run Gpredict on any computer on the same network as the Pi Zero 2, including the FIABv4 Raspberry Pi Ground Station or your Windows or Mac laptop.
 
 These instructions are for Gpredict, a popular open source satellite tracking program.  You can use any satellite tracking program that supports hamlib (rigctl) radio control.
 
