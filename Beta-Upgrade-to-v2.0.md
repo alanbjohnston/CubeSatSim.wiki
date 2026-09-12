@@ -104,61 +104,22 @@ You will also need to upgrade the micro SD card or flash a new SD card as descri
 
 ## Charging Modification
 
-Beta v1.3.2 CubeSatSims had just one series charging diode.  By adding a second 1N5817 diode, you can improve the charging and battery reliability.
-
-The modification needed will depend on the exact version of your Beta STEM Payload PCB.
-
-### v1.3.2, v1.3.2.1 through v1.3.2.2
+Beta v1.3.2 CubeSatSims had a 1N5817 charging diode.  By replacing this with a BYW27-400 diode, you can improve the charging and battery reliability and use the Adafruit USB charger.
 
 Here's what your PCB will look like:
 
 <img width="305" src="https://cubesatsim.org/v2/top.png"> <img width="305" src="https://cubesatsim.org/v2/bottom.png">
 
-First, find your charging diode D1.  It is next to the Remove Before Flight (RBF) switch. The place for the second diode is D4 which is just to the right of D1. It will look like this:
+First, find your charging diode D1.  It is next to the Remove Before Flight (RBF) switch. 
 
 ![IMG_3812](https://github.com/alanbjohnston/CubeSatSim/assets/25288070/50614607-981f-4a1b-9d19-12e3f4e3ec05)
 
-Here's how it looks on the bottom of the PCB:
+If your PCB has Surface Mount Technology (SMT) components, then instead of diode D1 you will have diode D5.
 
-<img width="607" alt="Screenshot 2024-12-22 at 11 40 32 AM" src="https://github.com/user-attachments/assets/8b776156-96a0-4e1d-86a6-b92b0a5539dc" />
+First, you need to unsolder either D1 or D5.  One easy way is to cut off the leads on D1, then solder the new diodes onto the remains of the leads.  For D5, you don't need to completely remove the SMT diode, you just need to completely unsolder one side of the diode.  Then, you can put the new diode into the unused D1 position.
 
-You will need to cut the trace on pad JP4 on the bottom and install another 1N5817 diode as D4 next to D1 https://www.digikey.com/en/products/detail/on-semiconductor/1N5817RLG/807254 o  
+Solder a new BYW27-400 diode https://www.digikey.com/en/products/detail/diotec-semiconductor/BYW27-400/22191641 
 
-You need to use a knife to cut the pad JP4.  It doesn't need to look pretty, as long as the trace is cut:
+You can solder this new diode on either the top or the bottom of the PCB.
 
-![cut trace](https://cubesatsim.org/v2/diode-fix7.jpeg)
-
-This is what it will look like when you have finished:
-
-![cut trace](https://cubesatsim.org/v2/diode-fix6.jpeg)
-
-### v1.3.2.3 or v1.3.2.4
-
-Here's what your PCB will look like:
-
-<img width="305" src="https://cubesatsim.org/v2/cubesatsim-STEM-b1.3.2.3_top.png"> <img width="305" src="https://cubesatsim.org/v2/cubesatsim-STEM-b1.3.2.3._bottom.png">
-
-Diode D1 is in the top right next to the Remove Before Flight switch (RBF).  You need to cut the existing diode D1 and solder another diode in series with it.  Here's how it looks when complete:
-
-![](https://cubesatsim.org/v2/diode-fix5.jpeg)
-
-Here's how to do it.  This board only shows the diode D1 for clarity:
-
-![diode before modification](https://cubesatsim.org/v2/diode-fix1.jpeg)
-
-Cut the diode lead at its highest point:
-
-![cut diode](https://cubesatsim.org/v2/diode-fix9.jpeg)
-
-Solder a new 1N5817 diode https://www.digikey.com/en/products/detail/on-semiconductor/1N5817RLG/807254 upside down to the wire side:
-
-![extra diode](https://cubesatsim.org/v2/diode-fix12.jpeg)
-
-Bend the wire over and trim next to the existing diode and solder:
-
-![finished diode](https://cubesatsim.org/v2/diode-fix11.jpeg)
-
-Now, you can safely trickle charge your battery for 8 hours or longer.  You will notice a longer battery life after a long trickle charge.
-
-
-
+Now, you can use the Adafruit USB charger https://www.adafruit.com/product/501 and get a better charge on your battery after over 8 hours of trickle charging.
