@@ -93,6 +93,10 @@ Here's how it looks on the bottom of the board stack:
 
 ![OTG into Pi](https://cubesatsim.org/v2/pi-zero-plugged-in.jpeg)
 
+Here's how it looks with the OTG adapter:
+
+![Pi Zero and Battery Board](http://cubesatsim.org/v2/2v1/IMG_7574.jpeg)
+
 And the top of the board stack:
 
 ![IMG_8570](https://github.com/user-attachments/assets/379e988c-e78d-4f9c-9033-4eb4ce075cf4)
