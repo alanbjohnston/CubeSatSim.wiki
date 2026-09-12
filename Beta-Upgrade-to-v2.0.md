@@ -85,6 +85,10 @@ Plug the 3.5mm side of the jumper cable into the Microphone connector (pink conn
 ![Soundcard and OTG](https://cubesatsim.org/v2/connected.jpg)
 ![OTG into Pi](https://cubesatsim.org/v2/usb-into-pi.jpg)
 
+Here's how it looks if you use the OTG adapter:
+
+<img width="1000" alt="CubeSatSim v2" src="https://CubeSatSim.org/v2/2v1/IMG_7554.jpeg">
+
 Here's how it looks on the bottom of the board stack:
 
 ![OTG into Pi](https://cubesatsim.org/v2/pi-zero-plugged-in.jpeg)
