@@ -61,11 +61,12 @@ Then you will need these parts:
 * JST jumper wire (same as the ones soldered on the solar panels), although any pair of wires will work since we will cut off the JST connector.
 
 ![Soundcard and OTG](https://cubesatsim.org/v2/soundcard-otg-cable.jpg)
-![IMG_8555](https://github.com/user-attachments/assets/2c68dd5b-f209-411e-af80-96a0c5fa73d9)
 
 You can also use an OTG adapter instead of the OTG cable:
 
 <img width="200" alt="OTG adapter" src="http://cubesatsim.org/v2/2v1/OTG_adapterb.jpeg">
+
+![IMG_8555](https://github.com/user-attachments/assets/2c68dd5b-f209-411e-af80-96a0c5fa73d9)
 
 First, cut off the JST connector and discard.
 
