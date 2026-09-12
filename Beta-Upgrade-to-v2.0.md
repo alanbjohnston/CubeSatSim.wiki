@@ -56,12 +56,16 @@ These hardware modifications to the Beta v1.3.2 through v1.3.2.3 CubeSatSim supp
 Then you will need these parts:
 
 * USB sound card that plugs into the Pi Zero https://www.amazon.com/dp/B00IRVQ0F8/
-* OTG cable that plugs into the micro USB on the Pi Zero and the sound card plugs into it https://www.amazon.com/dp/B0BX9FSCFH/ 210mm length
+* OTG cable that plugs into the micro USB on the Pi Zero and the sound card plugs into it https://www.amazon.com/dp/B0BX9FSCFH/ 210mm length or an OTG adapter https://www.amazon.com/dp/B015GZLG8I
 * 3.5mm plug (same as the RBF plug) https://www.digikey.com/product-detail/en/cui-devices/MP-3502/102-4775-ND/9486669
 * JST jumper wire (same as the ones soldered on the solar panels), although any pair of wires will work since we will cut off the JST connector.
 
 ![Soundcard and OTG](https://cubesatsim.org/v2/soundcard-otg-cable.jpg)
 ![IMG_8555](https://github.com/user-attachments/assets/2c68dd5b-f209-411e-af80-96a0c5fa73d9)
+
+You can also use an OTG adapter instead of the OTG cable:
+
+<img width="200" alt="OTG adapter" src="http://cubesatsim.org/v2/2v1/OTG_adapterb.jpeg">
 
 First, cut off the JST connector and discard.
 
