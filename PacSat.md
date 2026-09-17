@@ -42,6 +42,10 @@ Here's what they will look like in Direwolf:
 
 <img width="961" height="490" alt="Screenshot 2026-03-21 at 12 26 50 AM" src="https://github.com/user-attachments/assets/e7e5dc47-9ebc-4c8d-bd5e-9359be635940" />
 
+Here's how it looks in the WebSDR OpenWebRX:
+
+<img width="815" height="498" alt="Screenshot 2026-09-17 at 11 05 02 AM" src="https://github.com/user-attachments/assets/d5f463f4-fc5e-470e-add5-2790434d2f23" />
+
 If you didn't set your callsign during installation or using the `CubeSatSim/config -c` command, the callsign will just be AMSAT.  Direwolf tries to interpret them as APRS packets, so it gives errors and unknown messages, but that's fine.
 
 ## PacSat Packets
@@ -62,7 +66,7 @@ To see other packets, you will need a PacSat Ground Station capable of transmitt
 
 There are two options for the PacSat Ground Station.  One is to use a CubeSatSim or CubeSatSim Lite.  You will need to run the Ground Station in the Desktop GUI, so you will either need to plug an HDMI monitor into your Pi Zero 2, or use VNC over your WiFi network to access the GUI.
 
-The other option is to plug a CubeSatSim Lite into a Raspberry Pi 4 and run the latest [FIABv4 (Fox-in-a-Box version 4) Ground Station image which has the PacSat Ground Station installed](FIABv4-Beta). Note that this is a receive-only ground station that uses the RTL-SDR to receive packets.
+The other option is to run the latest [FIABv4 (Fox-in-a-Box version 4) Ground Station image which has the PacSat Ground Station installed](FIABv4-Beta). Note that this is a receive-only ground station that uses the RTL-SDR to receive packets.  You won't be able to request the directory or download files.
  
 The PacSat Ground Station software is included in the latest CubeSatSim software release. However, it must be run in the Desktop GUI, not the command line.  If you have used the downloaded disk image, your Pi Zero 2 will already boot to the Desktop GUI.  If it does not, you can configure your Pi Zero 2 to boot to the Desktop GUI by running `raspi-config` by typing this command:
 
@@ -80,35 +84,42 @@ Then select either `Desktop` or `Desktop Autologin`:
 
 <img width="564" height="338" alt="Screenshot 2026-03-21 at 12 59 17 AM" src="https://github.com/user-attachments/assets/9943b6bd-8c01-43fa-a3d1-2b7ec152391b" />
 
-After exiting, select Yes to reboot and you will have the Desktop GUI running.  You can access it using the HDMI connector, mouse, and keyboard or remotely logging in from your PC or Mac using VNC (VNC Viewer by RealVNC is a free download).
+After exiting, select Yes to reboot and you will have the Desktop GUI running.  You can access it using the HDMI connector, mouse, and keyboard or remotely logging in from your PC or Mac using VNC (VNC Viewer by RealVNC is a free download).  
 
-In the Desktop, open a Terminal window by double clicking on the black rectangle icon at the top left of the screen:
+If you are using the latest disk image, you can use Raspberry Pi Connect https://connect.raspberrypi.com  To see if you can use this method, open a terminal window and type:
 
-<img width="1024" height="771" alt="Screenshot 2026-03-21 at 1 28 57 AM" src="https://github.com/user-attachments/assets/a2f5a829-0318-4bd4-9170-3b4c022c9713" />
+rpi-connect on
+rpi-connect signing
 
-Now type this command in the terminal window:
+If these commands give errors, it probably means you upgraded a Bullseye Pi OS micro SD card and won't be able to use this.  If you switch to the latest disk image, these commands will work and you can login.  See the Logging Into your Pi Quick Start Guide https://cubesatsim.org/qsg
 
-       CubeSatSim/config -F
+Here's how the Desktop looks if you are running the latest software and the Pi OS Bookworm:
 
-This command allows you to change the transmit and receive frequencies.  The Ground Station transmit and receive frequencies must be the opposite of the Satellite, otherwise, they won't receive what the other transmits.  If your PacSat Satellite is using the default transmit 434.9 MHz and receive 435 MHz, then for the PacSat Ground Station, enter 435 for transmit and 434.9 for receive.
+<img width="960" height="718" alt="Screenshot 2026-09-17 at 11 03 17 AM" src="https://github.com/user-attachments/assets/3929fd90-0fa7-4a0e-a040-d401d01cace7" />
 
-<img width="1024" height="767" alt="Screenshot 2026-03-21 at 1 44 28 AM" src="https://github.com/user-attachments/assets/503d9955-3487-437b-8e31-09bf8d7e26a0" />
-
-Now type this command in the terminal window to switch to the PacSat Ground Station mode:
-
-       CubeSatSim/config -I 
-
-<img width="1025" height="771" alt="Screenshot 2026-03-21 at 1 44 55 AM" src="https://github.com/user-attachments/assets/151ec3de-34a1-4332-8988-852ea1616d3c" />
-
-After you reboot, double click on the PacSat icon on the Desktop: 
+Here's how the Desktop looks if you are running Pi OS Bullseye: 
 
 <img width="1027" height="767" alt="Screenshot 2026-03-21 at 1 04 12 AM" src="https://github.com/user-attachments/assets/90e7b02c-70f5-47d8-9e7a-83a0f6bc3fa4" />
 
-Alternatively, you can type this command into a Terminal window (but you must have the GUI desktop running):
+Double click on the PacSat icon and after a few seconds you will get a popup window:
 
-       CubeSatSim/groundstation/pacsat-run.sh
+<img width="958" height="718" alt="Screenshot 2026-09-17 at 9 54 29 AM" src="https://github.com/user-attachments/assets/a31e9186-f450-4e04-bb98-44d59cf0b809" />
 
-Select the first option to `Run PacSat Ground Station` in the popup menu:
+Select the second option to `Configure PacSat Ground Station`
+
+<img width="956" height="717" alt="Screenshot 2026-09-17 at 9 55 24 AM" src="https://github.com/user-attachments/assets/508c1ef7-5200-459c-83ef-54f9865ca382" />
+
+In the menu, type a 3 to `Set Frequencies`
+
+<img width="959" height="715" alt="Screenshot 2026-09-17 at 9 55 41 AM" src="https://github.com/user-attachments/assets/b08db5fb-5b47-4c68-aafb-1c986cf168f8" />
+
+You should set the Ground Station to transmit on 435 MHz and receive on 434.9 MHz if your PacSat is using the default frequencies:
+
+<img width="961" height="717" alt="Screenshot 2026-09-17 at 9 57 25 AM" src="https://github.com/user-attachments/assets/696a0ffa-ab4d-46be-83a1-b3234561c49f" />
+
+Close this window and double click on the PacSat icon again and select the first option to `Run PacSat Ground Station` in the popup menu:
+
+<img width="966" height="718" alt="Screenshot 2026-09-17 at 11 17 06 AM" src="https://github.com/user-attachments/assets/2c4be7c6-b523-4ab2-b2dc-a98180fc2b62" />
 
 <img width="965" height="704" alt="Screenshot 2026-03-21 at 5 42 50 PM" src="https://github.com/user-attachments/assets/6177cc08-8bb1-4f89-a905-01e07739c7fb" />
 
