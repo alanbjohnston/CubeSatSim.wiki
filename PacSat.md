@@ -121,7 +121,11 @@ Close this window and double click on the PacSat icon again and select the first
 
 <img width="966" height="718" alt="Screenshot 2026-09-17 at 11 17 06 AM" src="https://github.com/user-attachments/assets/2c4be7c6-b523-4ab2-b2dc-a98180fc2b62" />
 
-<img width="965" height="704" alt="Screenshot 2026-03-21 at 5 42 50 PM" src="https://github.com/user-attachments/assets/6177cc08-8bb1-4f89-a905-01e07739c7fb" />
+You will probably see a message saying that you need to reboot then the Raspberry Pi will reboot:
+
+<img width="956" height="716" alt="Screenshot 2026-09-17 at 11 21 02 AM" src="https://github.com/user-attachments/assets/011b7076-29b7-4044-9069-2fb4d2a674f3" />
+
+Once you have logged back in, you will need to double click on the PacSat icon again and select `Run PacSat Ground Station` but now it will run.
 
 If you are running it for the first time, you may get this prompt to make a new directory file in a "New Directory" popup window.  Select OK to proceed.
 
