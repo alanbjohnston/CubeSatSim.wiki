@@ -105,6 +105,12 @@ Double click on the PacSat icon and after a few seconds you will get a popup win
 
 <img width="958" height="718" alt="Screenshot 2026-09-17 at 9 54 29 AM" src="https://github.com/user-attachments/assets/a31e9186-f450-4e04-bb98-44d59cf0b809" />
 
+You might get this popup:
+
+<img width="530" height="117" alt="Screenshot 2026-09-17 at 11 29 45 AM" src="https://github.com/user-attachments/assets/ceca5f66-8d69-4bfe-bade-940cb984159b" />
+
+If you do, select either `Execute` or `Execute in Terminal` option - either works fine. (You can get rid of this popup by opening the `File Manager` then `Edit` menu then `Preferences` and check the box `Don't ask options on launch executable file`)
+
 Select the second option to `Configure PacSat Ground Station`
 
 <img width="956" height="717" alt="Screenshot 2026-09-17 at 9 55 24 AM" src="https://github.com/user-attachments/assets/508c1ef7-5200-459c-83ef-54f9865ca382" />
