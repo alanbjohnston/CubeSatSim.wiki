@@ -109,7 +109,7 @@ You might get this popup:
 
 <img width="530" height="117" alt="Screenshot 2026-09-17 at 11 29 45 AM" src="https://github.com/user-attachments/assets/ceca5f66-8d69-4bfe-bade-940cb984159b" />
 
-If you do, select either `Execute` or `Execute in Terminal` option - either works fine. (You can get rid of this popup by opening the `File Manager` then `Edit` menu then `Preferences` and check the box `Don't ask options on launch executable file`)
+If you do, select either `Execute` or `Execute in Terminal` option - either works fine. (You can get rid of this popup by opening the `File Manager` then open the `Edit` menu then `Preferences` and check the box `Don't ask options on launch executable file` then select `Close`)
 
 Select the second option to `Configure PacSat Ground Station`
 
