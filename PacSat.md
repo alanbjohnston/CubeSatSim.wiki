@@ -1,12 +1,12 @@
 # PacSat Mode
 
-There is a new experimental CubeSatSim mode called PacSat.  PacSat is short for Packet Satellite, and is a type of amateur radio digital store-and-forward satellite that has been around for decades. Early PacSats include PacSat AO-16 launched in 1990 and AO-51 Echo launched in 2004 and MIR-Sat 1 MO-112 launched in 2021. The most recent operational PacSat was FalconSAT-3 or FO-62 launched in 2007 and re-entered in 2023.  AMSAT is currently building a PacSat which will hopefully launch in the future.  In the meantime, you can try out this mode using the v2 CubeSatSim hardware and an experimental code branch.  
+There is a new CubeSatSim mode called PacSat, mode 8.  PacSat is short for Packet Satellite, and is a type of amateur radio digital store-and-forward satellite that has been around for decades. Early PacSats include PacSat AO-16 launched in 1990 and AO-51 Echo launched in 2004 and MIR-Sat 1 MO-112 launched in 2021. The most recent operational PacSat was FalconSAT-3 or FO-62 launched in 2007 and re-entered in 2023.  AMSAT is currently building a PacSat which will hopefully launch in the future.  In the meantime, you can try out this mode using the v2 CubeSatSim hardware and the latest v2.3 software.  
 
 The CubeSat PacSat mode is known as the PacSatSim, and uses 1200 bps AFSK transmissions. A PacSat system has two components: a satellite and a ground station.  The satellite functions as a file store and forward file server, like an old fashioned Bulletin Board Service (BBS).  Using the ground station, users can get a directory of files, and download and upload files to the satellite.  In this way, contacts can be made across the globe using this store-and-forward approach of exchanging messages.
 
-There are other digital satellites in orbit right now known as Digipeaters or Digital Packet Repeaters. Here's is a list: https://www.amsat.org/live-digipeater-satellites/ A PacSat is different than a Digipeater since a Digipeater immediately repeats the packet and does not store it or keep a directory of packets received. The CubeSatSim PacSat will also act as a Digipeater.
+There are other digital satellites in orbit right now known as Digipeaters or Digital Packet Repeaters. Here's is a list: https://www.amsat.org/live-digipeater-satellites/ A PacSat is different than a Digipeater since a Digipeater immediately repeats the packet and does not store it or keep a directory of packets received. The CubeSatSim in PacSat mode will also act as a Digipeater.
 
-Here is a [video of Chris Thompson VE2TCp/G0KLA](https://youtu.be/uI10BB8Rpzk?si=-CTJZNmDc7Alu856&t=1144) demoing the PacSat Ground Station at the 2023 AMSAT Space Symposium.
+Here is a [video of Chris Thompson VE2TCP/G0KLA](https://youtu.be/uI10BB8Rpzk?si=-CTJZNmDc7Alu856&t=1144) demoing the PacSat Ground Station at the 2023 AMSAT Space Symposium.
 
 # CubeSatSim PacSat
 
@@ -18,20 +18,19 @@ A CubeSatSim will transmit on 434.9 MHz and receive on 435 MHz by default.  But 
 
 Chris Thompson's PacSat Page has lots of information about PacSat and the AX.25 protocols used to implement it https://www.g0kla.com/pacsat/
 
-This document details the [PacSat protocol and the FTL0 protocol operation](https://www.qsl.net/ve7ldh/pbftl0.pdf).
+This excellent document by Laura Halliday details the [PacSat protocol and the FTL0 protocol operation](https://www.qsl.net/ve7ldh/pbftl0.pdf).
 
 # Running the PacSat 
 
-To try out the PacSat mode, you need to be running the `master-b` software branch https://github.com/alanbjohnston/CubeSatSim/tree/master-b
+To try out the PacSat mode, you need to be running the latest software v2.3 on your CubeSatSim or CubeSatSim Lite.
 
-There is an experimental Raspberry Pi Bookworm Disk Image which you can use with balenaEtcher to write to your 16GB or larger micro SD card: https://cubesatsim.org/download/cubesatsim-v2.2-bookworm.iso.zip
+Here is a Raspberry Pi Bookworm Disk Image which you can use with balenaEtcher to write to your 16GB or larger micro SD card: https://cubesatsim.org/download/cubesatsim-v2.3-rc6.iso.zip
 
 You can also use these commands to update your software if your Pi Zero 2 is connected to the internet:
 
        cd
        cd CubeSatSim
        git pull
-       git checkout master-b
        ./update
        CubeSatSim/config -G
 
@@ -65,7 +64,7 @@ There are two options for the PacSat Ground Station.  One is to use a CubeSatSim
 
 The other option is to plug a CubeSatSim Lite into a Raspberry Pi 4 and run the latest [FIABv4 (Fox-in-a-Box version 4) Ground Station image which has the PacSat Ground Station installed](FIABv4-Beta). Note that this is a receive-only ground station that uses the RTL-SDR to receive packets.
  
-The PacSat Ground Station software is included in the `master-b` branch. However, it must be run in the Desktop GUI, not the command line.  If you have used the downloaded disk image, your Pi Zero 2 will already boot to the Desktop GUI.  If it does not, you can configure your Pi Zero 2 to boot to the Desktop GUI by running `raspi-config`:
+The PacSat Ground Station software is included in the latest CubeSatSim software release. However, it must be run in the Desktop GUI, not the command line.  If you have used the downloaded disk image, your Pi Zero 2 will already boot to the Desktop GUI.  If it does not, you can configure your Pi Zero 2 to boot to the Desktop GUI by running `raspi-config` by typing this command:
 
        sudo raspi-config
 
