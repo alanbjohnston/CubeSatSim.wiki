@@ -182,7 +182,7 @@ If you select the `Directory` tab, you can download any of the files listed in t
 
 <img width="792" height="647" alt="Screenshot 2026-09-17 at 10 02 57 AM" src="https://github.com/user-attachments/assets/79d19ef8-75a5-487a-9db0-9019b97b7d0c" />
 
-Now you can double click on it and view the file.
+Now you can double click on it and view the file.  An alternative way to start downloading a file is to click on the file then click on button with the number `1` through `4` next to `Set Priority`. (`Set Priority 0` cancels any download.)
 
 <img width="605" height="584" alt="Screenshot 2026-09-17 at 10 03 19 AM" src="https://github.com/user-attachments/assets/20cb1174-7a8d-4425-b970-10efaf010224" />
 
@@ -206,7 +206,7 @@ You will configure one as the PacSat Satellite (`CubeSatSim/config -G`) and the 
 
 Then you can run the PacSat Ground Station and you should receive packets from the Satellite and you will see this:
 
-<img width="1022" height="736" alt="Screenshot 2026-03-21 at 12 20 59 AM" src="https://github.com/user-attachments/assets/57a2418b-e699-4eed-bfc2-d0c13687e923" />
+<img width="684" height="511" alt="Screenshot 2026-09-18 at 11 34 53 PM" src="https://github.com/user-attachments/assets/482f28c8-2232-4bf2-a248-dec9ac90010c" />
 
 If instead you see something like this:
 
@@ -233,12 +233,6 @@ Then type `2` for the menu item to set the Remote PacSat Callsign.
 <img width="981" height="705" alt="Screenshot 2026-03-21 at 6 02 26 PM" src="https://github.com/user-attachments/assets/38e94683-e1fe-47b1-8e58-03a532654dfe" />
 
 If I enter my callsign KU2Y then run the PacSat Ground Station again, the telemetry packets will be decoded and displayed, and the Directory can be requested.
-
-If you had previous been running the Locally Simulated PacSat Ground Station or another CubeSatSim mode, when you run the PacSat Ground Station, you might get this prompt:
-
-<img width="978" height="703" alt="Screenshot 2026-03-21 at 5 43 17 PM" src="https://github.com/user-attachments/assets/14e6491c-c5a3-4e8e-a0f8-7e46976ef8a8" />
-
-Type a `y` then return. After the reboot you will be able to run the PacSat Ground Station.
 
 I like to look at an SDR waterfall that shows both 434.9 and 435 MHz so you can see the packets being transmitted.  For example, if the PacSat is transmitting on 434.9 MHz, you might see this when you first run the PacSat and the PacSat Ground Station:
 
