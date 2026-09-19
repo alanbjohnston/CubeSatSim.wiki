@@ -198,6 +198,8 @@ The uploaded file won't show up in the `Directory` unless you request a director
 
 <img width="681" height="487" alt="Screenshot 2026-09-18 at 11 46 04 PM" src="https://github.com/user-attachments/assets/b3e54044-d903-4519-b907-bee45b43f066" />
 
+### Camera
+
 If your CubeSatSim has a Pi Camera and there is a `camera.jpg` file, you can download it using the `FILE` button or the `Set Priority` `1` to `4` buttons. Then, if you double click on it, you can view it.
 
 <img width="955" height="716" alt="Screenshot 2026-09-17 at 10 19 29 AM" src="https://github.com/user-attachments/assets/6d3f324e-3c15-4e64-84d5-37289736f3de" />
@@ -210,7 +212,7 @@ A new `camera.jpg` image will be automatically taken each time the PacSat boots 
 
 Or by using the web Dashboard in your browser.  Under `Settings` in the list you can select the `Take Camera Photo for PacSat` button:
 
-<img width="1347" height="315" alt="Screenshot 2026-09-19 at 9 38 08 AM" src="https://github.com/user-attachments/assets/0e7e398e-c654-4984-97b4-93e36b1979e3" />
+<img width="800" height="187" alt="Screenshot 2026-09-19 at 9 38 08 AM" src="https://github.com/user-attachments/assets/0e7e398e-c654-4984-97b4-93e36b1979e3" />
 
 <img width="214" height="131" alt="Screenshot 2026-09-19 at 9 37 20 AM" src="https://github.com/user-attachments/assets/12478d8a-09d1-4f1a-adf7-e489e5119d54" />
 
