@@ -198,6 +198,12 @@ The uploaded file won't show up in the `Directory` unless you request a director
 
 <img width="681" height="487" alt="Screenshot 2026-09-18 at 11 46 04 PM" src="https://github.com/user-attachments/assets/b3e54044-d903-4519-b907-bee45b43f066" />
 
+If your CubeSatSim has a Pi Camera and there is a `camera.jpg` file, you can download it using the `FILE` button or the `Set Priority` `1` to `4` buttons. Then, if you double click on it, you can view it.
+
+<img width="955" height="716" alt="Screenshot 2026-09-17 at 10 19 29 AM" src="https://github.com/user-attachments/assets/6d3f324e-3c15-4e64-84d5-37289736f3de" />
+
+To save it to your ground station computer, use the `Export` button.
+
 # PacSat Operation with two CubeSatSims
 
 You can have a full PacSat Satellite and Ground Station interaction if you have two CubeSatSims, two CubeSatSim Lites, or a CubeSatSim and a Lite.
