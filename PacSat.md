@@ -88,8 +88,8 @@ After exiting, select Yes to reboot and you will have the Desktop GUI running.  
 
 If you are using the latest disk image, you can use Raspberry Pi Connect https://connect.raspberrypi.com  To see if you can use this method, open a terminal window and type:
 
-rpi-connect on
-rpi-connect signing
+       rpi-connect on
+       rpi-connect signin
 
 If these commands give errors, it probably means you upgraded a Bullseye Pi OS micro SD card and won't be able to use this.  If you switch to the latest disk image, these commands will work and you can login.  See the Logging Into your Pi Quick Start Guide https://cubesatsim.org/qsg
 
