@@ -139,7 +139,8 @@ If you are running it for the first time, you may get this prompt to make a new 
 
 When the ground station runs, you will see this window:
 
-<img width="1024" height="735" alt="Screenshot 2026-03-21 at 1 12 08 AM" src="https://github.com/user-attachments/assets/2a42c690-5442-4778-9a1e-bacb284f1841" />
+<img width="613" height="440" alt="Screenshot 2026-09-17 at 9 51 50 AM" src="https://github.com/user-attachments/assets/f1562a9a-6f98-48c4-8bde-8f811b7a87e5" />
+
 
 Direwolf will be running in another terminal window - don't close it!  You can look at it to see the Direwolf log of packets sent and received.
 
@@ -153,11 +154,13 @@ You can go under `File` menu then `Settings` and set your callsign.  You will al
 
 This is the simplest way to experience PacSat operation.  You only need one CubeSatSim or CubeSatSim Lite.  From the Desktop, double click on the PacSat icon on the Desktop, but select the `Run a Locally Simulated PacSat` option:
 
-<img width="978" height="708" alt="Screenshot 2026-03-21 at 12 30 32 PM" src="https://github.com/user-attachments/assets/fedef2ae-5646-42d0-bb80-7ce5e1c924d6" />
+<img width="877" height="660" alt="Screenshot 2026-09-18 at 10 45 43 PM" src="https://github.com/user-attachments/assets/3e611c14-3ca9-4829-a0a6-2a54a0485eb6" />
 
 You should see this after about 30 seconds:
 
-<img width="1022" height="736" alt="Screenshot 2026-03-21 at 12 20 59 AM" src="https://github.com/user-attachments/assets/57a2418b-e699-4eed-bfc2-d0c13687e923" />
+<img width="684" height="511" alt="Screenshot 2026-09-18 at 11 34 53 PM" src="https://github.com/user-attachments/assets/482f28c8-2232-4bf2-a248-dec9ac90010c" />
+
+If your Pi does not have a Pi Camera attached, you won't see a camera.jpg file.
 
 One open terminal window will show the Direwolf log of the locally simulated PacSat packets.  Another open terminal window will show the Direwolf log of the PacSat Ground Station packets.  The packets are not sent over the radio, but instead looped back as audio.
 
@@ -173,25 +176,27 @@ If you are using a CubeSatSim Lite, the telemetry data will be simulated (under 
 
 Just like in FoxTelem, you can double click on a telemetry value and generate a graph.  Once you have a graph, you can use the + icon to add a second field to see the two values graphed together.
 
-If you select the `Directory` tab, you can download any of the files listed in the Directory.  Select the file in the list so it is highlighted, then select the `FILE` button to send a file fill request.  You will see `DL` (Download) and `FILE` packets, then the `Status` of the file will change to `NEW` and `Holes` will show 0 with download percentage at 100%.
+If you select the `Directory` tab, you can download any of the files listed in the Directory.  Select the file in the list so it is highlighted, then select the `FILE` button to send a file fill request.  You will see `DL` (Download) and `FILE` packets, then the `Status` of the file will change to `PART` and then to `NEW` and `Holes` will show 0 with download percentage at 100%.
 
-<img width="959" height="683" alt="Screenshot 2026-03-21 at 1 06 37 PM" src="https://github.com/user-attachments/assets/7bba484e-846e-4694-8edb-762bcb7542a2" />
+<img width="791" height="651" alt="Screenshot 2026-09-17 at 10 02 38 AM" src="https://github.com/user-attachments/assets/a8d413b3-c3b1-46ff-b332-42fb0c808ade" />
+
+<img width="792" height="647" alt="Screenshot 2026-09-17 at 10 02 57 AM" src="https://github.com/user-attachments/assets/79d19ef8-75a5-487a-9db0-9019b97b7d0c" />
 
 Now you can double click on it and view the file.
 
-<img width="1025" height="733" alt="Screenshot 2026-03-21 at 1 08 47 PM" src="https://github.com/user-attachments/assets/53c7d4f3-c582-4afc-8b45-3d18a5e28bfa" />
+<img width="605" height="584" alt="Screenshot 2026-09-17 at 10 03 19 AM" src="https://github.com/user-attachments/assets/20cb1174-7a8d-4425-b970-10efaf010224" />
 
 You can reply to this message by clicking the `Reply` button and then clicking `Send` and the file will be uploaded.  You will see a series of messages below and the file will be uploaded.  
 
-<img width="1021" height="730" alt="Screenshot 2026-03-21 at 1 18 51 PM" src="https://github.com/user-attachments/assets/13a3e3ba-fb08-467c-81b1-a7112196798c" />
+<img width="685" height="489" alt="Screenshot 2026-09-18 at 11 43 07 PM" src="https://github.com/user-attachments/assets/743fb445-39d0-473d-a478-d0d9d6a5bd83" />
 
 If you select the `Outbox` tab, the State should show as `SENT`. If it hasn't sent yet, it will show `QUE`.
 
-<img width="1023" height="729" alt="Screenshot 2026-03-21 at 1 12 44 PM" src="https://github.com/user-attachments/assets/fc6eae9e-b24b-435a-b62d-cbe998572031" />
+<img width="681" height="488" alt="Screenshot 2026-09-18 at 11 43 30 PM" src="https://github.com/user-attachments/assets/a155177c-af95-489d-b061-cb299ab3c1e3" />
 
 The uploaded file won't show up in the `Directory` unless you request a directory fill using the `DIR` button, but then it will show up at the top of the `Directory` list.
 
-<img width="1024" height="733" alt="Screenshot 2026-03-21 at 1 20 36 PM" src="https://github.com/user-attachments/assets/b690a878-3a3f-4f5a-badb-7c0d0ffc16bd" />
+<img width="681" height="487" alt="Screenshot 2026-09-18 at 11 46 04 PM" src="https://github.com/user-attachments/assets/b3e54044-d903-4519-b907-bee45b43f066" />
 
 # PacSat Operation with two CubeSatSims
 
