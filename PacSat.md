@@ -204,6 +204,24 @@ If your CubeSatSim has a Pi Camera and there is a `camera.jpg` file, you can dow
 
 To save it to your ground station computer, use the `Export` button.
 
+A new `camera.jpg` image will be automatically taken each time the PacSat boots up.  You can also command a Pi Camera image to be taken and placed in the PacSat image folder so it can be downloaded using the command line:
+
+`CubeSatSim/config -z`
+
+Or by using the web Dashboard in your browser.  Under `Settings` in the list you can select the `Take Camera Photo for PacSat` button:
+
+<img width="1347" height="315" alt="Screenshot 2026-09-19 at 9 38 08 AM" src="https://github.com/user-attachments/assets/0e7e398e-c654-4984-97b4-93e36b1979e3" />
+
+<img width="214" height="131" alt="Screenshot 2026-09-19 at 9 37 20 AM" src="https://github.com/user-attachments/assets/12478d8a-09d1-4f1a-adf7-e489e5119d54" />
+
+To clear out old camera.jpg images and other files in the Directory, you can reset the PacSat using the command:
+
+`CubeSatSim/config -k`
+
+Or by using the web Dashboard in your browser.  Under `Settings` in the list you can select t `Reset the Pacsat Configuration` button:
+
+<img width="212" height="129" alt="Screenshot 2026-09-19 at 9 43 10 AM" src="https://github.com/user-attachments/assets/ee9b4cd6-aef3-48df-958c-f5226faceaec" />
+
 # PacSat Operation with two CubeSatSims
 
 You can have a full PacSat Satellite and Ground Station interaction if you have two CubeSatSims, two CubeSatSim Lites, or a CubeSatSim and a Lite.
