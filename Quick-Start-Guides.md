@@ -22,14 +22,13 @@ https://cubesatsim.org/download/cross-band-repeater-qsg.pdf
 
 https://cubesatsim.org/download/c2c-qsg.pdf
 
-### Doppler Quick Start Guide 
-
+### Simulated Doppler Quick Start Guide 
 
 <img width="200" alt="Screenshot 2026-09-24 at 10 44 56 AM" src="https://github.com/user-attachments/assets/17c3f407-1cd5-47ce-bafa-19b6eab277cf" /> <img width="200" alt="Screenshot 2026-09-24 at 10 50 29 AM" src="https://github.com/user-attachments/assets/3e0797a3-7136-42c0-adef-e65eee8ad265" />
 
 https://cubesatsim.org/download/doppler-qsg.pdf
 
-### Login Quick Start Guide 
+### Logging into Raspberry Pi Quick Start Guide 
 
 <img width="200" alt="Screenshot 2026-09-24 at 10 44 04 AM" src="https://github.com/user-attachments/assets/709bec58-8d3a-4e05-9e73-1aebc3edf933" /> <img width="200" alt="Screenshot 2026-09-24 at 10 44 20 AM" src="https://github.com/user-attachments/assets/1098a454-b516-4abe-bd66-51a448ed51f8" /> <img width="200" alt="Screenshot 2026-09-24 at 10 44 28 AM" src="https://github.com/user-attachments/assets/11f12201-82a8-4841-b33a-9581e318fcbe" /> <img width="200" alt="Screenshot 2026-09-24 at 10 44 37 AM" src="https://github.com/user-attachments/assets/6c3997e5-7558-4154-8ff9-098cd01dcdea" />
 
