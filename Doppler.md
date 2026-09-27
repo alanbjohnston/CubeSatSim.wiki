@@ -1,21 +1,8 @@
 # Simulated Doppler Frequency Shift
 
-If you upgrade your software to the latest master-b branch, you can try out simulated Doppler Shift.  You can try it out with a CubeSatSim or a Lite.
+Also see the [Simulated Doppler Shift Quick Start Guide](https://cubesatsim.org/download/doppler-qsg.pdf)
 
-Here's a Raspberry Pi Disk Image you can download and write to a 16 GB micro SD card or larger with the usual username `pi` and password `raspberry`
-
-https://cubesatsim.org/download/cubesatsim-v2.2-bookworm.iso.zip
-
-Here's the instructions you can use if your Pi Zero 2 is connected to the internet after logging in:
-
-       cd
-       cd CubeSatSim
-       git pull
-       git checkout master-b
-       ./upgrade
-       sudo reboot now
-
-After the reboot, you will need to log back into your Pi Zero 2.
+If you upgrade your software to the [latest version v2.3](https://github.com/alanbjohnston/CubeSatSim/releases), you can try out simulated Doppler Shift.  You can try it out with a CubeSatSim or a Lite.
 
 ## The Doppler Effect
 
@@ -43,7 +30,7 @@ Type `y` or `yes` to enable Doppler shift, then type `sim` for Simulated Doppler
 
        pi@cubesatsim:~ $ CubeSatSim/config -K
        
-       CubeSatSim v2.2 configuration tool
+       CubeSatSim v2.3 configuration tool
        
        Editing the Doppler frequency shift setting in
        the configuration file for CubeSatSim
@@ -53,7 +40,7 @@ Type `y` or `yes` to enable Doppler shift, then type `sim` for Simulated Doppler
        Do you want Doppler frequency shift ON (y/n) 
        y
        
-       Do you want simulated Doppler shift or rigctld Doppler (sim/rig)
+       Do you want simulated Doppler shift or Radio Control Doppler (sim/rig)
        sim
        Simulated Doppler frequency shift mode enabled
        
@@ -63,7 +50,7 @@ Type `y` or `yes` to enable Doppler shift, then type `sim` for Simulated Doppler
        
        Restarting
 
-After the restart or reboot, the sound of the CW will change.  If you are still listening using FM, instead of tones you will hear clicks.  If you are looking on an SDR waterfall, the signal will be much skinnier. To hear the Doppler shift, you will need a 70cm SSB radio or an SDR such as the RTL-SDR and the Raspberry Pi Ground Station (FIABv4) or your computer.  On an SDR, if you select USB decoding and tune or click just to the left of the signal, you should hear the Morse Code tone again.
+After the restart or reboot, the sound of the CW will change.  If you are still listening using FM, instead of tones you will hear clicks.  If you are looking on an SDR waterfall, the signal will be much skinnier as it is now just a carrier. To hear the Doppler shift, you will need a 70cm SSB radio or an SDR such as the RTL-SDR and the Raspberry Pi Ground Station (FIABv4) or your computer. (A [Quansheng HT](https://github.com/alanbjohnston/CubeSatSim/wiki/Quansheng-Ground-Station) flashed with the right firmware will also decode it) On an SDR, if you select USB decoding and tune or click just to the left of the signal, you should hear the Morse Code tone again.
 
 The blue transmit LED will also blink on and off with each dot and dash when Simulated Doppler Mode is enabled.
 
@@ -95,7 +82,7 @@ You can view the instantaneous doppler shifted frequencies by typing the command
 
        pi@cubesatsim:~ $ CubeSatSim/config 
        
-       CubeSatSim v2.2 configuration tool
+       CubeSatSim v2.3 configuration tool
        
        Mode is CW
        
@@ -161,7 +148,7 @@ To run Gpredict, you can double click on a Gpredict icon on the Desktop:
 
 <img width="900" height="673" alt="Screenshot 2026-07-23 at 11 59 52 AM" src="https://github.com/user-attachments/assets/8f113818-58cd-424e-a24e-0645c03f407c" />
 
-If you get this popup menu, select either `Execute `or `Execute in Terminal`
+If you get this popup menu, select either `Execute `or `Execute in Terminal` (You can get rid of this popup by opening the `File Manager` then open the `Edit` menu then `Preferences` and check the box `Don't ask options on launch executable file` then select `Close`)
 
 <img width="472" height="133" alt="Screenshot 2026-07-31 at 10 26 46 AM" src="https://github.com/user-attachments/assets/3c5a7a27-e78b-4d09-8fed-0e0360ffcfc5" />
 
@@ -191,7 +178,7 @@ If you get this error message saying "You have no radio configuration! Please co
 
 <img width="298" height="144" alt="Screenshot 2026-07-30 at 11 50 35 AM" src="https://github.com/user-attachments/assets/fd056195-1a01-41bf-9320-2ab70de02091" />
 
-If you don't get the error, in the `Settings` box, elect `Engage`.  
+If you don't get the error, in the `Settings` box, select `Engage`.  
 
 <img width="428" height="164" alt="Screenshot 2026-07-31 at 10 27 23 AM" src="https://github.com/user-attachments/assets/5f705f0f-c5e2-430a-ae45-03b645ee6a01" />
 
