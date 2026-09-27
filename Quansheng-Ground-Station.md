@@ -14,8 +14,9 @@ Any UHF (430 MHz) radio, not just a Quansheng, can be used to:
 
 With a Quansheng radio refreshed with CEC 0.3Q firmware can also:
 
-* Decode BPSK telemetry with SSB mode
+* Decode BPSK telemetry with SSB demos mode
 * Transmit experimental command and control APRS messages
+* Demodulate true CW in simulated Doppler mode with SSB demod mode see https://github.com/alanbjohnston/CubeSatSim/wiki/Doppler
 
 You will need a programming cable ($8) such as this one: https://www.amazon.com/gp/product/B07JVW4MSM/ or https://www.amazon.com/dp/B078T5QGFK (Retevis RA79 comes with this cable)  Some people have had trouble with these programming cables with Windows 11 and had to install a Windows 10 driver to make it work.
 
