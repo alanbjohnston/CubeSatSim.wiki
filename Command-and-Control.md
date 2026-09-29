@@ -20,12 +20,12 @@ This will default to DTMF or APRS command and control.  To enable Carrier (squel
 
 In Carrier command and control, any carrier signal at the receive frequency (set by the `CubeSatSim/config -F` command) will result in the CubeSatSim switching to the next mode (e.g. mode 2 will change to mode 3).  Here is the sequence:
 
-APRS (mode 1) -> FSK (mode 2) -> BPSK (mode 3) -> SSTV (mode 4) -> CW (mode 5) -> APRS (mode 1)
+APRS (mode 1) -> FSK (mode 2) -> BPSK (mode 3) -> SSTV (mode 4) -> CW (mode 5) -> Repeater (mode 6) -> FUNcube (mode 7) -> PacSat (mode 8) APRS (mode 1)
 
 IMPORTANT NOTE: Command and Control messages can only be received when the CubeSatSim is not transmitting FM.  Here's what that means for these modes.  You can transmit Command and Control when:
 
 * If the blue transmit LED is of or you can't hear the signal on a radio in APRS, SSTV, and CW modes.
-* Anytime in FSK or BPSK modes since these modes aren't FM.
+* Anytime in FSK, BPSK, Repeater, or FUNcube modes since these modes aren't FM.
 
 To change to the DTMF or APRS command and control, use this command:
 
@@ -43,7 +43,7 @@ Here are the commands in DTMF and APRS.
 
 ### DTMF Commands
 
-DTMF commands are sent by transmitting FM (pressing and holding the PTT on your radio) on the receive frequency, then pressing a number (1 - 5 for the five modes) and then '#' (pound) - you will hear two tones transmitted.  
+DTMF commands are sent by transmitting FM (pressing and holding the PTT on your radio) on the receive frequency, then pressing a number (1 - 8 for the eightmodes) and then '#' (pound) - you will hear two tones transmitted.  
 
      To select APRS mode, transmit DTMF 1#
 
@@ -58,6 +58,8 @@ DTMF commands are sent by transmitting FM (pressing and holding the PTT on your 
      To select Repeater mode, transmit DTMF 6#
 
      To select FUNcube mode, transmit DTMF 7#
+
+     To select PacSat mode, transmit DTMF 8#
 
      To turn transmission of telemetry on or off, transmit DTMF 10#
 
@@ -80,6 +82,8 @@ Here are the APRS commands:
      To select Repeater mode, transmit an APRS packet with `MODE=e` somewhere in it
 
      To select FUNcube mode, transmit an APRS packet with `MODE=j` somewhere in it
+
+     To select PacSat mode, transmit an APRS packet with `MODE=G` somewhere in it
 
      To turn transmission of telemetry on or off, transmit an APRS packet with `MODE=o` somewhere in it where o is the Letter O.
 
@@ -221,5 +225,5 @@ On the CubeSatSim that you will use to send commands, you need to swap the trans
 
 The best way to test this setup is to put both CubeSatSim into APRS mode (`CubeSatSim/config -a` command) and make sure Command and Control is enabled for APRS/DTMF (`CubeSatSim/config -T` command).  Then look at the Command and Control log on the CubeSatSim using the `CubeSatSim/log -c` command and you should see APRS packet sent by the other CubeSatSim.
 
-On the commanding CubeSatSim, use the `CubeSatSim/config -A` command to send a command.  You can change to any of the 7 modes or turn the beacon on or off.
+On the commanding CubeSatSim, use the `CubeSatSim/config -A` command to send a command.  You can change to any of the eight modes or turn the beacon on or off.
 
