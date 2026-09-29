@@ -2,7 +2,7 @@
 
 Also see the [Simulated Doppler Shift Quick Start Guide](https://cubesatsim.org/download/doppler-qsg.pdf)
 
-If you upgrade your software to the [latest version v2.3](https://github.com/alanbjohnston/CubeSatSim/releases), you can try out simulated Doppler Shift.  You can try it out with a CubeSatSim or a Lite.
+If you upgrade your software to the [latest version v2.3](https://github.com/alanbjohnston/CubeSatSim/releases), you can try out simulated Doppler Shift.  You can try it out with a CubeSatSim or a Lite.  Here is a video on [how to upgrade your CubeSatSim to version v2.3](https://youtu.be/PGjxc0jiAaA).
 
 Here is a [CubeSatSim Doppler Video](https://youtu.be/SVrPFC27N6A).
 
