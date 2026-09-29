@@ -4,6 +4,8 @@ Also see the [Simulated Doppler Shift Quick Start Guide](https://cubesatsim.org/
 
 If you upgrade your software to the [latest version v2.3](https://github.com/alanbjohnston/CubeSatSim/releases), you can try out simulated Doppler Shift.  You can try it out with a CubeSatSim or a Lite.
 
+Here is a [CubeSatSim Doppler Video](https://youtu.be/SVrPFC27N6A).
+
 ## The Doppler Effect
 
 Doppler frequency shift occurs if there is a speed difference between a transmitter and a receiver, such as an orbiting satellite and a ground station on the earth. On a satellite signal, you can see this shift on an SDR waterfall and sometimes hear it in the radio signal. This principle in reverse is how Doppler weather radar and radar speed guns work. For more info, see https://en.wikipedia.org/wiki/Doppler_effect
