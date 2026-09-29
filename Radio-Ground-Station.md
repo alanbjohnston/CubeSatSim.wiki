@@ -75,5 +75,8 @@ For the Cross Band FM Repeater mode, you will need a UHF FM Transmitter and a VH
 The FunCube Mode is BPSK 1200bps very similar to BPSK Mode 3, so you can follow the instructions for Mode 3 for USB decoding. There is currently no Windows Dashboard for the CubeSatSim FunCube mode so you will need to use the [FIABv4 Beta Raspberry Pi Ground Station](FIABv4-Beta) to decode the telemetry. 
 
 
+### PacSat - Mode 8
+
+The PacSat Mode is 1200bps AX.25 very similar to APRS Mode 1 so you can use that setup plus the PacSat Ground Station. However, VOX does not work in this mode. You will need some kind of PTT control. For instance, digirig for a Baofeng uses USB PTT. For more info see [PacSat](PacSat)
 
 
