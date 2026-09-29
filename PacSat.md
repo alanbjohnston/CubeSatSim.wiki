@@ -1,4 +1,8 @@
-# PacSat Mode
+# PacSat
+
+If you upgrade your software to the [latest version v2.3](https://github.com/alanbjohnston/CubeSatSim/releases), you can try out simulated Doppler Shift.  You can try it out with a CubeSatSim or a Lite. Here is a video on [how to upgrade your CubeSatSim to version v2.3](https://youtu.be/PGjxc0jiAaA).
+
+# New PacSat Mode
 
 There is a new CubeSatSim mode called PacSat, mode 8.  PacSat is short for Packet Satellite, and is a type of amateur radio digital store-and-forward satellite that has been around for decades. Early PacSats include PacSat AO-16 launched in 1990 and AO-51 Echo launched in 2004 and MIR-Sat 1 MO-112 launched in 2021. The most recent operational PacSat was FalconSAT-3 or FO-62 launched in 2007 and re-entered in 2023.  AMSAT is currently building a PacSat which will hopefully launch in the future.  In the meantime, you can try out this mode using the v2 CubeSatSim hardware and the latest v2.3 software.  
 
