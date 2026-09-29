@@ -1,4 +1,4 @@
-If you upgrade your software to the [latest version v2.3](https://github.com/alanbjohnston/CubeSatSim/releases), you can try out simulated Doppler Shift.  You can try it out with a CubeSatSim or a Lite. Here is a video on [how to upgrade your CubeSatSim to version v2.3](https://youtu.be/PGjxc0jiAaA).
+If you upgrade your software to the [latest version v2.3](https://github.com/alanbjohnston/CubeSatSim/releases), you can try out the new PacSat mode on your CubeSatSim or CubeSatSim Lite. Here is a video on [how to upgrade your CubeSatSim to version v2.3](https://youtu.be/PGjxc0jiAaA).
 
 # New PacSat Mode
 
