@@ -1,4 +1,6 @@
-This page is about the beta Fox-in-a-Box v4 Beta image which is under development.
+This page is about the beta Fox-in-a-Box v4 Beta image which is under development which runs on a Raspberry Pi 4 or 5 without any installation or configuration.
+
+If you have an x86 computer, you can try the [Flash Drive Ground Station](Flash-Drive-Ground-Station)
 
 If you are using FIABv4 as a PacSat Ground Station, see these [PacSat instructions](#PacSat). 
 
@@ -23,15 +25,7 @@ It has the following software:
 - SDR++ - an open source general purpose SDR which has the same user interface in Windows and Mac as on the Pi.  Just click the Play triangle icon in the top left to start.
 - CubicSDR - another general purpose SDR
 - FunCube Telem - a new experimental decoder for the CubeSatSim FunCube mode 7 which sends camera images and telemetry data.
+- PacSat - For PacSat satellite. If you are using it for the CubeSatSim PacSat mode [follow these instructions](PacSat#PacSat-Ground-Station-on-the-CubeSatSim). 
 - RTL-TCP - an application for accessing an RTL-SDR dongle across a network.
 
 This is a Beta release, so if you find bugs issues, or just have suggestions, email me at ku2y@arrl.net
-
-## PacSat
-
-Here are the PacSat instructions.
-
-You can find the latest Raspberry Pi disk image that has the PacSat Ground Station is here: https://cubesatsim.org/download/fiabv4-beta-14.iso.zip
-
-Just click on the Pacsat icon and then [follow these instructions](PacSat#PacSat-Ground-Station-on-the-CubeSatSim). 
-
