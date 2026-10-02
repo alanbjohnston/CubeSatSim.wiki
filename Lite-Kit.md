@@ -4,6 +4,8 @@ These instructions show how to take an AMSAT CubeSatSim Lite and put it in a fra
 
 If images fail to load, you can [download this PDF file](https://cubesatsim.org/pages/Lite%20Kit%20-%20alanbjohnston:CubeSatSim%20Wiki.pdf).
 
+<img width="500" alt="lite-in-frame" src="https://github.com/user-attachments/assets/e89398a1-e20f-45ca-9411-3ffd5cc1e311" />
+
 ## Parts
 
 You can make your CubeSatSim Lite look like a real CubeSatSim with these additional parts to make a CubeSatSim Lite Kit:
