@@ -2,7 +2,7 @@ This page is about the beta Fox-in-a-Box v4 Beta image which is under developmen
 
 If you have an x86/AMD computer, you can try the [Flash Drive Ground Station](Flash-Drive-Ground-Station)
 
-If you are using FIABv4 as a PacSat Ground Station, see these [PacSat instructions](#PacSat). 
+If you are using FIABv4 as a Pacsat Ground Station, see these [PacSat instructions](PacSat). 
 
 <img width="1026" alt="Screenshot 2025-06-15 at 7 31 29 PM" src="https://github.com/user-attachments/assets/05746503-2bfd-446e-a4af-8ffb2dab071d" />
 
