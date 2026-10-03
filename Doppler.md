@@ -12,7 +12,7 @@ Doppler frequency shift occurs if there is a speed difference between a transmit
 
 The CubeSatSim can simulate Doppler shift by simulating an orbit, calculating the Doppler frequency shift, then applying that new frequency each time the CubeSatSim begins a transmission.  This allows for simulated Doppler shift for APRS, CW, SSTV, Pacsat, and Cross Band Repeater modes.  For continuous transmission modes such as FSK, BPSK, and FUNcube, the CubeSatSim can't simulate Doppler shift.
 
-The best way to observe Doppler shift is to use CW (Morse Code) mode, since the frequency can be updated after each character is transmitted.  Also, when Doppler shift is enabled, the CubeSatSim will transmit true CW, instead of the FM modulated CW audio that it normally uses.  You will decode this CW using USB or LSB demodulation (CW demodulation also works, but the wider bandwidth of USB and LSB mode is easier). 
+The best way to observe Doppler shift is to use CW (Continuous Wave - aka Morse Code) mode, since the frequency can be updated after each character is transmitted. Also, when simulated Doppler shift is enabled, the CubeSatSim will transmit true CW with On-Off-Keying (OOK) of a carrier signal, instead of the FM modulated CW audio (MCW or Modulated Carrier Wave) that it normally uses. You will decode this CW using USB or LSB demodulation (CW demodulation also works, but the wider bandwidth of USB and LSB mode is better for Doppler shifted CW).
 
 In APRS, Pacsat, and SSTV modes, each time a new transmission starts, the frequency will be slightly different.  In the Cross Band Repeater mode, each time you transmit and break the squelch, the repeated transmission frequency will be slightly different.
 
