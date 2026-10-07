@@ -30,7 +30,7 @@ This excellent document by Laura Halliday details the [PacSat protocol and the F
 
 To try out the PacSat mode, you need to be running the latest software v2.3 on your CubeSatSim or CubeSatSim Lite.
 
-Here is a Raspberry Pi Bookworm Disk Image which you can use with balenaEtcher to write to your 16GB or larger micro SD card: https://cubesatsim.org/download/cubesatsim.iso.zip
+Here is a Raspberry Pi Bookworm Disk Image which you can use with balenaEtcher to write to your 16GB or larger micro SD card: [cubesatsim.iso.zip](https://drive.google.com/file/d/1WsxXmAYmk9CNC11_IqdalMZozzBM8pWW/view?usp=drivesdk)
 
 You can also use these commands to update your software if your Pi Zero 2 is connected to the internet:
 
