@@ -6,7 +6,7 @@ If you are using FIABv4 as a Pacsat Ground Station, see these [PacSat instructio
 
 <img width="1026" alt="Screenshot 2025-06-15 at 7 31 29 PM" src="https://github.com/user-attachments/assets/05746503-2bfd-446e-a4af-8ffb2dab071d" />
 
-You can find the latest Raspberry Pi disk image here: [fiabv4-beta.iso.zip](https://drive.google.com/file/d/1McHNZRzfg0IpPc1OkxJ2qPfC1qFOKQg2/view?usp=drivesdk)
+You can find the latest Raspberry Pi disk image here: [fiabv4-beta.iso.zip](https://drive.google.com/file/d/19941YGJ02Gw6LXqgbbIMWZ7KsKK_Fy-7/view?usp=sharing)
 
 Here is a readme file for the image: https://cubesatsim.org/download/How%20To%20Set%20Up%20Fox-in-a-Box-V4.pdf
 
